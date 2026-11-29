@@ -1,6 +1,6 @@
 {
   "archives": 178,
-  "archivesRead": 174,
+  "archivesRead": 171,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -249,7 +249,7 @@
       "read": 1
     },
     "bocas-visit-classic-boat": {
-      "indexed": 1,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-11-27",
@@ -358,7 +358,7 @@
           "url": "https://go.bocasdeltoro.travel/es/recommended/cayo-coral-restaurante/"
         }
       ],
-      "read": 1
+      "read": 15
     },
     "buen-camino-owner-ride": {
       "indexed": 4,
@@ -430,7 +430,7 @@
       "read": 2
     },
     "caribe-publisher-banana-routes": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -443,7 +443,7 @@
           "url": "https://www.bananaazul.com/contact"
         }
       ],
-      "read": 2
+      "read": null
     },
     "caribe-publisher-cameleon-experiences": {
       "indexed": 2,
@@ -462,7 +462,7 @@
       "read": 2
     },
     "caribe-ride-del-caribe-2027": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -470,11 +470,17 @@
           "url": "https://ridedelcaribe.com/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "carrillotours-costa-rica-activities": {
-      "indexed": 0,
+      "indexed": 20,
       "pages": [
+        {
+          "checked": "2026-11-29",
+          "readThisRun": true,
+          "title": "Coffee Tour - Carrillo Tours",
+          "url": "https://carrillotours.com/tour-item/coffee-tour/"
+        },
         {
           "checked": "2026-11-24",
           "title": "TURTLE TOUR OSTIONAL - Carrillo Tours",
@@ -626,7 +632,7 @@
           "url": "https://carrillotours.com/tour-item/arenalvolcano/"
         }
       ],
-      "read": 0
+      "read": 20
     },
     "casa-luna-own-forest-trail": {
       "indexed": 2,
@@ -1214,32 +1220,45 @@
       "indexed": 83,
       "pages": [
         {
-          "checked": "2026-11-28",
+          "checked": "2026-11-29",
           "readThisRun": true,
+          "title": "May 2015 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2015/05/"
+        },
+        {
+          "checked": "2026-11-29",
+          "readThisRun": true,
+          "title": "June 2015 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2015/06/"
+        },
+        {
+          "checked": "2026-11-29",
+          "readThisRun": true,
+          "title": "July 2015 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2015/07/"
+        },
+        {
+          "checked": "2026-11-28",
           "title": "September 2015 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2015/09/"
         },
         {
           "checked": "2026-11-28",
-          "readThisRun": true,
           "title": "October 2015 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2015/10/"
         },
         {
           "checked": "2026-11-28",
-          "readThisRun": true,
           "title": "November 2015 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2015/11/"
         },
         {
           "checked": "2026-11-28",
-          "readThisRun": true,
           "title": "January 2016 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2016/01/"
         },
         {
           "checked": "2026-11-28",
-          "readThisRun": true,
           "title": "August 2015 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2015/08/"
         },
@@ -1609,7 +1628,7 @@
           "url": "https://divinedolphin.com/blog/2023/06/28/dolphin-mothers-use-baby-talk-with-their-calves-recordings-show/"
         }
       ],
-      "read": 78
+      "read": 81
     },
     "ebike-coco-electricbike-catalog": {
       "indexed": 6,
@@ -3902,7 +3921,7 @@
       "read": 6
     },
     "publisher-archive-arenalmanoa-com": {
-      "indexed": 0,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -3995,7 +4014,7 @@
           "url": "https://arenalmanoa.com/blog/rainy-day-in-la-fortuna/"
         }
       ],
-      "read": 0
+      "read": 15
     },
     "publisher-archive-artvillas-experiences": {
       "indexed": 2,
@@ -4683,37 +4702,39 @@
       "indexed": 17,
       "pages": [
         {
+          "checked": "2026-11-29",
+          "published": "2026-09-14",
+          "readThisRun": true,
+          "title": "Is an Afternoon Visit to Mistico Park Worth It?",
+          "url": "https://misticopark.com/blog/blog/is-an-afternoon-visit-to-mistico-park-worth-it/"
+        },
+        {
           "checked": "2026-11-28",
           "published": "2026-10-07",
-          "readThisRun": true,
           "title": "Twilight Tours in Costa Rica: A First-Timer’s Guide",
           "url": "https://misticopark.com/blog/blog/twilight-tours-in-costa-rica-guide/"
         },
         {
           "checked": "2026-11-28",
           "published": "2026-10-06",
-          "readThisRun": true,
           "title": "Best La Fortuna Activities for Travelers Who Don’t Like Early Mornings",
           "url": "https://misticopark.com/blog/costa-rica-travel-tips/blog-best-la-fortuna-activities-for-travelers-who-dont-like-early-mornings/"
         },
         {
           "checked": "2026-11-28",
           "published": "2026-10-05",
-          "readThisRun": true,
           "title": "How to Spend Your Last Afternoon in La Fortuna",
           "url": "https://misticopark.com/blog/blog/blog-how-to-spend-your-last-afternoon-in-la-fortuna/"
         },
         {
           "checked": "2026-11-28",
           "published": "2026-10-02",
-          "readThisRun": true,
           "title": "Are Night Walks in Costa Rica Good for Families?",
           "url": "https://misticopark.com/blog/blog/are-night-walks-in-costa-rica-good-for-families/"
         },
         {
           "checked": "2026-11-28",
           "published": "2026-10-01",
-          "readThisRun": true,
           "title": "Is a Twilight Tour in La Fortuna Suitable for Older Adults?",
           "url": "https://misticopark.com/blog/blog/blog-is-a-twilight-tour-in-la-fortuna-suitable-for-older-adults/"
         },
@@ -4813,7 +4834,7 @@
           "url": "https://misticopark.com/tours/birding-guided-tour/"
         }
       ],
-      "read": 16
+      "read": 17
     },
     "publisher-archive-museo-exhibitions": {
       "indexed": 33,
@@ -5022,14 +5043,12 @@
         {
           "checked": "2026-11-28",
           "published": "2026-11-27",
-          "readThisRun": true,
           "title": "Iluminación de la Fachada del Museo de los Niños 2026 🤩✨🏰🎄 - Museo de los Niños",
           "url": "https://museocr.org/ninos/iluminacion-de-la-fachada-del-museo-de-los-ninos-2026-%f0%9f%a4%a9%e2%9c%a8%f0%9f%8f%b0%f0%9f%8e%84/"
         },
         {
           "checked": "2026-11-28",
           "published": "2026-11-27",
-          "readThisRun": true,
           "title": "Anastasia - Museo de los Niños",
           "url": "https://museocr.org/ninos/anastasia/"
         },
@@ -5573,14 +5592,12 @@
         {
           "checked": "2026-11-28",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "Vía Francigina Abril 2027",
           "url": "https://ticosapata.com/2026/08/31/via-francigina-octubre-2027-2/"
         },
         {
           "checked": "2026-11-28",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "El Camino Portugués Setiembre 2027",
           "url": "https://ticosapata.com/2026/08/31/el-camino-portugues-setiembre-2027/"
         },
@@ -7452,8 +7469,22 @@
       "read": 1
     },
     "publisher-site-archive-specialplaces": {
-      "indexed": 0,
+      "indexed": 24,
       "pages": [
+        {
+          "checked": "2026-11-29",
+          "published": "2026-11-27",
+          "readThisRun": true,
+          "title": "Vacation Rental Maintenance Issues in Costa Rica | Special Places",
+          "url": "https://www.specialplacesofcostarica.com/blog/common-maintenance-issues-costa-rica-vacation-rentals/"
+        },
+        {
+          "checked": "2026-11-29",
+          "published": "2026-11-06",
+          "readThisRun": true,
+          "title": "VRBO in Costa Rica? Book Direct With Local Hosts | Special Places",
+          "url": "https://www.specialplacesofcostarica.com/blog/vrbo-in-costa-rica/"
+        },
         {
           "checked": "2026-11-23",
           "published": "2026-11-17",
@@ -7599,7 +7630,7 @@
           "url": "https://www.specialplacesofcostarica.com/blog/intro-ai-vacation-rental-industry/"
         }
       ],
-      "read": 0
+      "read": 24
     },
     "publisher-site-costa-tours": {
       "indexed": 14,
@@ -7673,7 +7704,7 @@
       "read": 13
     },
     "publisher-toucan-onsite-tours": {
-      "indexed": 7,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7711,7 +7742,7 @@
           "url": "https://toucanrescueranch.org/tours/classrooms/"
         }
       ],
-      "read": 7
+      "read": 3
     },
     "punta-uva-dive-owner": {
       "indexed": 7,
@@ -8530,8 +8561,14 @@
       "read": 3
     },
     "undersea-trip-reports": {
-      "indexed": 4,
+      "indexed": 14,
       "pages": [
+        {
+          "checked": "2026-11-29",
+          "readThisRun": true,
+          "title": "Undersea Hunter Nov 15-25, 2026 | Cocos Island Trip Report | Sea Hunter",
+          "url": "https://underseahunter.com/trip-report/nov-15-25-2026-cocos-island-trip-report-sea-hunter/"
+        },
         {
           "checked": "2026-11-23",
           "title": "Terms & Conditions - Enjoy your Diving trip with Undersea Hunter",
@@ -8603,10 +8640,10 @@
           "url": "https://underseahunter.com/trip-report/breaking-news-extremely-rare-fin-whale-sighting-at-cocos-island-costa-rica/"
         }
       ],
-      "read": 4
+      "read": 14
     },
     "upala-blue-river-day": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8619,7 +8656,7 @@
           "url": "https://www.blueriverresort.com/contact-us"
         }
       ],
-      "read": 2
+      "read": null
     },
     "upala-water-community": {
       "indexed": 3,
@@ -8907,7 +8944,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-11-28",
+  "dayUtc": "2026-11-29",
   "history": true,
   "nativeCandidates": [
     {
@@ -9590,8 +9627,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 22,
-  "pagesRead": 14,
-  "pagesReadToDate": 1468,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/46154376434"
+  "pagesChecked": 57,
+  "pagesRead": 8,
+  "pagesReadToDate": 1476,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/46272552942"
 }
