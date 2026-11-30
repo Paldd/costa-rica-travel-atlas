@@ -1,6 +1,6 @@
 {
-  "archives": 178,
-  "archivesRead": 174,
+  "archives": 180,
+  "archivesRead": 177,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -7799,6 +7799,18 @@
       ],
       "read": 3
     },
+    "quepos-damas-paddle9-program": {
+      "indexed": 2,
+      "pages": [
+        {
+          "checked": "2026-11-30",
+          "readThisRun": true,
+          "title": "Mangrove Kayak Tour - Paddle 9",
+          "url": "https://paddle9sup.com/tour/mangroves-kayak-tour-quepos/"
+        }
+      ],
+      "read": 1
+    },
     "quesada-termales-bosque-home": {
       "indexed": 2,
       "pages": [
@@ -7956,7 +7968,7 @@
       "read": 2
     },
     "rural-caturcochi-valle-chirripo": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7974,7 +7986,7 @@
           "url": "https://valledelchirripo.com/acampe-a-los-pies-de-los-gigantes/"
         }
       ],
-      "read": null
+      "read": 3
     },
     "rural-osa-jimenez-current-transport": {
       "indexed": 3,
@@ -8027,6 +8039,26 @@
       "indexed": 1,
       "pages": [],
       "read": 0
+    },
+    "sarapiqui-campos-community": {
+      "indexed": 2,
+      "pages": [
+        {
+          "checked": "2026-11-30",
+          "published": "2018-10-04",
+          "readThisRun": true,
+          "title": "Blue Fields (Campos Azules) - Destino Sarapiqui",
+          "url": "https://sarapiquisostenible.com/en/blue-fields-campos-azules/"
+        },
+        {
+          "checked": "2026-11-30",
+          "published": "2018-09-22",
+          "readThisRun": true,
+          "title": "Campos Azules - Destino Sarapiqui",
+          "url": "https://sarapiquisostenible.com/campos-azules/"
+        }
+      ],
+      "read": 2
     },
     "sarchi-kientzler-owner": {
       "indexed": 3,
@@ -9619,8 +9651,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 16,
-  "pagesRead": 0,
-  "pagesReadToDate": 1476,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/46438885155"
+  "pagesChecked": 9,
+  "pagesRead": 3,
+  "pagesReadToDate": 1479,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/46450945823"
 }
