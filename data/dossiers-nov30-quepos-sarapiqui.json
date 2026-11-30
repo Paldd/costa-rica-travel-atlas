@@ -1,0 +1,733 @@
+{
+  "san-jose-quepos-tracopa-bus": {
+    "stops": [
+      {
+        "point": "tracopa-san-jose-terminal",
+        "role": "Сан-Хосе · посадка у Terminal Tracopa",
+        "note": "Проверьте платформу и пункт прибытия в кассе."
+      },
+      {
+        "point": "quepos-av-central-bus-terminal",
+        "role": "Кепос · городская автостанция",
+        "note": "Для местного автобуса или такси заранее уточните остановку."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как выбрать билет",
+        "text": "Выберите Quepos как конечную цель. Для рейса с конечной Manuel Antonio уточните, можно ли выйти в центре Кепоса, и какая остановка подходит для вашего жилья.",
+        "sources": [
+          "frontier-tracopa-david",
+          "quepos-tracopa-bus-current"
+        ]
+      },
+      {
+        "title": "Поездка с детьми",
+        "text": "Позвоните о детском билете, коляске и сдаваемом багаже. Для пересадки оставьте запас на трафик. Подтвердите обратный билет до выезда из Сан-Хосе.",
+        "sources": [
+          "frontier-tracopa-david",
+          "frontier-tracopa-conditions"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tracopa · билеты и багаж",
+        "source": "frontier-tracopa-david",
+        "note": "Выберите рейс на дату и проверьте пункт прибытия, багаж и место для ребёнка.",
+        "url": "https://www.tracopacr.com/Rutas_Horarios",
+        "phone": "+506 2221 4214",
+        "email": "info@tracopacr.com"
+      }
+    ],
+    "nearby": [
+      "quepos-malecon-nahomi-walk-16",
+      "quepos-le-priss-family-base",
+      "quepos-manuel-antonio-damas-without-car-4"
+    ],
+    "galleries": [
+      "quepos-tracopa-sanjose-osm",
+      "quepos-terminal-osm"
+    ],
+    "track": "quepos-tracopa-bus-current",
+    "trackKind": "route",
+    "connectStops": false
+  },
+  "quepos-malecon-nahomi-walk-16": {
+    "stops": [
+      {
+        "point": "quepos-av-central-bus-terminal",
+        "role": "Автостанция · старт после прибытия",
+        "note": "Выходите к Avenida Central."
+      },
+      {
+        "point": "quepos-malecon-paseo-del-mar",
+        "role": "El Malecón · набережная",
+        "note": "На солнечном участке пригодятся вода и головной убор."
+      },
+      {
+        "point": "quepos-marina",
+        "role": "Marina Pez Vela · остановка у воды",
+        "note": "Посадка на суда проходит через экипажи."
+      },
+      {
+        "point": "nahomi-kayak-area",
+        "role": "Nahomí · смотровая и разворот",
+        "note": "Финиш линии на городской дороге у подхода к парку."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Подход и продолжительность",
+        "text": "В одну сторону около 1,6 км. На остановки у марины и прогулку с детьми оставьте 1–2 часа. В жару держите более короткий вариант до марины.",
+        "sources": [
+          "quepos-nahomi-osm-foot-route",
+          "quepos-marina-map-nov30"
+        ]
+      },
+      {
+        "title": "Что видно по пути",
+        "text": "Муниципальная набережная ведёт к марине, за ней расположен небольшой парк. Для коляски выбирайте тротуар и размеченные переходы. Купание здесь не входит в маршрут.",
+        "sources": [
+          "quepos-coast-municipality",
+          "quepos-nahomi-field-guide",
+          "quepos-nahomi-field-video"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Муниципалитет Кепоса · городские общественные зоны",
+        "source": "quepos-coast-municipality",
+        "note": "Смотрите сведения об обслуживании прибрежных зон и парка.",
+        "url": "https://muniquepos.go.cr/aseo-y-vias/"
+      }
+    ],
+    "nearby": [
+      "quepos-le-priss-family-base",
+      "san-jose-quepos-tracopa-bus",
+      "quepos-catamaran",
+      "quepos-manuel-antonio-damas-without-car-4"
+    ],
+    "galleries": [
+      "quepos-marina-map-nov30",
+      "quepos-nahomi-field-guide"
+    ],
+    "line": "quepos-malecon-nahomi-foot",
+    "photos": [
+      "quepos-marina-commons"
+    ],
+    "videos": [
+      "quepos-nahomi-field-video"
+    ]
+  },
+  "quepos-le-priss-family-base": {
+    "stops": [
+      {
+        "point": "quepos-le-priss-building",
+        "role": "Le Priss Inn · вход уточняет ресепшен",
+        "note": "Гостиница примерно в 100 м к северу от католической церкви."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Номера и ночёвка",
+        "text": "На сайте есть двух-, трёх- и четырёхместные категории с фото. Если вас больше четырёх, заранее сверяйте наличие двух соседних комнат, доступ к лестницам и хранение багажа.",
+        "sources": [
+          "quepos-le-priss-host",
+          "quepos-le-priss-ict"
+        ]
+      },
+      {
+        "title": "Без машины",
+        "text": "Для заселения с чемоданами или коляской можно взять короткое такси от терминала. Для утреннего выезда уточните время завтрака и точку встречи с гидом.",
+        "sources": [
+          "quepos-le-priss-host",
+          "quepos-le-priss-osm",
+          "quepos-terminal-osm"
+        ]
+      },
+      {
+        "title": "Впечатления гостей",
+        "text": "В агрегаторе можно сверить фотографии конкретного типа номера и свежие отзывы о шуме и обслуживании. Показываем прямой сайт хозяев для сверки комплектации.",
+        "sources": [
+          "quepos-le-priss-guest",
+          "quepos-le-priss-host"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Le Priss Inn · ресепшен",
+        "source": "quepos-le-priss-ict",
+        "note": "Спросите о четырёхместном номере, завтраке, тихой стороне, лестницах и доступе к бассейну.",
+        "url": "https://www.lepriss.com/",
+        "phone": "+506 2777 0719",
+        "email": "info@lepriss.com"
+      }
+    ],
+    "nearby": [
+      "quepos-malecon-nahomi-walk-16",
+      "san-jose-quepos-tracopa-bus",
+      "quepos-manuel-antonio-damas-without-car-4"
+    ],
+    "galleries": [
+      "quepos-le-priss-host",
+      "quepos-le-priss-guest"
+    ]
+  },
+  "quepos-damas-family-boat-2h": {
+    "stops": [
+      {
+        "point": "quepos-damas-mangrove-bambu-area",
+        "role": "Finca La Bambú · ориентир района",
+        "note": "Гости получают конкретные ворота и место сбора. Метка показывает район, все выходы согласуются с оператором.",
+        "activity": "boat"
+      },
+      {
+        "point": "quepos-av-central-bus-terminal",
+        "role": "Кепос · ориентир для подвоза",
+        "note": "Укажите точный адрес жилья. На автостанцию выезжают только по отдельной договорённости."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Дети и поездка",
+        "text": "В форме бронирования есть категории 0–3 и 4–5 лет. Назовите возраст и вес, уточните размер жилета и посадку с маленьким ребёнком. Гид, вода и перекус указаны в программе.",
+        "sources": [
+          "quepos-damas-family-boat-owner",
+          "quepos-damas-mangrove-home"
+        ]
+      },
+      {
+        "title": "Точка встречи и время",
+        "text": "Карта показывает район Finca La Bambú со стороны Ruta 34. Запросите пин нужных ворот и местное время. Воду, прилив и порядок прохождения выбирает экипаж.",
+        "sources": [
+          "quepos-damas-family-boat-owner",
+          "quepos-damas-bambu-farm-context",
+          "quepos-damas-bambu-meeting-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Mangrove Experience · Finca La Bambú",
+        "source": "quepos-damas-mangrove-home",
+        "note": "Сообщите возраст и вес детей, запросите подходящие жилеты, место встречи, подвоз и итоговые условия.",
+        "phone": "+506 8687 6264",
+        "whatsapp": "https://wa.me/50686876264",
+        "email": "reservations@mangroveexperience.com",
+        "url": "https://mangroveexperience.com/product/mangrove-boat-tour/"
+      }
+    ],
+    "nearby": [
+      "quepos-damas-paddle9-pedal-kayak",
+      "quepos-manuel-antonio-damas-without-car-4"
+    ],
+    "galleries": [
+      "quepos-damas-family-boat-owner",
+      "quepos-damas-mangrove-home"
+    ],
+    "connectStops": false,
+    "photos": [
+      "damas-estuary-commons"
+    ]
+  },
+  "quepos-damas-paddle9-pedal-kayak": {
+    "stops": [
+      {
+        "point": "quepos-av-central-bus-terminal",
+        "role": "Кепос · район сбора",
+        "note": "Оператор назначает свой офис или точку подвоза от жилья. Запросите пин."
+      },
+      {
+        "point": "quepos-estero-damas-hamlet",
+        "role": "Estero Damas · ориентир района",
+        "note": "Посёлок у мангров. Конкретную точку спуска и время передаёт Paddle 9.",
+        "activity": "kayak"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Вход по приливу",
+        "text": "Сеанс назначают по высокой воде. Оператор указывает около 3,5 часа и группы 2–10 человек. Подвоз в заявленной зоне, снаряжение, вода и фрукты входят в программу. Уточните место посадки и сколько времени группа проводит на воде.",
+        "sources": [
+          "quepos-damas-paddle9-program",
+          "quepos-damas-paddle9-contact",
+          "quepos-estero-damas-osm"
+        ]
+      },
+      {
+        "title": "Дети и снаряжение",
+        "text": "Paddle 9 указывает совместный каяк для ребёнка 5–11 лет и взрослого. Подтвердите подходящий жилет, доступность педалей и можно ли менять местами гребцов. С малышами спросите о моторной лодке.",
+        "sources": [
+          "quepos-damas-paddle9-program",
+          "quepos-damas-family-boat-owner"
+        ]
+      },
+      {
+        "title": "Фото, видео и отзывы",
+        "text": "На странице Paddle 9 есть фотографии педальных каяков. Гости отдельно описывают мангры, подвоз и работу гидов. Полевое видео показывает этот эстуарий и сплав по соседней реке.",
+        "sources": [
+          "quepos-damas-paddle9-program",
+          "quepos-damas-paddle9-guest",
+          "quepos-damas-estuary-field-film"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Paddle 9 · каяк и подвоз",
+        "source": "quepos-damas-paddle9-contact",
+        "note": "Уточните прилив, время на воде, точку посадки, детское место в каяке и включения трансфера.",
+        "phone": "+506 2777 7436",
+        "email": "info@paddle9sup.com",
+        "url": "https://paddle9sup.com/tour/mangroves-kayak-tour-quepos/"
+      }
+    ],
+    "nearby": [
+      "quepos-damas-family-boat-2h",
+      "quepos-manuel-antonio-damas-without-car-4",
+      "biesanz-kayak"
+    ],
+    "galleries": [
+      "quepos-damas-paddle9-program",
+      "quepos-damas-paddle9-guest"
+    ],
+    "connectStops": false,
+    "videos": [
+      "quepos-damas-estuary-field-film"
+    ],
+    "photos": [
+      "damas-kayaking-commons",
+      "damas-estuary-commons"
+    ]
+  },
+  "quepos-manuel-antonio-damas-without-car-4": {
+    "stops": [
+      {
+        "point": "tracopa-san-jose-terminal",
+        "role": "Дни 1 и 4 · Terminal Tracopa",
+        "note": "Сверяйте рейс в обе стороны."
+      },
+      {
+        "point": "quepos-av-central-bus-terminal",
+        "role": "Кепос · центр автобусных пересадок",
+        "note": "Сюда приходит междугородний автобус."
+      },
+      {
+        "point": "quepos-le-priss-building",
+        "role": "Кепос · пример семейной базы",
+        "note": "Три ночи, проверьте размещение и трансферы."
+      },
+      {
+        "point": "quepos-malecon-paseo-del-mar",
+        "role": "Malecón · прогулка после заселения",
+        "note": "Можно закончить здесь, если жарко."
+      },
+      {
+        "point": "quepos-marina",
+        "role": "Марина · остановка у воды",
+        "note": "Договоритесь о посадке отдельно, если добавляете катамаран."
+      },
+      {
+        "point": "nahomi-kayak-area",
+        "role": "Nahomí · конец прогулки",
+        "note": "Отведите время на обратный путь."
+      },
+      {
+        "point": "manuel-antonio-puesto",
+        "role": "Парк · проверка билета",
+        "note": "Во вторник закрыт."
+      },
+      {
+        "point": "manuel-antonio-interior-beach-approach",
+        "role": "Playa Manuel Antonio · подход к внутреннему пляжу",
+        "note": "Проверьте флаги. Punta Catedral временно закрыта."
+      },
+      {
+        "point": "quepos-damas-mangrove-bambu-area",
+        "role": "La Bambú · район лодочного выезда",
+        "note": "Время зависит от условий. Точные ворота сообщает оператор.",
+        "activity": "boat"
+      },
+      {
+        "point": "quepos-estero-damas-hamlet",
+        "role": "Estero Damas · ориентир района",
+        "note": "Посёлок у мангров. Конкретную точку спуска и время передаёт Paddle 9.",
+        "activity": "kayak"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Логистика без машины",
+        "text": "Поселитесь в центральной части Кепоса. Междугородний рейс ищите у Tracopa, местную линию до парка — на автостанции. Для багажа, коляски или позднего возвращения заложите короткое такси.",
+        "sources": [
+          "frontier-tracopa-david",
+          "quepos-local-bus-mirador",
+          "quepos-le-priss-host",
+          "quepos-pnma-ict-public"
+        ]
+      },
+      {
+        "title": "Два ключевых бронирования",
+        "text": "Купите вход SINAC с временным окном. Для лодки или каяка сообщите данные детей, согласуйте подвоз, жилеты и время по приливу. В день отправления автобуса лучше оставить только прогулку по городу.",
+        "sources": [
+          "manuel-catedral-sinac-closure-nov30",
+          "manuel-pnma-tickets-current",
+          "quepos-damas-family-boat-owner",
+          "quepos-damas-paddle9-program"
+        ]
+      },
+      {
+        "title": "Снаряжение и план на дождь",
+        "text": "Возьмите закрытую обувь, воду, дождевик и чехол для телефона. Уточните пищевые правила SINAC. Если лодка отменяется, используйте городской день или переставьте дни по условиям парка и операторов.",
+        "sources": [
+          "manuel-catedral-sinac-closure-nov30",
+          "quepos-coast-municipality",
+          "quepos-damas-family-boat-owner"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tracopa · билеты и багаж",
+        "source": "frontier-tracopa-david",
+        "note": "Выберите рейс на дату и проверьте пункт прибытия, багаж и место для ребёнка.",
+        "url": "https://www.tracopacr.com/Rutas_Horarios",
+        "phone": "+506 2221 4214",
+        "email": "info@tracopacr.com"
+      },
+      {
+        "name": "Le Priss Inn · ресепшен",
+        "source": "quepos-le-priss-ict",
+        "note": "Спросите о четырёхместном номере, завтраке, тихой стороне, лестницах и доступе к бассейну.",
+        "url": "https://www.lepriss.com/",
+        "phone": "+506 2777 0719",
+        "email": "info@lepriss.com"
+      },
+      {
+        "name": "SINAC · билеты в парк",
+        "source": "manuel-pnma-tickets-current",
+        "note": "Купите билеты с датой и временем. Открытые участки подтверждает SINAC.",
+        "url": "https://serviciosenlinea.sinac.go.cr/"
+      },
+      {
+        "name": "Mangrove Experience · Finca La Bambú",
+        "source": "quepos-damas-mangrove-home",
+        "note": "Сообщите возраст и вес детей, запросите подходящие жилеты, место встречи, подвоз и итоговые условия.",
+        "phone": "+506 8687 6264",
+        "whatsapp": "https://wa.me/50686876264",
+        "email": "reservations@mangroveexperience.com",
+        "url": "https://mangroveexperience.com/product/mangrove-boat-tour/"
+      },
+      {
+        "name": "Paddle 9 · каяк и подвоз",
+        "source": "quepos-damas-paddle9-contact",
+        "note": "Уточните прилив, время на воде, точку посадки, детское место в каяке и включения трансфера.",
+        "phone": "+506 2777 7436",
+        "email": "info@paddle9sup.com",
+        "url": "https://paddle9sup.com/tour/mangroves-kayak-tour-quepos/"
+      }
+    ],
+    "nearby": [
+      "san-jose-quepos-tracopa-bus",
+      "quepos-malecon-nahomi-walk-16",
+      "quepos-le-priss-family-base",
+      "manuel-antonio",
+      "quepos-damas-family-boat-2h",
+      "quepos-damas-paddle9-pedal-kayak",
+      "quepos-catamaran"
+    ],
+    "galleries": [
+      "quepos-le-priss-host",
+      "quepos-marina-map-nov30",
+      "manuel-sinac-map",
+      "quepos-damas-family-boat-owner",
+      "quepos-damas-paddle9-program"
+    ],
+    "line": "quepos-without-car-foot-legs",
+    "photos": [
+      "quepos-marina-commons",
+      "atlas-manuel-antonio-shore",
+      "damas-estuary-commons"
+    ],
+    "videos": [
+      "quepos-nahomi-field-video",
+      "quepos-damas-estuary-field-film"
+    ]
+  },
+  "sarapiqui-campos-azules-rooftent": {
+    "stops": [
+      {
+        "point": "sarapiqui-campos-azules-visitor-area",
+        "role": "Campos Azules · хозяйство и лесной сад",
+        "note": "Карта указывает хозяйство. Точные ворота и площадку передаёт хозяйка."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Ночь на машине",
+        "text": "Хозяйка перечисляет в объявлении Roof Top Tent, Caravan, Van, Motorhome и наземную палатку. Указаны питьевая вода, туалет и горячий душ. Запросите конкретное парковочное место под ваш автомобиль.",
+        "sources": [
+          "sarapiqui-campos-azules-host-roof",
+          "sarapiqui-campos-community"
+        ]
+      },
+      {
+        "title": "Местные занятия",
+        "text": "Семья предлагает ботанику, приготовление еды и прогулку за птицами. Для детей можно заранее договориться о темпе и короткой программе. Спросите о составе еды и доступе к ручью.",
+        "sources": [
+          "sarapiqui-campos-community",
+          "sarapiqui-campos-una-directory",
+          "sarapiqui-campos-ots-bird-count"
+        ]
+      },
+      {
+        "title": "Заезд и вещи",
+        "text": "Адрес связывают с Durán de Ticari. Приезжайте засветло и проверьте последние повороты у хозяев. Возьмите коврик под лестницу, дождевик, средство от насекомых и фонарь.",
+        "sources": [
+          "sarapiqui-campos-map",
+          "sarapiqui-campos-azules-host-roof"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Campos Azules · хозяйка Yahaira",
+        "source": "sarapiqui-campos-community",
+        "note": "Запросите свободное ровное место, пин ворот, габарит проезда, место для лестницы и заказ еды.",
+        "url": "https://campspace.com/en/s/campos-azules-a-naturalist-garden-near-the-tropical-rain-forest_818",
+        "phone": "+506 8320 8224",
+        "email": "reservascamposazules@gmail.com"
+      }
+    ],
+    "nearby": [
+      "sarapiqui-tirimbina-forest-bridges-7",
+      "sarapiqui-campos-azules-roof-forest-river-3",
+      "sarapiqui-float"
+    ],
+    "galleries": [
+      "sarapiqui-campos-azules-host-roof",
+      "sarapiqui-campos-community",
+      "sarapiqui-campos-una-directory"
+    ]
+  },
+  "sarapiqui-tirimbina-forest-bridges-7": {
+    "stops": [
+      {
+        "point": "sarapiqui-tirimbina-lodge-entry-area",
+        "role": "Tirimbina · гостевая зона и касса",
+        "note": "Вход и открытые мосты подтверждает персонал. Точка у лоджа представляет гостевой район."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Выбор расстояния",
+        "text": "Указанное оператором расстояние относится к сети гостевых троп. Через реку ведёт мост 264 м. Для короткой прогулки договоритесь о развороте после части маршрута, для полного посещения выделите примерно четыре часа.",
+        "sources": [
+          "sarapiqui-tirimbina-official",
+          "sarapiqui-tirimbina-access-bridge"
+        ]
+      },
+      {
+        "title": "Возраст, обувь и ограничения",
+        "text": "Организатор допускает все возрасты. Закрытая обувь и вода нужны по правилам резервата. В дождь добавьте непромокаемый слой и не заходите в исследовательскую зону.",
+        "sources": [
+          "sarapiqui-tirimbina-official",
+          "sarapiqui-tirimbina-access-bridge"
+        ]
+      },
+      {
+        "title": "Фото и карта",
+        "text": "В галерее Red de Reservas Naturales видны мосты и лесная инфраструктура. Схему текущих маршрутов получите у кассы.",
+        "sources": [
+          "sarapiqui-tirimbina-network-gallery",
+          "sarapiqui-tirimbina-lodge-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tirimbina · пропуск, мосты, карта",
+        "source": "sarapiqui-tirimbina-official",
+        "note": "Уточните последнюю безопасную точку разворота, закрытые мосты, семейную длину и наличие билета.",
+        "url": "https://www.tirimbina.org/",
+        "phone": "+506 4020 2900",
+        "email": "reservaciones@tirimbina.org"
+      }
+    ],
+    "nearby": [
+      "sarapiqui-campos-azules-rooftent",
+      "sarapiqui-campos-azules-roof-forest-river-3",
+      "sarapiqui-tirimbina-mtb-34",
+      "sarapiqui-float"
+    ],
+    "galleries": [
+      "sarapiqui-tirimbina-official",
+      "sarapiqui-tirimbina-network-gallery"
+    ],
+    "connectStops": false,
+    "photos": [
+      "sarapiqui-tirimbina-commons"
+    ]
+  },
+  "sarapiqui-campos-azules-roof-forest-river-3": {
+    "stops": [
+      {
+        "point": "sarapiqui-campos-azules-visitor-area",
+        "role": "Дни 1–3 · Campos Azules",
+        "note": "Ровная площадка под машину, согласуйте ворота и время."
+      },
+      {
+        "point": "sarapiqui-tirimbina-lodge-entry-area",
+        "role": "День 2 · вход и гостевой лес Тиримбины",
+        "note": "Карта и короткая тропа по действующим условиям."
+      },
+      {
+        "point": "sarapiqui-tirimbina-town-mtb",
+        "role": "День 2 · ориентир MTB-круга",
+        "note": "Другая точка старта, проверяйте её отдельно.",
+        "activity": "mtb"
+      },
+      {
+        "point": "soc-base",
+        "role": "День 3 · Sarapiquí Outdoor Center",
+        "note": "Координаты посадки на реку сообщает оператор.",
+        "activity": "boat"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Основа поездки",
+        "text": "Хозяйка Campos Azules допускает крышную палатку. Путь от лагеря до Тиримбины около 28,9 км, до базы у Ла-Вирхен около 31,9 км. Дистанции в одну сторону. Подъезды сверяйте по состоянию мостов и осадкам.",
+        "sources": [
+          "sarapiqui-campos-azules-host-roof",
+          "sarapiqui-campos-to-tirimbina-road",
+          "sarapiqui-campos-to-la-virgen-road"
+        ]
+      },
+      {
+        "title": "Два темпа на второй день",
+        "text": "Пешая программа на территории резервата и велосипедный маршрут по местным дорогам оставляют разные точки старта. Доступ по полевому велотреку перепроверьте заранее. На тропе заповедника следуйте правилам кассы.",
+        "sources": [
+          "sarapiqui-tirimbina-official",
+          "sarapiqui-tirimbina-access-bridge",
+          "sarapiqui-tirimbina-mtb-ride"
+        ]
+      },
+      {
+        "title": "Семья и река",
+        "text": "Выбирайте класс I–II с гидом и подтверждайте уровень реки, возраст и размеры жилетов. Возьмите быстро сохнущую одежду, запас воды, сухой мешок, дождевик и закрытую обувь для тропы.",
+        "sources": [
+          "sarapiqui-safari-float",
+          "sarapiqui-tirimbina-official"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Campos Azules · хозяйка Yahaira",
+        "source": "sarapiqui-campos-community",
+        "note": "Запросите свободное ровное место, пин ворот, габарит проезда, место для лестницы и заказ еды.",
+        "url": "https://campspace.com/en/s/campos-azules-a-naturalist-garden-near-the-tropical-rain-forest_818",
+        "phone": "+506 8320 8224",
+        "email": "reservascamposazules@gmail.com"
+      },
+      {
+        "name": "Tirimbina · пропуск, мосты, карта",
+        "source": "sarapiqui-tirimbina-official",
+        "note": "Уточните последнюю безопасную точку разворота, закрытые мосты, семейную длину и наличие билета.",
+        "url": "https://www.tirimbina.org/",
+        "phone": "+506 4020 2900",
+        "email": "reservaciones@tirimbina.org"
+      },
+      {
+        "name": "Sarapiquí Outdoor Center · Safari Float",
+        "source": "sarapiqui-safari-float",
+        "note": "Назовите рост и возраст детей, уточните условия реки, точку встречи и наличие жилетов.",
+        "phone": "+506 8507 6904",
+        "url": "https://costaricaraft.com/rafting/safari-float-in-family"
+      }
+    ],
+    "nearby": [
+      "sarapiqui-campos-azules-rooftent",
+      "sarapiqui-tirimbina-forest-bridges-7",
+      "sarapiqui-float",
+      "sarapiqui-tirimbina-mtb-34"
+    ],
+    "galleries": [
+      "sarapiqui-campos-azules-host-roof",
+      "sarapiqui-tirimbina-network-gallery",
+      "sarapiqui-safari-float"
+    ],
+    "line": "sarapiqui-campos-family-road-legs",
+    "photos": [
+      "sarapiqui-tirimbina-commons"
+    ]
+  },
+  "manzanillo-caribe-paradise-run-archive-25": {
+    "stops": [
+      {
+        "point": "talamanca-manzanillo-town-beach",
+        "role": "Мансанильо · район старта и финиша",
+        "note": "Координаты пляжа, точный створ зависит от выпуска."
+      },
+      {
+        "point": "punta-uva-shore-area",
+        "role": "Пунта-Ува · ориентир",
+        "note": "Один из районов в описании прошлой гонки."
+      },
+      {
+        "point": "cocles-beach",
+        "role": "Коклес · ориентир у берега",
+        "note": "Условия бега по берегу и правила заповедника проверяйте на дату."
+      },
+      {
+        "point": "salsa-brava-shore-view",
+        "role": "Salsa Brava · ориентир длинной дистанции",
+        "note": "Отметка показывает район пляжа. Открытого организаторского GPX в источниках нет."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что подтверждено по выпуску",
+        "text": "Регистрация и результаты подтверждают 17 октября 2026 года. В программе 6, 12, 18 и 25 км со стартом и финишем в Мансанильо. В длинном варианте упоминается Salsa Brava.",
+        "sources": [
+          "manzanillo-caribe-paradise-run-2026-program",
+          "manzanillo-caribe-paradise-2026-results",
+          "manzanillo-caribe-paradise-2026-entry"
+        ]
+      },
+      {
+        "title": "Самостоятельная поездка в район",
+        "text": "Ориентиры можно посещать по текущим открытым подходам. Сверьте в SINAC режим береговых троп и избегайте закрытых участков и опасной воды. Для пробежки по открытым участкам нужны вода, защита от солнца и обувь для влажного песка.",
+        "sources": [
+          "gandoca",
+          "manzanillo-paradise-local-shore"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "A Buen Paso · справка по регистрации",
+        "source": "manzanillo-caribe-paradise-2026-entry",
+        "note": "Проверяйте информацию о новом выпуске, результаты и контакт организатора.",
+        "phone": "+506 8843 3765",
+        "whatsapp": "https://wa.me/50688433765",
+        "email": "abuenpasocr@gmail.com"
+      }
+    ],
+    "nearby": [
+      "gandoca"
+    ],
+    "galleries": [
+      "manzanillo-caribe-paradise-run-2026-program",
+      "manzanillo-paradise-local-shore"
+    ],
+    "connectStops": false,
+    "photos": [
+      "manzanillo-talamanca-beach-coast"
+    ]
+  }
+}

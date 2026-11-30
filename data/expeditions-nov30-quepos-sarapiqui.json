@@ -1,0 +1,247 @@
+[
+  {
+    "id": "quepos-manuel-antonio-damas-without-car-4",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Кепос за 4 дня без машины · Мануэль-Антонио и мангры Дамас",
+    "native": "Quepos · Parque Nahomí · Parque Nacional Manuel Antonio · Estuario Isla Damas",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "hiking",
+      "boat",
+      "kayak",
+      "wildlife",
+      "forest",
+      "beach",
+      "views",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "frontier-tracopa-david",
+      "quepos-local-bus-mirador",
+      "quepos-le-priss-host",
+      "quepos-le-priss-ict",
+      "quepos-coast-municipality",
+      "quepos-nahomi-osm-foot-route",
+      "manuel-catedral-sinac-closure-nov30",
+      "manuel-pnma-tickets-current",
+      "quepos-damas-family-boat-owner",
+      "quepos-damas-paddle9-program"
+    ],
+    "summary": "Три ночи в центре Кепоса. День на прогулку, день в национальном парке и один водный выезд по приливу.",
+    "plan": "Сначала подберите дату входа SINAC и время выезда в мангры, затем купите автобус и договоритесь о заселении. По городу ходите пешком, к воде удобен подвоз.",
+    "conditions": "Во вторник парк закрыт. Тропа Punta Catedral временно закрыта по данным SINAC. Для малыша выбирайте лодку с согласованным жилетом, педальный каяк оставьте семье с подходящим возрастом.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Сан-Хосе до Кепоса и прогулка к Nahomí",
+        "note": "По приезде заселитесь. При раннем отъезде и сухой погоде пройдите по набережной до Nahomí, при позднем приезде отложите прогулку.",
+        "stops": [
+          "san-jose-quepos-tracopa-bus",
+          "quepos-le-priss-family-base",
+          "quepos-malecon-nahomi-walk-16"
+        ],
+        "points": [
+          "tracopa-san-jose-terminal",
+          "quepos-av-central-bus-terminal",
+          "quepos-le-priss-building",
+          "quepos-malecon-paseo-del-mar",
+          "quepos-marina",
+          "nahomi-kayak-area"
+        ],
+        "sources": [
+          "frontier-tracopa-david",
+          "quepos-le-priss-host",
+          "quepos-nahomi-osm-foot-route",
+          "quepos-coast-municipality"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Короткая прогулка в национальном парке",
+        "note": "Доезжайте городским автобусом или коротким такси. Идите к внутреннему пляжу по открытым дорожкам. Если этот день выпал на вторник, поменяйте местами дни 2 и 3 с учётом прилива.",
+        "stops": [
+          "manuel-antonio"
+        ],
+        "points": [
+          "quepos-av-central-bus-terminal",
+          "manuel-antonio-puesto",
+          "manuel-antonio-interior-beach-approach"
+        ],
+        "sources": [
+          "quepos-local-bus-mirador",
+          "manuel-catedral-sinac-closure-nov30",
+          "manuel-pnma-tickets-current",
+          "manuel-beach-open-foot-nov30"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Эстуарий Дамас с натуралистом",
+        "note": "Согласуйте подвоз от жилья. Для маленьких детей планируйте общую лодку только с подтверждением экипажа. Педальные каяки выбирают с учётом возраста, ветра и уровня воды.",
+        "stops": [
+          "quepos-damas-family-boat-2h",
+          "quepos-damas-paddle9-pedal-kayak"
+        ],
+        "points": [
+          "quepos-av-central-bus-terminal",
+          "quepos-damas-mangrove-bambu-area",
+          "quepos-estero-damas-hamlet"
+        ],
+        "sources": [
+          "quepos-damas-family-boat-owner",
+          "quepos-damas-paddle9-program"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Набережная утром и автобус обратно",
+        "note": "Оставьте время на завтрак, выписку и поездку до терминала. Если хочется ещё моря, прогуляйтесь до марины до отправления.",
+        "stops": [
+          "quepos-le-priss-family-base",
+          "quepos-malecon-nahomi-walk-16",
+          "san-jose-quepos-tracopa-bus"
+        ],
+        "points": [
+          "quepos-le-priss-building",
+          "quepos-av-central-bus-terminal",
+          "quepos-malecon-paseo-del-mar",
+          "quepos-marina",
+          "nahomi-kayak-area",
+          "tracopa-san-jose-terminal"
+        ],
+        "sources": [
+          "quepos-le-priss-host",
+          "frontier-tracopa-david",
+          "quepos-nahomi-osm-foot-route"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sarapiqui-campos-azules-roof-forest-river-3",
+    "kind": "trip",
+    "region": "north",
+    "title": "Сарапики за 3 дня · палатка на крыше, мосты Тиримбины и река",
+    "native": "Campos Azules · Durán de Ticari · Tirimbina · La Virgen · Río Sarapiquí",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "camping",
+      "rooftent",
+      "hiking",
+      "mtb",
+      "boat",
+      "forest",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "sarapiqui-campos-azules-host-roof",
+      "sarapiqui-campos-community",
+      "sarapiqui-campos-una-directory",
+      "sarapiqui-tirimbina-official",
+      "sarapiqui-tirimbina-access-bridge",
+      "sarapiqui-safari-float",
+      "sarapiqui-tirimbina-mtb-ride",
+      "sarapiqui-campos-to-tirimbina-road",
+      "sarapiqui-campos-to-la-virgen-road"
+    ],
+    "summary": "Две ночи в семейном лагере у Оркетас, день в Тиримбине с MTB-развилкой и наблюдение за природой с воды в Ла-Вирхен.",
+    "plan": "Забронируйте место под крышную палатку и выезд на реку. На второй день предусмотрите короткую семейную тропу. Опытные участники могут выбрать опубликованный местный MTB-круг.",
+    "conditions": "Велотрек опубликован путешественником, заранее сверяйте ворота и разрешённый проезд. Сплав, допуск детей и точное место посадки подтверждает местная база.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Заселение в Campos Azules",
+        "note": "Раскройте палатку до темноты и договоритесь о прогулке по саду или ужине с хозяевами. Поставьте машину так, чтобы лестница не перекрывала проезд.",
+        "stops": [
+          "sarapiqui-campos-azules-rooftent"
+        ],
+        "points": [
+          "sarapiqui-campos-azules-visitor-area"
+        ],
+        "sources": [
+          "sarapiqui-campos-azules-host-roof",
+          "sarapiqui-campos-community",
+          "sarapiqui-campos-una-directory"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Тиримбина пешком или длинный MTB-круг",
+        "note": "Семья выбирает гостевые мосты и лес. Опытная часть группы может проехать 34-км кольцо из карточки у Тиримбины, если проверены проезды и состояние дороги. Сверьте раздельные точки сбора.",
+        "stops": [
+          "sarapiqui-campos-azules-rooftent",
+          "sarapiqui-tirimbina-forest-bridges-7",
+          "sarapiqui-tirimbina-mtb-34"
+        ],
+        "points": [
+          "sarapiqui-campos-azules-visitor-area",
+          "sarapiqui-tirimbina-lodge-entry-area",
+          "sarapiqui-tirimbina-town-mtb"
+        ],
+        "sources": [
+          "sarapiqui-tirimbina-official",
+          "sarapiqui-tirimbina-access-bridge",
+          "sarapiqui-tirimbina-mtb-ride",
+          "sarapiqui-campos-to-tirimbina-road"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "La Virgen и Safari Float",
+        "note": "Сверните лагерь и езжайте к базе Sarapiquí Outdoor Center. Закажите сплав-наблюдение. При высокой воде оставьте сухой вариант с прогулкой и завтраком у хозяев.",
+        "stops": [
+          "sarapiqui-campos-azules-rooftent",
+          "sarapiqui-float"
+        ],
+        "points": [
+          "sarapiqui-campos-azules-visitor-area",
+          "soc-base"
+        ],
+        "sources": [
+          "sarapiqui-safari-float",
+          "sarapiqui-campos-community",
+          "sarapiqui-campos-to-la-virgen-road"
+        ]
+      }
+    ]
+  }
+]

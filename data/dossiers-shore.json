@@ -2847,36 +2847,34 @@
       {
         "point": "manuel-antonio-puesto",
         "role": "Официальный вход · контроль билета",
-        "note": ""
+        "note": "Вход по электронному билету на дату и время."
       },
       {
-        "point": "manuel-catedral-point",
-        "role": "Punta Catedral · ориентир круговой прогулки",
-        "note": ""
-      },
-      {
-        "point": "manuel-gemelas-view",
-        "role": "Смотровая в сторону Playa Gemelas",
-        "note": "Отдельная ветка для более длинного выхода."
+        "point": "manuel-antonio-interior-beach-approach",
+        "role": "Playa Manuel Antonio · подход к пляжу",
+        "note": "Место разворота для короткой прогулки. Открытые ветки уточняет парк."
       }
     ],
     "sections": [
       {
-        "title": "Короткий El Perezoso и круг Punta Catedral",
-        "text": "Парк публикует короткий вариант к внутренним пляжам по El Perezoso. Punta Catedral добавляет около 1,4 км по оценке ICT. Для семьи выберите одну основную ветку и короткую прогулку на пляж, чтобы успеть вернуться к закрытию.",
+        "title": "Короткий El Perezoso и подход к пляжу",
+        "text": "На действующей схеме можно выбрать подъём от входа к внутреннему пляжу, около 1,37 км в одну сторону. По данным SINAC, Punta Catedral временно закрыта. Спросите у входа, какие другие ветки открыты.",
         "sources": [
-          "manuel-ict-footpaths",
+          "ma",
           "manuel-sinac-map",
-          "ma"
+          "manuel-catedral-sinac-closure-nov30",
+          "manuel-beach-open-foot-nov30",
+          "manuel-beach-interior-osm"
         ]
       },
       {
         "title": "Билет, гид и еда",
-        "text": "SINAC указывает электронную продажу, закрытие по вторникам и правила провоза еды. Если нанимаете гида, нужный офис зарегистрированных гидов находится в парке. Порядок входа и открытые участки проверьте до выезда.",
+        "text": "SINAC указывает электронную продажу и вход со среды по понедельник с 7:00 до 15:00. На пляжах и тропах еда запрещена. Порядок для конкретных продуктов, пляжные флаги и доступность веток проверьте перед выездом.",
         "sources": [
           "ma",
           "reservas",
-          "manuel-sinac-map"
+          "manuel-sinac-map",
+          "manuel-pnma-tickets-current"
         ]
       }
     ],
@@ -2900,10 +2898,19 @@
       "carara",
       "jaco-surf",
       "biesanz-beach",
-      "biesanz-kayak"
+      "biesanz-kayak",
+      "quepos-manuel-antonio-damas-without-car-4"
     ],
     "track": "manuel-sinac-map",
-    "line": "manuel-antonio"
+    "line": "manuel-antonio",
+    "accessNotice": {
+      "title": "Тропа Punta Catedral временно закрыта",
+      "text": "SINAC сообщает о закрытии без указанной даты открытия. Пешая линия ведёт до подхода к Playa Manuel Antonio. Весь парк закрыт по вторникам.",
+      "sources": [
+        "manuel-catedral-sinac-closure-nov30",
+        "manuel-pnma-tickets-current"
+      ]
+    }
   },
   "forest-highland-4": {
     "stops": [
