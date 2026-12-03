@@ -1,6 +1,6 @@
 {
   "archives": 180,
-  "archivesRead": 177,
+  "archivesRead": 169,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -130,7 +130,7 @@
       "read": 2
     },
     "arenal-manoa-thermal-areas": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -149,7 +149,7 @@
           "url": "https://arenalmanoa.com/contact/"
         }
       ],
-      "read": 3
+      "read": null
     },
     "arenas-del-mar-activity-index": {
       "indexed": 9,
@@ -251,6 +251,20 @@
     "bocas-visit-classic-boat": {
       "indexed": 15,
       "pages": [
+        {
+          "checked": "2026-12-03",
+          "published": "2026-12-02",
+          "readThisRun": true,
+          "title": "Red Frog Beach, Bocas del Toro: cómo llegar y qué hacer",
+          "url": "https://go.bocasdeltoro.travel/es/blog-es/playa-red-frog-bocas-del-toro/"
+        },
+        {
+          "checked": "2026-12-03",
+          "published": "2026-12-02",
+          "readThisRun": true,
+          "title": "Red Frog Beach, Bocas del Toro: Getting There & Things to Do",
+          "url": "https://go.bocasdeltoro.travel/blog/red-frog-beach-bocas-del-toro/"
+        },
         {
           "checked": "2026-11-27",
           "published": "2026-11-27",
@@ -430,7 +444,7 @@
       "read": 2
     },
     "caribe-publisher-banana-routes": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -443,7 +457,7 @@
           "url": "https://www.bananaazul.com/contact"
         }
       ],
-      "read": 2
+      "read": null
     },
     "caribe-publisher-cameleon-experiences": {
       "indexed": 2,
@@ -462,7 +476,7 @@
       "read": 2
     },
     "caribe-ride-del-caribe-2027": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -470,7 +484,7 @@
           "url": "https://ridedelcaribe.com/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "carrillotours-costa-rica-activities": {
       "indexed": 20,
@@ -2608,7 +2622,7 @@
       "read": 1
     },
     "publisher-adondeircr-guanacaste": {
-      "indexed": 207,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-26",
@@ -3853,7 +3867,7 @@
           "url": "https://adondeircr.com/alajuela/bosque-del-nino-grecia-alajuela-costa-rica/?c1"
         }
       ],
-      "read": 207
+      "read": null
     },
     "publisher-andaz-pura-vida-activities": {
       "indexed": 3,
@@ -3917,7 +3931,7 @@
       "read": 6
     },
     "publisher-archive-arenalmanoa-com": {
-      "indexed": 15,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -4010,7 +4024,7 @@
           "url": "https://arenalmanoa.com/blog/rainy-day-in-la-fortuna/"
         }
       ],
-      "read": 15
+      "read": null
     },
     "publisher-archive-artvillas-experiences": {
       "indexed": 2,
@@ -4700,28 +4714,24 @@
         {
           "checked": "2026-12-01",
           "published": "2026-10-13",
-          "readThisRun": true,
           "title": "Sleeping Birds in Costa Rica: Where Do Birds Go at Night?",
           "url": "https://misticopark.com/blog/blog/sleeping-birds-in-costa-rica-where-do-birds-go-at-night/"
         },
         {
           "checked": "2026-12-01",
           "published": "2026-10-12",
-          "readThisRun": true,
           "title": "Is a Twilight Tour Worth It in La Fortuna?",
           "url": "https://misticopark.com/blog/blog/is-a-twilight-tour-worth-it-in-la-fortuna/"
         },
         {
           "checked": "2026-12-01",
           "published": "2026-10-09",
-          "readThisRun": true,
           "title": "Sunset in La Fortuna: What Time Does It Get Dark?",
           "url": "https://misticopark.com/blog/blog/sunset-in-la-fortuna-and-at-what-time-does-it-get-dark/"
         },
         {
           "checked": "2026-12-01",
           "published": "2026-10-08",
-          "readThisRun": true,
           "title": "How to Make the Most of Your Arrival Day in La Fortuna",
           "url": "https://misticopark.com/blog/blog/how-to-make-the-most-of-your-arrival-day-in-la-fortuna/"
         },
@@ -5231,7 +5241,7 @@
       "read": 9
     },
     "publisher-archive-puntaleona-magazine": {
-      "indexed": 8,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -5274,7 +5284,7 @@
           "url": "https://revistapuntaleona.com/playa-blanca-figura-entre-los-destinos-costeros-mas-higienicos-del-pais-afirma-exdirector-del-laboratorio-nacional-de-aguas/"
         }
       ],
-      "read": 8
+      "read": null
     },
     "publisher-archive-quebuenlugar-com": {
       "indexed": 26,
@@ -7234,7 +7244,7 @@
       "read": 3
     },
     "publisher-hotelpuntaislita-com": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7242,7 +7252,7 @@
           "url": "https://www.hotelpuntaislita.com/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "publisher-jw-marriott-guanacaste-activities": {
       "indexed": 1,
@@ -8692,7 +8702,7 @@
       "read": 14
     },
     "upala-blue-river-day": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8705,7 +8715,7 @@
           "url": "https://www.blueriverresort.com/contact-us"
         }
       ],
-      "read": 2
+      "read": null
     },
     "upala-water-community": {
       "indexed": 3,
@@ -8993,7 +9003,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-01",
+  "dayUtc": "2026-12-03",
   "history": true,
   "nativeCandidates": [
     {
@@ -9676,8 +9686,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 12,
-  "pagesRead": 4,
-  "pagesReadToDate": 1483,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/46667877704"
+  "pagesChecked": 59,
+  "pagesRead": 2,
+  "pagesReadToDate": 1485,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47153456164"
 }
