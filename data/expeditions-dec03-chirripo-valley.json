@@ -1,0 +1,127 @@
+[
+  {
+    "id": "chirripo-valley-without-car-4",
+    "kind": "trip",
+    "region": "mountains",
+    "title": "Долина Чиррипо без машины за 4 дня · сад, Cloudbridge и термы",
+    "native": "San Isidro de El General · San Gerardo de Rivas · Jardines Secretos · Cloudbridge · Aguas Termales Gevi",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "hiking",
+      "forest",
+      "wildlife",
+      "views",
+      "thermal",
+      "relax",
+      "cafe"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "rivas-bus-134-gaceta",
+      "pz-san-gerardo-local-bus-map",
+      "pz-local-guide-chirripo-valley",
+      "rivas-secretos-lodge-owner",
+      "rivas-secretos-caturchi-day-entry",
+      "cloudbridge",
+      "rural-gevi-direct-contacts",
+      "rivas-plaza-gardens-osm",
+      "rivas-gardens-cloudbridge-osm",
+      "rivas-gardens-gevi-osm"
+    ],
+    "summary": "База на три ночи в Сан-Херардо. На автобусе в долину, в отдельные дни лес и купальни, в конце возврат в Сан-Исидро.",
+    "plan": "Сверьте автобус и время заселения. Планируйте Cloudbridge на утро, для крутого подъёма подойдёт местный водитель, знакомый с дорогой.",
+    "conditions": "Пешие подходы идут по горным дорогам, часть без тротуара. С детьми оставьте запас на дождь и подвоз. Посещение стороны Чиррипо по этому плану ограничено долиной и частным резерватом.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Автобус и знакомство с садом",
+        "note": "Из Сан-Исидро садитесь на рейс 134. Если водитель высадит у площади, до сада около 720 м. Разместитесь, пройдите ближайшую тропу в саду или поужинайте.",
+        "stops": [
+          "san-isidro-san-gerardo-rivas-bus-134",
+          "san-gerardo-jardines-secretos-family"
+        ],
+        "points": [
+          "pz-mercado-terminal-dec03",
+          "chirripo-race-plaza",
+          "san-gerardo-jardines-secretos-garden"
+        ],
+        "sources": [
+          "pz-local-guide-chirripo-valley",
+          "rivas-secretos-lodge-owner",
+          "rivas-secretos-caturchi-day-entry",
+          "rivas-plaza-gardens-osm"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро в Cloudbridge",
+        "note": "Утром к Welcome Center. От сада около 3,37 км в одну сторону по дороге с подъёмом. С младшими детьми согласуйте подвоз и короткую прогулку на открытых тропах по совету персонала.",
+        "stops": [
+          "san-gerardo-jardines-secretos-family",
+          "cloudbridge"
+        ],
+        "points": [
+          "san-gerardo-jardines-secretos-garden",
+          "cloudbridge-entry"
+        ],
+        "sources": [
+          "cloudbridge",
+          "rivas-gardens-cloudbridge-osm"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Термы Gevi и тихий день",
+        "note": "До Gevi около 1,32 км по дороге через Эррадуру. Сверьте часы, правила для детей и состояние подхода. Если купальни закрыты, оставьте день для сада.",
+        "stops": [
+          "san-gerardo-jardines-secretos-family",
+          "san-gerardo-rivas-gevi-thermal"
+        ],
+        "points": [
+          "san-gerardo-jardines-secretos-garden",
+          "rural-gevi-thermal-pin"
+        ],
+        "sources": [
+          "rural-gevi-direct-contacts",
+          "rivas-gardens-gevi-osm"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Сан-Исидро и обратная пересадка",
+        "note": "Уточните место посадки на обратный рейс, оставьте запас на выход из долины и пересадку. Утренний автобус и билет дальше согласуйте по времени.",
+        "stops": [
+          "san-gerardo-jardines-secretos-family",
+          "san-isidro-san-gerardo-rivas-bus-134"
+        ],
+        "points": [
+          "san-gerardo-jardines-secretos-garden",
+          "chirripo-race-plaza",
+          "pz-mercado-terminal-dec03"
+        ],
+        "sources": [
+          "rivas-secretos-direct-contact",
+          "pz-local-guide-chirripo-valley",
+          "pz-san-gerardo-local-bus-map"
+        ]
+      }
+    ]
+  }
+]

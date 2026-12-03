@@ -1,0 +1,227 @@
+{
+  "san-isidro-san-gerardo-rivas-bus-134": {
+    "stops": [
+      {
+        "point": "pz-mercado-terminal-dec03",
+        "role": "Сан-Исидро · посадка рядом с Mercado Municipal",
+        "note": "На автостанции уточните автобус в San Gerardo de Rivas и платформу."
+      },
+      {
+        "point": "chirripo-race-plaza",
+        "role": "Сан-Херардо · район Plaza de Deportes",
+        "note": "Географический ориентир конечной. Согласуйте остановку у Jardines Secretos, если ночуете там."
+      },
+      {
+        "point": "san-gerardo-jardines-secretos-garden",
+        "role": "Jardines Secretos · сад и ночлег",
+        "note": "У хозяев спросите точку входа и место высадки с багажом."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как найти отправление",
+        "text": "Линию 134 обслуживает Hernández Solís. В Сан-Исидро посадка в муниципальном терминале у рынка. Сообщите водителю название остановки в долине.",
+        "sources": [
+          "rivas-bus-134-gaceta",
+          "pz-mercado-terminal-regulation",
+          "pz-san-gerardo-local-bus-map"
+        ]
+      },
+      {
+        "title": "Время и багаж",
+        "text": "На картах есть разные таблицы отправлений. Позвоните накануне и запишите последний обратный рейс. Для ребёнка и коляски уточните посадку и стоимость билета.",
+        "sources": [
+          "pz-local-guide-chirripo-valley",
+          "pz-san-gerardo-local-bus-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hernández Solís · местный рейс",
+        "source": "pz-local-guide-chirripo-valley",
+        "note": "Уточните выезд, обратный рейс, остановку у сада и багаж.",
+        "phone": "+506 2771 2314"
+      }
+    ],
+    "galleries": [
+      "pz-mercado-terminal-osm-dec03",
+      "rivas-secretos-teletica-report"
+    ],
+    "photos": [
+      "san-gerardo-chirripo-pacifico"
+    ],
+    "nearby": [
+      "san-gerardo-jardines-secretos-family",
+      "chirripo-valley-without-car-4"
+    ],
+    "track": "pz-san-gerardo-local-bus-map",
+    "trackKind": "map",
+    "connectStops": false
+  },
+  "san-gerardo-jardines-secretos-family": {
+    "stops": [
+      {
+        "point": "san-gerardo-jardines-secretos-garden",
+        "role": "Jardines Secretos · сад и ночлег",
+        "note": "У хозяев спросите точку входа и место высадки с багажом."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Из чего выбрать",
+        "text": "На сайте есть номера на двоих и Family Garden Suite до шести. Для дневного выезда доступны садовые тропы и ресторан. Состав номера, время завтрака и условия посещения подтверждает ресепшен.",
+        "sources": [
+          "rivas-secretos-lodge-owner",
+          "rivas-secretos-caturchi-day-entry"
+        ]
+      },
+      {
+        "title": "Что видно в саду",
+        "text": "Местные источники описывают коллекцию бромелий и геликоний и башню с видом на Таламанку. На мокрой дорожке и ступенях удобна закрытая обувь. С детьми уточните короткий круг и состояние башни.",
+        "sources": [
+          "rivas-secretos-caturchi-day-entry",
+          "rivas-secretos-teletica-report",
+          "rivas-current-valley-field-dec03"
+        ]
+      },
+      {
+        "title": "Как добраться из Сан-Исидро",
+        "text": "Автобус через Ривас, высадка у сада по согласованию. Хозяева указывают адрес относительно офиса SINAC. Попросите инструкции, если будете поздно или с тяжёлым багажом.",
+        "sources": [
+          "rivas-secretos-direct-contact",
+          "rivas-secretos-garden-osm",
+          "pz-san-gerardo-local-bus-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Jardines Secretos · размещение и сад",
+        "source": "rivas-secretos-direct-contact",
+        "note": "Уточните семейный номер, вход в сад и возможность трансфера.",
+        "phone": "+506 6322 8509",
+        "email": "jardinessecretos.lodge@gmail.com",
+        "url": "https://www.jardinessecretos.com/es/contactar"
+      }
+    ],
+    "galleries": [
+      "rivas-secretos-lodge-owner",
+      "rivas-secretos-teletica-report",
+      "rivas-current-valley-field-dec03"
+    ],
+    "nearby": [
+      "san-isidro-san-gerardo-rivas-bus-134",
+      "cloudbridge",
+      "san-gerardo-rivas-gevi-thermal",
+      "chirripo-valley-without-car-4"
+    ]
+  },
+  "chirripo-valley-without-car-4": {
+    "stops": [
+      {
+        "point": "pz-mercado-terminal-dec03",
+        "role": "Сан-Исидро · посадка рядом с Mercado Municipal",
+        "note": "На автостанции уточните автобус в San Gerardo de Rivas и платформу."
+      },
+      {
+        "point": "chirripo-race-plaza",
+        "role": "Сан-Херардо · район Plaza de Deportes",
+        "note": "Географический ориентир конечной. Согласуйте остановку у Jardines Secretos, если ночуете там."
+      },
+      {
+        "point": "san-gerardo-jardines-secretos-garden",
+        "role": "Jardines Secretos · сад и ночлег",
+        "note": "У хозяев спросите точку входа и место высадки с багажом."
+      },
+      {
+        "point": "cloudbridge-entry",
+        "role": "Cloudbridge · Welcome Center",
+        "note": "У входа получите карту открытых троп. Последний подъём крутой, при поездке на такси заранее согласуйте подъезд."
+      },
+      {
+        "point": "rural-gevi-thermal-pin",
+        "role": "Gevi · термальные бассейны",
+        "note": "Часы и подходящий детям бассейн подтверждает оператор."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Семейная логистика",
+        "text": "Одна база на три ночи. Уточняйте время обоих автобусных рейсов. В Сан-Исидро междугородний рейс может отправляться с другой автостанции.",
+        "sources": [
+          "rivas-bus-134-gaceta",
+          "pz-local-guide-chirripo-valley",
+          "pz-mercado-terminal-osm-dec03"
+        ]
+      },
+      {
+        "title": "Участки на карте",
+        "text": "Показаны три пешеходных подхода, кратчайший из них от Plaza de Deportes. Детям на длинном подъёме в Cloudbridge можно организовать подвоз и оставить силы на короткий лесной маршрут.",
+        "sources": [
+          "rivas-plaza-gardens-osm",
+          "rivas-gardens-cloudbridge-osm",
+          "rivas-gardens-gevi-osm",
+          "cloudbridge"
+        ]
+      },
+      {
+        "title": "Что взять",
+        "text": "Закрытая обувь, дождевик, вода, слой на прохладное утро и купальные вещи для терм. Резерват указывает бесплатный вход детям младше десяти в сопровождении родителей. В жарких бассейнах с детьми правила уточняют до выезда.",
+        "sources": [
+          "cloudbridge",
+          "rural-gevi-direct-contacts",
+          "rivas-secretos-caturchi-day-entry"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hernández Solís · местный рейс",
+        "source": "pz-local-guide-chirripo-valley",
+        "note": "Уточните выезд, обратный рейс, остановку у сада и багаж.",
+        "phone": "+506 2771 2314"
+      },
+      {
+        "name": "Jardines Secretos · размещение и сад",
+        "source": "rivas-secretos-direct-contact",
+        "note": "Уточните семейный номер, вход в сад и возможность трансфера.",
+        "phone": "+506 6322 8509",
+        "email": "jardinessecretos.lodge@gmail.com",
+        "url": "https://www.jardinessecretos.com/es/contactar"
+      },
+      {
+        "name": "Cloudbridge · Welcome Center",
+        "source": "cloudbridge",
+        "note": "Проверьте доступ по погоде, короткую тропу, гида и возрастное правило.",
+        "phone": "+506 8856 5519",
+        "whatsapp": "https://wa.me/50688565519",
+        "email": "info@cloudbridge.org",
+        "url": "https://www.cloudbridge.org/visit/"
+      },
+      {
+        "name": "Gevi · семейные термы",
+        "source": "rural-gevi-direct-contacts",
+        "note": "Спросите о работе бассейнов, допуске детей, температуре и последнем входе.",
+        "phone": "+506 2742 5210"
+      }
+    ],
+    "galleries": [
+      "rivas-secretos-lodge-owner",
+      "rivas-secretos-teletica-report",
+      "media-cloudbridge-album",
+      "rural-gevi-direct-contacts"
+    ],
+    "photos": [
+      "san-gerardo-chirripo-pacifico",
+      "atlas-cloudbridge-trail"
+    ],
+    "nearby": [
+      "san-isidro-san-gerardo-rivas-bus-134",
+      "san-gerardo-jardines-secretos-family",
+      "cloudbridge",
+      "san-gerardo-rivas-gevi-thermal"
+    ],
+    "line": "chirripo-valley-no-car-foot"
+  }
+}
