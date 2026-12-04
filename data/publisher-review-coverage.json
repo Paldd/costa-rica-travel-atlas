@@ -1,6 +1,6 @@
 {
   "archives": 180,
-  "archivesRead": 169,
+  "archivesRead": 174,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -130,7 +130,7 @@
       "read": 2
     },
     "arenal-manoa-thermal-areas": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -149,7 +149,7 @@
           "url": "https://arenalmanoa.com/contact/"
         }
       ],
-      "read": null
+      "read": 3
     },
     "arenas-del-mar-activity-index": {
       "indexed": 9,
@@ -252,16 +252,28 @@
       "indexed": 15,
       "pages": [
         {
+          "checked": "2026-12-04",
+          "published": "2026-12-04",
+          "readThisRun": true,
+          "title": "Diving & Snorkeling in Bocas del Toro: Best Sites & Seasons",
+          "url": "https://go.bocasdeltoro.travel/blog/diving-snorkeling-bocas-del-toro/"
+        },
+        {
+          "checked": "2026-12-04",
+          "published": "2026-12-04",
+          "readThisRun": true,
+          "title": "Buceo y snorkel en Bocas del Toro: mejores sitios y temporadas",
+          "url": "https://go.bocasdeltoro.travel/es/blog-es/buceo-snorkel-bocas-del-toro/"
+        },
+        {
           "checked": "2026-12-03",
           "published": "2026-12-02",
-          "readThisRun": true,
           "title": "Red Frog Beach, Bocas del Toro: cómo llegar y qué hacer",
           "url": "https://go.bocasdeltoro.travel/es/blog-es/playa-red-frog-bocas-del-toro/"
         },
         {
           "checked": "2026-12-03",
           "published": "2026-12-02",
-          "readThisRun": true,
           "title": "Red Frog Beach, Bocas del Toro: Getting There & Things to Do",
           "url": "https://go.bocasdeltoro.travel/blog/red-frog-beach-bocas-del-toro/"
         },
@@ -405,7 +417,7 @@
       "read": 4
     },
     "camino-esencial-video-series": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -413,7 +425,7 @@
           "url": "https://www.esencialcostarica.com/camino-de-costa-rica/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "camino-ticos-a-pata": {
       "indexed": 1,
@@ -427,7 +439,7 @@
       "read": 1
     },
     "caribe-publisher-almonds-articles": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -441,10 +453,10 @@
           "url": "https://almondsandcorals.com/the-hotel/"
         }
       ],
-      "read": 2
+      "read": null
     },
     "caribe-publisher-banana-routes": {
-      "indexed": null,
+      "indexed": 2,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -457,7 +469,7 @@
           "url": "https://www.bananaazul.com/contact"
         }
       ],
-      "read": null
+      "read": 2
     },
     "caribe-publisher-cameleon-experiences": {
       "indexed": 2,
@@ -2622,7 +2634,7 @@
       "read": 1
     },
     "publisher-adondeircr-guanacaste": {
-      "indexed": null,
+      "indexed": 207,
       "pages": [
         {
           "checked": "2026-11-26",
@@ -3867,7 +3879,7 @@
           "url": "https://adondeircr.com/alajuela/bosque-del-nino-grecia-alajuela-costa-rica/?c1"
         }
       ],
-      "read": null
+      "read": 207
     },
     "publisher-andaz-pura-vida-activities": {
       "indexed": 3,
@@ -3931,7 +3943,7 @@
       "read": 6
     },
     "publisher-archive-arenalmanoa-com": {
-      "indexed": null,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -4024,7 +4036,7 @@
           "url": "https://arenalmanoa.com/blog/rainy-day-in-la-fortuna/"
         }
       ],
-      "read": null
+      "read": 15
     },
     "publisher-archive-artvillas-experiences": {
       "indexed": 2,
@@ -5241,7 +5253,7 @@
       "read": 9
     },
     "publisher-archive-puntaleona-magazine": {
-      "indexed": null,
+      "indexed": 8,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -5284,7 +5296,7 @@
           "url": "https://revistapuntaleona.com/playa-blanca-figura-entre-los-destinos-costeros-mas-higienicos-del-pais-afirma-exdirector-del-laboratorio-nacional-de-aguas/"
         }
       ],
-      "read": null
+      "read": 8
     },
     "publisher-archive-quebuenlugar-com": {
       "indexed": 26,
@@ -7244,7 +7256,7 @@
       "read": 3
     },
     "publisher-hotelpuntaislita-com": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7252,7 +7264,7 @@
           "url": "https://www.hotelpuntaislita.com/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "publisher-jw-marriott-guanacaste-activities": {
       "indexed": 1,
@@ -7735,7 +7747,7 @@
       "read": 13
     },
     "publisher-toucan-onsite-tours": {
-      "indexed": 3,
+      "indexed": 7,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7773,7 +7785,7 @@
           "url": "https://toucanrescueranch.org/tours/classrooms/"
         }
       ],
-      "read": 3
+      "read": 7
     },
     "punta-uva-dive-owner": {
       "indexed": 7,
@@ -8702,7 +8714,7 @@
       "read": 14
     },
     "upala-blue-river-day": {
-      "indexed": null,
+      "indexed": 2,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8715,7 +8727,7 @@
           "url": "https://www.blueriverresort.com/contact-us"
         }
       ],
-      "read": null
+      "read": 2
     },
     "upala-water-community": {
       "indexed": 3,
@@ -9003,7 +9015,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-03",
+  "dayUtc": "2026-12-04",
   "history": true,
   "nativeCandidates": [
     {
@@ -9686,8 +9698,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 59,
+  "pagesChecked": 14,
   "pagesRead": 2,
-  "pagesReadToDate": 1485,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47153456164"
+  "pagesReadToDate": 1487,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47434500167"
 }
