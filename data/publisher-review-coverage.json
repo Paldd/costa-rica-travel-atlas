@@ -1,6 +1,6 @@
 {
   "archives": 180,
-  "archivesRead": 174,
+  "archivesRead": 177,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -254,14 +254,12 @@
         {
           "checked": "2026-12-04",
           "published": "2026-12-04",
-          "readThisRun": true,
           "title": "Diving & Snorkeling in Bocas del Toro: Best Sites & Seasons",
           "url": "https://go.bocasdeltoro.travel/blog/diving-snorkeling-bocas-del-toro/"
         },
         {
           "checked": "2026-12-04",
           "published": "2026-12-04",
-          "readThisRun": true,
           "title": "Buceo y snorkel en Bocas del Toro: mejores sitios y temporadas",
           "url": "https://go.bocasdeltoro.travel/es/blog-es/buceo-snorkel-bocas-del-toro/"
         },
@@ -417,7 +415,7 @@
       "read": 4
     },
     "camino-esencial-video-series": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -425,7 +423,7 @@
           "url": "https://www.esencialcostarica.com/camino-de-costa-rica/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "camino-ticos-a-pata": {
       "indexed": 1,
@@ -439,7 +437,7 @@
       "read": 1
     },
     "caribe-publisher-almonds-articles": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -453,7 +451,7 @@
           "url": "https://almondsandcorals.com/the-hotel/"
         }
       ],
-      "read": null
+      "read": 2
     },
     "caribe-publisher-banana-routes": {
       "indexed": 2,
@@ -488,7 +486,7 @@
       "read": 2
     },
     "caribe-ride-del-caribe-2027": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -496,7 +494,7 @@
           "url": "https://ridedelcaribe.com/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "carrillotours-costa-rica-activities": {
       "indexed": 20,
@@ -4390,6 +4388,12 @@
       "indexed": 12,
       "pages": [
         {
+          "checked": "2026-12-05",
+          "readThisRun": true,
+          "title": "Christmas and New Year’s in Guanacaste: Holiday Activities for the Whole Family",
+          "url": "https://diamanteecoadventurepark.com/blog/christmas-new-years-guanacaste-family-activities/"
+        },
+        {
           "checked": "2026-11-23",
           "title": "The Safest Place for Adventure in Costa Rica",
           "url": "https://diamanteecoadventurepark.com/blog/safest-place-for-adventure-costa-rica/"
@@ -5083,7 +5087,7 @@
       "read": 33
     },
     "publisher-archive-museocr-family-events": {
-      "indexed": 14,
+      "indexed": 13,
       "pages": [
         {
           "checked": "2026-11-28",
@@ -5143,7 +5147,7 @@
           "url": "https://museocr.org/ninos/grupos/"
         }
       ],
-      "read": 7
+      "read": 6
     },
     "publisher-archive-oxygen-adventures": {
       "indexed": 10,
@@ -5635,6 +5639,13 @@
       "indexed": 67,
       "pages": [
         {
+          "checked": "2026-12-05",
+          "published": "2026-08-31",
+          "readThisRun": true,
+          "title": "Volcanes Tajumulco y Tacaná",
+          "url": "https://ticosapata.com/2026/08/30/volcanes-tajumulco-y-tacana/"
+        },
+        {
           "checked": "2026-11-28",
           "published": "2026-08-31",
           "title": "Vía Francigina Abril 2027",
@@ -5735,12 +5746,6 @@
           "published": "2026-10-24",
           "title": "Cerro Dragón",
           "url": "https://ticosapata.com/2026/10/24/cerro-dragon/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-31",
-          "title": "Volcanes Tajumulco y Tacaná",
-          "url": "https://ticosapata.com/2026/08/30/volcanes-tajumulco-y-tacana/"
         },
         {
           "checked": "2026-11-23",
@@ -9015,7 +9020,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-04",
+  "dayUtc": "2026-12-05",
   "history": true,
   "nativeCandidates": [
     {
@@ -9698,8 +9703,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 14,
+  "pagesChecked": 7,
   "pagesRead": 2,
-  "pagesReadToDate": 1487,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47434500167"
+  "pagesReadToDate": 1488,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47574004451"
 }
