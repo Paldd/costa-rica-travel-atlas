@@ -1,6 +1,6 @@
 {
   "archives": 180,
-  "archivesRead": 177,
+  "archivesRead": 175,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -98,7 +98,7 @@
       "read": 4
     },
     "ara-pura-vida-ebike-itinerary": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -111,7 +111,7 @@
           "url": "https://www.aratours.com/es/excursiones/bike-e-bike"
         }
       ],
-      "read": 2
+      "read": null
     },
     "arenal-balsa-atv-owner": {
       "indexed": 2,
@@ -497,7 +497,7 @@
       "read": 1
     },
     "carrillotours-costa-rica-activities": {
-      "indexed": 20,
+      "indexed": 0,
       "pages": [
         {
           "checked": "2026-11-29",
@@ -655,7 +655,7 @@
           "url": "https://carrillotours.com/tour-item/arenalvolcano/"
         }
       ],
-      "read": 20
+      "read": 0
     },
     "casa-luna-own-forest-trail": {
       "indexed": 2,
@@ -879,7 +879,7 @@
       "read": 1
     },
     "cinchona-trails-operator": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -887,7 +887,7 @@
           "url": "https://www.descubramoscostarica.com/es/destino/cinchona-waterfall-trails"
         }
       ],
-      "read": 1
+      "read": null
     },
     "club-rio-activity-index": {
       "indexed": 13,
@@ -4389,7 +4389,6 @@
       "pages": [
         {
           "checked": "2026-12-05",
-          "readThisRun": true,
           "title": "Christmas and New Year’s in Guanacaste: Holiday Activities for the Whole Family",
           "url": "https://diamanteecoadventurepark.com/blog/christmas-new-years-guanacaste-family-activities/"
         },
@@ -5641,7 +5640,6 @@
         {
           "checked": "2026-12-05",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "Volcanes Tajumulco y Tacaná",
           "url": "https://ticosapata.com/2026/08/30/volcanes-tajumulco-y-tacana/"
         },
@@ -9020,7 +9018,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-05",
+  "dayUtc": "2026-12-06",
   "history": true,
   "nativeCandidates": [
     {
@@ -9703,8 +9701,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 7,
-  "pagesRead": 2,
+  "pagesChecked": 57,
+  "pagesRead": 0,
   "pagesReadToDate": 1488,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47574004451"
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/47706978508"
 }
