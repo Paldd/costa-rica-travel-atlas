@@ -1,0 +1,420 @@
+{
+  "cartago-paraiso-orosi-public-buses": {
+    "stops": [
+      {
+        "point": "cartago-orosi-bus-departure",
+        "role": "Картаго · Mata Irola, 339",
+        "note": "Посадка у Escuela Sagrado Corazón de Jesús. Спросите, заходит ли рейс к Plaza de Deportes."
+      },
+      {
+        "point": "cartago-coopepar-departure",
+        "role": "Картаго · Coopepar в сторону Piedra Azul",
+        "note": "Ориентир Panadería Don Agustín. Уточните точку посадки выбранного рейса."
+      },
+      {
+        "point": "paraiso-centro-diurno-transfer",
+        "role": "Параисо · пересадка у Centro Diurno",
+        "note": "Centro Diurno есть в схемах обоих рейсов. Спросите, где ждать Coopepar в нужном направлении."
+      },
+      {
+        "point": "orosi-plaza-transit-dec07",
+        "role": "Ороси · остановка у Plaza de Deportes",
+        "note": "Ориентир в посёлке. У разных веток за Ороси свои конечные."
+      },
+      {
+        "point": "ujarras-ruinas-arrival-dec07",
+        "role": "Ухаррас · парк руин",
+        "note": "Это вход в парк. Ближайшую автобусную остановку Moovit называет Cruce Entrada a Ruinas."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Картаго — Ороси",
+        "text": "Mata Irola обслуживает 339. В Картаго ищите сторону Calle 3 у школы. Схема показывает рейсы дальше в Río Macho и Purisil. Для прогулок выходите в центре Ороси.",
+        "sources": [
+          "cartago-buses-ctp-dec07",
+          "cartago-orosi-terminal-osm",
+          "cartago-orosi-mata-irola-map"
+        ]
+      },
+      {
+        "title": "Параисо — Ухаррас",
+        "text": "Подходит ветка Coopepar Ujarrás–Río Regado–Piedra Azul. Она проходит мимо Centro Diurno de Paraíso и остановку у поворота к парку. Уточните, где ждать обратный автобус. Рейсы к другим ответвлениям Качи могут иметь иную посадку.",
+        "sources": [
+          "cartago-buses-ctp-dec07",
+          "paraiso-ujarras-coopepar-map",
+          "paraiso-centro-diurno-transfer-osm"
+        ]
+      },
+      {
+        "title": "Билет, дети и обратный рейс",
+        "text": "При поездке с коляской уточните её размещение. Сверьте тариф, форму оплаты и последнее отправление, особенно в воскресенье и праздники. Таблицы в справочниках помогают выбрать рейс, а актуальное время сообщает перевозчик.",
+        "sources": [
+          "cartago-buses-ict-dec07",
+          "cartago-orosi-mata-irola-map",
+          "paraiso-ujarras-coopepar-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Mata Irola · автобус в Ороси",
+        "source": "cartago-buses-ict-dec07",
+        "note": "Телефон указан в справочнике ICT. Уточните рейс, остановку и место для коляски.",
+        "phone": "+506 2533 1916"
+      },
+      {
+        "name": "Coopepar · ветка Piedra Azul",
+        "source": "cartago-buses-ict-dec07",
+        "note": "Назовите Cruce Entrada a Ruinas. Запишите время последнего отправления в сторону Параисо.",
+        "phone": "+506 2574 6127",
+        "url": "https://appassets.mvtdev.com/map/188/l/2967/48315540.pdf"
+      }
+    ],
+    "photos": [
+      "orosi-valley"
+    ],
+    "nearby": [
+      "orosi-lodge-casa-blanca",
+      "cartago-lankester-botanical-garden",
+      "paraiso-ujarras-ruinas",
+      "cartago-orosi-without-car-4"
+    ],
+    "track": "cartago-orosi-mata-irola-map",
+    "trackKind": "map",
+    "connectStops": false
+  },
+  "cartago-lankester-botanical-garden": {
+    "stops": [
+      {
+        "point": "lankester-garden-dec07",
+        "role": "Ланкестер · вход со стороны Calle Cóncavas",
+        "note": "Используйте официальную карту UCR. На входе спросите схему маршрутов и доступные коллекции."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Режим и стоимость",
+        "text": "Обычные часы сада 08:30–16:30 ежедневно. Самостоятельный вход без брони. По тарифам 2026 года билет резидента ₡3 000, нерезидента $10, плюс 2% IVA. Дети пяти лет и младше проходят бесплатно.",
+        "sources": [
+          "lankester-ucr-rates-2026",
+          "lankester-ucr-visitor-rules"
+        ]
+      },
+      {
+        "title": "Орхидеи, японский сад и дети",
+        "text": "На короткий круг закладывайте 1,5–2,5 часа. Главную дорожку можно пройти отдельно. О связках дорожек без ступеней спрашивайте на стойке. Дети остаются со взрослыми. Купание в прудах и въезд на велосипеде запрещены.",
+        "sources": [
+          "lankester-ucr-visitor-rules",
+          "lankester-ucr-visit-tips",
+          "lankester-ucr-japanese-garden",
+          "lankester-field-2026-dec02"
+        ]
+      },
+      {
+        "title": "Как приехать и что взять",
+        "text": "Из Ороси или Картаго до Параисо ходит автобус. Уточните ближайшую к саду точку высадки у водителя. Для коляски и тяжёлых сумок удобнее короткое такси к входу. Возьмите дождевик, воду и обувь для мокрых дорожек.",
+        "sources": [
+          "cartago-orosi-mata-irola-map",
+          "lankester-ucr-rates-2026",
+          "lankester-ucr-visit-tips"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "UCR · приёмная сада Lankester",
+        "source": "lankester-ucr-rates-2026",
+        "note": "Спросите о доступной дорожке, ближайшей остановке и открытии нужной коллекции.",
+        "phone": "+506 2511 7949",
+        "whatsapp": "https://wa.me/50683640374",
+        "email": "jardinbotanico.lankester@ucr.ac.cr",
+        "url": "https://jbl.ucr.ac.cr/"
+      }
+    ],
+    "photos": [
+      "lankester-entrance-commons"
+    ],
+    "videos": [
+      "lankester-japanese-travel-video"
+    ],
+    "galleries": [
+      "lankester-ucr-japanese-garden"
+    ],
+    "nearby": [
+      "cartago-paraiso-orosi-public-buses",
+      "paraiso-ujarras-ruinas",
+      "cartago-orosi-without-car-4"
+    ]
+  },
+  "paraiso-ujarras-ruinas": {
+    "stops": [
+      {
+        "point": "ujarras-ruinas-arrival-dec07",
+        "role": "Подъезд к парку руин · Calle San Juan",
+        "note": "Пин у парковки. От Cruce Entrada a Ruinas следуйте к обозначенному входу."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Вход и расписание",
+        "text": "Вход бесплатный по данным ICT. Муниципальная карточка указывает 09:00–15:00 и ограниченную вместимость. Объявление ICT о работах в марте 2026 года указывало 08:00–16:00 для Semana Santa. Для обычного дня планируйте более узкое окно и сверяйте праздники отдельно.",
+        "sources": [
+          "ujarras-muniparaiso-ruinas",
+          "ict-orosi-ujarras-lookout-report"
+        ]
+      },
+      {
+        "title": "Семейная прогулка и пикник",
+        "text": "Закладывайте 1–2 часа. ICT сообщил об установке детской зоны, навесов со столами и местах для пикника. Парк у руин и Mirador de Ujarrás находятся в разных точках. Подъезд к парку отмечен отдельно.",
+        "sources": [
+          "ict-orosi-ujarras-lookout-report",
+          "ujarras-ruins-parking-osm",
+          "ujarras-ruins-field-aguaepipa"
+        ]
+      },
+      {
+        "title": "Без своей машины",
+        "text": "В Параисо уточните пересадку на Coopepar Piedra Azul и выход у Cruce Entrada a Ruinas. Обратно возможны большие интервалы. Если обратный рейс не подходит, удобно заранее согласовать такси из Параисо.",
+        "sources": [
+          "cartago-buses-ctp-dec07",
+          "paraiso-ujarras-coopepar-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Муниципалитет Параисо · вход в парк руин",
+        "source": "ujarras-muniparaiso-ruinas",
+        "note": "Уточните часы на дату и доступность площадок после дождя.",
+        "url": "https://www.muniparaiso.go.cr/lugar/14/las-ruinas-de-ujarras"
+      },
+      {
+        "name": "Coopepar · ветка Piedra Azul",
+        "source": "cartago-buses-ict-dec07",
+        "note": "Назовите Cruce Entrada a Ruinas. Запишите время последнего отправления в сторону Параисо.",
+        "phone": "+506 2574 6127",
+        "url": "https://appassets.mvtdev.com/map/188/l/2967/48315540.pdf"
+      }
+    ],
+    "photos": [
+      "ujarras-ruins"
+    ],
+    "galleries": [
+      "ict-orosi-ujarras-lookout-report",
+      "ujarras-ruins-field-aguaepipa"
+    ],
+    "nearby": [
+      "cartago-paraiso-orosi-public-buses",
+      "cartago-lankester-botanical-garden",
+      "cartago-orosi-without-car-4"
+    ]
+  },
+  "orosi-lodge-casa-blanca": {
+    "stops": [
+      {
+        "point": "orosi-plaza-transit-dec07",
+        "role": "Остановка у Plaza de Deportes",
+        "note": "Водитель подскажет подходящую высадку. До пина Orosi Lodge около 560 м по улицам."
+      },
+      {
+        "point": "orosi-lodge-pin-dec07",
+        "role": "Orosi Lodge · ориентир регистрации",
+        "note": "Уточните у хозяев вход именно в забронированную категорию."
+      }
+    ],
+    "sections": [
+      {
+        "title": "База для семьи",
+        "text": "Casa Blanca рассчитан максимум на шесть человек. В доме три спальни, три ванные и кухня. Есть меньшие категории. Спросите о лестницах и детской кроватке, если это важно для вашей семьи.",
+        "sources": [
+          "orosi-lodge-casa-blanca-owners",
+          "orosi-lodge-rooms-owners"
+        ]
+      },
+      {
+        "title": "Заселение с автобуса",
+        "text": "Хозяева публикуют заезд с 15:00 до 19:00 и выезд до 11:00. С Plaza de Deportes до метки около 560 м. Сверьте адрес конкретного дома и приезд с багажом. За продукты и кофе удобно сходить в посёлок.",
+        "sources": [
+          "orosi-lodge-casa-blanca-owners",
+          "orosi-plaza-lodge-walk-osm",
+          "orosi-lodge-osm-dec07"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Orosi Lodge · размещение",
+        "source": "orosi-lodge-casa-blanca-owners",
+        "note": "Уточните адрес двери, возраст детей, кровати, часы и подвоз с багажом.",
+        "phone": "+506 2533 3578",
+        "whatsapp": "https://wa.me/50688797824",
+        "email": "info@orosilodge.com",
+        "url": "https://www.orosilodge.com/rooms-villas/casa-blanca/"
+      }
+    ],
+    "galleries": [
+      "orosi-lodge-rooms-owners"
+    ],
+    "nearby": [
+      "cafe-1743-orosi",
+      "orosi-hot",
+      "cartago-paraiso-orosi-public-buses",
+      "cartago-orosi-without-car-4"
+    ],
+    "line": "orosi-plaza-lodge-walk"
+  },
+  "cartago-orosi-without-car-4": {
+    "stops": [
+      {
+        "point": "cartago-basilica-angles",
+        "role": "День 1 · базилика Картаго",
+        "note": "Начало короткой прогулки по городу."
+      },
+      {
+        "point": "cartago-orosi-bus-departure",
+        "role": "Дни 1 и 4 · посадка на линию 339",
+        "note": "У школы Sagrado Corazón ищите рейс Mata Irola в Ороси."
+      },
+      {
+        "point": "orosi-plaza-transit-dec07",
+        "role": "Остановка в Ороси",
+        "note": "Plaza de Deportes. На обратном пути уточните нужную сторону дороги."
+      },
+      {
+        "point": "orosi-lodge-pin-dec07",
+        "role": "Три ночи · Orosi Lodge",
+        "note": "Сверьте расположение Casa Blanca, кровати и допустимое время приезда."
+      },
+      {
+        "point": "paraiso-centro-diurno-transfer",
+        "role": "Дни 2 и 3 · Параисо",
+        "note": "Centro Diurno есть в схемах обоих рейсов. Спросите, где ждать Coopepar в нужном направлении."
+      },
+      {
+        "point": "lankester-garden-dec07",
+        "role": "День 2 · сад Ланкестер",
+        "note": "У входа уточните путь к орхидеям и японскому саду."
+      },
+      {
+        "point": "ujarras-ruinas-arrival-dec07",
+        "role": "День 3 · парк Ухарраса",
+        "note": "В автобусе попросите высадить у Cruce Entrada a Ruinas."
+      },
+      {
+        "point": "orosi-iglesia-colonial",
+        "role": "День 4 · колониальная церковь и музей",
+        "note": "Музейный профиль указывает 08:00–12:00 и 13:00–17:00. Сверьте день и богослужения."
+      },
+      {
+        "point": "cafe1743",
+        "role": "День 4 · Cafetería 1743",
+        "note": "Кофе рядом с церковью перед обратным автобусом."
+      }
+    ],
+    "sections": [
+      {
+        "title": "База и короткие дни",
+        "text": "Остановитесь на три ночи в Ороси. При позднем приезде перенесите базилику на день отъезда. На Ланкестер и Ухаррас выделите разные дни, чтобы успеть на обратные рейсы и не спешить с детьми.",
+        "sources": [
+          "orosi-lodge-casa-blanca-owners",
+          "lankester-ucr-rates-2026",
+          "ujarras-muniparaiso-ruinas"
+        ]
+      },
+      {
+        "title": "Пересадки и проезд с ребёнком",
+        "text": "К Ороси идёт линия 339, а к Ухаррасу через Параисо подходит ветка Piedra Azul. За день сверяйте места посадки, обратные рейсы, коляску и багаж. К входу Ланкестера и из парка при редком рейсе закажите короткий подвоз через хозяев жилья.",
+        "sources": [
+          "cartago-buses-ctp-dec07",
+          "cartago-orosi-mata-irola-map",
+          "paraiso-ujarras-coopepar-map",
+          "orosi-lodge-casa-blanca-owners"
+        ]
+      },
+      {
+        "title": "Где маршрут идёт пешком",
+        "text": "В GPX есть три коротких участка по улицам Картаго и Ороси. Пересадки и места высадки указаны по дням и отмечены точками. В дорогу возьмите дождевик, закрытую обувь, воду и офлайн-карту.",
+        "sources": [
+          "cartago-basilica-339-walk-osm",
+          "orosi-plaza-lodge-walk-osm",
+          "orosi-lodge-museum-walk-osm"
+        ]
+      },
+      {
+        "title": "Если хочется добавить термы",
+        "text": "Обсудите отдельное утро в Hacienda Orosi с пакетом и подвозом от жилья. Оператор требует сопровождать детей. Возрастные условия и подходящий бассейн уточните до брони.",
+        "sources": [
+          "orosi-terms",
+          "publisher-archive-hacienda-orosi"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Orosi Lodge · размещение",
+        "source": "orosi-lodge-casa-blanca-owners",
+        "note": "Уточните адрес двери, возраст детей, кровати, часы и подвоз с багажом.",
+        "phone": "+506 2533 3578",
+        "whatsapp": "https://wa.me/50688797824",
+        "email": "info@orosilodge.com",
+        "url": "https://www.orosilodge.com/rooms-villas/casa-blanca/"
+      },
+      {
+        "name": "Mata Irola · автобус в Ороси",
+        "source": "cartago-buses-ict-dec07",
+        "note": "Телефон указан в справочнике ICT. Уточните рейс, остановку и место для коляски.",
+        "phone": "+506 2533 1916"
+      },
+      {
+        "name": "Coopepar · ветка Piedra Azul",
+        "source": "cartago-buses-ict-dec07",
+        "note": "Назовите Cruce Entrada a Ruinas. Запишите время последнего отправления в сторону Параисо.",
+        "phone": "+506 2574 6127",
+        "url": "https://appassets.mvtdev.com/map/188/l/2967/48315540.pdf"
+      },
+      {
+        "name": "UCR · приёмная сада Lankester",
+        "source": "lankester-ucr-rates-2026",
+        "note": "Спросите о доступной дорожке, ближайшей остановке и открытии нужной коллекции.",
+        "phone": "+506 2511 7949",
+        "whatsapp": "https://wa.me/50683640374",
+        "email": "jardinbotanico.lankester@ucr.ac.cr",
+        "url": "https://jbl.ucr.ac.cr/"
+      },
+      {
+        "name": "Муниципалитет Параисо · вход в парк руин",
+        "source": "ujarras-muniparaiso-ruinas",
+        "note": "Уточните часы на дату и доступность площадок после дождя.",
+        "url": "https://www.muniparaiso.go.cr/lugar/14/las-ruinas-de-ujarras"
+      },
+      {
+        "name": "Музей при колониальной церкви Ороси",
+        "source": "orosi-arte-religioso-mcj",
+        "note": "Уточните работу на дату и доступ во время богослужений.",
+        "phone": "+506 2533 3051",
+        "url": "https://si.cultura.cr/es/infraestructura/museo-de-arte-religioso-san-jose-de-orosi"
+      }
+    ],
+    "line": "cartago-orosi-three-walks",
+    "photos": [
+      "orosi-valley",
+      "lankester-entrance-commons",
+      "ujarras-ruins",
+      "orosi-church-rodtico"
+    ],
+    "videos": [
+      "lankester-japanese-travel-video"
+    ],
+    "galleries": [
+      "lankester-ucr-japanese-garden",
+      "orosi-lodge-rooms-owners",
+      "ict-orosi-ujarras-lookout-report"
+    ],
+    "nearby": [
+      "orosi-hot",
+      "orosi-road-loop",
+      "cartago-orosi-ujarras-ebike-52"
+    ]
+  }
+}

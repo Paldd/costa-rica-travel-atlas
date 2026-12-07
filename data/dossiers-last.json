@@ -424,11 +424,11 @@
         ]
       },
       {
-        "title": "Подбор источников с детьми",
-        "text": "Сверьте правила выбранного пакета по возрастам, температурам и времени визита до оплаты. Если едете с малышом, заранее спросите про более прохладную семейную зону, лестницы между уровнями и место для переодевания.",
+        "title": "Семейный дневной вход",
+        "text": "В условиях оператора бассейны указаны с 09:00 до 21:00, дети остаются со взрослыми. Для малышей спросите о возрасте в выбранном пакете, более прохладном бассейне и лестницах. Держите под рукой данные покупки, а для заказа онлайн оператор просит показать карту оплаты и удостоверение её владельца.",
         "sources": [
-          "orosi-day-pass",
-          "orosi-terms"
+          "orosi-terms",
+          "publisher-archive-hacienda-orosi"
         ]
       },
       {
@@ -443,18 +443,19 @@
     ],
     "contacts": [
       {
-        "name": "Hacienda Orosi · бронирование",
-        "source": "orosi",
-        "note": "Дневной вход, кухня, условия с детьми и ночёвка.",
-        "phone": "+506 8562 8165",
-        "url": "https://haciendaorosi.com/",
-        "email": "info@haciendaorosi.com"
+        "name": "Hacienda Orosi · условия и бронирование",
+        "source": "orosi-terms",
+        "note": "Уточните возраст, вход по дневному пакету, время купания и обратный трансфер.",
+        "url": "https://haciendaorosi.com/booking/",
+        "email": "servicioalcliente@haciendaorosi.com",
+        "phone": "+506 2203 2265"
       }
     ],
     "nearby": [
-      "orosi-road-loop"
+      "orosi-road-loop",
+      "cartago-orosi-without-car-4"
     ],
-    "track": "orosi-day-pass",
+    "track": "publisher-archive-hacienda-orosi",
     "videos": [
       "fb-orosi-baths"
     ]

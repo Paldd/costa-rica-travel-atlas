@@ -1,0 +1,144 @@
+[
+  {
+    "id": "cartago-orosi-without-car-4",
+    "kind": "trip",
+    "region": "central",
+    "title": "Картаго и Ороси без машины за 4 дня · Ланкестер и Ухаррас",
+    "native": "Cartago · Paraíso · Orosi Lodge · Jardín Botánico Lankester · Ruinas de Ujarrás",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "hiking",
+      "history",
+      "forest",
+      "thermal",
+      "coffee",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "cartago-buses-ctp-dec07",
+      "cartago-orosi-mata-irola-map",
+      "paraiso-ujarras-coopepar-map",
+      "orosi-lodge-casa-blanca-owners",
+      "lankester-ucr-rates-2026",
+      "lankester-ucr-visitor-rules",
+      "ujarras-muniparaiso-ruinas",
+      "ict-orosi-ujarras-lookout-report",
+      "orosi-arte-religioso-mcj",
+      "orosi-terms",
+      "cartago-basilica-339-walk-osm",
+      "orosi-plaza-lodge-walk-osm",
+      "orosi-lodge-museum-walk-osm",
+      "paraiso-centro-diurno-transfer-osm"
+    ],
+    "summary": "Три ночи в Ороси, пешие остановки в Картаго и Ороси, отдельные дни на ботанический сад и парк руин.",
+    "plan": "Из Картаго автобусом 339. Для Ухарраса пересадка на ветку Piedra Azul в Параисо. У Ланкестера можно сократить подъезд на такси.",
+    "conditions": "Проверьте отправление и последний рейс на обратный путь, особенно по воскресеньям и в праздники. На прогулки оставьте запас после дождя. Термальный комплекс требует отдельной проверки пакета и подвоза.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Картаго и заселение в Ороси",
+        "note": "Начните у базилики, затем пройдите около 810 м к посадке на 339. В Ороси выйдите у Plaza de Deportes по согласованию с водителем. До ориентира Orosi Lodge около 560 м. У хозяев проверьте вход и приезжайте к заселению до 19:00.",
+        "stops": [
+          "cartago-paraiso-orosi-public-buses",
+          "orosi-lodge-casa-blanca"
+        ],
+        "points": [
+          "cartago-basilica-angles",
+          "cartago-orosi-bus-departure",
+          "orosi-plaza-transit-dec07",
+          "orosi-lodge-pin-dec07"
+        ],
+        "sources": [
+          "cartago-basilica-339-walk-osm",
+          "cartago-orosi-mata-irola-map",
+          "orosi-plaza-lodge-walk-osm",
+          "orosi-lodge-casa-blanca-owners"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Орхидеи и японский сад",
+        "note": "До Параисо рейсом 339. Сверьте с водителем ближайшую к саду остановку или возьмите такси из Параисо до входа UCR. На сад оставьте 1,5–2,5 часа. Если ребёнок устал, ограничьтесь основной тропой.",
+        "stops": [
+          "orosi-lodge-casa-blanca",
+          "cartago-paraiso-orosi-public-buses",
+          "cartago-lankester-botanical-garden"
+        ],
+        "points": [
+          "orosi-lodge-pin-dec07",
+          "paraiso-centro-diurno-transfer",
+          "lankester-garden-dec07"
+        ],
+        "sources": [
+          "cartago-orosi-mata-irola-map",
+          "lankester-ucr-rates-2026",
+          "lankester-ucr-japanese-garden",
+          "paraiso-centro-diurno-transfer-osm"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Парк и руины в Ухаррасе",
+        "note": "У Centro Diurno de Paraíso пересядьте на Coopepar к Piedra Azul, выход у Cruce Entrada a Ruinas по подсказке водителя. Запланируйте осмотр утром и узнайте обратный рейс до входа в парк. При большом интервале согласуйте такси из Параисо туда и обратно.",
+        "stops": [
+          "orosi-lodge-casa-blanca",
+          "cartago-paraiso-orosi-public-buses",
+          "paraiso-ujarras-ruinas"
+        ],
+        "points": [
+          "orosi-lodge-pin-dec07",
+          "paraiso-centro-diurno-transfer",
+          "ujarras-ruinas-arrival-dec07"
+        ],
+        "sources": [
+          "cartago-buses-ctp-dec07",
+          "paraiso-ujarras-coopepar-map",
+          "ujarras-muniparaiso-ruinas",
+          "ict-orosi-ujarras-lookout-report",
+          "paraiso-centro-diurno-transfer-osm"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Музей Ороси, кофе и обратно в Картаго",
+        "note": "Утром пройдите около 480 м до церкви и музея. У музея есть полуденный перерыв. Проверьте время выезда из жилья и заберите багаж до 11:00, затем кофе и автобус обратно. Если нужен день в термах, выделите отдельное утро с согласованным подвозом.",
+        "stops": [
+          "orosi-lodge-casa-blanca",
+          "cafe-1743-orosi",
+          "cartago-paraiso-orosi-public-buses"
+        ],
+        "points": [
+          "orosi-lodge-pin-dec07",
+          "orosi-iglesia-colonial",
+          "cafe1743",
+          "orosi-plaza-transit-dec07",
+          "cartago-orosi-bus-departure"
+        ],
+        "sources": [
+          "orosi-lodge-museum-walk-osm",
+          "orosi-arte-religioso-mcj",
+          "orosi-lodge-casa-blanca-owners",
+          "cartago-orosi-mata-irola-map"
+        ]
+      }
+    ]
+  }
+]
