@@ -305,8 +305,8 @@
     "stops": [
       {
         "point": "pinuela-road-end",
-        "role": "Подъезд · Calle Playa Piñuela",
-        "note": "Въезд и приём посетителей подтвердите в парке."
+        "role": "Calle Playa Piñuela · закрытый по сообщению ACOSA подъезд",
+        "note": "Сверяйте возобновление доступа отдельно у администрации."
       },
       {
         "point": "ventanas-osa-beach-approach",
@@ -316,21 +316,21 @@
     ],
     "sections": [
       {
-        "title": "Когда сюда ехать",
-        "text": "SINAC указывает Piñuela среди четырёх официальных секторов. Это вариант береговой части поездки в день, когда переход к косе Uvita не совпадает с вашим временем. Уточните фактическое состояние въезда и береговой зоны перед выездом.",
+        "title": "Режим по сообщению ACOSA",
+        "text": "По сообщению Área de Conservación Osa, переданному местными СМИ 9–10 ноября, Piñuela закрыли с 9 ноября 2026 года на шесть месяцев из-за состояния инфраструктуры. Общая страница SINAC всё ещё показывает штатный режим. Дату возобновления приёма нужно отдельно подтвердить у администрации.",
         "sources": [
-          "marino",
-          "marino-ballena-sector-map",
-          "imn-tides-table"
+          "pinuela-acosa-closure-tvsur-2026-11",
+          "pinuela-closure-tico-times-2026-11",
+          "marino"
         ]
       },
       {
-        "title": "Как построить короткий выезд",
-        "text": "Сначала Piñuela через свой въезд, потом Ventanas отдельным подъездом. Линия поездки проходит по дороге. Возьмите воду и закуски в Увите или Очочале.",
+        "title": "Другой береговой выезд",
+        "text": "Сектор Uvita удобно использовать для прогулки по разрешённой части берега. Для Ventanas проезд по отдельной дороге. Купание и осмотр скал планируйте по флагам, уровню воды и указаниям на месте.",
         "sources": [
-          "ict-sur",
+          "marino",
           "ventanas-osa-access-faq",
-          "osm-cr-points"
+          "red-cross"
         ]
       }
     ],
@@ -349,7 +349,17 @@
       "marino-ballena",
       "cola-ballena-rooftop",
       "costa-ballena-rooftop-surf-3"
-    ]
+    ],
+    "accessNotice": {
+      "title": "Временное закрытие Piñuela",
+      "text": "По сообщению Área de Conservación Osa, переданному местными СМИ 9–10 ноября, Piñuela закрыли с 9 ноября 2026 года на шесть месяцев из-за состояния инфраструктуры. Общая страница SINAC всё ещё показывает штатный режим. Дату возобновления приёма нужно отдельно подтвердить у администрации.",
+      "sources": [
+        "pinuela-acosa-closure-tvsur-2026-11",
+        "pinuela-closure-tico-times-2026-11",
+        "marino",
+        "marino-ballena-acosa-contact"
+      ]
+    }
   },
   "ventanas-shore": {
     "stops": [
@@ -361,7 +371,7 @@
       {
         "point": "pinuela-road-end",
         "role": "Соседний сектор · Piñuela",
-        "note": "Официальный вход в парк по отдельной дороге."
+        "note": "Отдельный вход в Марино-Бальена. По сообщению ACOSA, сектор временно закрыт."
       }
     ],
     "sections": [
@@ -381,6 +391,14 @@
           "ventanas-osa-access-faq",
           "imn-tides-table",
           "ict-sur"
+        ]
+      },
+      {
+        "title": "Соседний сектор Piñuela",
+        "text": "Поворот к Ventanas отдельный. Не планируйте остановку в Piñuela до подтверждения открытия у SINAC.",
+        "sources": [
+          "pinuela-acosa-closure-tvsur-2026-11",
+          "ventanas-osa-access-faq"
         ]
       }
     ],
@@ -441,11 +459,6 @@
         "note": ""
       },
       {
-        "point": "pinuela-road-end",
-        "role": "День 3 · Sector Piñuela",
-        "note": ""
-      },
-      {
         "point": "ventanas-osa-beach-approach",
         "role": "День 3 · берег Ventanas",
         "note": ""
@@ -479,6 +492,15 @@
           "imn-tides-table",
           "eco-feria-dominical-direct",
           "colotico-uvita-board-school"
+        ]
+      },
+      {
+        "title": "День 3 · подъезд к Ventanas",
+        "text": "Маршрут из Colonia ведёт напрямую к Ventanas по Ruta 34. Заранее уточните парковку. Из-за объявленного закрытия Piñuela убрана из плана.",
+        "sources": [
+          "colonia-ventanas-osm-road",
+          "pinuela-acosa-closure-tvsur-2026-11",
+          "ventanas-osa-access-faq"
         ]
       }
     ],

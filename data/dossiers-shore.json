@@ -894,8 +894,8 @@
       },
       {
         "point": "pinuela-road-end",
-        "role": "Южный вход · сектор Piñuela",
-        "note": "Работу сектора подтверждает администрация."
+        "role": "Piñuela · вход с объявленным закрытием",
+        "note": "Перед поездкой дождитесь подтверждения открытия у ACOSA."
       },
       {
         "point": "cola-ballena-camping-site",
@@ -924,12 +924,13 @@
       },
       {
         "title": "Как распределить сектора по времени",
-        "text": "Для прогулки к песчаной косе сначала уточните окно низкой воды у администрации. У Colonia есть отдельный вход к школе на Chamán. Piñuela удобна для отдельной береговой остановки с подъездом через Ruta 34.",
+        "text": "Для перехода к косе спросите у администрации окно низкой воды. Colonia доступна через отдельный вход у Chamán, если сектор открыт. Piñuela исключите из дня до подтверждения возобновления доступа.",
         "sources": [
           "marino-ballena-sector-map",
           "marino",
           "uvita360-chaman-lesson",
-          "imn-tides-table"
+          "imn-tides-table",
+          "pinuela-acosa-closure-tvsur-2026-11"
         ]
       },
       {
@@ -983,9 +984,21 @@
       "ventanas-shore",
       "costa-ballena-rooftop-surf-3",
       "uvita-pirate-catamaran-whales",
-      "uvita-whale-tail-reef-kayak"
+      "uvita-whale-tail-reef-kayak",
+      "costa-ballena-without-car-5",
+      "uvita-bahia-aventuras-whale-boat"
     ],
-    "track": "marino-ballena-sector-map"
+    "track": "marino-ballena-sector-map",
+    "accessNotice": {
+      "title": "Временное закрытие Piñuela",
+      "text": "По сообщению Área de Conservación Osa, переданному местными СМИ 9–10 ноября, Piñuela закрыли с 9 ноября 2026 года на шесть месяцев из-за состояния инфраструктуры. Общая страница SINAC всё ещё показывает штатный режим. Дату возобновления приёма нужно отдельно подтвердить у администрации.",
+      "sources": [
+        "pinuela-acosa-closure-tvsur-2026-11",
+        "pinuela-closure-tico-times-2026-11",
+        "marino",
+        "marino-ballena-acosa-contact"
+      ]
+    }
   },
   "corcovado-race-2026": {
     "stops": [

@@ -3185,7 +3185,7 @@
     "kind": "trip",
     "region": "south",
     "title": "Коста-Бальена за 3 дня · машина с крышной палаткой и сёрф",
-    "native": "Dominical · Dominicalito · Playa Hermosa · Colonia · Piñuela · Ventanas",
+    "native": "Dominical · Dominicalito · Playa Hermosa · Colonia · Ventanas",
     "level": "moderate",
     "days": 3,
     "activities": [
@@ -3221,7 +3221,9 @@
       "uvita360-chaman-lesson",
       "marino-ballena-sector-map",
       "ventanas-osa-access-faq",
-      "imn-tides-table"
+      "imn-tides-table",
+      "pinuela-acosa-closure-tvsur-2026-11",
+      "colonia-ventanas-osm-road"
     ],
     "distance": null,
     "summary": "Две ночи у Chamán. Доминикалито для первого знакомства с сёрфом, парковые сектора Увиты и два отдельных берега к северу от Очочаля.",
@@ -3262,16 +3264,19 @@
       },
       {
         "day": 3,
-        "title": "Ранний выезд к Piñuela и бухта Ventanas",
-        "note": "Сверните с трассы к сектору Piñuela. Второй берег — Ventanas, где можно осмотреть скалы с песка. Оттуда удобно продолжить в сторону Очочаля.",
+        "title": "День у бухты Ventanas",
+        "note": "Из Colonia езжайте по Ruta 34 к подъезду Ventanas. Остановитесь на берегу при подходящих флагах. В график можно включить обед в Очочале. В Piñuela объявили временное закрытие.",
         "stops": [
-          "pinuela-beach",
           "ventanas-shore"
         ],
         "sources": [
-          "marino",
+          "colonia-ventanas-osm-road",
           "ventanas-osa-access-faq",
-          "ict-sur"
+          "pinuela-acosa-closure-tvsur-2026-11"
+        ],
+        "points": [
+          "colonia-chaman-approach",
+          "ventanas-osa-beach-approach"
         ]
       }
     ]

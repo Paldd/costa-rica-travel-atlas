@@ -299,28 +299,40 @@
           "marino",
           "imn-tides-table"
         ]
+      },
+      {
+        "title": "Приезд на автобусе",
+        "text": "Согласуйте такси от станции Tracopa. На сайте стандартное заселение начинается в 14:00. Уличный подход к Colonia около 570 м.",
+        "sources": [
+          "uvita-el-tecal-hotel-contact",
+          "uvita-tracopa-station-osm",
+          "uvita-tecal-colonia-osm-walk"
+        ]
       }
     ],
     "contacts": [
       {
-        "name": "Hotel El Tecal",
+        "name": "Hotel El Tecal · размещение",
         "source": "uvita-el-tecal-hotel-contact",
-        "note": "Гостиничные номера, парковка и вопрос о палаточной зоне.",
+        "note": "Подтвердите номер, кровати, время приезда и организацию такси от автобуса.",
         "phone": "+506 2743 8012",
-        "url": "https://wa.me/50683014822",
-        "email": "eltecal1@hotmail.com"
+        "whatsapp": "https://wa.me/50683014822",
+        "email": "reserve@hotelcabinaseltecal.com",
+        "url": "https://hotelcabinaseltecal.com/contact-hotel-el-tecal/"
       }
     ],
     "track": "uvita-el-tecal-hotel",
     "nearby": [
       "marino-ballena",
       "uvita-colonia-surf",
-      "uvita-casa-viva-forest-camp"
+      "uvita-casa-viva-forest-camp",
+      "costa-ballena-without-car-5"
     ],
     "galleries": [
       "uvita-el-tecal-hotel"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "line": "uvita-colonia-walk-dec10"
   },
   "santateresa-tropico-latino-glamp": {
     "stops": [

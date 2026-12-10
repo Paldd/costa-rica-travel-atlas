@@ -1,0 +1,325 @@
+{
+  "san-jose-uvita-tracopa-bus": {
+    "stops": [
+      {
+        "point": "tracopa-san-jose-terminal",
+        "role": "Терминал Tracopa · старт в Сан-Хосе",
+        "note": "Ищите рейс по Costanera с остановкой в Увите."
+      },
+      {
+        "point": "uvita-tracopa-station-dec10",
+        "role": "Увита · станция Tracopa",
+        "note": "Пин показывает станцию. Направление и фактическую посадку подтвердите на кассе."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Рейс и билет",
+        "text": "В форме Tracopa есть варианты Uvita и Uvita Centro. Ищите остановку для нужного направления и проверьте, что автобус идёт по Costanera. Возьмите запас на пересадку и время въезда в гостиницу.",
+        "sources": [
+          "frontier-tracopa-david",
+          "uvita-local-bus-schedule",
+          "uvita-tracopa-station-osm"
+        ]
+      },
+      {
+        "title": "От станции к пляжу",
+        "text": "С коляской и багажом удобнее договориться о такси до El Tecal или выбранной базы. На обратный выезд уточняйте место и способ покупки билета у перевозчика.",
+        "sources": [
+          "frontier-tracopa-conditions",
+          "uvita-el-tecal-hotel-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tracopa · маршруты и билеты",
+        "source": "frontier-tracopa-david",
+        "note": "Сверьте рейс по Costanera, точку посадки в Увите, билет, способ оплаты и багаж.",
+        "phone": "+506 2221 4214",
+        "email": "info@tracopacr.com",
+        "url": "https://www.tracopacr.com/Rutas_Horarios"
+      }
+    ],
+    "photos": [
+      "atlas-ballena-coast"
+    ],
+    "nearby": [
+      "costa-ballena-without-car-5",
+      "uvita-el-tecal-family-base",
+      "marino-ballena"
+    ],
+    "track": "frontier-tracopa-david",
+    "trackKind": "map",
+    "connectStops": false
+  },
+  "hacienda-baru-wildlife-walk": {
+    "stops": [
+      {
+        "point": "hacienda-baru-reception-dec10",
+        "role": "Hacienda Barú · стойка у лесных троп",
+        "note": "Приезжайте к recepción и выберите открытый круг по карте персонала."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Короткий самостоятельный круг",
+        "text": "Хозяева указывают ровные Chirincoco, Pizote и Saíno. Начните с одного маршрута и отведите на прогулку 1½–2½ часа по темпу ребёнка. На наблюдательную башню могут временно ограничить доступ.",
+        "sources": [
+          "baru-owner-trails-dec10",
+          "baru-twoweeks-walking-report"
+        ]
+      },
+      {
+        "title": "Дневной вход и экскурсия",
+        "text": "По сайту оператора самостоятельные тропы открыты с 06:00 до 17:00 и стоят $20 для внешнего посетителя. Спросите про детский тариф. Экскурсию с гидом согласуйте заранее. Возьмите воду, закрытую обувь и защиту от насекомых.",
+        "sources": [
+          "baru-owner-trails-dec10",
+          "baru-reserve-network-dec10"
+        ]
+      },
+      {
+        "title": "Подъезд с Коста-Бальены",
+        "text": "Вход севернее моста Río Barú на Ruta 34. Из Увиты удобно согласовать такси к приёмной и обратно. Для автобуса уточните допустимую высадку у операторов и подход до ворот.",
+        "sources": [
+          "baru-owner-access-dec10",
+          "baru-office-osm-dec10"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hacienda Barú · приёмная",
+        "source": "baru-owner-trails-dec10",
+        "note": "Спросите об открытых тропах, детском билете и башне. Для гида согласуйте время и язык.",
+        "phone": "+506 2787 0003",
+        "whatsapp": "https://wa.me/50689328669",
+        "url": "https://www.haciendabaru.com/tours-detallados/"
+      }
+    ],
+    "galleries": [
+      "baru-reserve-network-dec10",
+      "baru-twoweeks-walking-report"
+    ],
+    "nearby": [
+      "costa-ballena-without-car-5",
+      "diamante-baru-day",
+      "dominicalito-surf-family"
+    ]
+  },
+  "uvita-bahia-aventuras-whale-boat": {
+    "stops": [
+      {
+        "point": "bahia-aventuras-office-dec10",
+        "role": "Bahía Aventuras · офис",
+        "note": "Уточните, нужно ли приезжать в офис или сразу к берегу."
+      },
+      {
+        "point": "marino-uvita-gate",
+        "role": "Marino Ballena · береговой вход Uvita",
+        "note": "Место морской посадки зависит от инструкций оператора и состояния моря."
+      }
+    ],
+    "sections": [
+      {
+        "title": "На что рассчитан выход",
+        "text": "Операторы публикуют программу на 2½–3 часа. В неё включён вход в парк по условиям тура. Море и перемещения животных меняют маршрут, время остановок и вероятность наблюдения.",
+        "sources": [
+          "south-water-bahia-aventuras-whale-day",
+          "marino"
+        ]
+      },
+      {
+        "title": "Возраст и посадка",
+        "text": "В условиях Bahía Aventuras минимальный возраст четыре года. Уточните подходящий жилет, условия подхода к лодке и перенос при волне. Для ребёнка младше четырёх выберите береговую прогулку в открытом секторе.",
+        "sources": [
+          "south-water-bahia-aventuras-whale-day",
+          "bahia-aventuras-office-contact",
+          "red-cross"
+        ]
+      },
+      {
+        "title": "Подход от офиса",
+        "text": "Между отмеченным офисом и входом Uvita примерно 760 м по улицам. Используйте этот путь как ориентир после подтверждения точки встречи.",
+        "sources": [
+          "bahia-aventuras-uvita-office-osm",
+          "uvita-bahia-office-gate-osm-walk",
+          "bahia-aventuras-office-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bahía Aventuras · выход из Увиты",
+        "source": "bahia-aventuras-office-contact",
+        "note": "Уточните возраст, спасжилет для ребёнка, фактическую посадку и перенос при непогоде.",
+        "phone": "+506 8846 6576",
+        "whatsapp": "https://wa.me/50688466576",
+        "url": "https://www.bahiaaventuras.com/contact/"
+      },
+      {
+        "name": "SINAC · администрация Marino Ballena",
+        "source": "marino-ballena-acosa-contact",
+        "note": "Уточните работающие входы, флаги и время возвращения с косы.",
+        "phone": "+506 2786 5392",
+        "email": "pnmarinoballena@gmail.com",
+        "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/Contacto.aspx"
+      }
+    ],
+    "photos": [
+      "punta-uvita-commons"
+    ],
+    "galleries": [
+      "south-water-bahia-aventuras-whale-day"
+    ],
+    "nearby": [
+      "costa-ballena-without-car-5",
+      "marino-ballena",
+      "uvita-pirate-catamaran-whales"
+    ],
+    "line": "uvita-bahia-office-gate-dec10"
+  },
+  "costa-ballena-without-car-5": {
+    "stops": [
+      {
+        "point": "tracopa-san-jose-terminal",
+        "role": "День 1 · автовокзал в Сан-Хосе",
+        "note": "Сверяйте рейсы через Costanera."
+      },
+      {
+        "point": "uvita-tracopa-station-dec10",
+        "role": "Дни 1 и 5 · станция в Увите",
+        "note": "Подтвердите высадку, остановку обратно и последний рейс."
+      },
+      {
+        "point": "uvita-el-tecal-entry",
+        "role": "Четыре ночи · El Tecal",
+        "note": "Подходит как база у Colonia. Место для коляски и номер уточните при бронировании."
+      },
+      {
+        "point": "colonia-chaman-approach",
+        "role": "Дни 1 и 5 · вход Colonia",
+        "note": "От базы есть короткий уличный подход. Открытие сектора подтверждает SINAC."
+      },
+      {
+        "point": "marino-uvita-gate",
+        "role": "Дни 2 и 3 · вход Uvita",
+        "note": "На входе спросите о режиме, флагах и времени возвращения."
+      },
+      {
+        "point": "punta-ballena-tide",
+        "role": "День 2 · ориентир Китового хвоста",
+        "note": "Косу посещают только при разрешённых условиях низкой воды."
+      },
+      {
+        "point": "bahia-aventuras-office-dec10",
+        "role": "День 3 · офис Bahía Aventuras",
+        "note": "Сверяйте место встречи, минимальный возраст и морские условия."
+      },
+      {
+        "point": "hacienda-baru-reception-dec10",
+        "role": "День 4 · лесные тропы Hacienda Barú",
+        "note": "Уточните вход и обратную посадку либо согласуйте такси."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Автобус и одна база",
+        "text": "Из Сан-Хосе найдите рейс Tracopa в Увиту. От станции до жилья запланируйте такси. Остановитесь на четыре ночи у Colonia и возвращайтесь туда после каждого выезда.",
+        "sources": [
+          "frontier-tracopa-david",
+          "uvita-tracopa-station-osm",
+          "uvita-el-tecal-hotel-contact"
+        ]
+      },
+      {
+        "title": "Море в удобном темпе",
+        "text": "Коса доступна при низкой воде и по указанию рейнджеров. Для лодки у Bahía Aventuras минимальный возраст четыре года. Береговой вариант для младших детей выбирайте в открытом секторе по местным флагам.",
+        "sources": [
+          "marino",
+          "imn-tides-table",
+          "south-water-bahia-aventuras-whale-day",
+          "red-cross"
+        ]
+      },
+      {
+        "title": "Прогулка в лесу",
+        "text": "В Hacienda Barú у приёмной спросите короткий круг на ровных тропах. На обратный путь запланируйте такси к жилью, если по автобусу не подтвердили остановку и время.",
+        "sources": [
+          "baru-owner-trails-dec10",
+          "baru-owner-access-dec10"
+        ]
+      },
+      {
+        "title": "Что сохраняется в GPX",
+        "text": "На карте восемь ориентиров и два уличных пеших участка. Поход к косе зависит от воды. Посадку и маршрут лодки определяет экипаж.",
+        "sources": [
+          "uvita-tecal-colonia-osm-walk",
+          "uvita-bahia-office-gate-osm-walk",
+          "bahia-aventuras-office-contact",
+          "imn-tides-table"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tracopa · маршруты и билеты",
+        "source": "frontier-tracopa-david",
+        "note": "Сверьте рейс по Costanera, точку посадки в Увите, билет, способ оплаты и багаж.",
+        "phone": "+506 2221 4214",
+        "email": "info@tracopacr.com",
+        "url": "https://www.tracopacr.com/Rutas_Horarios"
+      },
+      {
+        "name": "Hotel El Tecal · размещение",
+        "source": "uvita-el-tecal-hotel-contact",
+        "note": "Подтвердите номер, кровати, время приезда и организацию такси от автобуса.",
+        "phone": "+506 2743 8012",
+        "whatsapp": "https://wa.me/50683014822",
+        "email": "reserve@hotelcabinaseltecal.com",
+        "url": "https://hotelcabinaseltecal.com/contact-hotel-el-tecal/"
+      },
+      {
+        "name": "SINAC · администрация Marino Ballena",
+        "source": "marino-ballena-acosa-contact",
+        "note": "Уточните работающие входы, флаги и время возвращения с косы.",
+        "phone": "+506 2786 5392",
+        "email": "pnmarinoballena@gmail.com",
+        "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/Contacto.aspx"
+      },
+      {
+        "name": "Bahía Aventuras · выход из Увиты",
+        "source": "bahia-aventuras-office-contact",
+        "note": "Уточните возраст, спасжилет для ребёнка, фактическую посадку и перенос при непогоде.",
+        "phone": "+506 8846 6576",
+        "whatsapp": "https://wa.me/50688466576",
+        "url": "https://www.bahiaaventuras.com/contact/"
+      },
+      {
+        "name": "Hacienda Barú · приёмная",
+        "source": "baru-owner-trails-dec10",
+        "note": "Спросите об открытых тропах, детском билете и башне. Для гида согласуйте время и язык.",
+        "phone": "+506 2787 0003",
+        "whatsapp": "https://wa.me/50689328669",
+        "url": "https://www.haciendabaru.com/tours-detallados/"
+      }
+    ],
+    "photos": [
+      "atlas-ballena-coast",
+      "punta-uvita-commons"
+    ],
+    "galleries": [
+      "baru-twoweeks-walking-report",
+      "south-water-bahia-aventuras-whale-day",
+      "uvita-el-tecal-hotel-contact"
+    ],
+    "nearby": [
+      "uvita-el-tecal-family-base",
+      "hacienda-baru-wildlife-walk",
+      "uvita-bahia-aventuras-whale-boat",
+      "costa-ballena-rooftop-surf-3",
+      "uvita-colonia-surf"
+    ],
+    "line": "costa-ballena-5-walks"
+  }
+}

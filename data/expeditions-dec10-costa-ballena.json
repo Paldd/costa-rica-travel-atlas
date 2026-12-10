@@ -1,0 +1,155 @@
+[
+  {
+    "id": "costa-ballena-without-car-5",
+    "kind": "trip",
+    "region": "south",
+    "title": "Коста-Бальена за 5 дней без машины · Увита и Доминикаль",
+    "native": "Uvita · Playa Colonia · Parque Nacional Marino Ballena · Hacienda Barú · Dominical",
+    "level": "moderate",
+    "days": 5,
+    "activities": [
+      "hiking",
+      "wildlife",
+      "forest",
+      "boat",
+      "beach",
+      "views"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "frontier-tracopa-david",
+      "uvita-tracopa-station-osm",
+      "uvita-local-bus-schedule",
+      "uvita-el-tecal-hotel-contact",
+      "marino",
+      "imn-tides-table",
+      "south-water-bahia-aventuras-whale-day",
+      "bahia-aventuras-office-contact",
+      "baru-owner-trails-dec10",
+      "baru-owner-access-dec10",
+      "uvita-tecal-colonia-osm-walk",
+      "uvita-bahia-office-gate-osm-walk"
+    ],
+    "summary": "Четыре ночи у Colonia, день у Китового хвоста, лодка по погоде и прогулка по низинному лесу.",
+    "plan": "Из Сан-Хосе на Tracopa, по прибытии короткое такси. Выезд в Hacienda Barú удобнее согласовать с обратной посадкой. Утром пятого дня можно вернуться на Colonia.",
+    "conditions": "Если коса закрыта по приливу, гуляйте у разрешённого входа. Для ребёнка младше четырёх замените лодку береговым днём. Время рейсов и входы сверяют на дату.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Автобус и заселение у Colonia",
+        "note": "Из Сан-Хосе рейсом Tracopa по Costanera. Со станции в Увите согласуйте такси до El Tecal. При раннем приезде до входа Colonia около 570 м пешком.",
+        "stops": [
+          "san-jose-uvita-tracopa-bus",
+          "uvita-el-tecal-family-base"
+        ],
+        "points": [
+          "tracopa-san-jose-terminal",
+          "uvita-tracopa-station-dec10",
+          "uvita-el-tecal-entry",
+          "colonia-chaman-approach"
+        ],
+        "sources": [
+          "frontier-tracopa-david",
+          "uvita-tracopa-station-osm",
+          "uvita-el-tecal-hotel-contact",
+          "uvita-tecal-colonia-osm-walk"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Марино-Бальена и Китовый хвост",
+        "note": "К входу Uvita из El Tecal удобно на такси. У смотрителя уточните окно низкой воды и время возврата. При закрытом проходе прогуляйтесь у открытого входа.",
+        "stops": [
+          "uvita-el-tecal-family-base",
+          "marino-ballena"
+        ],
+        "points": [
+          "uvita-el-tecal-entry",
+          "marino-uvita-gate",
+          "punta-ballena-tide"
+        ],
+        "sources": [
+          "marino",
+          "imn-tides-table",
+          "red-cross"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Лодка или ещё одно утро у берега",
+        "note": "Встречу уточните у Bahía Aventuras. На экскурсию отведите 2½–3 часа. У оператора минимальный возраст четыре года. Если выезд переносится или ребёнок младше, оставайтесь на берегу в разрешённом секторе.",
+        "stops": [
+          "uvita-bahia-aventuras-whale-boat",
+          "marino-ballena"
+        ],
+        "points": [
+          "bahia-aventuras-office-dec10",
+          "marino-uvita-gate",
+          "colonia-chaman-approach"
+        ],
+        "sources": [
+          "south-water-bahia-aventuras-whale-day",
+          "bahia-aventuras-office-contact",
+          "uvita-bahia-office-gate-osm-walk",
+          "marino"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Лесные тропы у Доминикаля",
+        "note": "На такси к приёмной Hacienda Barú или по подтверждённой автобусной схеме. Выберите одну из ровных троп и заранее согласуйте машину или автобус обратно.",
+        "stops": [
+          "hacienda-baru-wildlife-walk",
+          "uvita-el-tecal-family-base"
+        ],
+        "points": [
+          "uvita-el-tecal-entry",
+          "hacienda-baru-reception-dec10"
+        ],
+        "sources": [
+          "baru-owner-trails-dec10",
+          "baru-owner-access-dec10",
+          "baru-office-osm-dec10"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Короткая прогулка и обратный автобус",
+        "note": "При подходящем графике начните у Colonia. Заберите багаж в гостинице и поезжайте на подтверждённую остановку Tracopa. До отправления оставьте запас на посадку.",
+        "stops": [
+          "uvita-el-tecal-family-base",
+          "san-jose-uvita-tracopa-bus"
+        ],
+        "points": [
+          "colonia-chaman-approach",
+          "uvita-el-tecal-entry",
+          "uvita-tracopa-station-dec10",
+          "tracopa-san-jose-terminal"
+        ],
+        "sources": [
+          "uvita-tecal-colonia-osm-walk",
+          "uvita-el-tecal-hotel-contact",
+          "frontier-tracopa-david",
+          "uvita-tracopa-station-osm"
+        ]
+      }
+    ]
+  }
+]
