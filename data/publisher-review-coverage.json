@@ -1,6 +1,6 @@
 {
   "archives": 180,
-  "archivesRead": 176,
+  "archivesRead": 177,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -249,8 +249,22 @@
       "read": 1
     },
     "bocas-visit-classic-boat": {
-      "indexed": 15,
+      "indexed": 16,
       "pages": [
+        {
+          "checked": "2026-12-10",
+          "published": "2026-12-09",
+          "readThisRun": true,
+          "title": "25 cosas que hacer en Bocas del Toro, Panamá (isla por isla)",
+          "url": "https://go.bocasdeltoro.travel/es/blog-es/que-hacer-en-bocas-del-toro-25-ideas/"
+        },
+        {
+          "checked": "2026-12-10",
+          "published": "2026-12-09",
+          "readThisRun": true,
+          "title": "25 Things to Do in Bocas del Toro, Panama (Island by Island)",
+          "url": "https://go.bocasdeltoro.travel/blog/things-to-do-in-bocas-del-toro/"
+        },
         {
           "checked": "2026-12-04",
           "published": "2026-12-04",
@@ -382,7 +396,7 @@
           "url": "https://go.bocasdeltoro.travel/es/recommended/cayo-coral-restaurante/"
         }
       ],
-      "read": 15
+      "read": 16
     },
     "buen-camino-owner-ride": {
       "indexed": 4,
@@ -3880,7 +3894,7 @@
       "read": 207
     },
     "publisher-andaz-pura-vida-activities": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -3901,7 +3915,7 @@
           "url": "https://andazpuravida.com/active-programming-andaz/"
         }
       ],
-      "read": null
+      "read": 3
     },
     "publisher-archive-arenal-rafting": {
       "indexed": 6,
@@ -4724,7 +4738,7 @@
       "read": 4
     },
     "publisher-archive-misticopark-com": {
-      "indexed": 17,
+      "indexed": 0,
       "pages": [
         {
           "checked": "2026-12-01",
@@ -4882,7 +4896,7 @@
           "url": "https://misticopark.com/tours/birding-guided-tour/"
         }
       ],
-      "read": 17
+      "read": 0
     },
     "publisher-archive-museo-exhibitions": {
       "indexed": 33,
@@ -9018,7 +9032,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-09",
+  "dayUtc": "2026-12-10",
   "history": true,
   "nativeCandidates": [
     {
@@ -9701,8 +9715,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 57,
-  "pagesRead": 0,
-  "pagesReadToDate": 1488,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48199471355"
+  "pagesChecked": 7,
+  "pagesRead": 2,
+  "pagesReadToDate": 1490,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48476823334"
 }
