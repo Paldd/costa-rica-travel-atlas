@@ -1,3 +1,5 @@
+import { matchesWeekend, weekendCriteria } from "./weekend.js";
+
 export const countries = { cr: "Коста-Рика", pa: "Панама", ni: "Никарагуа" };
 
 export const regions = {
@@ -137,6 +139,7 @@ export function searchText(record) {
     ...record.activities.map(activity => activities[activity]),
     ...record.sleep.map(value => lodging[value]),
     ...(record.dossier?.stops || []).map(stop => stop.name),
+    ...(record.campsite?.pitches || []).map(pitch => pitch.name),
   ].join(" "));
 }
 
@@ -173,6 +176,7 @@ export function visibleRecords(records, filters, scope, saves) {
   const detail = filters.get("detail");
   const material = filters.get("material");
   const km = distanceLimits[filters.get("km")];
+  const weekend = weekendCriteria(filters);
   return records.filter(record => {
     if (scope === "expeditions" && record.kind !== "trip") return false;
     if (scope === "saved" && !saves.has(record.id)) return false;
@@ -192,6 +196,7 @@ export function visibleRecords(records, filters, scope, saves) {
     if (detail === "route-map" && record.dossier?.trackKind !== "map") return false;
     if (!hasMaterial(record, material)) return false;
     if (km && (record.distance === null || record.distance < km[0] || record.distance >= km[1])) return false;
+    if (!matchesWeekend(record, weekend)) return false;
     if (!tokens.length) return true;
     const searchable = searchText(record);
     return tokens.every(token => searchable.includes(token));

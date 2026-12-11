@@ -1,0 +1,494 @@
+{
+  "coronado-finca-el-iral": {
+    "stops": [
+      {
+        "point": "el-iral-visitor-centre",
+        "role": "Центр посетителей · вход и парковка",
+        "note": "Здесь платят за посещение, уточняют схему и возвращаются к ресторану."
+      },
+      {
+        "point": "el-iral-bellavista-trailhead",
+        "role": "Bellavista Arriba · начало прогулки",
+        "note": "Один из коротких вариантов от парковки. Развилки и состояние тропы проверяют при входе."
+      },
+      {
+        "point": "el-iral-cajon-trailhead",
+        "role": "Ответвление к Catarata Cajón",
+        "note": "Метка начала спуска по Trailforks. Сверьте проход у администратора."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Вход и пятничные часы",
+        "text": "Самостоятельное посещение от ₡6 000. По сайту владельца пятница 07:00–15:00. Для субботы и воскресенья часы площадки до 17:00, время выхода с троп уточняйте отдельно. Ресторан можно совместить с прогулкой.",
+        "sources": [
+          "iral-day-pass",
+          "iral-visit-contact",
+          "iral-faq"
+        ]
+      },
+      {
+        "title": "Что увидите на финке",
+        "text": "Bellavista начинается у парковки и идёт через открытые луга к участкам леса. У Qué Buen Lugar есть описание связки Bellavista, Quetzal и Colibrí. На тропе к Рио-Кахон есть спуск. Родителям с маленькими детьми стоит выбрать у входа спокойную прогулку по верхней части.",
+        "sources": [
+          "iral-qbl-guide",
+          "iral-bellavista-trail-map",
+          "iral-cajon-trail-map"
+        ]
+      },
+      {
+        "title": "Подъезд и снаряжение",
+        "text": "Езжайте через San Isidro de Coronado, Las Nubes и Cascajal. Полевые публикации различаются в оценке последнего подъёма. В дождь спросите о дорожном покрытии и состоянии подъезда. В лес удобно взять ветровку, одежду от дождя, воду и обувь с цепкой подошвой.",
+        "sources": [
+          "iral-nacion-field",
+          "iral-qbl-guide",
+          "iral-visit-contact"
+        ]
+      },
+      {
+        "title": "Кофе, еда и формат посещения",
+        "text": "В финке есть ресторан с террасами. Отчёт Qué Buen Lugar даёт представление о видах, парковке и местах для отдыха. Он же отмечает, что кемпинга нет. Для еды на тропу действуют правила владельца.",
+        "sources": [
+          "iral-faq",
+          "iral-day-pass",
+          "iral-qbl-guide"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Iral Bosque Nuboso",
+        "source": "iral-visit-contact",
+        "note": "Уточните, открыт ли длинный круг с двумя водопадами, до какого часа нужно завершить маршрут и каков подъезд после дождя.",
+        "phone": "+506 8766 1622",
+        "email": "info@eliral.com",
+        "url": "https://www.eliral.com/es/book-online"
+      }
+    ],
+    "galleries": [
+      "iral-day-pass",
+      "iral-qbl-guide"
+    ],
+    "videos": [
+      "iral-atelier-video"
+    ],
+    "nearby": [
+      "coronado-el-iral-cajon-15"
+    ],
+    "track": "iral-trailforks-network",
+    "trackKind": "map",
+    "connectStops": false
+  },
+  "coronado-el-iral-cajon-15": {
+    "stops": [
+      {
+        "point": "el-iral-visitor-centre",
+        "role": "Центр посетителей · вход и парковка",
+        "note": "Здесь платят за посещение, уточняют схему и возвращаются к ресторану."
+      },
+      {
+        "point": "el-iral-cajon-trailhead",
+        "role": "Ответвление к Catarata Cajón",
+        "note": "Метка начала спуска по Trailforks. Сверьте проход у администратора."
+      },
+      {
+        "point": "el-iral-azul-trailhead",
+        "role": "Ответвление к Catarata El Azul",
+        "note": "Метка начала тропы из Trailforks. На финише длинного круга возвращайтесь к парковке."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Круг и набор",
+        "text": "Пользовательская запись августа 2026 года даёт 15,25 км и 923 м набора. В описании перечислены Marcelino, Dantas, Tolomuco, Quetzales, Colibrí, El Roble, Mulas, Cañón и San Bernardo. На карте размечены начала троп к водопадам. Порядок участков смотрите по записи.",
+        "sources": [
+          "iral-run-circuit-15",
+          "iral-trailforks-network",
+          "iral-cajon-trail-map",
+          "iral-azul-trail-map"
+        ]
+      },
+      {
+        "title": "Пятница и запас времени",
+        "text": "У владельца самостоятельные тропы от ₡6 000. В пятницу финка открыта 07:00–15:00. В записи бегуна круг занял 3 ч 38 мин. Для похода рабочий ориентир 5–7 часов с остановками. Начинайте к открытию и согласуйте с сотрудником время возврата, допуск на участки и сокращение круга.",
+        "sources": [
+          "iral-visit-contact",
+          "iral-day-pass",
+          "iral-run-circuit-15"
+        ]
+      },
+      {
+        "title": "Вариант на три часа",
+        "text": "Короткий круг 6,95 км и +492 м описан отдельным посетителем. Он прошёл его за 2 ч 56 мин и отметил заметные подъёмы и спуски. Подходит для знакомства с местом, если мокро или поздно приехали.",
+        "sources": [
+          "iral-short-circuit-7",
+          "iral-day-pass"
+        ]
+      },
+      {
+        "title": "Экипировка и отдельный выезд к лагуне",
+        "text": "Возьмите обувь с цепкой подошвой, дождевик, запас воды, перекус, заряженный телефон с офлайн-картой. Крутые участки у воды лучше пропустить при закрытии или сильном дожде. Laguna de Colores оформляется отдельным туром и способом доступа по правилам финки.",
+        "sources": [
+          "iral-qbl-guide",
+          "iral-laguna-separate",
+          "iral-visit-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Iral Bosque Nuboso",
+        "source": "iral-visit-contact",
+        "note": "Уточните, открыт ли длинный круг с двумя водопадами, до какого часа нужно завершить маршрут и каков подъезд после дождя.",
+        "phone": "+506 8766 1622",
+        "email": "info@eliral.com",
+        "url": "https://www.eliral.com/es/book-online"
+      }
+    ],
+    "galleries": [
+      "iral-qbl-guide"
+    ],
+    "videos": [
+      "iral-atelier-video"
+    ],
+    "nearby": [
+      "coronado-finca-el-iral"
+    ],
+    "track": "iral-run-circuit-15",
+    "connectStops": false
+  },
+  "palmichal-nacientes-ecolodge": {
+    "stops": [
+      {
+        "point": "nacientes-palmichal-lodge-entry",
+        "role": "Nacientes · посада и встреча с гидом",
+        "note": "Въезд по метке сети резерватов. Старт программы согласует ассоциация."
+      },
+      {
+        "point": "palmichal-san-pablo-school",
+        "role": "Школа Сан-Пабло · ориентир по дороге",
+        "note": "От школы около километра на восток до посады. Для навигации поставьте конечной точкой сам резерват."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Ночлег и питание",
+        "text": "У посады восемь комнат с собственными ванными, горячим душем и видом на горы или реку. На территории есть comedor и зелёная зона. Напишите заранее о завтраке к ранней тропе, ужине, составе комнаты и цене для семьи.",
+        "sources": [
+          "nacientes-lodge",
+          "nacientes-contact",
+          "nacientes-ict"
+        ]
+      },
+      {
+        "title": "Финка Paraje de Bendición",
+        "text": "Зайда Уренья и Родриго Касканте принимают гостей на семейной финке. Оператор предлагает знакомство с кофейным хозяйством. Возможность собрать зёрна указана для ноября–января. Сыроделие и дойка зависят от сезона. Другой семейный вариант — сельское кафе и мастер-класс Los Toritos.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-ict",
+          "nacientes-gallery"
+        ]
+      },
+      {
+        "title": "Короткая прогулка с детьми",
+        "text": "Попросите местного гида выбрать тропу на 2–5 км. Среди ориентиров хозяева перечисляют заводь El Resbalón, водопад La Peineta и смотровую El Brócoli. Уточните текущие условия у воды и пригодность по возрасту ребёнка.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-nature-network"
+        ]
+      },
+      {
+        "title": "Поворот у школы и парковка",
+        "text": "Резерват находится примерно в 1 км восточнее Escuela San Pablo de Palmichal. Используйте метку Waze из каталога резерватов. Спросите о парковке, состоянии последнего участка и часах заезда. Стоимость посады узнают по запросу.",
+        "sources": [
+          "nacientes-waze-pin",
+          "nacientes-school-map",
+          "nacientes-lodge",
+          "nacientes-contact"
+        ]
+      },
+      {
+        "title": "Фотографии и отзывы",
+        "text": "Официальная галерея показывает тропы, фермы, еду и материал о посаде. Туристический институт описывает программу сельского сообщества. Видео ACTUAR показывает размещение и историю проекта. Резерват связывает тропы с охраной водосбора.",
+        "sources": [
+          "nacientes-gallery",
+          "nacientes-ict",
+          "nacientes-rural-video",
+          "nacientes-nature-network"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "ADESSARU · Nacientes Palmichal",
+        "source": "nacientes-contact",
+        "note": "Для брони сообщите размер группы, возраст детей и нужную дистанцию. Согласуйте питание и номер, если ночуете.",
+        "phone": "+506 8663 5845",
+        "email": "info@nacientespalmichal.com",
+        "url": "https://nacientespalmichal.com/contacto/"
+      }
+    ],
+    "galleries": [
+      "nacientes-gallery"
+    ],
+    "videos": [
+      "nacientes-rural-video"
+    ],
+    "nearby": [
+      "palmichal-nacientes-guided-18",
+      "escazu-bebedero-palmichal-guided-20"
+    ],
+    "connectStops": false
+  },
+  "palmichal-nacientes-guided-18": {
+    "stops": [
+      {
+        "point": "nacientes-palmichal-lodge-entry",
+        "role": "Nacientes · посада и встреча с гидом",
+        "note": "Въезд по метке сети резерватов. Старт программы согласует ассоциация."
+      },
+      {
+        "point": "palmichal-san-pablo-school",
+        "role": "Школа Сан-Пабло · ориентир по дороге",
+        "note": "От школы около километра на восток до посады. Для навигации поставьте конечной точкой сам резерват."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Полный маршрут по резервату",
+        "text": "ADESSARU публикует 18 км как полный вариант с местным гидом по первичному и вторичному лесу площадью 42 га. Тропы проходят у Río Tabarcia. Схему, набор и фактическое время сообщит гид. Источники подтверждают программу и место встречи.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-nature-network",
+          "nacientes-waze-pin"
+        ]
+      },
+      {
+        "title": "Пятница и короткие варианты",
+        "text": "Запросите старт в пятницу утром, тариф, минимум участников, состояние троп и последний возврат. Сеть резерватов указывает справочные часы 07:00–19:00 ежедневно. Оператор публикует варианты 2, 5 и 9 км. Смотрите La Peineta, El Brócoli и La Cara del Bosque как ориентиры системы троп.",
+        "sources": [
+          "nacientes-contact",
+          "nacientes-nature-network",
+          "nacientes-guided-trails"
+        ]
+      },
+      {
+        "title": "Вода, обувь и размокший грунт",
+        "text": "Возьмите обувь с цепкой подошвой, сменные носки, дождевик, воду, перекус и сухой мешок для телефона. Спросите о характере речных участков и запасном маршруте при дожде. Если приезжаете накануне, попросите завтрак перед стартом.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-contact",
+          "nacientes-lodge"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "ADESSARU · Nacientes Palmichal",
+        "source": "nacientes-contact",
+        "note": "Для брони сообщите размер группы, возраст детей и нужную дистанцию. Согласуйте питание и номер, если ночуете.",
+        "phone": "+506 8663 5845",
+        "email": "info@nacientespalmichal.com",
+        "url": "https://nacientespalmichal.com/contacto/"
+      }
+    ],
+    "galleries": [
+      "nacientes-gallery"
+    ],
+    "videos": [
+      "nacientes-rural-video"
+    ],
+    "nearby": [
+      "palmichal-nacientes-ecolodge"
+    ],
+    "connectStops": false
+  },
+  "escazu-bebedero-palmichal-guided-20": {
+    "stops": [
+      {
+        "point": "escazu-bebedero-locality",
+        "role": "Бебедеро · район старта",
+        "note": "Ориентир рядом с церковью. Точное место встречи и координаты начала подтверждает гид."
+      },
+      {
+        "point": "escazu-ventolera-sector",
+        "role": "Ла-Вентолера · район подъёма",
+        "note": "Через склоны над Эскасу ведут несколько троп. Рабочий вариант согласуйте с гидом."
+      },
+      {
+        "point": "palmichal-centre-church",
+        "role": "Пальмичаль · ориентир для встречи с машиной",
+        "note": "Церковь помогает спланировать выезд. Подбирающая машина должна ждать в точке, которую назовёт гид."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Длина, рельеф и характер перехода",
+        "text": "El Brujo Tours включает это направление в категорию Advanced+ от 16 до более 20 км и с набором более 1 000 м. В независимой записи 19,62 км, +1 358 м и −1 770 м. Автор затратил 8 ч 22 мин. Для частной группы планируйте почти весь световой день.",
+        "sources": [
+          "brujo-advanced-routes",
+          "escazu-palmichal-gps-2023"
+        ]
+      },
+      {
+        "title": "Проход и подходящие треки",
+        "text": "Часть старых пользовательских вариантов шла по частной земле. Заказывайте маршрутизацию у местного гида и уточняйте явное разрешение или рабочий обход. Карта муниципалитета поможет обсудить входы, а трек 2023 года — оценить километраж, подъёмы и время.",
+        "sources": [
+          "escazu-municipal-trails",
+          "escazu-palmichal-access-report",
+          "escazu-palmichal-gps-2023",
+          "brujo-municipal-directory"
+        ]
+      },
+      {
+        "title": "Пятница, машина и снаряжение",
+        "text": "Согласуйте раннюю встречу и трансфер с конечной точки, маршрут не кольцевой. Для группы нужны обувь с цепкой подошвой, вода, еда, лёгкий дождевик, фонарь, аптечка и офлайн-карта. Стоимость и доступность конкретной пятницы подтверждает организатор.",
+        "sources": [
+          "brujo-advanced-routes",
+          "escazu-palmichal-gps-2023",
+          "palmichal-church-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Brujo Tours · местный проводник",
+        "source": "brujo-advanced-routes",
+        "note": "Спросите про маршрут Bebedero — Palmichal в пятницу, действующие разрешения на проход, стоимость, минимальный состав, старт и встречу на финише.",
+        "phone": "+506 6127 5055",
+        "email": "elbrujotours@gmail.com",
+        "whatsapp": "https://wa.me/50661275055"
+      }
+    ],
+    "galleries": [
+      "brujo-advanced-routes",
+      "escazu-palmichal-gps-2023"
+    ],
+    "nearby": [
+      "palmichal-nacientes-ecolodge",
+      "palmichal-nacientes-guided-18"
+    ],
+    "track": "escazu-palmichal-gps-2023",
+    "connectStops": false
+  },
+  "palmichal-finca-paraje-bendicion": {
+    "stops": [
+      {
+        "point": "nacientes-palmichal-lodge-entry",
+        "role": "Nacientes · точка для встречи",
+        "note": "Точка у посады. Отсюда ассоциация направляет к хозяйству, которое принимает по записи."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Семейная ферма на высоте около 1 475 м",
+        "text": "Финкой в Сан-Пабло-де-Пальмичаль занимаются супруги Зайда Уренья и Родриго Касканте. Технологический институт Коста-Рики исследовал здесь высокогорный кофе. Организатор показывает выращивание, сбор в сезон и приготовление напитка.",
+        "sources": [
+          "nacientes-guided-trails",
+          "paraje-finca-tec",
+          "paraje-finca-agriculture-guide"
+        ]
+      },
+      {
+        "title": "Сбор урожая и фермерские занятия",
+        "text": "Сбор кофе обычно предлагают с ноября по январь. Дойка и приготовление сыров по сезону. Семья может попросить маршрут по агролесным посадкам и знакомство с сельскохозяйственными животными. Заранее сообщите возраст детей.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-contact"
+        ]
+      },
+      {
+        "title": "Как попасть и где ночевать",
+        "text": "Бронируйте визит через ассоциацию. На карте отмечена посада, откуда координаторы объяснят, как добраться до финки. У посады есть комнаты и comedor. Если после финки остаётся время, попросите короткую экскурсию вдоль Río Tabarcia.",
+        "sources": [
+          "nacientes-contact",
+          "nacientes-lodge",
+          "nacientes-waze-pin",
+          "nacientes-guided-trails"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "ADESSARU · заказ посещения Paraje de Bendición",
+        "phone": "+506 8663 5845",
+        "email": "info@nacientespalmichal.com",
+        "url": "https://nacientespalmichal.com/contacto/",
+        "note": "Уточните встречу, стоимость, сезонные занятия и подъезд непосредственно к хозяйству.",
+        "source": "nacientes-contact"
+      }
+    ],
+    "galleries": [
+      "nacientes-guided-trails"
+    ],
+    "nearby": [
+      "palmichal-nacientes-ecolodge",
+      "palmichal-nacientes-farm-weekend-2"
+    ],
+    "connectStops": false
+  },
+  "palmichal-nacientes-farm-weekend-2": {
+    "stops": [
+      {
+        "point": "palmichal-san-pablo-school",
+        "role": "Дорожный ориентир · Escuela San Pablo",
+        "note": "Финишный подъезд к Nacientes около километра к востоку от школы."
+      },
+      {
+        "point": "nacientes-palmichal-lodge-entry",
+        "role": "Nacientes · точка для встречи",
+        "note": "Точка у посады. Отсюда ассоциация направляет к хозяйству, которое принимает по записи."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Первый день · кофе и посада",
+        "text": "На финке можно совместить кофе, знакомство с хозяйством и деревенскую еду. Хозяева публикуют сбор кофе с ноября по январь. По приезде уточните время тура, питание и ранний завтрак на следующий день.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-lodge",
+          "paraje-finca-agriculture-guide"
+        ]
+      },
+      {
+        "title": "Второй день · лес под группу",
+        "text": "Для семейного темпа возьмите 2–5 км. Маршрут на 18 км заранее согласуйте с гидом как отдельную программу на весь день для взрослой подготовленной группы. Актуальные условия у воды узнавайте на месте.",
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-contact"
+        ]
+      },
+      {
+        "title": "Подъезд и ночлег",
+        "text": "Цель для навигации — Nacientes Palmichal по Waze из каталога резерватов. У посады восемь комнат и столовая, а у экскурсии на финку отдельное время старта. Спросите о размере комнаты, завтраке и состоянии подъезда.",
+        "sources": [
+          "nacientes-waze-pin",
+          "nacientes-lodge",
+          "nacientes-nature-network"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "ADESSARU · заказ посещения Paraje de Bendición",
+        "phone": "+506 8663 5845",
+        "email": "info@nacientespalmichal.com",
+        "url": "https://nacientespalmichal.com/contacto/",
+        "note": "Уточните встречу, стоимость, сезонные занятия и подъезд непосредственно к хозяйству.",
+        "source": "nacientes-contact"
+      }
+    ],
+    "galleries": [
+      "nacientes-gallery"
+    ],
+    "videos": [
+      "nacientes-rural-video"
+    ],
+    "nearby": [
+      "palmichal-nacientes-ecolodge",
+      "palmichal-nacientes-guided-18",
+      "palmichal-finca-paraje-bendicion"
+    ],
+    "connectStops": false
+  }
+}

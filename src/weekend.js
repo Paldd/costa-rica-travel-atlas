@@ -1,0 +1,159 @@
+export const departurePoints = {
+  lindora: "Terrazas Lindora",
+  sanJose: "Центр Сан-Хосе",
+};
+
+export const pitchSleep = {
+  tent: "Наземная палатка",
+  roof: "Палатка на крыше",
+};
+
+export const pitchFire = {
+  private: "Личное кострище",
+  shared: "Общая костровая зона",
+  prohibited: "Костёр запрещён",
+  unknown: "Правила костра уточнить",
+};
+
+export const pitchPrivacy = {
+  private: "Отдельная площадка",
+  shared: "Общая площадка",
+  unknown: "Приватность уточнить",
+};
+
+export const pitchAmenities = {
+  toilet: "Туалет",
+  shower: "Душ",
+  "drinking-water": "Питьевая вода",
+  view: "Вид с площадки",
+  quiet: "Тихая площадка",
+  kids: "Подходит детям",
+};
+
+export const pitchAccess = {
+  car: "Обычная машина",
+  high: "Высокий клиренс",
+  "4x4": "Пикап или 4×4",
+};
+
+const weekdays = ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"];
+const localCalendar = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Costa_Rica" });
+const friendlyDate = new Intl.DateTimeFormat("ru-RU", { timeZone: "UTC" });
+
+function calendarDay(value) {
+  if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
+  const day = new Date(value + "T00:00:00Z");
+  return Number.isNaN(day.valueOf()) || day.toISOString().slice(0, 10) !== value ? null : day;
+}
+
+export function checkedOn(value) {
+  const day = calendarDay(value);
+  return day ? friendlyDate.format(day) : "";
+}
+
+export function upcomingFriday(now = new Date()) {
+  const day = calendarDay(localCalendar.format(now));
+  day.setUTCDate(day.getUTCDate() + (12 - day.getUTCDay()) % 7);
+  return day.toISOString().slice(0, 10);
+}
+
+function limitValue(params, key) {
+  const value = params.get(key);
+  if (!value?.trim()) return null;
+  const limit = Number(value);
+  return Number.isFinite(limit) && limit >= 0 ? limit : null;
+}
+
+function option(params, key, labels) {
+  const value = params.get(key);
+  return Object.hasOwn(labels, value) && value !== "unknown" ? value : "";
+}
+
+export function weekendCriteria(params) {
+  const sleep = option(params, "campSleep", pitchSleep);
+  const fire = option(params, "campFire", pitchFire);
+  const privacy = option(params, "campPrivacy", pitchPrivacy);
+  const access = option(params, "campAccess", pitchAccess);
+  const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
+  const price = limitValue(params, "campPriceMax");
+  const driveMax = limitValue(params, "driveMax");
+  return {
+    sleep, fire, privacy, access, amenities, price,
+    strictCamp: Boolean(sleep || fire || privacy || access || amenities.length || price !== null),
+    origin: option(params, "origin", departurePoints) || "lindora",
+    driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
+    kmMin: limitValue(params, "kmMin"),
+    kmMax: limitValue(params, "kmMax"),
+    date: calendarDay(params.get("date")),
+  };
+}
+
+export function matchingPitches(record, criteria) {
+  const pitches = record.campsite?.pitches || [];
+  if (!criteria.strictCamp) return pitches;
+  if (record.dossier?.accessNotice?.status === "closed") return [];
+  return pitches.filter(pitch => (
+    (!criteria.sleep || pitch.sleep?.includes(criteria.sleep))
+    && (!criteria.fire || pitch.fire === criteria.fire)
+    && (!criteria.privacy || pitch.privacy === criteria.privacy)
+    && (!criteria.access || pitch.access?.includes(criteria.access))
+    && criteria.amenities.every(value => pitch.amenities?.includes(value))
+    && (criteria.price === null || (pitch.price?.currency === "CRC" && pitch.price.unit
+      && Number.isFinite(pitch.price.amount) && pitch.price.amount <= criteria.price))
+  ));
+}
+
+export function scheduleStatus(record, date) {
+  const day = typeof date === "string" ? calendarDay(date) : date;
+  if (record.dossier?.accessNotice?.status === "closed") return "closed";
+  if (!day || !record.schedule?.weekdays) return "unknown";
+  const weekday = day.getUTCDay() || 7;
+  return record.schedule.weekdays.includes(weekday) ? "scheduled" : "closed";
+}
+
+export function scheduleLabel(record, date) {
+  const day = typeof date === "string" ? calendarDay(date) : date;
+  if (!day) return "";
+  const label = `${weekdays[day.getUTCDay()]} · ${friendlyDate.format(day)}`;
+  switch (scheduleStatus(record, day)) {
+    case "closed": return `${label} · закрыто`;
+    case "scheduled": return `${label} · по опубликованному графику, наличие мест уточнить`;
+    default: return `${label} · график уточнить`;
+  }
+}
+
+export function matchesWeekend(record, criteria) {
+  const { origin, driveMax, strictCamp, kmMin, kmMax, date } = criteria;
+  const minutes = record.drive?.[origin]?.minutes;
+  if (driveMax !== null && (!Number.isFinite(minutes) || minutes > driveMax)) return false;
+  if (kmMin !== null && (!Number.isFinite(record.distance) || record.distance < kmMin)) return false;
+  if (kmMax !== null && (!Number.isFinite(record.distance) || record.distance > kmMax)) return false;
+  if (date && scheduleStatus(record, date) === "closed") return false;
+  return !strictCamp || matchingPitches(record, criteria).length > 0;
+}
+
+export function driveDuration(minutes) {
+  const rounded = Math.round(minutes);
+  const hours = Math.floor(rounded / 60);
+  const remainder = rounded % 60;
+  return hours ? `${hours} ч${remainder ? ` ${remainder} мин` : ""}` : `${remainder} мин`;
+}
+
+const priceUnits = {
+  person: "за человека",
+  pitch: "за площадку",
+  night: "за ночь",
+  "person-night": "за человека за ночь",
+  "adult-night": "за взрослого за ночь",
+  "child-night": "за ребёнка за ночь",
+  "pitch-night": "за площадку за ночь",
+  "group-night": "за группу за ночь",
+  "vehicle-night": "за машину за ночь",
+  vehicle: "за машину",
+};
+
+export function pitchPrice(price) {
+  if (!price || !Number.isFinite(price.amount) || !price.currency || !price.unit) return "";
+  const amount = new Intl.NumberFormat("ru-RU").format(price.amount);
+  return `${amount} ${price.currency === "CRC" ? "₡" : price.currency} ${priceUnits[price.unit] || price.unit}`;
+}

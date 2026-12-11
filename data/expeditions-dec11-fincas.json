@@ -1,0 +1,189 @@
+[
+  {
+    "id": "lindora-atenas-family-fire-2",
+    "kind": "trip",
+    "region": "central",
+    "title": "Семейный Атенас за два дня · палатка и личный очаг",
+    "native": "Terrazas Lindora · Prados Park Atenas · Alto Castillo · El Lado Oculto de la Luna",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "swim",
+      "hiking",
+      "relax",
+      "views"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "summary": "Одна ночь в размеченном лагере с личным очагом. На следующее утро короткие прогулки на горной финке. Кабаны — запасной вариант на дождь.",
+    "plan": "Выезжайте из Линдоры засветло. Для ночёвки выберите Prados Park и подтвердите заезд. День 2 — короткие тропы Alto Castillo по записи. Альтернативная ночёвка у Calle Zacatal с общим очагом.",
+    "conditions": "Семейный пакет рассчитан на наземную палатку. Возьмите коврики, фонари, питьевую воду и тент. У бассейнов ориентируйтесь на правила площадки и возраст детей.",
+    "distance": null,
+    "sources": [
+      "lindora-origin-osm",
+      "atenas-prados-camping-host",
+      "atenas-prados-camp-road-map",
+      "alto-castillo-site",
+      "alto-castillo-maps",
+      "atenas-oculto-luna-host-dec11"
+    ],
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к своему очагу",
+        "note": "По Ruta 27 к Атенасу и дальше к воротам Prados Park. Зарегистрируйте гостей, поставьте палатку на назначенном месте, разведите огонь только с разрешения хозяев.",
+        "stops": [
+          "atenas-prados-private-fire"
+        ],
+        "points": [
+          "lindora-public-start",
+          "atenas-prados-camp-entry"
+        ],
+        "sources": [
+          "lindora-origin-osm",
+          "atenas-prados-camping-host",
+          "atenas-prados-camp-road-map"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Горная финка и короткая прогулка",
+        "note": "Утром тропа Jaguarundi и пикник на Alto Castillo после подтверждения входа. Если хотите тишины и звёзд вместо бассейна накануне, сравните El Lado Oculto de la Luna, где очаг общий.",
+        "stops": [
+          "atenas-alto-castillo-farm-lodges",
+          "atenas-lado-oculto-luna-finca"
+        ],
+        "points": [
+          "atenas-prados-camp-entry",
+          "atenas-alto-castillo-property"
+        ],
+        "sources": [
+          "alto-castillo-site",
+          "alto-castillo-maps",
+          "atenas-oculto-luna-host-dec11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-rualdo-turin-overland-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Из Линдоры в Монтеверде за три дня · две стоянки для крыши",
+    "native": "Terrazas Lindora · Sarchí · Alto del Rualdo · Camping Turín · Monteverde",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "views",
+      "hiking",
+      "forest",
+      "cafe"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "summary": "Горная стоянка Alto del Rualdo, ночёвка у Ruta 606 и облачный лес Монтеверде. С двумя остановками в дороге можно избежать поздних заездов.",
+    "plan": "Первый день — сад Сарчи и место на Alto del Rualdo. Второй — по общедоступным асфальтовым дорогам к Монтеверде, ночёвка в Turín. Утром третьего дня — облачный лес и возвращение.",
+    "conditions": "Попросите размеры и уклон площадки, запас для лестницы и правила огня на дату. Последние подъезды зависят от состояния грунта. Если нужны гарантированно свой очаг и крышевая палатка на одной стоянке, необходим ответ владельца. На гребне пригодятся ветрозащита, налобник, колёсные упоры и сухой тёплый слой.",
+    "distance": null,
+    "sources": [
+      "lindora-origin-osm",
+      "sarchi-kientzler-owner",
+      "rualdo-family-camp",
+      "rualdo-camping-cr",
+      "turin-camp-cr",
+      "turin-guide",
+      "turin-costarider",
+      "monteverde-visitor-map"
+    ],
+    "stages": [
+      {
+        "day": 1,
+        "title": "Сарчи и закат на Alto del Rualdo",
+        "note": "По пути остановитесь в ботаническом саду Else Kientzler. Закупите воду до последнего подъёма. На финке определите, куда поставить машину и в какую сторону раскладывать крышу.",
+        "stops": [
+          "sarchi-else-kientzler-garden",
+          "rualdo-overlanding"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sarchi-kientzler-entry",
+          "rualdo-entry"
+        ],
+        "sources": [
+          "lindora-origin-osm",
+          "sarchi-kientzler-owner",
+          "rualdo-family-camp",
+          "rualdo-camping-cr"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Из Наранхо к Ruta 606",
+        "note": "Покиньте гребень по согласованному выезду, держитесь основных дорог. Если требуется заправка и провизия, сделайте остановку до подъёма к Монтеверде. Заселяйтесь в Turín при свете.",
+        "stops": [
+          "rualdo-overlanding",
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "rualdo-entry",
+          "turin-camp-606"
+        ],
+        "sources": [
+          "rualdo-family-camp",
+          "turin-camp-cr",
+          "turin-guide",
+          "turin-costarider"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Облачный лес и возвращение",
+        "note": "На пешую прогулку выберите открытую тропу по времени, погоде и физической форме. Затем заберите вещи, проверьте давление в колёсах и возвращайтесь по согласованному выезду.",
+        "stops": [
+          "monteverde-turin-roof-camp",
+          "monteverde-reserve"
+        ],
+        "points": [
+          "turin-camp-606",
+          "monteverde-visitor-centre",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "turin-camp-cr",
+          "monteverde-visitor-map",
+          "lindora-origin-osm"
+        ]
+      }
+    ]
+  }
+]

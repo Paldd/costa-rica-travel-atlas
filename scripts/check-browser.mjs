@@ -60,6 +60,19 @@ async function checkViewport(browser, width) {
     await filtered.first().locator(".activity-nature").waitFor();
     await checkWidth();
 
+    await open("catalog?campSleep=tent&campFire=private&driveMax=60");
+    const prados = page.locator('.route-card h3 a[href*="place/atenas-prados-private-fire"]');
+    await prados.waitFor();
+    await prados.click();
+    await page.getByRole("heading", { name: "Площадки и правила кемпинга" }).waitFor();
+    await page.getByText("Личное кострище", { exact: true }).waitFor();
+    await page.getByRole("link", { name: "Исправить карту", exact: true }).waitFor();
+    await checkWidth();
+
+    await open("catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&date=2026-12-11");
+    await page.locator('.route-card h3 a[href*="place/coronado-el-iral-cajon-15"]').waitFor();
+    await page.getByText(/Пятница.*по опубликованному графику/).first().waitFor();
+
     const place = records.get("cloudbridge");
     await open("place/cloudbridge");
     await heading(place);

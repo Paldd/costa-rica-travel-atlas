@@ -8,6 +8,11 @@ import {
   accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
   lodging, mapsLink, regions, resolveRecordId, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
+import {
+  departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  upcomingFriday, weekendCriteria,
+} from "./weekend.js";
+import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
 import { addRouteToTrip, editTrip, initialTripPlans, newTrip, resolveTripRoutes, saveTripPlans, selectNewTrip } from "./tripPlans.js";
 import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
 import AccessNotice from "./AccessNotice.jsx";
@@ -128,13 +133,45 @@ function SelectFilter({ filter, query, change }) {
 
 function SearchFilters({ query, setQuery, active }) {
   const [activityOpen, setActivityOpen] = useState(false);
+  const [detailsOpen, setDetailsOpen] = useState(() => secondaryFilters.some(filter => query.has(filter.key)));
   const activityButton = useRef(null);
   const search = query.get("q") || "";
   const picked = chosenActivities(query);
+  const weekend = weekendCriteria(query);
+  const distanceLabel = weekend.kmMin !== null && weekend.kmMax !== null ? `${weekend.kmMin}–${weekend.kmMax} км`
+    : weekend.kmMin !== null ? `От ${weekend.kmMin} км`
+    : weekend.kmMax !== null ? `До ${weekend.kmMax} км` : "Расстояние";
+  const driveLimits = { 60: "До 1 часа", 120: "До 2 часов", 180: "До 3 часов" };
+  const quickTrips = [
+    ["Наземная палатка", { campSleep: "tent" }],
+    ["Крышная палатка + личное кострище", { campSleep: "roof", campFire: "private" }],
+    ["В пятницу · пешком 15–20 км · до часа от Линдоры", {
+      activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60", date: upcomingFriday(),
+    }],
+  ];
   function change(key, value) {
     const next = new URLSearchParams(query);
     if (value) next.set(key, value);
     else next.delete(key);
+    if (key === "km") {
+      next.delete("kmMin");
+      next.delete("kmMax");
+    }
+    if (key === "kmMin" || key === "kmMax") next.delete("km");
+    if (key === "campSleep") next.delete("sleep");
+    if (key === "sleep") next.delete("campSleep");
+    setQuery(next);
+  }
+  function chooseTrip(values) {
+    const next = new URLSearchParams(values);
+    if (query.has("view")) next.set("view", query.get("view"));
+    setDetailsOpen(false);
+    setQuery(next);
+  }
+  function toggleAmenity(id) {
+    const next = new URLSearchParams(query);
+    if (weekend.amenities.includes(id)) next.delete("amenity", id);
+    else next.append("amenity", id);
     setQuery(next);
   }
   function toggleActivity(id) {
@@ -155,6 +192,27 @@ function SearchFilters({ query, setQuery, active }) {
       <input id="route-search" type="search" placeholder="Поиск маршрута, места или активности"
         value={search} onChange={event => change("q", event.target.value)} />
     </label>
+    <div className="weekend-presets" aria-label="Готовые подборки" role="group">
+      {quickTrips.map(([label, values]) => <button key={label} className="weekend-preset" type="button"
+        onClick={() => chooseTrip(values)}>{label}</button>)}
+    </div>
+    <div className="drive-filters">
+      <label>Откуда едем
+        <select value={weekend.origin} onChange={event => change("origin", event.target.value === "lindora" ? "" : event.target.value)}>
+          {Object.entries(departurePoints).map(([id, label]) => <option key={id} value={id}>{label}</option>)}
+        </select>
+      </label>
+      <label>Время в дороге
+        <select value={weekend.driveMax || ""} onChange={event => change("driveMax", event.target.value)}>
+          <option value="">Любое время</option>
+          {Object.entries(driveLimits).map(([id, label]) => <option key={id} value={id}>{label}</option>)}
+        </select>
+      </label>
+      <label>Дата поездки
+        <input type="date" value={query.get("date") || ""} onChange={event => change("date", event.target.value)} />
+      </label>
+      <p className="weekend-hint">Оценка до указанной в карточке точки без пробок, очередей и погранпереходов.</p>
+    </div>
     <div className="filter-row">
       {filters.map(filter => filter.key === "activity"
         ? <button key={filter.key} ref={activityButton} type="button" className="select-filter activity-filter"
@@ -183,9 +241,48 @@ function SearchFilters({ query, setQuery, active }) {
         {activities[id]}<X size={14} aria-hidden="true" />
       </button></li>)}
     </ul>}
+    <details className="extra-filters camp-filters" open={weekend.strictCamp ? true : undefined}>
+      <summary>Условия кемпинга <ChevronDown size={14} aria-hidden="true" /></summary>
+      <div className="camp-filter-fields">
+        <SelectFilter filter={{ key: "campSleep", label: "Вид палатки", options: pitchSleep }} query={query} change={change} />
+        <SelectFilter filter={{ key: "campFire", label: "Кострище", options: {
+          private: pitchFire.private, shared: pitchFire.shared, prohibited: pitchFire.prohibited,
+        } }} query={query} change={change} />
+        <SelectFilter filter={{ key: "campPrivacy", label: "Приватность", options: {
+          private: pitchPrivacy.private, shared: pitchPrivacy.shared,
+        } }} query={query} change={change} />
+        <SelectFilter filter={{ key: "campAccess", label: "Подъезд к площадке", options: pitchAccess }} query={query} change={change} />
+        <label className="weekend-number">Тариф до, ₡
+          <input type="number" min="0" step="any" inputMode="decimal" value={query.get("campPriceMax") || ""}
+            onChange={event => change("campPriceMax", event.target.value)} />
+        </label>
+      </div>
+      <fieldset className="camp-amenities">
+        <legend>На одной площадке</legend>
+        <div>
+          {Object.entries(pitchAmenities).map(([id, label]) => <label key={id}>
+            <input type="checkbox" checked={weekend.amenities.includes(id)} onChange={() => toggleAmenity(id)} />
+            {label}
+          </label>)}
+        </div>
+      </fieldset>
+      <p className="weekend-hint">Тариф может быть за человека, площадку или ночь. Единица расчёта указана в карточке.</p>
+    </details>
     <div className="filter-subrow">
-      <details className="extra-filters" open={secondaryFilters.some(filter => query.has(filter.key)) ? true : undefined}>
-        <summary>Расстояние, ночёвка, карта и материалы <ChevronDown size={14} aria-hidden="true" /></summary>
+      <details className="extra-filters" open={detailsOpen} onToggle={event => setDetailsOpen(event.currentTarget.open)}>
+        <summary>{distanceLabel} · Ночёвка, карта и материалы <ChevronDown size={14} aria-hidden="true" /></summary>
+        <div className="distance-filters">
+          <label className="weekend-number">Длина от, км
+            <input type="number" min="0" step="any" inputMode="decimal" value={query.get("kmMin") || ""}
+              onChange={event => change("kmMin", event.target.value)} />
+          </label>
+          <label className="weekend-number">Длина до, км
+            <input type="number" min="0" step="any" inputMode="decimal" value={query.get("kmMax") || ""}
+              onChange={event => change("kmMax", event.target.value)} />
+          </label>
+          {weekend.kmMin !== null && weekend.kmMax !== null && weekend.kmMin > weekend.kmMax &&
+            <p className="weekend-hint" role="status">Минимальная длина больше максимальной.</p>}
+        </div>
         <div>
           {secondaryFilters.map(filter => <SelectFilter key={filter.key} filter={filter} query={query} change={change} />)}
         </div>
@@ -205,7 +302,7 @@ function SaveButton({ row, saved, toggle, large = false }) {
   </button>;
 }
 
-function RouteCard({ row, lines, context, saved, toggle }) {
+function RouteCard({ row, lines, context, saved, toggle, weekend }) {
   const photo = photoFor(row);
   const [failedPhoto, setFailedPhoto] = useState(null);
   const activity = mainActivity(row);
@@ -227,9 +324,12 @@ function RouteCard({ row, lines, context, saved, toggle }) {
       <div className="card-meta">
         <span><MapPin size={15} aria-hidden="true" />{row.countries?.length > 1 ? row.countries.map(id => countries[id]).join(" · ") : regions[row.region]}</span>
         <span><Mountain size={15} aria-hidden="true" />{difficulty[row.level]}</span>
-        <span><Clock3 size={15} aria-hidden="true" />{durationLabel(row.days)}</span>
+        <span><Clock3 size={15} aria-hidden="true" />{durationLabel(row.days)}
+          {Number.isFinite(row.distance) && <> · {String(row.distance).replace(".", ",")} км</>}
+        </span>
       </div>
       <p>{row.summary}</p>
+      <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} pitch={matchingPitches(row, weekend)[0]} />
       <AccessNotice notice={row.dossier?.accessNotice} />
       <div className="card-media-meta">
         {stops.length > 0 && <span><MapIcon size={14} aria-hidden="true" />{stops.length === 1 ? "Точка на карте" : `Карта · ${stops.length}`}</span>}
@@ -474,6 +574,8 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         </li>)}</ol>}
         <h3>Ночёвка</h3>
         <p>{row.sleep.map(id => lodging[id]).join(" · ")}</p>
+        <CampPitches record={row} sources={atlas.sources} />
+        <DepartureEstimates record={row} sources={atlas.sources} date={query.get("date")} />
         <h3>Активности</h3>
         <div className="activity-links">{row.activities.map(id => <a key={id} href={urlFor("catalog", new URLSearchParams({ activity: id }))}><ActivityIcon activity={id} size={14} />{activities[id]}</a>)}</div>
         {dossier?.sections.map(section => <section className="dossier-section" key={section.title}>
@@ -709,6 +811,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   const displayQuery = new URLSearchParams(query);
   displayQuery.delete("view");
   const active = displayQuery.size > 0;
+  const weekend = weekendCriteria(query);
   const context = new URLSearchParams(query);
   if (page !== "catalog") context.set("from", page);
   const detailContext = context.toString();
@@ -722,6 +825,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
     return visibleRecords(sorted, query, page, saved);
   }, [atlas, searchKey, saved, page]);
   const title = page === "expeditions" ? "Экспедиции" : page === "saved" ? "Сохранённое" : "Каталог маршрутов";
+  const roofWithFire = weekend.sleep === "roof" && weekend.fire === "private";
   function switchView(value) {
     const next = new URLSearchParams(query);
     if (value === "map") next.set("view", value);
@@ -744,9 +848,22 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
     {records.length === 0 ? <div className="empty">
       <Compass size={28} aria-hidden="true" />
       <h3>{page === "saved" && saved.size === 0 ? "Добавьте маршрут в сохранённое" : "Маршруты не найдены"}</h3>
-      {active
-        ? <button type="button" className="button primary" onClick={() => setQuery(new URLSearchParams())}>Сбросить фильтры</button>
-        : <a href="#catalog" className="button primary">Открыть каталог</a>}
+      {roofWithFire && <p className="weekend-hint">С такими фильтрами пока нет площадок, где подтверждены и крышная палатка, и личное кострище.</p>}
+      <div className="empty-actions">
+        {roofWithFire && <button type="button" className="button secondary" onClick={() => {
+          const next = new URLSearchParams(query);
+          next.delete("campFire");
+          setQuery(next);
+        }}>Другие площадки для крышных палаток</button>}
+        {weekend.driveMax && weekend.driveMax < 180 && <button type="button" className="button secondary" onClick={() => {
+          const next = new URLSearchParams(query);
+          next.set("driveMax", weekend.driveMax + 60);
+          setQuery(next);
+        }}>Поискать в пределах {weekend.driveMax === 60 ? 2 : 3} часов</button>}
+        {active
+          ? <button type="button" className="button primary" onClick={() => setQuery(new URLSearchParams())}>Сбросить фильтры</button>
+          : <a href="#catalog" className="button primary">Открыть каталог</a>}
+      </div>
     </div> : <>
       {map && <Suspense fallback={<p className="loading" role="status">Загружаем карту…</p>}>
         <AtlasMap records={records} lines={atlas.lines} sources={atlas.sources} linkTo={linkTo}
@@ -758,7 +875,8 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
           }} />
       </Suspense>}
       <div className="cards">
-        {records.slice(0, limit).map(row => <RouteCard key={row.id} row={row} lines={atlas.lines} context={context} saved={saved} toggle={toggle} />)}
+        {records.slice(0, limit).map(row => <RouteCard key={row.id} row={row} lines={atlas.lines}
+          context={context} saved={saved} toggle={toggle} weekend={weekend} />)}
       </div>
       {records.length > limit && <div className="more-row">
         <button type="button" className="button secondary" onClick={() => setLimit(count => count + 18)}>Показать ещё</button>

@@ -139,8 +139,8 @@
   "barva-adventure-4x4-camp": {
     "stops": [
       {
-        "point": "barva-ap-property",
-        "role": "Район начала и регистрации",
+        "point": "adventure-park-entry",
+        "role": "Вход и регистрация",
         "note": "От церкви San José de la Montaña ехать по указателям парка."
       },
       {
@@ -195,6 +195,12 @@
         "note": "Скажите, что палатка закреплена на машине. Уточните сектор, ровное место, семейный очаг и наличие душа.",
         "url": "https://wa.me/50688443102",
         "phone": "+506 8844 3102"
+      },
+      {
+        "name": "Adventure Park · офис",
+        "source": "barva-ap-camp-official",
+        "note": "График ворот, состояние подъезда и работа кухни.",
+        "phone": "+506 2266 0782"
       }
     ],
     "galleries": [
@@ -215,7 +221,7 @@
   "barva-adventure-mtb-5": {
     "stops": [
       {
-        "point": "barva-ap-property",
+        "point": "adventure-park-entry",
         "role": "Регистрация и выбор уровня",
         "note": ""
       },

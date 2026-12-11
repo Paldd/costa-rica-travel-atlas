@@ -5,6 +5,7 @@ import {
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
 import { resolveTripRoutes } from "../src/tripPlans.js";
+import { matchesWeekend, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -107,6 +108,24 @@ for (const row of records) {
 }
 
 const find = (query, view = "catalog", saves = new Set()) => visibleRecords(records, new URLSearchParams(query), view, saves);
+const roofAndFire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "private" }));
+const separatePitches = [
+  { sleep: ["tent"], fire: "private" },
+  { sleep: ["roof"], fire: "unknown" },
+];
+assert(!matchesWeekend({ activities: ["campfire", "rooftent"] }, roofAndFire));
+assert(!matchesWeekend({ campsite: { pitches: separatePitches } }, roofAndFire));
+assert(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private" }] } }, roofAndFire));
+assert(find({ campSleep: "tent", campFire: "private", driveMax: "60" }).some(row => row.id === "atenas-prados-private-fire"));
+assert(!find({ campSleep: "roof", campFire: "private" }).some(row => row.id === "atenas-prados-private-fire"));
+const friday = weekendCriteria(new URLSearchParams({ kmMin: "15", kmMax: "20", date: "2026-12-11" }));
+assert.equal(upcomingFriday(new Date("2026-12-12T03:00:00Z")), "2026-12-11");
+assert(matchesWeekend({ distance: 15, schedule: { weekdays: [5] } }, friday));
+assert(matchesWeekend({ distance: 20 }, friday));
+assert(!matchesWeekend({ distance: 20.01 }, friday));
+assert(!matchesWeekend({ distance: 18, schedule: { weekdays: [6, 7] } }, friday));
+assert(find({ activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60" })
+  .some(row => row.id === "escazu-bebedero-palmichal-guided-20"));
 const combined = find([["activity", "rooftent"], ["activity", "kayak"]]);
 assert(combined.some(row => row.id === "miramar-punta-morales-roof-2"));
 assert(combined.length < find({ activity: "rooftent" }).length);

@@ -1,0 +1,30 @@
+{
+  "tapanti-los-maestros-rooftent-finca": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Стоянка для машины с палаткой",
+          "sleep": ["roof"],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": ["car"],
+          "amenities": [],
+          "checked": "2026-12-11",
+          "sources": ["tapanti-maestros-overland-dec11", "tapanti-maestros-camino-lodging-dec11"],
+          "note": "Полевой отчёт указывает проезд 2WD и крышную палатку. Размер и уклон стоянки, проезд после дождя, санузел и возможность огня уточняют."
+        },
+        {
+          "name": "Крытая зона для своей палатки",
+          "sleep": ["tent"],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [],
+          "amenities": [],
+          "checked": "2026-12-11",
+          "sources": ["tapanti-maestros-camino-lodging-dec11", "tapanti-maestros-overland-dec11"],
+          "note": "Справочник Camino подтверждает кемпинг со своим снаряжением. Полевой справочник описывает навес. Назначение площадки, услуги для кемперов и цену уточняют."
+        }
+      ]
+    }
+  }
+}

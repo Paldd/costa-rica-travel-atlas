@@ -1,0 +1,85 @@
+[
+  {
+    "id": "palmichal-nacientes-farm-weekend-2",
+    "kind": "trip",
+    "region": "central",
+    "title": "Пальмичаль за два дня · финка, водопад и ночь в посаде",
+    "native": "San Pablo de Palmichal · Nacientes · Finca Paraje de Bendición",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "hiking",
+      "coffee",
+      "forest",
+      "waterfall",
+      "views",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "nacientes-guided-trails",
+      "nacientes-lodge",
+      "nacientes-contact",
+      "nacientes-waze-pin",
+      "nacientes-school-map",
+      "nacientes-ict",
+      "nacientes-gallery",
+      "paraje-finca-agriculture-guide"
+    ],
+    "summary": "Семейный выезд в долину рядом с Сан-Хосе. Первый день — кофейная финка и поселение в Nacientes. Второй — короткий лесной маршрут или отдельный полный поход на 18 км.",
+    "plan": "Из Линдоры сначала по метке к посаде за Escuela San Pablo. Посещение у хозяев финки и ночлег согласуйте накануне. В воскресенье начните с лесной прогулки, а после обеда возвращайтесь.",
+    "conditions": "Программа фермы зависит от сезона. Стоимость еды, номера и гида сообщают по запросу. Для детей выбирайте короткую тропу и заранее сверяйте подход к воде.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Кофейная финка и ночёвка в Nacientes",
+        "note": "Заселитесь у Río Tabarcia и отправьтесь на Paraje de Bendición по согласованному времени. Узнайте о кофе и сезонных фермерских занятиях. Обед и ужин согласуйте с посадой.",
+        "stops": [
+          "palmichal-finca-paraje-bendicion",
+          "palmichal-nacientes-ecolodge"
+        ],
+        "points": [
+          "palmichal-san-pablo-school",
+          "nacientes-palmichal-lodge-entry"
+        ],
+        "sources": [
+          "nacientes-waze-pin",
+          "nacientes-guided-trails",
+          "nacientes-lodge",
+          "paraje-finca-agriculture-guide"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Лесная прогулка по долине Río Tabarcia",
+        "note": "Семья с детьми выбирает с гидом 2–5 км. Для подготовленной взрослой группы организатор предлагает полный маршрут на 18 км с ранним стартом. Отдайте этой версии весь день.",
+        "stops": [
+          "palmichal-nacientes-ecolodge",
+          "palmichal-nacientes-guided-18"
+        ],
+        "points": [
+          "nacientes-palmichal-lodge-entry"
+        ],
+        "sources": [
+          "nacientes-guided-trails",
+          "nacientes-contact",
+          "nacientes-nature-network"
+        ]
+      }
+    ]
+  }
+]

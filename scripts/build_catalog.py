@@ -2,6 +2,7 @@
 
 import csv
 import json
+import math
 import re
 from datetime import date
 from pathlib import Path
@@ -63,6 +64,61 @@ def read_records():
     for path in (DATA / "places-abroad.json", DATA / "expeditions.json", *sorted(DATA.glob("expeditions-*.json"))):
         if path.is_file():
             yield from json.loads(path.read_text(encoding="utf-8"))
+
+
+def read_outing_details(sources, points, record_ids):
+    details = {}
+
+    def evidence(entry, refs):
+        checked = entry.get("checked", "")
+        return (bool(refs) and all(ref in sources for ref in refs)
+                and date.fromisoformat(checked).isoformat() == checked)
+
+    def choices(values, allowed):
+        return isinstance(values, list) and set(values) <= allowed and len(values) == len(set(values))
+
+    for path in sorted(DATA.glob("outing-details*.json")):
+        for key, entry in json.loads(path.read_text(encoding="utf-8")).items():
+            if key not in record_ids or details.get(key, {}).keys() & entry.keys():
+                raise ValueError(f"Unknown record or duplicate outing details for {key}")
+            if not entry or entry.keys() - {"campsite", "drive", "schedule"}:
+                raise ValueError(f"Unknown outing detail field for {key}")
+            if campsite := entry.get("campsite"):
+                pitches = campsite["pitches"]
+                if not pitches or len({pitch["name"] for pitch in pitches}) != len(pitches):
+                    raise ValueError(f"Missing or duplicate camping pitches for {key}")
+                for pitch in pitches:
+                    if (not pitch["name"].strip() or not evidence(pitch, pitch["sources"])
+                            or not pitch["sleep"] or not choices(pitch["sleep"], {"tent", "roof"})
+                            or pitch["fire"] not in {"private", "shared", "prohibited", "unknown"}
+                            or pitch["privacy"] not in {"private", "shared", "unknown"}
+                            or not choices(pitch["access"], {"car", "high", "4x4"})
+                            or not choices(pitch["amenities"], {
+                                "toilet", "shower", "drinking-water", "view", "quiet", "kids",
+                            })):
+                        raise ValueError(f"Invalid camping pitch for {key}: {pitch['name']}")
+                    if "price" in pitch:
+                        price = pitch["price"]
+                        amount = price["amount"]
+                        if (type(amount) not in {int, float} or not math.isfinite(amount) or amount < 0
+                                or price["currency"] not in {"CRC", "USD"}
+                                or price["unit"] not in {"person", "person-night", "adult-night",
+                                    "child-night", "pitch-night", "vehicle-night", "group-night"}):
+                            raise ValueError(f"Invalid camping price for {key}: {pitch['name']}")
+            if drive := entry.get("drive"):
+                if drive.keys() - {"lindora", "sanJose"}:
+                    raise ValueError(f"Unknown drive origin for {key}")
+                for route in drive.values():
+                    if (type(route["minutes"]) is not int or route["minutes"] <= 0
+                            or route["point"] not in points or not evidence(route, [route["source"]])):
+                        raise ValueError(f"Invalid driving estimate for {key}")
+            if schedule := entry.get("schedule"):
+                if (not schedule["weekdays"] or not choices(schedule["weekdays"], set(range(1, 8)))
+                        or any(type(day) is not int for day in schedule["weekdays"])
+                        or not evidence(schedule, [schedule["source"]])):
+                    raise ValueError(f"Invalid weekly schedule for {key}")
+            details.setdefault(key, {}).update(entry)
+    return details
 
 
 def publication_path(value, platform):
@@ -502,6 +558,7 @@ def main():
     metadata = json.loads((DATA / "snapshot.json").read_text())
     aliases = metadata.get("recordAliases", {})
     record_ids = {row["id"] for row in records}
+    outing_details = read_outing_details(sources_by_id, points, record_ids)
     if any(legacy in record_ids or target not in record_ids for legacy, target in aliases.items()):
         raise ValueError("Record aliases must point directly to an existing different record")
     social = build_social(sources_by_id, record_ids, aliases)
@@ -525,6 +582,7 @@ def main():
             raise ValueError(f"Unknown or missing source for {key}")
         record["checked"] = checked_by_record.get(key, metadata["checked"])
         record["posts"] = social_matches.get(key, [])
+        record.update(outing_details.get(key, {}))
         if dossier := dossiers.get(key):
             if "nearby" in dossier:
                 dossier["nearby"] = [aliases.get(link, link) for link in dossier["nearby"]]
@@ -539,6 +597,9 @@ def main():
         raise ValueError(f"Unknown records with dossiers: {', '.join(sorted(unknown_dossiers))}")
     for record in records:
         map_points = {stop["point"] for stop in record.get("dossier", {}).get("stops", [])}
+        for estimate in record.get("drive", {}).values():
+            if estimate["point"] not in map_points:
+                raise ValueError(f"Driving destination is missing from the map for {record['id']}")
         for stage in record.get("stages", []):
             stage["stops"] = [aliases.get(stop, stop) for stop in stage["stops"]]
             for stop in stage["stops"]:

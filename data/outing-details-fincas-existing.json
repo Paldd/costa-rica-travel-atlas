@@ -1,0 +1,521 @@
+{
+  "atenas-prados-private-fire": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Размеченное место на газоне",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "private",
+          "privacy": "private",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kids"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "atenas-prados-camping-host",
+            "atenas-prados-camp-road-map"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Хозяева указывают личный очаг у палаточного места, ровный газон, душ и туалет. На территории бассейны, батут, настольный теннис и поле. К парковке подъезжает седан. Для палатки на крыше нужен отдельный ответ о возможности поставить машину на самом участке.",
+          "price": {
+            "amount": 7000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Дневной визит ₡3 000 с человека. Спросите про детей, расход дров и время въезда."
+          }
+        }
+      ]
+    }
+  },
+  "eolicos-santa-ana-campfire": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Высотный палаточный лагерь",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "shower",
+            "view",
+            "kids"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "eolicos-camp-host-listing",
+            "eolicos-camp-yoko-guide"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Наземная палатка, душ, вода для хозяйственных нужд, розетки и парковка. Подъезд к территории открыт разным машинам, внутри есть отдельные участки для 4×4. Место для огня распределяет кемпинг. Питьевую воду, тип очага и ночёвку на автомобиле попросите подтвердить.",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Дневной вход ₡2 500. Выходные часы дневного посещения 09:00–18:00. Время ночного заезда согласуйте."
+          }
+        }
+      ]
+    }
+  },
+  "barva-adventure-4x4-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Основная зона с въездом 4×4",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "drinking-water"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "barva-ap-camp-official",
+            "barva-ap-camp-osm"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Въезд в лагерь на 4×4. Открытый огонь только в обозначенных парком местах. Есть туалеты и питьевая вода, электричества в зоне нет. До первого сектора около 1 км от регистрации, до дальнего почти 2 км. Заезд 07:00–17:00, выезд 06:00–16:00.",
+          "price": {
+            "amount": 8000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "Оператор указывает цену за кемпинг с входом, пешими и велотропами и дровами. Единица тарифа по ночам отдельно не указана."
+          }
+        },
+        {
+          "name": "Первый сектор в сухую погоду",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "drinking-water"
+          ],
+          "access": [
+            "high"
+          ],
+          "sources": [
+            "barva-ap-camp-official"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Высокая машина без полного привода может доехать сюда в сухую погоду. В дождь в отдельных случаях разрешают парковку до лагеря. Въезд именно под крышную палатку и индивидуальный очаг проверяются у администратора."
+        }
+      ]
+    }
+  },
+  "rualdo-overlanding": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадки для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "view"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "rualdo-family-camp",
+            "rualdo-camping-cr"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Костровые места обозначены. Седан можно оставить у входа и пройти около 300 м до смотровой. Насколько далеко от стоянки будет выделенная палаточная зона, подскажет владелец.",
+          "price": {
+            "amount": 3500,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "В справочнике дополнительно ₡1 500 за гриль с дровами. Проверьте цены у хозяев."
+          }
+        },
+        {
+          "name": "Стоянки overland на гребне",
+          "sleep": [
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "view"
+          ],
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "rualdo-family-camp",
+            "rualdo-camping-cr"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Есть выделенные стоянки для машины с палаткой. Высокий автомобиль рекомендован местным справочником. Открыт обзор на Центральную долину и в сторону залива Никоя. После дождя запросите состояние подъёма, размеры площадки, дрова и режим очага.",
+          "price": {
+            "amount": 3500,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Базовая опубликованная цена кемпинга. Тариф за конкретное место overland сверяйте с хозяевами."
+          }
+        }
+      ]
+    }
+  },
+  "la-central-rooftop-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Открытая площадка кемпинга и overland",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "drinking-water",
+            "view"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "central-turrialba-overland",
+            "central-turrialba-approaches",
+            "central-camp-guest-field-notes"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Машину можно завести на территорию кемпинга. Есть туалеты, питьевая вода, электричество, Wi-Fi и ресторан. Ночью хозяева указывают 2–6 °C. Въезд с 08:00 и выезд до 17:00 следующего дня. Условия конкретной площадки, подъезда и костра уточняют при записи.",
+          "price": {
+            "amount": 6000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "На сайте ₡8 000 с иностранного гостя и ₡5 000 за вязанку дров."
+          }
+        }
+      ]
+    }
+  },
+  "monteverde-turin-roof-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Открытая лужайка и стоянки overland",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kids"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "turin-camp-cr",
+            "turin-guide",
+            "turin-costarider"
+          ],
+          "checked": "2026-12-11",
+          "notes": "На территории у Ruta 606 есть горячие души, туалеты, детская площадка, маленькое футбольное поле, река и ресторан. В цену входят дрова и доступ к местам для огня. Закрепление очага за конкретной стоянкой не описано.",
+          "price": {
+            "amount": 7400,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "По объявлению хозяев. Готовая крытая палатка на настиле — ₡15 000 с человека за ночь."
+          }
+        }
+      ]
+    }
+  },
+  "monteverde-altitud-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Территория кемпинга и зона overland",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "access": [],
+          "sources": [
+            "altitud-camp-cr"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Зона для overland, душевые, санузлы, навесы и хозяйственная вода. В карточке разрешены костры, формат очага уточняется. До бронирования спросите, какой клиренс понадобится именно до места ночёвки.",
+          "price": {
+            "amount": 6000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "На странице хозяев для кемпинга. Уточните ставку и условия сектора overland."
+          }
+        }
+      ]
+    }
+  },
+  "higueron-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Видовой гребень или участок за деревьями",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "view",
+            "quiet"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "higueron"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Местный отчёт показывает отдельные зоны для огня, дрова, горячий душ и участки в укрытии от ветра. Очень крутой неровный подъезд, рекомендован 4×4. Заезд только после связи с владельцем.",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "В путеводителе указано ₡5 000 или $10 за человека без указания единицы по ночам."
+          }
+        }
+      ]
+    }
+  },
+  "pura-vista-tajo-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Горная поляна в Тахо-Альто",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "view",
+            "kids"
+          ],
+          "access": [],
+          "sources": [
+            "pura-vista-campsites",
+            "pura-vista-visitor-report"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Крышные палатки и прицепы описаны в справочнике. В лагере есть бассейн, душ, туалет и электричество. Закрепление кострового места за стоянкой и требования к машине по дождю уточняют хозяева."
+        }
+      ]
+    }
+  },
+  "poas-caprina-roof-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Горная стоянка Caprina Land",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "view"
+          ],
+          "access": [],
+          "sources": [
+            "poas-caprina-host",
+            "poas-caprina-nomad-trip"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Полевой путеводитель показывает крышную палатку. В карточке хозяев разрешён огонь. Узнайте, поручают ли очаг вашему месту и какой нужен привод в дождь.",
+          "price": {
+            "amount": 6000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "В справочнике указана цена с человека. Стоимость полной ночи проверьте у владельца."
+          }
+        }
+      ]
+    }
+  },
+  "tres-equis-pacuare-farm-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Кемпинг на финке над Пакуаре",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "view"
+          ],
+          "access": [],
+          "sources": [
+            "tres-equis-chamber",
+            "tres-equis-camp-field"
+          ],
+          "checked": "2026-12-11",
+          "notes": "В полевом отчёте указан формат с автомобилем. Согласуйте конкретную площадку, место для огня, душ и подъезд с дороги. Для рафтинга нужна отдельная запись."
+        }
+      ]
+    }
+  },
+  "poza-blanca-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Автокемп у реки Мачука",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [],
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "poza-camp-listing",
+            "poza-roof-report"
+          ],
+          "checked": "2026-12-11",
+          "notes": "По отчёту машина с палаткой может стоять в лагере. Низкую машину предлагают оставить выше. После дождя уточните покрытие на спуске, возможность выезда и режим открытого огня."
+        }
+      ]
+    }
+  },
+  "mora-llano-escondido-camping": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Наземный лагерь в Пьедрас-Неграс",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "kids"
+          ],
+          "access": [],
+          "sources": [
+            "mora-llano-camp-listing",
+            "mora-catumo-rural-guide"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Семейный сельский лагерь. Позвоните и согласуйте въезд в день поездки, расположение стоянки, своё оборудование и можно ли разводить огонь на закреплённом месте.",
+          "price": {
+            "amount": 4000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "На странице Camping.cr. Дневное посещение ₡3 000."
+          }
+        }
+      ]
+    }
+  },
+  "sanramon-libertad-farm-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палаточная зона на ферме",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "view",
+            "kids"
+          ],
+          "access": [],
+          "sources": [
+            "sanramon-libertad-camp-host",
+            "sanramon-libertad-camp-qbl"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Ферма с прогулками, MTB и занятиями с животными. Местный отчёт показывает территорию. Въезд машины непосредственно к месту ночёвки, дрова и частный очаг уточняются у хозяев."
+        }
+      ]
+    }
+  },
+  "laurk-heredia-quiet-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палаточная зона финки",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "quiet",
+            "view",
+            "kids"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "laurk-camp-host"
+          ],
+          "checked": "2026-12-11",
+          "notes": "Седан доезжает до платной парковки. В общем навесе нельзя размещать машины и решётки для гриля. Огонь регулируется, об охапке дров и отведённом месте спросите у владельца. С собой нужна питьевая вода.",
+          "price": {
+            "amount": 6500,
+            "currency": "CRC",
+            "unit": "adult-night",
+            "note": "За 23 часа: ребёнок ₡5 000, парковка ₡1 500. Дневной вход ₡3 500 взрослый и ₡1 000 ребёнок."
+          }
+        }
+      ]
+    }
+  }
+}

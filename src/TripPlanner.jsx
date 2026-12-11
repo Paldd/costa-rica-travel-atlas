@@ -2,10 +2,49 @@ import React, { useMemo } from "react";
 import { ArrowDown, ArrowUp, CalendarDays, Download, MapPin, Plus, X } from "lucide-react";
 import { appendTripDay, dateForDay } from "./tripPlans.js";
 import { durationLabel } from "./catalog.js";
+import { departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
 import { downloadFile, escapeMarkup as escapeHtml } from "./downloads.js";
 import { downloadGpx } from "./gpx.js";
 import AccessNotice from "./AccessNotice.jsx";
 const cardUrl = id => new URL("#place/" + encodeURIComponent(id), window.location.href).href;
+
+function sourceList(ids, sources) {
+  const links = ids.map(id => sources[id]).filter(Boolean)
+    .map(source => '<li><a href="' + escapeHtml(source.url) + '">' + escapeHtml(source.title) + "</a></li>").join("");
+  return links ? "<ul>" + links + "</ul>" : "";
+}
+
+function renderCampPitches(record, sources) {
+  const pitches = record.campsite?.pitches || [];
+  if (!pitches.length) return "";
+  return "<h4>Площадки кемпинга</h4>" + pitches.map(pitch => {
+    const facts = [
+      ...pitch.sleep.map(id => pitchSleep[id]), pitchFire[pitch.fire], pitchPrivacy[pitch.privacy],
+      ...pitch.access.map(id => pitchAccess[id]), ...pitch.amenities.map(id => pitchAmenities[id]),
+      pitchPrice(pitch.price) || "Тариф уточнить",
+    ].filter(Boolean).join(" · ");
+    return "<h5>" + escapeHtml(pitch.name) + "</h5><p>" + escapeHtml(facts) + "</p>"
+      + (pitch.price?.note ? "<p>" + escapeHtml(pitch.price.note) + "</p>" : "")
+      + (pitch.notes ? "<p>" + escapeHtml(pitch.notes) + "</p>" : "")
+      + "<p>Сверено " + escapeHtml(pitch.checked) + "</p>"
+      + sourceList(pitch.sources, sources);
+  }).join("");
+}
+
+function renderDriveEstimates(record, sources) {
+  const estimates = Object.entries(record.drive || {}).filter(([origin]) => Object.hasOwn(departurePoints, origin));
+  if (!estimates.length) return "";
+  const items = estimates.map(([origin, estimate]) => {
+    const stop = record.dossier?.stops.find(item => item.point === estimate.point);
+    return "<li>" + escapeHtml(departurePoints[origin]) + " · ≈ " + escapeHtml(driveDuration(estimate.minutes))
+      + (stop ? " · " + escapeHtml(stop.name) : "")
+      + " · расчёт от " + escapeHtml(estimate.checked) + sourceList([estimate.source], sources) + "</li>";
+  }).join("");
+  return "<h4>Время в дороге</h4><ul>" + items
+    + "</ul><p>Оценка без пробок, очередей и времени на пограничный переход.</p>"
+    + '<p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · '
+    + '<a href="https://www.openstreetmap.org/fixthemap">Исправить карту</a></p>';
+}
 
 function renderStop(record, sources, visited = false) {
   if (!record) return "";
@@ -26,16 +65,13 @@ function renderStop(record, sources, visited = false) {
     .filter(section => /снаряж|экипиров|подготов|документ|что взят|вещи/i.test(section.title))
     .map(section => "<h4>" + escapeHtml(section.title) + "</h4><p>" + escapeHtml(section.text) + "</p>").join("");
   const access = record.dossier?.accessNotice;
-  const accessSources = access?.sources.map(id => {
-    const source = sources[id];
-    return '<li><a href="' + escapeHtml(source.url) + '">' + escapeHtml(source.title) + "</a></li>";
-  }).join("");
   return '<article><h3><a href="' + escapeHtml(cardUrl(record.id)) + '">' + escapeHtml(record.title)
     + "</a></h3><p>" + escapeHtml(durationLabel(record.days))
     + (record.distance ? " · " + escapeHtml(record.distance) + " км" : "") + (visited ? " · Посещено" : "") + "</p>"
     + (access ? "<h4>" + escapeHtml(access.title) + "</h4><p>" + escapeHtml(access.text)
-      + "</p><ul>" + accessSources + "</ul>" : "")
+      + "</p>" + sourceList(access.sources, sources) : "")
     + "<p>" + escapeHtml(record.plan) + "</p><p>" + escapeHtml(record.conditions) + "</p>"
+    + renderDriveEstimates(record, sources) + renderCampPitches(record, sources)
     + (points ? "<h4>Точки и координаты</h4><ul>" + points + "</ul>" : "")
     + (contacts ? "<h4>Контакты</h4><ul>" + contacts + "</ul>" : "")
     + preparation + "<p>Сверено " + escapeHtml(record.checked) + "</p></article>";

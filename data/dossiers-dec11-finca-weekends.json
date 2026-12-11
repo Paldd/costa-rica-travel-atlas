@@ -1,0 +1,132 @@
+{
+  "lindora-atenas-family-fire-2": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Публичная точка отправления",
+        "note": ""
+      },
+      {
+        "point": "atenas-prados-camp-entry",
+        "role": "Палаточная ночь и личный очаг",
+        "note": ""
+      },
+      {
+        "point": "atenas-alto-castillo-property",
+        "role": "Горная финка, тропа и кабаны",
+        "note": ""
+      },
+      {
+        "point": "atenas-oculto-luna-entry-dec11",
+        "role": "Альтернативный лагерь с общим очагом",
+        "note": ""
+      }
+    ],
+    "sections": [
+      {
+        "title": "Порядок выезда",
+        "text": "Семейный пакет рассчитан на наземную палатку. Возьмите коврики, фонари, питьевую воду и тент. У бассейнов ориентируйтесь на правила площадки и возраст детей.",
+        "sources": [
+          "alto-castillo-site",
+          "alto-castillo-maps",
+          "atenas-oculto-luna-host-dec11"
+        ]
+      }
+    ],
+    "galleries": [
+      "atenas-prados-camping-host",
+      "alto-castillo-site"
+    ],
+    "nearby": [
+      "atenas-prados-private-fire",
+      "atenas-alto-castillo-farm-lodges",
+      "atenas-lado-oculto-luna-finca"
+    ],
+    "connectStops": false,
+    "line": "lindora-atenas-family-fire-2-road-lines",
+    "contacts": [
+      {
+        "name": "Prados Park · ночёвка с очагом",
+        "phone": "+506 8804 5009",
+        "url": "https://wa.me/50688045009",
+        "source": "atenas-prados-camping-host",
+        "note": "Цена на детей, время въезда, дрова и зарезервированная площадка."
+      },
+      {
+        "name": "Alto Castillo · тропы и кабаны",
+        "phone": "+506 8333 8815",
+        "url": "https://wa.me/50683338815",
+        "source": "alto-castillo-site",
+        "note": "Семейная прогулка или ночёвка в кабане."
+      }
+    ]
+  },
+  "lindora-rualdo-turin-overland-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Публичная точка отправления",
+        "note": ""
+      },
+      {
+        "point": "sarchi-kientzler-entry",
+        "role": "Сад и кофе по дороге",
+        "note": ""
+      },
+      {
+        "point": "rualdo-entry",
+        "role": "Ночь 1 · запросите ровную стоянку",
+        "note": ""
+      },
+      {
+        "point": "turin-camp-606",
+        "role": "Ночь 2 · лагерь и ресторан",
+        "note": ""
+      },
+      {
+        "point": "monteverde-visitor-centre",
+        "role": "Посетительский центр Монтеверде",
+        "note": ""
+      }
+    ],
+    "sections": [
+      {
+        "title": "Порядок выезда",
+        "text": "Попросите размеры и уклон площадки, запас для лестницы и правила огня на дату. Последние подъезды зависят от состояния грунта. Если нужны гарантированно свой очаг и крышевая палатка на одной стоянке, необходим ответ владельца. На гребне пригодятся ветрозащита, налобник, колёсные упоры и сухой тёплый слой.",
+        "sources": [
+          "turin-guide",
+          "turin-costarider",
+          "monteverde-visitor-map"
+        ]
+      }
+    ],
+    "galleries": [
+      "rualdo-family-camp",
+      "turin-guide",
+      "turin-costarider"
+    ],
+    "nearby": [
+      "sarchi-else-kientzler-garden",
+      "rualdo-overlanding",
+      "monteverde-turin-roof-camp",
+      "monteverde-reserve"
+    ],
+    "connectStops": false,
+    "line": "lindora-rualdo-turin-overland-3-road-lines",
+    "contacts": [
+      {
+        "name": "Alto del Rualdo · первая ночёвка",
+        "source": "rualdo-family-camp",
+        "url": "https://altodelrualdo.com/",
+        "note": "Контакты владельцев, видовой участок для машины и подъезд."
+      },
+      {
+        "name": "Camping Turín · вторая ночёвка",
+        "phone": "+506 8319 7994",
+        "url": "https://wa.me/50683197994",
+        "source": "turin-camp-cr",
+        "note": "Сектор под палатку на крыше, заезд и режим костровой."
+      }
+    ]
+  }
+}
