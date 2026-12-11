@@ -254,14 +254,12 @@
         {
           "checked": "2026-12-10",
           "published": "2026-12-09",
-          "readThisRun": true,
           "title": "25 cosas que hacer en Bocas del Toro, Panamá (isla por isla)",
           "url": "https://go.bocasdeltoro.travel/es/blog-es/que-hacer-en-bocas-del-toro-25-ideas/"
         },
         {
           "checked": "2026-12-10",
           "published": "2026-12-09",
-          "readThisRun": true,
           "title": "25 Things to Do in Bocas del Toro, Panama (Island by Island)",
           "url": "https://go.bocasdeltoro.travel/blog/things-to-do-in-bocas-del-toro/"
         },
@@ -5100,8 +5098,15 @@
       "read": 33
     },
     "publisher-archive-museocr-family-events": {
-      "indexed": 13,
+      "indexed": 14,
       "pages": [
+        {
+          "checked": "2026-12-11",
+          "published": "2026-12-10",
+          "readThisRun": true,
+          "title": "¡La magia de la Navidad se vive en el Museo de los Niños y con entradas a tan solo ₡1.000! - Museo de los Niños",
+          "url": "https://museocr.org/ninos/la-magia-de-la-navidad-se-vive-en-el-museo-de-los-ninos-y-con-entradas-a-tan-solo-%e2%82%a11-000/"
+        },
         {
           "checked": "2026-11-28",
           "published": "2026-11-27",
@@ -5160,7 +5165,7 @@
           "url": "https://museocr.org/ninos/grupos/"
         }
       ],
-      "read": 6
+      "read": 7
     },
     "publisher-archive-oxygen-adventures": {
       "indexed": 10,
@@ -5652,6 +5657,13 @@
       "indexed": 67,
       "pages": [
         {
+          "checked": "2026-12-11",
+          "published": "2026-08-31",
+          "readThisRun": true,
+          "title": "El Camino del Inca",
+          "url": "https://ticosapata.com/2026/08/30/el-camino-del-inca/"
+        },
+        {
           "checked": "2026-12-05",
           "published": "2026-08-31",
           "title": "Volcanes Tajumulco y Tacaná",
@@ -5758,12 +5770,6 @@
           "published": "2026-10-24",
           "title": "Cerro Dragón",
           "url": "https://ticosapata.com/2026/10/24/cerro-dragon/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-31",
-          "title": "El Camino del Inca",
-          "url": "https://ticosapata.com/2026/08/30/el-camino-del-inca/"
         },
         {
           "checked": "2026-11-23",
@@ -8198,8 +8204,14 @@
       "read": 3
     },
     "silencio-cloud-forest-journal": {
-      "indexed": 17,
+      "indexed": 18,
       "pages": [
+        {
+          "checked": "2026-12-11",
+          "readThisRun": true,
+          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
+          "url": "https://www.elsilenciolodge.com/es/blog/vacaciones-familiares-de-lujo-en-costa-rica-generaciones-en-contacto-con-la-naturaleza"
+        },
         {
           "checked": "2026-11-23",
           "title": "Experiencias en los bosques nubosos de Costa Rica | El Silencio Lodge",
@@ -8286,7 +8298,7 @@
           "url": "https://www.elsilenciolodge.com/es/blog/lujo-sostenible-en-costa-rica-2026"
         }
       ],
-      "read": 17
+      "read": 18
     },
     "sloth-aviarios-owner-tours": {
       "indexed": 3,
@@ -8652,6 +8664,12 @@
     "undersea-trip-reports": {
       "indexed": 14,
       "pages": [
+        {
+          "checked": "2026-12-11",
+          "readThisRun": true,
+          "title": "Undersea Hunter Nov 28-Dec 8, 2026 | Cocos Island Trip Report | Sea Hunter",
+          "url": "https://underseahunter.com/trip-report/nov-28-dec-8-2026-cocos-island-trip-report-sea-hunter/"
+        },
         {
           "checked": "2026-11-29",
           "title": "Undersea Hunter Nov 15-25, 2026 | Cocos Island Trip Report | Sea Hunter",
@@ -9032,7 +9050,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-10",
+  "dayUtc": "2026-12-11",
   "history": true,
   "nativeCandidates": [
     {
@@ -9715,8 +9733,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 7,
-  "pagesRead": 2,
-  "pagesReadToDate": 1490,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48476823334"
+  "pagesChecked": 16,
+  "pagesRead": 4,
+  "pagesReadToDate": 1493,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48734174925"
 }
