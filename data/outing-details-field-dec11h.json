@@ -1,0 +1,82 @@
+{
+  "quepos-campesinos-eco-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 220,
+        "point": "campesinos-eco-guest",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 219,
+        "point": "campesinos-eco-guest",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "campesinos-quebrada-arroyo-27": {
+    "drive": {
+      "lindora": {
+        "minutes": 220,
+        "point": "campesinos-eco-guest",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 219,
+        "point": "campesinos-eco-guest",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "campesinos-quebrada-seca-71": {
+    "drive": {
+      "lindora": {
+        "minutes": 220,
+        "point": "campesinos-eco-guest",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 219,
+        "point": "campesinos-eco-guest",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-springs-palma-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 168,
+        "point": "arenal-springs-hotel-palma",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 175,
+        "point": "arenal-springs-hotel-palma",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "belen-marriott-hacienda": {
+    "drive": {
+      "lindora": {
+        "minutes": 13,
+        "point": "belen-marriott-hacienda",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 19,
+        "point": "belen-marriott-hacienda",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  }
+}
