@@ -1,0 +1,53 @@
+{
+  "vara-blanca-la-paz-roadside": {
+    "stops": [
+      {
+        "point": "lapaz-ruta126-view-reference",
+        "role": "Дорожный ориентир",
+        "note": "Пин у моста обозначает ракурс на нижний каскад. Остановку на мосту или рядом с ним не планируйте."
+      },
+      {
+        "point": "lapaz-reception-area",
+        "role": "Вход в парк с парковкой",
+        "note": "Билет и условия визита уточняются у администрации комплекса."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Два ракурса на Ла-Пас",
+        "text": "SINAC указывает, что нижний каскад заметен с дороги. Этот же водопад можно посмотреть с другого ракурса внутри комплекса La Paz Waterfall Gardens. Остальные каскады, тропы и услуги относятся к платному визиту.",
+        "sources": [
+          "la-paz-roadside-sinac-dec11c",
+          "lapaz-trails",
+          "la-paz-roadside-mtf-dec11c"
+        ]
+      },
+      {
+        "title": "Как проехать участок",
+        "text": "Отметка на карте нужна для ориентации на маршруте через Вара-Бланку и Синчону. Мост находится на действующей дороге. При отсутствии разрешённой остановки продолжайте движение. Для семейной прогулки с детьми подъезжайте к официальной парковке и кассам парка.",
+        "sources": [
+          "la-paz-roadside-view-map-dec11c",
+          "la-paz-roadside-traffic-law-dec11c",
+          "la-paz-roadside-mtf-dec11c"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Кассы La Paz Waterfall Gardens",
+        "note": "Уточните условия парковки и прохода к нижнему каскаду внутри платного комплекса.",
+        "source": "lapaz-operator-contact",
+        "phone": "+506 2482 2720",
+        "email": "parkoffice@waterfallgardens.com",
+        "url": "https://waterfallgardens.com/contact_us/"
+      }
+    ],
+    "galleries": [
+      "la-paz-roadside-bridge-photo-dec11c"
+    ],
+    "nearby": [
+      "la-paz-waterfalls",
+      "cinchona-soda"
+    ]
+  }
+}
