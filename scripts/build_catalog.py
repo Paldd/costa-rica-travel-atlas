@@ -620,21 +620,29 @@ def attach_camp_trips(records):
                 camp.setdefault("campTrips", []).append(trip["id"])
 
 
-def attach_camp_outings(records, sources):
-    """Attach one-way road estimates between known stops, never a straight-line fallback."""
+def attach_camp_links(records, sources, *, lodging=False):
+    """Use checked road estimates for outings and overnight alternatives separately."""
+    filename, field_name, max_minutes = (
+        ("camp-lodging.tsv", "nearbyLodging", 45) if lodging else ("camp-outings.tsv", "outings", 60)
+    )
     ids = {record["id"]: record for record in records}
     fields = ("camp", "activity", "origin", "destination", "minutes", "meters", "checked")
     source = "drive-osrm-fossgis"
     if source not in sources:
         raise ValueError("Missing road attribution")
     seen = set()
-    for row in read_table(DATA / "camp-outings.tsv", fields):
+    for row in read_table(DATA / filename, fields):
         key = (row["camp"], row["activity"])
         camp, activity = (ids.get(item) for item in key)
         if (key in seen or not camp or not camp.get("campsite") or not activity
-                or activity["kind"] not in {"place", "trail"} or activity["days"] > 1
-                or activity.get("bikeAccess", {}).get("kind") == "service"
                 or activity.get("campsite") or key[0] == key[1]):
+            raise ValueError(f"Invalid camp connection in {filename}: {key}")
+        if lodging:
+            if (activity["kind"] != "place" or "lodge" not in activity["sleep"]
+                    or "car" not in activity["access"] or not activity["dossier"].get("contacts")):
+                raise ValueError(f"Check lodging and road access for {key}")
+        elif (activity["kind"] not in {"place", "trail"} or activity["days"] > 1
+              or activity.get("bikeAccess", {}).get("kind") == "service"):
             raise ValueError(f"Invalid camp and day activity: {key}")
         seen.add(key)
         if any(site["dossier"].get("accessNotice") for site in (camp, activity)):
@@ -646,15 +654,15 @@ def attach_camp_outings(records, sources):
                     or (anchor and point != anchor) or (not anchor and field == "origin")):
                 raise ValueError(f"Check road point for {key}: {point}")
         minutes, meters = int(row["minutes"]), int(row["meters"])
-        if not 1 <= minutes <= 60 or not 100 <= meters <= 120000 or row["origin"] == row["destination"]:
+        if not 1 <= minutes <= max_minutes or not 100 <= meters <= 120000 or row["origin"] == row["destination"]:
             raise ValueError(f"Invalid road estimate for {key}")
-        camp.setdefault("outings", []).append({
+        camp.setdefault(field_name, []).append({
             "id": row["activity"], "point": row["destination"], "minutes": minutes,
             "meters": meters, "checked": date.fromisoformat(row["checked"]).isoformat(), "source": source,
         })
     for camp in records:
-        if camp.get("outings"):
-            camp["outings"].sort(key=lambda link: (link["minutes"], link["meters"], link["id"]))
+        if camp.get(field_name):
+            camp[field_name].sort(key=lambda link: (link["minutes"], link["meters"], link["id"]))
 
 
 def main():
@@ -834,7 +842,8 @@ def main():
             if ordered != route["stages"]:
                 raise ValueError(f"Daily route segments out of order in {record['id']}")
     attach_camp_trips(records)
-    attach_camp_outings(records, sources_by_id)
+    attach_camp_links(records, sources_by_id)
+    attach_camp_links(records, sources_by_id, lodging=True)
     attach_stop_media(records, dossiers)
     attach_post_index(social, records, sources_by_id, formats)
     out = ROOT / "public" / "atlas.json"

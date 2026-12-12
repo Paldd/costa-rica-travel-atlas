@@ -1,0 +1,903 @@
+{
+  "cocles-aguas-claras-family": {
+    "stops": [
+      {
+        "point": "hotel-aguas-claras-pin",
+        "role": "Ориентир у отеля",
+        "note": "Метка гостиницы в Пунта-Коклес. Машину оставьте у отеля, к морю ведёт дорожка через территорию."
+      }
+    ],
+    "sections": [
+      {
+        "title": "День без машины",
+        "text": "В семейном описании DaLime обслуживает гостей у моря с 10:00 до 17:00. Завтрак по меню входит в опубликованный тариф, полный пансион предлагается за доплату. Уточните, сколько завтраков входит для детей на дополнительных местах.",
+        "sources": [
+          "cocles-aguas-family",
+          "cocles-aguas-included"
+        ]
+      },
+      {
+        "title": "Каяк и велосипеды",
+        "text": "Отель предлагает гостям прогулочные велосипеды. По Ruta 256 есть моторное движение. С маленькими детьми договоритесь о трансфере к месту старта вместо поездки по шоссе. Заранее запросите жилеты по весу детей, гида и условия переноса при высокой воде.",
+        "sources": [
+          "aguas-claras-cocles-punta-uva",
+          "cocles-aguas-faq"
+        ]
+      },
+      {
+        "title": "Что видно на фотографиях",
+        "text": "В декабрьской подборке отеля запечатлён визит гостьи. Сравните его с видео территории и фотографиями нужного бунгало. До оплаты спросите, как далеко комната от музыки пляжного клуба.",
+        "sources": [
+          "ig-stay-243-dec12h",
+          "cocles-aguas-films",
+          "aguas-claras-activity-index"
+        ]
+      },
+      {
+        "title": "Перед бронью",
+        "text": "В отзывах отберите семьи с детьми вашего возраста и фотографии бунгало. Сверьте расстояние до берега и слышимость в конкретной комнате.",
+        "sources": [
+          "reviews-stay-h-243"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hotel Aguas Claras · бронирование",
+        "source": "cocles-aguas-faq",
+        "note": "Уточните возраст детей, число кроватей, итоговый тариф и время заезда.",
+        "phone": "+506 2106 7340",
+        "url": "https://hotelaguasclaras.com/rates/"
+      },
+      {
+        "name": "Aguas Claras · консьерж в Пунта-Коклес",
+        "source": "aguas-claras-cocles-punta-uva",
+        "note": "Уточните велосипед для гостя, детский размер, сторонний прокат и контакты гида на каяке.",
+        "url": "https://hotelaguasclaras.com/punta-uva/",
+        "phone": "+506 2750 0131"
+      }
+    ],
+    "galleries": [
+      "aguas-claras-activity-index",
+      "cocles-aguas-family",
+      "ig-stay-243-dec12h"
+    ],
+    "nearby": [
+      "lindora-cahuita-chiquita-kayak-4",
+      "cocles-punta-uva-bike-kayak",
+      "punta-uva-local-kayak",
+      "cahuita-trail"
+    ],
+    "connectStops": false,
+    "videos": [
+      "cocles-aguas-films"
+    ]
+  },
+  "monteverde-belmar-birds": {
+    "stops": [
+      {
+        "point": "savia-belmar-entry",
+        "role": "Ориентир у отеля",
+        "note": "Это здание Hotel Belmar. Лесной участок и дальнейшую доставку согласуйте с командой SAVIA."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Четыре часа в SAVIA",
+        "text": "В описании указаны $190 за взрослого и $140 за ребёнка младше 12 лет. Рядом встречаются отметки о бесплатном участии и доступе только для гостей. Спросите, относится ли это к конкретному пакету и входит ли завтрак.",
+        "sources": [
+          "belmar-bird-quest"
+        ]
+      },
+      {
+        "title": "Семья или пара",
+        "text": "Для поездки с детьми посмотрите категорию Chalet и запросите реальную расстановку кроватей. Если важен вид, сравните с Peninsula. Видео отеля показывает формат отдыха, условия размещения проверяйте по описанию комнаты.",
+        "sources": [
+          "belmar-family-rooms",
+          "ig-stay-432-dec12h"
+        ]
+      },
+      {
+        "title": "Другой ритм",
+        "text": "Вместо раннего сбора можно записаться на знакомство с фермой Madre Tierra или выбрать отдельную вечернюю программу у фикуса. Для поездки на ферму запросите её точку сбора.",
+        "sources": [
+          "publisher-hotelbelmar-net",
+          "finca-madre-tierra-owner",
+          "savia-hotel-belmar-nightfall"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hotel Belmar · запись и размещение",
+        "source": "publisher-hotelbelmar-net",
+        "note": "Сообщите число гостей и возраст детей, попросите единый расчёт номера и Bird Quest.",
+        "phone": "+506 8953 6084",
+        "whatsapp": "https://wa.me/50689536084",
+        "email": "info@hotelbelmar.net",
+        "url": "https://www.hotelbelmar.net/experiences/bird-quest"
+      },
+      {
+        "name": "SAVIA / Hotel Belmar · запись и встреча",
+        "source": "savia-monteverde-owner",
+        "note": "Уточните группу, лесной трансфер, канатный участок и возможность выхода без подъёма.",
+        "phone": "+506 2645 5201",
+        "whatsapp": "https://wa.me/50685043231",
+        "email": "info@hotelbelmar.net"
+      }
+    ],
+    "galleries": [
+      "belmar-family-rooms",
+      "publisher-hotelbelmar-net"
+    ],
+    "nearby": [
+      "lindora-higueron-belmar-savia-3",
+      "monteverde-savia-ficus-nightfall",
+      "monteverde-finca-madre-tierra",
+      "monteverde-savia-canopy-lunch-breakfast",
+      "higueron-roof"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-432-dec12h"
+    ]
+  },
+  "negra-banana-azul-16": {
+    "stops": [
+      {
+        "point": "banana-azul-lodge",
+        "role": "Ориентир у отеля",
+        "note": "Запрашивайте Playa Negra в Пуэрто-Вьехо-де-Таламанка. Одноимённый пляж есть у Кауиты."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Возраст и праздники",
+        "text": "Афиша рождественского ужина приглашает семьи и указывает отдельное время для музыки и стола. Для номера действуют собственные правила. Уточните возраст для ужина у ресторана и условия возврата по вашей дате.",
+        "sources": [
+          "fb-stay-370-dec12h",
+          "banana-pv-terms",
+          "banana-pv-answers"
+        ]
+      },
+      {
+        "title": "Выбор комнаты",
+        "text": "Попросите показать путь к номеру с багажом и расстояние до музыкальной площадки. Для сравнения с рекламными кадрами откройте фотографии гостей за тот же сезон.",
+        "sources": [
+          "fb-stay-398-dec12h",
+          "reviews-stay-h-370"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Banana Azul · ресепшен",
+        "source": "publisher-bananaazul-com",
+        "note": "Уточните комнату подальше от ресторана, хранение велосипеда и время заезда.",
+        "phone": "+506 8701 5693",
+        "whatsapp": "https://wa.me/50687015693",
+        "email": "info@bananaazul.com",
+        "url": "https://www.bananaazul.com/contact"
+      }
+    ],
+    "galleries": [
+      "publisher-bananaazul-com",
+      "fb-stay-398-dec12h"
+    ],
+    "nearby": [
+      "puerto-viejo-playa-negra-short-ebike",
+      "puerto-viejo-bike-manzanillo",
+      "cocles-aguas-claras-family"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "uvita-oxygen-jungle-villas": {
+    "stops": [
+      {
+        "point": "oxygen-uvita-hotel",
+        "role": "Ориентир у отеля",
+        "note": "Координаты гостиницы на горе. Программа спуска начинается на базе Costa Canyoning, её точку запросите у гида."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что входит в выезд",
+        "text": "На базе знакомят с гидом и выдают каску, обвязку и спусковое устройство. После короткого подхода инструктор проводит занятие. В программе шесть водопадов, самый большой около 25 м. Запросите требования по физической форме, обуви и условия отмены.",
+        "sources": [
+          "oxygen-canyoning-uvita"
+        ]
+      },
+      {
+        "title": "Проживание и отдельный столик",
+        "text": "Видео перед праздниками даёт представление об атмосфере. Декабрьское приглашение на ужин относится к отдельному событию. Уточните питание, трансфер и итоговую стоимость для двоих до внесения депозита.",
+        "sources": [
+          "ig-stay-325-dec12h",
+          "ig-stay-482-dec12h",
+          "publisher-oxygenjunglevillas-com"
+        ]
+      },
+      {
+        "title": "Свой автомобиль",
+        "text": "При прокате обычной машины согласуйте с отелем, где безопасно оставить её внизу и как встретиться с водителем. Время в пути до Увиты не включает подъём к виллам.",
+        "sources": [
+          "oxygen-forest-road",
+          "oxygen-forest-desk"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Oxygen Jungle Villas · номера и гид",
+        "source": "oxygen-forest-desk",
+        "note": "Запросите подходящую машину, место встречи с гидом и стоимость для двоих.",
+        "phone": "+506 4104 6851",
+        "whatsapp": "https://wa.me/50641046851",
+        "email": "reservations@oxygenjunglevillas.com",
+        "url": "https://oxygenjunglevillas.com/contact/"
+      }
+    ],
+    "galleries": [
+      "publisher-oxygenjunglevillas-com",
+      "oxygen-canyoning-uvita"
+    ],
+    "nearby": [
+      "uvita-bahia-aventuras-whale-boat",
+      "uvita-colonia-surf",
+      "uvita-whale-tail-reef-kayak"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-325-dec12h",
+      "ig-stay-482-dec12h"
+    ]
+  },
+  "santa-teresa-selva-resort": {
+    "stops": [
+      {
+        "point": "selva-santa-teresa",
+        "role": "Ориентир у отеля",
+        "note": "Въезд в переулок у Super Ronny 2. Уточните последние метры до выбранной виллы и место стоянки."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Какая вилла на видео",
+        "text": "Гостья отметила ролик как рекламу. Перед оплатой запросите свежий вид с вашей террасы, приватность бассейна, наличие кухни и число отдельных комнат.",
+        "sources": [
+          "ig-stay-469-dec12h",
+          "publisher-site-litoral-selva",
+          "selva-villas-location"
+        ]
+      },
+      {
+        "title": "Свой темп",
+        "text": "Для урока пригодятся защита от солнца и сменная одежда. Условьтесь с инструктором о времени и пляже. Прокат доски, велосипед и другие программы считайте отдельно.",
+        "sources": [
+          "selva-villas-activities",
+          "selva-villas-location"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Selva Resort · консьерж",
+        "source": "publisher-site-litoral-selva",
+        "note": "Запросите имя виллы, итоговый тариф и помощь с трансфером.",
+        "phone": "+506 8935 9597",
+        "whatsapp": "https://wa.me/50689359597",
+        "email": "contact@selvaresort.com",
+        "url": "https://www.selvaresort.com/faq"
+      },
+      {
+        "name": "Santa Teresa Riders",
+        "source": "riders-santa-teresa-lesson",
+        "note": "Место урока, условия скидки, выдача и возврат.",
+        "phone": "+506 6268 1168",
+        "whatsapp": "https://wa.me/50662681168",
+        "url": "https://www.santateresariders.com/es/"
+      }
+    ],
+    "galleries": [
+      "publisher-site-litoral-selva",
+      "selva-villas-activities"
+    ],
+    "nearby": [
+      "santa-teresa-riders-surf-atv",
+      "santa-teresa-carmen-ebike"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-469-dec12h"
+    ]
+  },
+  "santa-teresa-nantipa-nanku": {
+    "stops": [
+      {
+        "point": "nantipa-main-building",
+        "role": "Ориентир у отеля",
+        "note": "Указан один из корпусов на территории. Владелец также отмечает точку у моря, для автомобиля запросите въезд со стороны улицы."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как разместиться",
+        "text": "Есть планировки с одной кроватью King или двумя Queen. Сравните их с бунгало у самой воды, рассчитанным на двоих. Подтвердите доплату за ребёнка и время освобождения номера.",
+        "sources": [
+          "nantipa-nanku-details",
+          "reviews-stay-h-501"
+        ]
+      },
+      {
+        "title": "Вечер на берегу",
+        "text": "В ролике показан закат на побережье. Вид со столика уточните при заказе. На сайте есть отдельные предложения для ужина и выездов. Подтвердите, какие из них оплачиваются отдельно.",
+        "sources": [
+          "ig-stay-501-dec12h",
+          "nantipa-manzu-tours"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Nantipa · бронирование",
+        "source": "publisher-nantipa-com",
+        "note": "Уточните состав группы, кровати, подъезд и столик на закате.",
+        "phone": "+506 8576 6262",
+        "whatsapp": "https://wa.me/50685766262",
+        "email": "reservations@nantipa.com",
+        "url": "https://nantipa.com/stays/nanku-suites"
+      }
+    ],
+    "galleries": [
+      "nantipa-nanku-details",
+      "nantipa-manzu-tours"
+    ],
+    "nearby": [
+      "santa-teresa-carmen-ebike",
+      "santa-teresa-riders-surf-atv",
+      "santa-teresa-selva-resort"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-501-dec12h"
+    ]
+  },
+  "tamarindo-wyndham-langosta": {
+    "stops": [
+      {
+        "point": "wyndham-tamarindo-hill",
+        "role": "Ориентир у отеля",
+        "note": "Точка отеля на холме. Место высадки у берегового клуба и остановку обратного шаттла проверьте отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Шаттл и противоречие в расписании",
+        "text": "В разных блоках Wyndham указаны платный рейс с 07:30 и бесплатный с 09:00. Оба описания упоминают часовую частоту до 21:00. Подтвердите именно рейс к Langosta Beach Club, стоимость для детей и необходимость записи.",
+        "sources": [
+          "wyndham-tamarindo-club",
+          "ig-stay-279-dec12h"
+        ]
+      },
+      {
+        "title": "День на воде",
+        "text": "Для первого урока запросите у школы доску подходящего размера и встречу на выбранном инструктором участке. Клуб и школа ведут запись отдельно. При неподходящей волне проверьте экскурсию в эстуарий.",
+        "sources": [
+          "ict-surf",
+          "las-baulas-sinac"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Wyndham Tamarindo",
+        "source": "wyndham-tamarindo-club",
+        "note": "Подтвердите цену шаттла, доступ в клуб и обратную остановку.",
+        "phone": "+506 4700 4747",
+        "url": "https://www.wyndhamhotels.com/wyndham/tamarindo-costa-rica/wyndham-tamarindo/overview"
+      },
+      {
+        "name": "Iguana Surf",
+        "source": "iguana-contact",
+        "note": "Пляжная точка встречи, занятия для новичков и подходящий размер доски.",
+        "phone": "+506 8800 7873",
+        "email": "reservations@iguanasurf.com",
+        "url": "https://wa.me/50688007873"
+      }
+    ],
+    "galleries": [
+      "wyndham-tamarindo-club"
+    ],
+    "nearby": [
+      "tamarindo-surf",
+      "tamarindo-estuary-kayak",
+      "tamarindo-langosta-pedelec-6"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-279-dec12h"
+    ]
+  },
+  "pinilla-jw-mansita": {
+    "stops": [
+      {
+        "point": "jw-mansita-complex",
+        "role": "Ориентир у отеля",
+        "note": "Точка отеля у бухты Мансита. Въезд на территорию, прокат и пляжный клуб находятся в разных местах."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Когда едете с детьми",
+        "text": "У гостиницы есть семейная программа и бассейн. Спросите про возраст, язык, присутствие родителя и длительность конкретного занятия. Утренняя съёмка в двух соцсетях относится к одной публикации.",
+        "sources": [
+          "pinilla-marriott-mansita",
+          "publisher-jw-marriott-guanacaste-activities",
+          "ig-stay-352-dec12h",
+          "fb-stay-345-dec12h"
+        ]
+      },
+      {
+        "title": "Куда поехать с велосипедом",
+        "text": "Откройте карточку проката или тропу Guiri Guiri. Уточните сухость покрытия, время возврата и наличие шлемов. Спросите, есть ли место для хранения велосипеда и разрешена ли зарядка.",
+        "sources": [
+          "bikecraft-pinilla",
+          "pinilla-guiri-guiri-trail-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "JW Marriott Guanacaste · приём гостей",
+        "source": "pinilla-marriott-mansita",
+        "note": "Уточните условия Family by JW и список имён для КПП.",
+        "phone": "+506 2681 2000",
+        "url": "https://www.marriott.com/en-us/hotels/sjojw-jw-marriott-guanacaste-beach-resort/overview/"
+      },
+      {
+        "name": "BikeCraft · прокат и мастерская",
+        "source": "bikecraft-shop",
+        "note": "Назовите рост, уровень, дату и нужный тип велосипеда. Уточните состояние троп и допуск личного e-MTB.",
+        "phone": "+506 8918 6534",
+        "email": "info@bikecraftcr.com"
+      }
+    ],
+    "galleries": [
+      "pinilla-marriott-mansita",
+      "publisher-jw-marriott-guanacaste-activities"
+    ],
+    "nearby": [
+      "pinilla-emtb",
+      "pinilla-guiri-guiri-trail",
+      "hacienda-pinilla-avellanas-club",
+      "pinilla-las-melinas"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-352-dec12h",
+      "fb-stay-345-dec12h"
+    ]
+  },
+  "conchal-w-latitud-dinner": {
+    "stops": [
+      {
+        "point": "w-conchal-resort",
+        "role": "Ориентир у отеля",
+        "note": "Метка комплекса W. В заповедную зону и ресторан могут вести разные въезды. Получите указания от стойки."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что заказать",
+        "text": "Подборка блюд от 10 декабря даёт представление о подаче. На странице ресторана опубликованы вечерние интервалы 18:00–22:00. Проверьте свой день, аллергенные продукты, детское меню и стоимость ужина.",
+        "sources": [
+          "conchal-w-latitud",
+          "ig-stay-358-dec12h"
+        ]
+      },
+      {
+        "title": "Вместо длинного выезда",
+        "text": "Сохраните карточки местных троп и официального посещения резервата. Команда гостиницы отдельно показывает отдых у бассейна. Спросите, какой бассейн доступен детям вашего возраста.",
+        "sources": [
+          "publisher-w-costa-rica-reserva-conchal",
+          "ig-stay-381-dec12h",
+          "conchal-refugio-sinac"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "W · Latitud 10° Norte",
+        "source": "conchal-w-latitud",
+        "note": "Закажите стол и уточните возможность въезда без проживания.",
+        "phone": "+506 2654 3600",
+        "url": "https://www.marriott.com/es/dining/restaurant-bar/lirwh-w-costa-rica-reserva-conchal/6469204-latitud-10-norte.mi"
+      }
+    ],
+    "galleries": [
+      "publisher-w-costa-rica-reserva-conchal",
+      "ig-stay-358-dec12h"
+    ],
+    "nearby": [
+      "conchal-refugio-visit",
+      "conchal-reserva-five-trails",
+      "conchal",
+      "brasilito-conchal-horse"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "san-jose-barcelo-uruca": {
+    "stops": [
+      {
+        "point": "barcelo-city-area",
+        "role": "Ориентир у отеля",
+        "note": "Загородный по виду комплекс в черте столицы. Для встречи у аэропорта SJO нужен отдельный ориентир."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Уточнить до поездки",
+        "text": "Отправьте номер рейса, терминал, возраст детей, число чемоданов и потребность в детском кресле. Получите ответ с точкой встречи и временем. Для семейных комнат спросите о разделении спальных зон.",
+        "sources": [
+          "barcelo-uruca-hotel",
+          "barcelo-uruca-premium",
+          "fb-stay-448-dec12h"
+        ]
+      },
+      {
+        "title": "Куда отвезти детей",
+        "text": "У парка отдельное расписание, у аттракционов есть ограничения по росту. Посмотрите правила до покупки входа. Если погода меняется, проверьте время сеансов в детском музее.",
+        "sources": [
+          "fb-stay-335-dec12h",
+          "san-jose-parque-height-rules",
+          "sj-kids-museum-visit"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Barceló San José",
+        "source": "barcelo-uruca-hotel",
+        "note": "Запросите трансфер, часы бассейна и условия семейного номера.",
+        "phone": "+506 2220 2034",
+        "email": "sanjose@barcelo.com",
+        "url": "https://www.barcelo.com/es-cr/barcelo-san-jose/"
+      }
+    ],
+    "galleries": [
+      "barcelo-uruca-hotel",
+      "barcelo-uruca-premium"
+    ],
+    "nearby": [
+      "san-jose-parque-diversiones",
+      "san-jose-museo-ninos-interactive"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "catalinas-chameleon-villa": {
+    "stops": [
+      {
+        "point": "chameleon-las-catalinas",
+        "role": "Ориентир у отеля",
+        "note": "Точка гостиницы на склоне. Уточните вход с парковки и трансфер вниз к посёлку."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Пляж, лошади или MTB",
+        "text": "Спросите у консьержа, сколько времени займёт путь к началу прогулки, и попросите отдельные подтверждения для конной программы, проката и посещения сети троп. Уточните правила возврата до закрытия.",
+        "sources": [
+          "chameleon-la-estancia",
+          "catalinas-danta-pass-trail-rules"
+        ]
+      },
+      {
+        "title": "Что стоит перепроверить",
+        "text": "В подборке есть ролик с бассейном, а также фото закрытого ужина. Акция до 3 декабря закончилась. Другие скидки относятся к выбранным датам. Проверьте итог с налогами, точный вид с террасы и возможность частного события в вечер вашего приезда.",
+        "sources": [
+          "ig-stay-547-dec12h",
+          "fb-stay-475-dec12h",
+          "ig-stay-556-dec12h",
+          "chameleon-lc-host"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Casa Chameleon · программы гостей",
+        "source": "chameleon-la-estancia",
+        "note": "Спросите о визите без проживания, языке гида, цене и месте знакомства с лошадьми.",
+        "phone": "+506 2103 1212",
+        "url": "https://www.casachameleonhotels.com/las-catalinas/",
+        "email": "info@casachameleonhotels.com"
+      }
+    ],
+    "galleries": [
+      "chameleon-lc-host",
+      "ig-stay-556-dec12h"
+    ],
+    "nearby": [
+      "las-catalinas-estancia-horse",
+      "las-catalinas-la-cresta-23",
+      "catalinas-mtb-25"
+    ],
+    "connectStops": false,
+    "videos": [
+      "ig-stay-547-dec12h"
+    ]
+  },
+  "arenilla-secrets-papagayo": {
+    "stops": [
+      {
+        "point": "arenilla-papagayo-hotel",
+        "role": "Ориентир у отеля",
+        "note": "Метка комплекса у Аренильи. Уточните въезд от Playa Panamá и внутреннюю доставку к корпусу."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Стол у плиты",
+        "text": "В декабрьской публикации показано приготовление при гостях в Himitsu. Уточните число мест на конкретный сеанс, дресс-код и возможность учесть аллергию. Вход посетителей без номера согласуйте с отелем.",
+        "sources": [
+          "papagayo-secrets-himitsu",
+          "fb-stay-400-dec12h"
+        ]
+      },
+      {
+        "title": "План на утро",
+        "text": "Бассейн показан на странице отеля. Морскую экскурсию бронируйте отдельно и попросите её организатора прислать точку посадки. На карту гостиницы для посадки на судно ориентироваться нельзя.",
+        "sources": [
+          "papagayo-secrets-hyatt",
+          "fb-stay-338-dec12h",
+          "mangroove-azul-experience"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Secrets Papagayo · гостиница",
+        "source": "papagayo-secrets-hyatt",
+        "note": "Уточните размещение, запись в Himitsu и трансфер.",
+        "phone": "+506 2672 0000",
+        "url": "https://www.hyatt.com/secrets/es-ES/sepcr-papagayo-costa-rica"
+      },
+      {
+        "name": "El Mangroove · Azul Ocean Adventures",
+        "source": "mangroove-azul-experience",
+        "note": "Уточните маршрут, выход без проживания, возраст, размещение на борту и отмену из-за моря.",
+        "phone": "+506 2105 7575",
+        "url": "https://www.marriott.com/en-us/hotels/lirel-el-mangroove-autograph-collection/experiences/"
+      }
+    ],
+    "galleries": [
+      "papagayo-secrets-hyatt",
+      "papagayo-secrets-himitsu"
+    ],
+    "nearby": [
+      "panama-azul-ocean-boat",
+      "panama-azul-sport-fishing",
+      "panama-culebra-beach"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "lindora-cahuita-chiquita-kayak-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и возвращение",
+        "note": "Terrazas Lindora. К расчёту добавьте дорогу от дома и остановки."
+      },
+      {
+        "point": "alouatta-cahuita-lodge",
+        "role": "Лагерь и встреча с инструкторами · Alouatta",
+        "note": "Подъезд по Calle Río Suárez. Для крупной машины попросите схему разворота.",
+        "name": "Alouatta Lodge · Calle Río Suárez",
+        "source": "alouatta-cahuita-car-camper",
+        "coords": [
+          9.7215936,
+          -82.8396717
+        ]
+      },
+      {
+        "point": "cahuita-kelly",
+        "role": "Вход Playa Blanca",
+        "note": "Kelly Creek на стороне посёлка Кауита.",
+        "name": "Kelly Creek · вход Playa Blanca",
+        "source": "osm-cr-points",
+        "coords": [
+          9.736124,
+          -82.83914
+        ]
+      },
+      {
+        "point": "hotel-aguas-claras-pin",
+        "role": "Ориентир у отеля",
+        "note": "Метка гостиницы в Пунта-Коклес. Машину оставьте у отеля, к морю ведёт дорожка через территорию."
+      },
+      {
+        "point": "punta-uva-shore-area",
+        "role": "Район Punta Uva · береговой ориентир",
+        "note": "Проверьте, где собирается ваша группа, поскольку операторы назначают разные точки.",
+        "name": "Punta Uva · береговой ориентир",
+        "source": "osm-cr-points",
+        "coords": [
+          9.641637,
+          -82.688293
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как считать ночёвки",
+        "text": "На первую ночь запросите у Alouatta цену на взрослых, детей и автомобиль с развёрнутой крышей. Справочник приводит ₡5 000 за человека. Для следующих двух ночей сравните итог за бунгало с завтраками. Уточните по каждому адресу время заселения и возврат при закрытии дороги.",
+        "sources": [
+          "alouatta-cahuita-roof-listed",
+          "cocles-aguas-included",
+          "cocles-aguas-family"
+        ]
+      },
+      {
+        "title": "Вариант при дожде",
+        "text": "До въезда на грунтовку уточните её состояние. Если план меняется, сначала получите подтверждение номера у лоджа или выезда в Коклес на день раньше. При отмене речной части оставьте день для отдыха под крышей и перенесите прогулку по согласованию с гидом.",
+        "sources": [
+          "alouatta-cahuita-car-camper",
+          "cocles-aguas-faq",
+          "punta-uva-caribesur-kayak"
+        ]
+      },
+      {
+        "title": "Если семья хочет ехать на велосипедах",
+        "text": "У Aguas Claras есть прогулочные велосипеды. В отдельной карточке путь длиннее, старт от кафе. Для детей сначала проверьте ростовку и возможность избежать движения по общей дороге. В автомобильный трек включена поездка к берегу, без веломаршрута и речной линии.",
+        "sources": [
+          "aguas-claras-cocles-punta-uva",
+          "cocles-aguas-family"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Alouatta Lodge & Canopy",
+        "source": "alouatta-cahuita-contact-map",
+        "note": "Площадка для camper, подвод электричества и запись на лесную программу.",
+        "phone": "+506 8721 2991",
+        "url": "https://alouattalodgeandcanopy.com/contacto/",
+        "email": "alouattalodge.canopy@gmail.com"
+      },
+      {
+        "name": "SINAC · Parque Nacional Cahuita",
+        "source": "cahuita-map",
+        "note": "Секторы Playa Blanca и Puerto Vargas, проход, вода и доступ к тропе.",
+        "phone": "+506 2755 0302",
+        "email": "aclac.pncahuita@sinac.go.cr"
+      },
+      {
+        "name": "Hotel Aguas Claras · бронирование",
+        "source": "cocles-aguas-faq",
+        "note": "Уточните возраст детей, число кроватей, итоговый тариф и время заезда.",
+        "phone": "+506 2106 7340",
+        "url": "https://hotelaguasclaras.com/rates/"
+      },
+      {
+        "name": "Caribe Sur · речная прогулка в Пунта-Ува",
+        "source": "punta-uva-caribesur-kayak",
+        "note": "Точная точка встречи, погодная замена, размеры жилетов и длительность.",
+        "phone": "+506 8583 7749",
+        "url": "https://caribesurcr.com/tour-item/sloth-and-kayak-tour/"
+      }
+    ],
+    "galleries": [
+      "cocles-aguas-family",
+      "punta-uva-caribesur-kayak"
+    ],
+    "nearby": [
+      "alouatta-cahuita-roof",
+      "cahuita-trail",
+      "cocles-aguas-claras-family",
+      "punta-uva-local-kayak",
+      "cocles-punta-uva-bike-kayak"
+    ],
+    "connectStops": false,
+    "line": "lindora-cahuita-chiquita-kayak-4-stages",
+    "videos": [
+      "film-ict-cahuita-reef",
+      "punta-uva-kayak-video",
+      "cocles-aguas-films"
+    ]
+  },
+  "lindora-higueron-belmar-savia-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и возвращение",
+        "note": "Terrazas Lindora. К расчёту добавьте дорогу от дома и остановки."
+      },
+      {
+        "point": "st-elena",
+        "role": "Перед заездом · запасы и связь",
+        "note": ""
+      },
+      {
+        "point": "camp-higueron-pin",
+        "role": "Пин кемпинга · место у ворот уточните",
+        "note": ""
+      },
+      {
+        "point": "savia-belmar-entry",
+        "role": "Ориентир у отеля",
+        "note": "Это здание Hotel Belmar. Лесной участок и дальнейшую доставку согласуйте с командой SAVIA."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Палатка и ветер",
+        "text": "Справочник указывает ₡5 000 либо $10 за человека. Узнайте тариф на ночь, доступ к горячей воде, цену дров и часы тишины. При сильном ветре уточните нижнюю площадку или номер в посёлке до выезда из Санта-Элены.",
+        "sources": [
+          "higueron",
+          "higueron-owner"
+        ]
+      },
+      {
+        "title": "С подростками",
+        "text": "Уточните допустимый возраст и альтернативу высотной части программы у фикуса. Если выбираете наблюдение за птицами, запросите счёт с указанием, входит ли оно в бронь. Понадобятся закрытая обувь, ветровка и сухой комплект на утро.",
+        "sources": [
+          "belmar-bird-quest",
+          "savia-hotel-belmar-nightfall",
+          "belmar-family-rooms"
+        ]
+      },
+      {
+        "title": "Границы трека",
+        "text": "На карте отмечена дорожная точка Hotel Belmar. Вечернюю прогулку и ранний выход запрашивайте раздельно. Маршрут трансфера в лес и места наблюдения определяет команда SAVIA.",
+        "sources": [
+          "publisher-hotelbelmar-net",
+          "belmar-bird-quest"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping Higuerón",
+        "source": "higueron-owner",
+        "note": "Бронь и геометка ворот. Сообщите высоту машины, размер палатки и ожидаемое время заезда.",
+        "url": "https://wa.me/50683735808",
+        "phone": "+506 8373 5808"
+      },
+      {
+        "name": "Hotel Belmar · запись и размещение",
+        "source": "publisher-hotelbelmar-net",
+        "note": "Сообщите число гостей и возраст детей, попросите единый расчёт номера и Bird Quest.",
+        "phone": "+506 8953 6084",
+        "whatsapp": "https://wa.me/50689536084",
+        "email": "info@hotelbelmar.net",
+        "url": "https://www.hotelbelmar.net/experiences/bird-quest"
+      },
+      {
+        "name": "SAVIA / Hotel Belmar · запись и встреча",
+        "source": "savia-monteverde-owner",
+        "note": "Уточните группу, лесной трансфер, канатный участок и возможность выхода без подъёма.",
+        "phone": "+506 2645 5201",
+        "whatsapp": "https://wa.me/50685043231",
+        "email": "info@hotelbelmar.net"
+      }
+    ],
+    "galleries": [
+      "belmar-family-rooms",
+      "savia-hotel-belmar-photo-story"
+    ],
+    "nearby": [
+      "higueron-roof",
+      "monteverde-belmar-birds",
+      "monteverde-savia-ficus-nightfall",
+      "monteverde-finca-madre-tierra"
+    ],
+    "connectStops": false,
+    "line": "lindora-higueron-belmar-savia-3-stages",
+    "videos": [
+      "higueron-overland-photo-video",
+      "ig-stay-432-dec12h"
+    ]
+  }
+}

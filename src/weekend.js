@@ -160,6 +160,20 @@ export function matchingOutings(camp, byId, criteria) {
   });
 }
 
+export const lodgingLimits = {
+  15: "Номер до 15 мин", 30: "Номер до 30 мин", 45: "Номер до 45 мин",
+};
+
+export function matchingLodging(camp, byId, criteria) {
+  if (!camp.nearbyLodging || camp.dossier?.accessNotice) return [];
+  return camp.nearbyLodging.filter(link => {
+    const place = byId.get(link.id);
+    if (!place || place.dossier?.accessNotice || link.minutes > (criteria.lodgingMax || 45)) return false;
+    if (criteria.outing.audience && !place.audience.includes(criteria.outing.audience)) return false;
+    return scheduleStatus(place, criteria.date) !== "closed";
+  });
+}
+
 export const campTripDays = {
   any: "Есть поездка по дням", two: "Поездка на 2 дня", three: "Поездка на 3 дня",
   four: "Поездка на 4 дня", five: "Поездка на 5 дней", long: "Поездка на 6+ дней",
@@ -178,6 +192,7 @@ export function matchingCampTrips(camp, byId, criteria) {
 export function weekendCriteria(params) {
   const outing = outingCriteria(params);
   const campTrip = option(params, "campTrip", campTripDays);
+  const lodgingMax = Number(option(params, "lodgingMax", lodgingLimits)) || null;
   const selected = option(params, "campSleep", pitchSleep);
   const roofProof = selected === "tent" ? "" : option(params, "roofProof", roofProofLabels);
   const sleep = roofProof ? "roof" : selected;
@@ -192,8 +207,8 @@ export function weekendCriteria(params) {
   const date = calendarDay(params.get("date"));
   return {
     sleep, roofProof, fire, privacy, access, amenities, price, guests,
-    outing, campTrip,
-    strictCamp: Boolean(campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
+    outing, campTrip, lodgingMax,
+    strictCamp: Boolean(lodgingMax || campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     bikeAccess: option(params, "bikeAccess", bikeAccessLabels),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,

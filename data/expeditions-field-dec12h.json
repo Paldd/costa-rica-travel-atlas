@@ -1,0 +1,263 @@
+[
+  {
+    "id": "lindora-cahuita-chiquita-kayak-4",
+    "kind": "trip",
+    "region": "caribbean",
+    "regions": [],
+    "title": "Кауита и Пунта-Ува · палатка, бунгало и каяк за 4 дня",
+    "native": "Lindora · Alouatta · Kelly Creek · Aguas Claras · Punta Uva",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "hiking",
+      "beach",
+      "wildlife",
+      "kayak"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "alouatta-cahuita-car-camper",
+      "alouatta-cahuita-contact-map",
+      "alouatta-cahuita-roof-listed",
+      "drive-osrm-fossgis",
+      "cahuita",
+      "cocles-aguas-family",
+      "aguas-claras-activity-index",
+      "punta-uva-caribesur-kayak",
+      "punta-uva-sloth-point",
+      "cocles-aguas-included",
+      "cocles-aguas-faq",
+      "ict-caribe",
+      "aguas-claras-cocles-punta-uva"
+    ],
+    "summary": "Одна ночь под деревьями у Кауиты, затем две в бунгало у моря. Машину с палаткой достаточно собрать один раз. С детьми на воду выезжаем отдельно от длинного обратного перегона.",
+    "plan": "Первый день отведите на переезд и лагерь. Второй начните с короткой лесной прогулки, третий посвятите каяку. На четвёртый возвращайтесь через Лимон.",
+    "conditions": "Палатку на крыше у Alouatta упоминает справочник. Подтвердите место у лоджа. Для ребёнка согласуйте размер жилета и допуск к речной программе. Состояние реки оценивает гид.",
+    "distance": 483.6,
+    "stages": [
+      {
+        "day": 1,
+        "title": "От Линдоры к лагерю Alouatta",
+        "note": "Дорога 216,9 км, около 3 ч 24 мин без пробок и остановок. Выехать с запасом на Ruta 32 и обед. До съезда на Calle Río Suárez позвонить в лодж. Сначала согласовать ровное место и доступ к душу, затем раскладывать палатку.",
+        "stops": [
+          "alouatta-cahuita-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "alouatta-cahuita-lodge"
+        ],
+        "sources": [
+          "alouatta-cahuita-car-camper",
+          "alouatta-cahuita-contact-map",
+          "alouatta-cahuita-roof-listed",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-chiquita-kayak-4-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро в Кауите и переезд в бунгало",
+        "note": "Дорога 23,6 км, около 0 ч 36 мин без пробок и остановок. Собрать лагерь и подъехать к сектору Келли-Крик. Для возврата к машине выбрать прогулку по открытой части тропы туда и обратно. Обед в посёлке, затем дорога в Aguas Claras на две ночи.",
+        "stops": [
+          "alouatta-cahuita-roof",
+          "cahuita-trail",
+          "cocles-aguas-claras-family"
+        ],
+        "points": [
+          "alouatta-cahuita-lodge",
+          "cahuita-kelly",
+          "hotel-aguas-claras-pin"
+        ],
+        "sources": [
+          "cahuita",
+          "cocles-aguas-family",
+          "aguas-claras-activity-index",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-chiquita-kayak-4-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Речная прогулка в Пунта-Ува",
+        "note": "Дорога 9,0 км, около 0 ч 17 мин без пробок и остановок. Это автомобильный вариант до ориентира у побережья и обратно. Точную точку встречи сообщит гид. На воде ориентируйтесь на проводника. После прогулки вернуть снаряжение и заехать на обед в Коклес.",
+        "stops": [
+          "cocles-aguas-claras-family",
+          "punta-uva-local-kayak"
+        ],
+        "points": [
+          "hotel-aguas-claras-pin",
+          "punta-uva-shore-area"
+        ],
+        "sources": [
+          "cocles-aguas-family",
+          "punta-uva-caribesur-kayak",
+          "punta-uva-sloth-point",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-chiquita-kayak-4-drive-3"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Пляжная дорожка и обратный путь",
+        "note": "Дорога 234,2 км, около 4 ч 48 мин без пробок и остановок. После завтрака можно пройти к морю от отеля. Перед выездом проверить сообщения о состоянии Ruta 32, заправиться и добавить к расчёту остановку на обед.",
+        "stops": [
+          "cocles-aguas-claras-family"
+        ],
+        "points": [
+          "hotel-aguas-claras-pin",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "cocles-aguas-included",
+          "cocles-aguas-faq",
+          "ict-caribe",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-chiquita-kayak-4-drive-4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-higueron-belmar-savia-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "regions": [],
+    "title": "Монте-Верде · лагерь над облаками, SAVIA и ночь в Belmar",
+    "native": "Lindora · Santa Elena · Higuerón · Hotel Belmar · SAVIA",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "forest",
+      "views",
+      "wildlife",
+      "hiking"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "higueron-owner",
+      "higueron",
+      "higueron-finca-modelo-map",
+      "drive-osrm-fossgis",
+      "belmar-family-rooms",
+      "savia-hotel-belmar-nightfall",
+      "belmar-bird-quest",
+      "publisher-hotelbelmar-net"
+    ],
+    "summary": "Два разных утра в горах. Первое с видом от машины с крышной палаткой, второе с проводником, который помогает искать птиц под кронами.",
+    "plan": "На первую ночь нужен подтверждённый участок и 4×4, на вторую номер у точки встречи. Если тяжело вставать рано, выберите только вечерний выход и оставьте утро для завтрака.",
+    "conditions": "У Higuerón есть выделенные места для костра. Право на личный очаг и разведение огня при ветре нужно согласовать. Не выезжайте на крутой подъём без подтверждения хозяев.",
+    "distance": 274.0,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Санта-Элена и лагерь на гребне",
+        "note": "Дорога 135,0 км, около 3 ч 16 мин без пробок и остановок. В центре Санта-Элены купить воду, еду и связаться с хозяевами. Приехать по свету на 4×4. Спросить про участок за деревьями, ровную поверхность и текущие правила огня.",
+        "stops": [
+          "higueron-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "st-elena",
+          "camp-higueron-pin"
+        ],
+        "sources": [
+          "higueron-owner",
+          "higueron",
+          "higueron-finca-modelo-map",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-higueron-belmar-savia-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "С гребня в Hotel Belmar",
+        "note": "Дорога 5,7 км, около 0 ч 13 мин без пробок и остановок. Собрать сухое снаряжение отдельно от тента. Уточнить, когда примут багаж. На вечер по записи выбрать прогулку к фикусу или спокойный ужин с видом. Одну ночь провести в гостинице.",
+        "stops": [
+          "higueron-roof",
+          "monteverde-belmar-birds",
+          "monteverde-savia-ficus-nightfall"
+        ],
+        "points": [
+          "camp-higueron-pin",
+          "savia-belmar-entry"
+        ],
+        "sources": [
+          "higueron-owner",
+          "belmar-family-rooms",
+          "savia-hotel-belmar-nightfall",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-higueron-belmar-savia-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Птицы в облачном лесу и спуск в долину",
+        "note": "Дорога 133,3 км, около 2 ч 48 мин без пробок и остановок. При подтверждённой записи на Bird Quest быть готовыми к 06:30. Четыре часа программы с трансфером не входят в автомобильный расчёт. Проверить время сдачи комнаты и отправиться в Линдору после обеда.",
+        "stops": [
+          "monteverde-belmar-birds"
+        ],
+        "points": [
+          "savia-belmar-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "belmar-bird-quest",
+          "publisher-hotelbelmar-net",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-higueron-belmar-savia-3-drive-3"
+        ]
+      }
+    ]
+  }
+]

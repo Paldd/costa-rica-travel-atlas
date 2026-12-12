@@ -6,13 +6,13 @@ import {
 } from "lucide-react";
 import {
   accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
-  lodging, mapsLink, nearbySearch, postTopics, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
+  lodging, mapsLink, nearbySearch, postTopics, publisherCards, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
-  campTripDays, checkedOn, departurePoints, driveDuration, matchingCampTrips, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  campTripDays, checkedOn, departurePoints, driveDuration, lodgingLimits, matchingCampTrips, matchingLodging, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   bikeAccessLabels, upcomingFriday, weekendCriteria,
 } from "./weekend.js";
-import { CampOutings, OutingFilters } from "./CampOutings.jsx";
+import { CampOutings, NearbyLodging, OutingFilters } from "./CampOutings.jsx";
 import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
 import { addRouteToTrip, editTrip, initialTripPlans, newTrip, resolveTripRoutes, saveTripPlans, selectNewTrip } from "./tripPlans.js";
 import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
@@ -192,6 +192,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     ["Палатка на крыше", { campSleep: "roof" }],
     ["Поездки по дням с палаткой на крыше", { kind: "trip", sleep: "roof", detail: "line" }],
     ["Автопалатка и костёр", { campSleep: "roof", campFire: "allowed", sort: "drive" }],
+    ["Палатка на крыше и отель до 30 мин", { campSleep: "roof", lodgingMax: "30", sort: "drive" }],
     ["С крышей на выходные · e-bike до 30 мин", { campSleep: "roof", outing: "ebike", outingMax: "30", sort: "drive" }],
     ["Крышная палатка + личное кострище", { campSleep: "roof", campFire: "private" }],
     ["В пятницу · пешком 15–20 км · до часа от Линдоры", {
@@ -367,8 +368,10 @@ function SearchFilters({ query, setQuery, active, nearby }) {
         </label>
       </div>
       <div className="camp-filter-fields">
+        <SelectFilter filter={{ key: "lodgingMax", label: "Запасной ночлег", options: lodgingLimits }} query={query} change={change} />
         <SelectFilter filter={{ key: "campTrip", label: "Поездки через кемпинг", options: campTripDays }} query={query} change={change} />
       </div>
+      {weekend.lodgingMax && <p className="weekend-hint">Показаны кемпинги с отелем или домиком в пределах выбранного времени на машине. Учитываем состав поездки. Наличие номеров уточните у хозяев.</p>}
       {weekend.campTrip && <p className="weekend-hint">Кемпинг входит в план поездки. Условия площадки относятся к этой остановке. Если выбираете занятия поблизости, их можно добавить отдельно.</p>}
       <OutingFilters query={query} change={change} />
       <fieldset className="camp-amenities">
@@ -434,6 +437,7 @@ function SaveButton({ row, saved, toggle, large = false }) {
 function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outingIndex }) {
   const dayChoices = weekend.outing.active && matchingOutings(row, outingIndex, weekend.outing);
   const tripChoices = weekend.campTrip && matchingCampTrips(row, outingIndex, weekend);
+  const lodgingChoices = weekend.lodgingMax && matchingLodging(row, outingIndex, weekend);
   const photo = photoFor(row);
   const [failedPhoto, setFailedPhoto] = useState(null);
   const activity = mainActivity(row);
@@ -467,6 +471,11 @@ function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outing
         </span>}
       </div>
       <p>{row.summary}</p>
+      {lodgingChoices?.length > 0 && <div className="outing-preview lodging-preview">
+        <strong>Запасной ночлег · {driveDuration(lodgingChoices[0].minutes)}</strong>
+        <a href={urlFor("place", context, lodgingChoices[0].id)}>{outingIndex.get(lodgingChoices[0].id).title}</a>
+        <a href={urlFor("place", context, row.id)}>Открыть кемпинг и варианты ночлега · {lodgingChoices.length}</a>
+      </div>}
       {tripChoices?.length > 0 && <div className="outing-preview camp-trip-preview">
         <strong>Поездки через кемпинг · {tripChoices.length}</strong>
         <a href={urlFor("place", context, tripChoices[0].id)}>{tripChoices[0].title}</a>
@@ -678,7 +687,9 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
   const inTrip = activePlan?.days.some(day => day.entries.some(entry => entry.recordId === row.id));
   const byId = new Map(atlas.records.map(r => [r.id, r]));
   const dossier = row.dossier;
-  const campTrips = matchingCampTrips(row, byId, weekendCriteria(query));
+  const criteria = weekendCriteria(query);
+  const campTrips = matchingCampTrips(row, byId, criteria);
+  const lodgingOptions = matchingLodging(row, byId, criteria);
   const line = atlas.lines?.[dossier?.line];
   const stats = [
     [Clock3, "Длительность", durationLabel(row.days) + (row.distance ? ` · ${String(row.distance).replace(".", ",")} км` : "")],
@@ -740,6 +751,8 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         <span>{durationLabel(trip.days)} · {trip.sleep.map(code => lodging[code]).join(" · ")}</span>
       </li>)}</ul>
     </section>}
+    <NearbyLodging key={"lodging-" + row.id + query.toString()} camp={row} links={lodgingOptions} byId={byId}
+      sources={atlas.sources} linkTo={id => urlFor("place", route.filters, id)} />
     {row.outings?.length > 0 && <CampOutings key={row.id + query.toString()} camp={row} byId={byId} query={query}
       sources={atlas.sources} linkTo={id => urlFor("place", route.filters, id)} create={useTemplate} />}
     {dossier?.stops.length > 0 && <NearbyControls key={row.id} row={row} />}
@@ -935,20 +948,6 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
     {filtered.length > limit && <button className="button secondary" type="button"
       onClick={() => setLimit(value => value + 12)}>Ещё публикации</button>}
   </details>;
-}
-
-// Keep references to the publisher's website separate from evidence in a specific post.
-function publisherCards(atlas) {
-  const hosts = new Map(Object.values(atlas.sources).map(source =>
-    [source.id, new URL(source.url).hostname.toLowerCase().replace(/^www\./, "")]));
-  const sites = new Map(atlas.social.profiles.filter(row => row.publisher).map(row =>
-    [hosts.get(row.publisher.site), []]));
-  for (const card of atlas.records) {
-    const references = [...card.sources, ...card.dossier.sections.flatMap(section => section.sources)];
-    for (const host of new Set(references.map(ref => hosts.get(ref)))) sites.get(host)?.push(card);
-  }
-  return new Map(atlas.social.profiles.filter(row => row.publisher).map(row =>
-    [row.url, sites.get(hosts.get(row.publisher.site))]));
 }
 
 function PublisherCardLinks({ cards, coverage, context }) {
@@ -1168,7 +1167,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   displayQuery.delete("view");
   const active = displayQuery.size > 0;
   const weekend = weekendCriteria(query);
-  const needIndex = weekend.outing.active || Boolean(weekend.campTrip);
+  const needIndex = weekend.outing.active || Boolean(weekend.campTrip || weekend.lodgingMax);
   const outingIndex = useMemo(() => needIndex ? new Map(atlas.records.map(row => [row.id, row])) : null, [atlas, needIndex]);
   const context = new URLSearchParams(query);
   if (page !== "catalog") context.set("from", page);

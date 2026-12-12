@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { ArrowUpRight, CarFront, ChevronDown, CalendarPlus } from "lucide-react";
-import { activities, chosenActivities, difficulty } from "./catalog.js";
+import { activities, audiences, chosenActivities, difficulty } from "./catalog.js";
 import { checkedOn, dayActivities, departurePoints, driveDuration, matchingOutings, matchingPitches,
   bikeAccessLabels, rideLabels, outingCriteria, pitchFire, pitchPrice, pitchSleepLabel, scheduleLabel, scheduleStatus, weekendCriteria } from "./weekend.js";
 
@@ -40,6 +40,39 @@ function directions(start, end) {
   const params = new URLSearchParams({ api: "1", origin: start.coords.join(","),
     destination: end.coords.join(","), travelmode: "driving" });
   return "https://www.google.com/maps/dir/?" + params;
+}
+
+export function NearbyLodging({ camp, links, byId, linkTo, sources }) {
+  const [expanded, setExpanded] = useState(false);
+  const start = camp.dossier.stops.find(stop => stop.point === camp.drive?.lindora?.point);
+  if (!links.length || !start) return null;
+  const shown = expanded ? links : links.slice(0, 2);
+  return <section className="camp-trips lodging-options">
+    <h2>Если понадобится номер · {links.length}</h2>
+    <p>Дорога от лагеря в одну сторону, без пробок. В дождь заложите запас. Позвоните заранее и уточните свободные номера, возраст детей и поздний заезд.</p>
+    <ul>{shown.map(link => {
+      const place = byId.get(link.id);
+      const end = place.dossier.stops.find(stop => stop.point === link.point);
+      const contact = place.dossier.contacts[0];
+      const children = place.audience.filter(id => ["family-small", "family-mid", "family-teen"].includes(id));
+      return <li key={link.id}>
+        <strong>≈ {roadLabel(link)}</strong>
+        <a href={linkTo(link.id)}>{place.title}</a>
+        <span>{children.length ? children.map(id => audiences[id]).join(" · ") : "В подборке для взрослых"}</span>
+        <p>{place.conditions}</p>
+        <div className="lodging-actions">
+          {contact.whatsapp && <a href={contact.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a>}
+          {contact.phone && <a href={"tel:" + contact.phone.replace(/[^+0-9]/g, "")}>{contact.phone}</a>}
+          {contact.url && <a href={contact.url} target="_blank" rel="noreferrer">Контакты и условия</a>}
+          <a href={directions(start, end)} target="_blank" rel="noreferrer">Дорога от лагеря ↗</a>
+        </div>
+        <small>До точки «{end.name}» · <a href={sources[link.source].url} target="_blank" rel="noreferrer">Расчёт {checkedOn(link.checked)}</a></small>
+      </li>;
+    })}</ul>
+    {links.length > 2 && <button type="button" aria-expanded={expanded} onClick={() => setExpanded(value => !value)}>
+      {expanded ? "Свернуть список" : "Другие варианты · " + (links.length - 2)}
+    </button>}
+  </section>;
 }
 
 function activityInfo(place, choice) {

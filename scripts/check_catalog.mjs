@@ -2,12 +2,12 @@ import { pitchCsv, pitchRows } from "../src/pitchTable.js";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  accessModes, activities, audiences, countries, difficulty, kinds, lodging, mapsLink, regions, resolveRecordId, sourceKinds, visibleRecords,
+  accessModes, activities, audiences, countries, difficulty, kinds, lodging, mapsLink, publisherCards, regions, resolveRecordId, sourceKinds, visibleRecords,
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
 import { distanceKm, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
-import { followingDay, matchingCampTrips, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
+import { followingDay, matchingCampTrips, matchingLodging, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -590,6 +590,38 @@ for (const item of atlas.social.postIndex) {
   assert(["video", "photo", "carousel", "post"].includes(item.format));
   if (item.source && item.format !== "post") assert.equal(atlas.sources[item.source].postFormat, item.format);
 }
+const rainyCamp = byId.get("alouatta-cahuita-roof");
+const fallbackPlaces = (filters, camp = rainyCamp, lookup = byId) =>
+  matchingLodging(camp, lookup, weekendCriteria(new URLSearchParams(filters))).map(link => link.id);
+assert(find({ campSleep: "roof", lodgingMax: 30 }).includes(rainyCamp));
+assert(!find({ campSleep: "roof", lodgingMax: 15 }).includes(rainyCamp));
+assert.equal(find({ lodgingMax: 99 }).length, records.length);
+assert(fallbackPlaces({ lodgingMax: 30 }).includes("negra-banana-azul-16"));
+assert(!fallbackPlaces({ lodgingMax: 30, audience: "family-mid" }).includes("negra-banana-azul-16"));
+assert(fallbackPlaces({ lodgingMax: 30, audience: "family-mid" }).includes("cocles-aguas-claras-family"));
+assert(!fallbackPlaces({}, { ...rainyCamp, dossier: { accessNotice: { status: "closed" } } }).length);
+assert(!fallbackPlaces({}, rainyCamp, new Map()).length);
+for (const camp of records.filter(row => row.nearbyLodging)) {
+  assert(camp.campsite && camp.drive.lindora.point);
+  const ids = new Set();
+  let previous = 0;
+  for (const road of camp.nearbyLodging) {
+    const stay = byId.get(road.id);
+    assert(!ids.has(stay.id) && stay.sleep.includes("lodge") && stay.access.includes("car"));
+    assert(stay.dossier.stops.some(stop => stop.point === road.point));
+    assert(stay.dossier.contacts.length && !stay.dossier.accessNotice && !camp.dossier.accessNotice);
+    assert(road.minutes >= previous && road.minutes <= 45 && road.meters >= 100);
+    assert(road.source in atlas.sources && /^\d{4}-\d{2}-\d{2}$/.test(road.checked));
+    previous = road.minutes;
+    ids.add(stay.id);
+  }
+}
+for (const [id, days] of [["lindora-higueron-belmar-savia-3", 3], ["lindora-cahuita-chiquita-kayak-4", 4]]) {
+  const route = byId.get(id);
+  assert.equal(route.stages.length, days);
+  assert(route.sleep.includes("roof") && route.sleep.includes("lodge"));
+  assert.equal(atlas.lines[route.dossier.line].stages.length, days);
+}
 const onlyParks = { campSleep: "roof", outing: "emtb", outingMax: 30, outingBike: "park" };
 assert(find(onlyParks).some(row => row.id === "avellanas-camp"));
 assert(!find(onlyParks).some(row => row.id === "retos-irazu"));
@@ -709,6 +741,14 @@ for (const platform of ["Instagram", "Facebook"]) {
     }
   });
 }
+const websites = publisherCards(atlas);
+const wHotels = websites.get("https://www.instagram.com/wcostarica/");
+assert(wHotels.some(place => place.id === "conchal-w-latitud-dinner"));
+assert(!wHotels.some(place => place.id === "pinilla-jw-mansita"));
+const properties = websites.get("https://www.facebook.com/BarceloSanJose");
+assert(properties.some(place => place.id === "san-jose-barcelo-uruca"));
+assert(!properties.some(place => place.id === "tambor-barcelo-family-shore"));
+assert(websites.get("https://www.facebook.com/SecretsPapagayo").some(place => place.id === "arenilla-secrets-papagayo"));
 const profilesWithSites = atlas.social.profiles.filter(row => row.publisher);
 const publications = atlas.social.postIndex;
 assert.equal(new Set(publications.map(post => post.url)).size, publications.length);

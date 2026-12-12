@@ -1,4 +1,4 @@
-import { matchingCampTrips, matchingOutings, matchingPitches, matchesWeekend, weekendCriteria } from "./weekend.js";
+import { matchingCampTrips, matchingLodging, matchingOutings, matchingPitches, matchesWeekend, weekendCriteria } from "./weekend.js";
 
 export const countries = { cr: "Коста-Рика", pa: "Панама", ni: "Никарагуа" };
 
@@ -219,7 +219,7 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
   const shape = filters.get("shape");
   const km = distanceLimits[filters.get("km")];
   const weekend = weekendCriteria(filters);
-  const outingIndex = weekend.outing.active || weekend.campTrip ? new Map(records.map(row => [row.id, row])) : null;
+  const outingIndex = weekend.outing.active || weekend.campTrip || weekend.lodgingMax ? new Map(records.map(row => [row.id, row])) : null;
   const results = records.filter(record => {
     if (nearby && !(nearby.km.get(record.id) <= nearby.radius)) return false;
     if (scope === "expeditions" && record.kind !== "trip") return false;
@@ -243,6 +243,7 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
     if (!hasMaterial(record, material)) return false;
     if (km && (record.distance === null || record.distance < km[0] || record.distance >= km[1])) return false;
     if (shape && record.dossier?.profile?.shape !== shape) return false;
+    if (weekend.lodgingMax && !matchingLodging(record, outingIndex, weekend).length) return false;
     if (weekend.campTrip && !matchingCampTrips(record, outingIndex, weekend).length) return false;
     if (weekend.outing.active && !matchingOutings(record, outingIndex, weekend.outing).length) return false;
     if (!matchesWeekend(record, weekend)) return false;
@@ -252,6 +253,40 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
   });
   if (nearby && filters.get("sort") !== "drive") results.sort((a, b) => nearby.km.get(a.id) - nearby.km.get(b.id));
   return results;
+}
+
+// Scope corporate hotel websites to the property named by the publisher.
+function publisherSite(value) {
+  const url = new URL(value);
+  const host = url.hostname.toLowerCase().replace(/^www\./, "");
+  const path = url.pathname.toLowerCase();
+  if (host === "marriott.com") {
+    const property = path.match(/\/(?:hotels|restaurant-bar|hws\/[a-z])\/([a-z0-9]{5})[-/]/)?.[1];
+    return property ? host + "/" + property : value;
+  }
+  if (host === "barcelo.com") {
+    const property = path.split("/").find(part => /^(barcelo|occidental|royal-hideaway|allegro)-/.test(part));
+    return property ? host + "/" + property : value;
+  }
+  if (host === "hyatt.com") {
+    const property = path.match(/\/([a-z0-9]{5})-/)?.[1];
+    return property ? host + "/" + property : value;
+  }
+  return host;
+}
+
+// Keep references to the publisher's website separate from evidence in a specific post.
+export function publisherCards(atlas) {
+  const hosts = new Map(Object.values(atlas.sources).map(source =>
+    [source.id, publisherSite(source.url)]));
+  const sites = new Map(atlas.social.profiles.filter(row => row.publisher).map(row =>
+    [hosts.get(row.publisher.site), []]));
+  for (const card of atlas.records) {
+    const references = [...card.sources, ...card.dossier.sections.flatMap(section => section.sources)];
+    for (const host of new Set(references.map(ref => hosts.get(ref)))) sites.get(host)?.push(card);
+  }
+  return new Map(atlas.social.profiles.filter(row => row.publisher).map(row =>
+    [row.url, sites.get(hosts.get(row.publisher.site))]));
 }
 
 const mapCountryNames = { cr: "Costa Rica", pa: "Panamá", ni: "Nicaragua" };
