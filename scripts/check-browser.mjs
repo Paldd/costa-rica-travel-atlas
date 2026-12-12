@@ -619,6 +619,16 @@ async function checkViewport(browser, width) {
     await fuelMap.getByRole("combobox").selectOption("lindora-grecia-miramar-monteverde-roof-5-day-3");
     await fuelMap.getByText(/Заправьтесь и возьмите воду до выезда/).waitFor();
     assert.equal(await layer.count(), 0);
+    await open("place/lindora-zarcero-ramon-1");
+    await page.getByRole("button", { name: "Взять за основу поездки" }).click();
+    const singleDay = page.locator(".trip-day");
+    await singleDay.getByRole("button", { name: "Карта дня" }).click();
+    assert.equal(await singleDay.count(), 1);
+    await singleDay.getByRole("checkbox", { name: /На карте и в GPX/ }).waitFor();
+    const dayFile = await exportText(planFile);
+    assert(dayFile.includes("Mi Gas Coyol") && dayFile.includes("Maxi Palí San Ramon"));
+    const dayGpx = await exportText(singleDay.getByRole("button", { name: "Скачать GPX", exact: true }));
+    assert.equal((dayGpx.match(/<trk>/g) || []).length, 1);
     await checkWidth();
     const lake = records.get("laguna-rio-cuarto-paddle");
     const notice = lake.dossier.accessNotice;

@@ -715,7 +715,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
           }}>
             {!inTrip && <Plus size={18} aria-hidden="true" />}{inTrip ? "Открыть поездку" : "Добавить в поездку"}
           </button>
-          {row.stages?.length > 1 && <button type="button" className="save-button save-wide" onClick={() => useTemplate(row)}>
+          {row.stages?.length > 0 && <button type="button" className="save-button save-wide" onClick={() => useTemplate(row)}>
             Взять за основу поездки
           </button>}
         </div>
