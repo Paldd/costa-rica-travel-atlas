@@ -1002,6 +1002,18 @@ assert.equal(fullPostCsv.trim().split("\r\n").length, joinedPosts.length + 1);
 assert(fullPostCsv.includes("https://example.org/atlas/#place/"));
 assert(fullPostCsv.includes("Нет данных Apify"));
 {
+  const mentions = joinedPosts.filter(collections.embedded[1]);
+  assert(mentions.length >= 47);
+  assert(mentions.some(post => post.places.includes("turrialba-las-colinas-chitaria")));
+  for (const post of mentions) {
+    const publisher = atlas.sources[post.embedded.publisher];
+    assert(publisher && post.places.length);
+    assert.match(post.embedded.checked, /^\d{4}-\d{2}-\d{2}$/);
+    const row = postCsv([post], atlas, "https://example.org/atlas/");
+    assert(row.includes(publisher.url) && row.includes(post.embedded.checked));
+  }
+}
+{
   const ideas = joinedPosts.filter(post => post.inspiration);
   assert(ideas.length >= 2);
   for (const { places, inspiration } of ideas) {

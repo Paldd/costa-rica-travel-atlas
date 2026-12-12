@@ -4,7 +4,22 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Выезды из Линдоры
+
+| Срок | План поездки | Ночёвки |
+| --- | --- | --- |
+| 2 дня | [Мачука и бассейн в Эспарсе](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-poza-olas-camp-2) | Poza Blanca с палаткой |
+| 2 дня | [SUP на Ангостуре и Читария](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-angostura-colinas-2) | Купол или шале Las Colinas |
+| 3 дня | [Buen Camino и 10 км по Piedra de Fuego](https://paldd.github.io/costa-rica-travel-atlas/#place/buen-camino-piedra-fuego-machuca-3) | Автопалатка, затем лодж |
+| 3 дня | [Пакуаре и e-MTB в Турриальбе](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-tres-equis-colinas-3) | Финка Tres Equis и купол |
+| 5 дней | [Ареналь с походом и лодкой](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-silencio-luna-camp-5) | Две ночи у озера и две в Casa Luna |
+| 7 дней | [Гарса, Гионес и Плая-Эрмоса](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-garza-hermosa-surf-bikes-7) | Три ночи в Mirella и три у моря в Bosque del Mar |
+
+На карте каждой поездки можно выбрать отдельный переезд. Условия размещения машины с палаткой и индивидуального огня сверяйте отдельно. Для [туров на велосипедах с детьми](https://paldd.github.io/costa-rica-travel-atlas/#place/guiones-nosara-family-beach-bikes) и [проката e-MTB в Носаре](https://paldd.github.io/costa-rica-travel-atlas/#place/guiones-nosara-electric-gravel-rent) есть разные карточки.
+
 ## Найти поездку по публикации
+
+[Публикации со ссылкой на статью или сайт](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&collection=embedded) можно открыть через «Где упомянуто». Дата рядом со ссылкой показывает, когда её видели на странице источника. Оригинал видео иногда требует входа.
 
 [Публикации Instagram и Facebook](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1) можно искать по названию, месту, ссылке или автору. Для первой поездки попробуйте [кемпинги с привязкой к карточке](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&topic=camping&linked=1). Кнопка «Скачать выборку CSV» сохраняет все найденные ссылки и связанные с ними маршруты.
 

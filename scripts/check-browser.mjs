@@ -431,6 +431,13 @@ async function checkViewport(browser, width) {
     const countPosts = count => library.getByText(`Найдено ${count} из ${allPostsCount}`, { exact: true }).waitFor();
     await countPosts(allPostsCount);
     const sourcePicker = library.getByRole("combobox", { name: "Источник публикации" });
+    const mentions = [...atlas.social.postIndex, ...extraPosts].filter(post => post.embedded);
+    await sourcePicker.selectOption("embedded");
+    await countPosts(mentions.length);
+    const mentionLink = library.getByRole("link", { name: /^Где упомянуто/ }).first();
+    await mentionLink.waitFor();
+    const publisherUrls = new Set(mentions.map(post => atlas.sources[post.embedded.publisher].url));
+    assert(publisherUrls.has(await mentionLink.getAttribute("href")));
     await sourcePicker.selectOption("extra");
     await countPosts(extraPosts.length);
     const extraPost = extraPosts.find(post => post.profiles.length && post.places.length && !post.published);

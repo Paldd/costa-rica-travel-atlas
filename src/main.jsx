@@ -856,6 +856,7 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
     const names = item.places.map(id => places.get(id)).map(p => p.title + " " + p.native);
     const suggestion = places.get(item.inspiration?.id);
     return [item.url, fold([item.url, source?.title, source?.scope, ...names,
+      atlas.sources[item.embedded?.publisher]?.title, atlas.sources[item.embedded?.publisher]?.url,
       item.inspiration?.note, suggestion?.title, suggestion?.native].join(" "))];
   })), [items, places, atlas.sources]);
   const topics = useMemo(() => Object.entries(postTopics).map(([id, title]) =>
@@ -966,6 +967,7 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
     <ul className="post-results">
       {filtered.slice(0, limit).map(item => {
         const source = atlas.sources[item.source];
+        const publisher = atlas.sources[item.embedded?.publisher];
         const sites = item.hasText && item.places.length ? [] : [...new Set(item.profiles.map(url =>
           atlas.sources[authors.get(url).publisher?.site]?.url).filter(Boolean))];
         return <li key={item.url}>
@@ -976,6 +978,8 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
           <External href={item.url}>{source?.title || item.profiles.map(url => authors.get(url).name).join(" · ")}</External>
           {item.externalAuthor && <span><External href={item.externalAuthor.url}>@{item.externalAuthor.handle}</External>
             {" "}· автор сверен {checkedOn(item.externalAuthor.checked)}</span>}
+          {publisher && <span><External href={publisher.url}>Где упомянуто · {publisher.title}</External>
+            {" "}· ссылка на странице сверена {checkedOn(item.embedded.checked)}</span>}
           {item.coauthorOnly && <span>Совместная публикация</span>}
           {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
           {item.hasText === false && <span>В выгрузке Apify нет подписи</span>}

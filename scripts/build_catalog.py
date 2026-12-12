@@ -274,8 +274,18 @@ def link_direct_posts(social, sources, source_keys, cards):
         if author:
             item["directChecked"] = post["checked"]
     social["additionalPosts"] = sorted(extra, key=lambda x: (x["published"], x.get("directChecked", "")), reverse=True)
-    for item in [*social["postIndex"], *extra]:
-        item["platform"] = apify_key(item["url"])[0]
+    # A publisher can link to a post without owning it or sharing its caption.
+    indexed = {apify_key(item["url"]): item for item in social["postIndex"] + extra}
+    for key, item in indexed.items():
+        item["platform"] = key[0]
+    for row in read_table(DATA / "post-embeds.tsv", ("source", "publisher", "checked")):
+        key = apify_key(sources[row["source"]]["url"])
+        post = indexed.get(key)
+        publisher = sources[row["publisher"]]["url"]
+        if (not post or "embedded" in post or not publisher.startswith("https://")
+                or re.search(r"(^|\.)(instagram|facebook)\.com$", host(publisher))):
+            raise ValueError(f"Invalid or duplicate publisher reference for {row['source']}")
+        post["embedded"] = dict(publisher=row["publisher"], checked=date.fromisoformat(row["checked"]).isoformat())
 
 
 def attach_travel_ideas(social, records, sources):

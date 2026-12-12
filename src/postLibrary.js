@@ -6,6 +6,7 @@ export const formatLabels = { video: "Видео", photo: "Фото", carousel: 
 export const collections = {
   apify: ["Выборка Apify", post => post.hasText !== null],
   direct: ["Ссылки из профилей", post => Boolean(post.directChecked)],
+  embedded: ["На сайтах и в статьях", post => Boolean(post.embedded)],
   extra: ["Вне Apify", post => post.hasText === null],
   external: ["Вне рейтинга авторов", post => !post.profiles.length],
 };
@@ -28,6 +29,7 @@ export function matchesAuthor(item, term, directProfile, authors) {
 
 export function provenance(post) {
   if (post.externalAuthor) return "Подпись в Instagram · автор вне рейтинга";
+  if (post.embedded && post.hasText === null && !post.directChecked) return "Ссылка со страницы источника";
   if (post.hasText === null) return post.directChecked ? "Ссылка из профиля" : "Автор не привязан к рейтингу";
   return post.directChecked ? "Apify и ссылка из профиля" : "Apify";
 }
@@ -45,6 +47,7 @@ export function postCsv(posts, atlas, baseUrl) {
     "Другая дата в реестре", "Прямая ссылка проверена", "Формат", "Подпись в Apify",
     "Темы", "По чему найдены темы", "Название", "Описание источника", "Места и маршруты", "Карточки", "Автор вне рейтинга", "Автор сверен",
     "Идея по теме", "Предложенный маршрут", "Почему предложили", "Проверка идеи",
+    "Страница с упоминанием", "Упоминание проверено",
   ], posts.map(post => {
     const source = atlas.sources[post.source];
     return [
@@ -59,6 +62,7 @@ export function postCsv(posts, atlas, baseUrl) {
       places.get(post.inspiration?.id),
       post.inspiration && new URL("#place/" + post.inspiration.id, baseUrl).href,
       post.inspiration?.note, post.inspiration?.checked,
+      atlas.sources[post.embedded?.publisher]?.url, post.embedded?.checked,
     ];
   }));
 }

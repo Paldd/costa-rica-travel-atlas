@@ -1,0 +1,834 @@
+[
+  {
+    "id": "lindora-poza-olas-camp-2",
+    "kind": "trip",
+    "title": "Из Линдоры на Мачуку · ночь в палатке и день на волнах",
+    "native": "San Mateo y Olas Grandes desde Lindora",
+    "level": "easy",
+    "days": 2,
+    "region": "centralpac",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "river",
+      "swim",
+      "relax",
+      "cafe"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "poza-camp-listing",
+      "field-dec12q-po0",
+      "field-dec12q-pm",
+      "drive-osrm-fossgis",
+      "field-dec12q-o1",
+      "field-dec12q-o2",
+      "field-dec12q-ofb"
+    ],
+    "summary": "Близкий выезд на одну ночь. В субботу можно посмотреть на заводь, поужинать в лагере и не собирать палатку до утра. В воскресенье вместо речного купания есть бассейн с волнами в Эспарсе.",
+    "plan": "Сначала подтвердите ночёвку в Poza Blanca и работу Olas Grandes. До лагеря около 47 км, оттуда до комплекса ещё 19 км. Из Эспарсы в Линдору около 66 км.",
+    "conditions": "Это две разные резервации. Осмотрите место выше берега, не рассчитывайте на костёр. В дождь пропустите заводь. У бассейна ребёнку нужен взрослый, который занят только присмотром.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → лагерь у Мачуки",
+        "note": "До лагеря около 50 минут без пробок. Получите назначенную площадку и оставьте запас светлого времени. Только в подходящую погоду спросите хозяев о пешем доступе к заводи. Метка заводи на карте не даёт права проезда.",
+        "stops": [
+          "poza-blanca-roof",
+          "san-mateo-poza-arcilla"
+        ],
+        "points": [
+          "lindora-public-start",
+          "poza-machuca-camp",
+          "poza-mateo-arcilla"
+        ],
+        "sources": [
+          "poza-camp-listing",
+          "field-dec12q-po0",
+          "field-dec12q-pm",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-pozacamp"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Волны в Эспарсе → домой",
+        "note": "Соберите сухой тент, проверьте часы сеансов и доедьте до Сан-Хуан-Гранде. Отведите полдня на бассейн и обед. Обратная дорога займёт от 1 ч 25 мин без остановок.",
+        "stops": [
+          "esparza-olas-grandes-family"
+        ],
+        "points": [
+          "poza-machuca-camp",
+          "olas-grandes-esparza",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12q-o1",
+          "field-dec12q-o2",
+          "field-dec12q-ofb",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-pool",
+          "fieldq-drive-olasback"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "buen-camino-piedra-fuego-machuca-3",
+    "kind": "trip",
+    "title": "Три дня в Сан-Матео · MTB, ночь на крыше и 10 км пешком",
+    "native": "Buen Camino, Poza Blanca y Cerro Tecolote",
+    "level": "moderate",
+    "days": 3,
+    "region": "centralpac",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "cycling",
+      "mtb",
+      "ebike",
+      "hiking",
+      "trailrun",
+      "views",
+      "river"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "buen-camino-owner-ride",
+      "poza-camp-listing",
+      "drive-osrm-fossgis",
+      "piedra-fuego-10-wikiloc",
+      "poza-lodge",
+      "field-dec12q-plpin",
+      "field-dec12q-po0",
+      "field-dec12q-po1"
+    ],
+    "summary": "Первая ночь под тентом, вторая в комнате с завтраком. За три дня можно проверить местные велолинии, пройти круг на финке в Эспарсе и вернуться к реке без дальней дороги.",
+    "plan": "На первый день возьмите велосипед или договоритесь о подходящей прогулке. На второй день оставьте утро для Piedra de Fuego. Лодж позволит просушить вещи перед возвращением.",
+    "conditions": "Свой e-MTB согласуйте с Buen Camino до поездки. Предусмотрите крепление и запираемое место для велосипедов во время похода. После сильного дождя глинистые спуски лучше исключить.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Велопарк и автопалатка",
+        "note": "Из Линдоры до Buen Camino около 55 минут. Начните с короткого круга. До лагеря по расчёту около 10 минут. Спросите, где оставить велосипед на ночь и можно ли зарядить его.",
+        "stops": [
+          "buen-camino-san-mateo-emtb",
+          "poza-blanca-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "buen-camino-ride-base",
+          "poza-machuca-camp"
+        ],
+        "sources": [
+          "buen-camino-owner-ride",
+          "poza-camp-listing",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-buen",
+          "fieldq-drive-bcamp"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Piedra de Fuego → ночь в лодже",
+        "note": "Рано сверните лагерь. На финке сверяйте вариант на 10 км с записью и открытыми развилками. Подъём к Теколоте меняет длину. После похода вернитесь в Сан-Матео и заселитесь в комнату.",
+        "stops": [
+          "piedra-fuego-tecolote-10",
+          "poza-blanca-lodge-machuca"
+        ],
+        "points": [
+          "poza-machuca-camp",
+          "piedra-fuego-esparza-entrance",
+          "poza-mateo-lodge"
+        ],
+        "sources": [
+          "piedra-fuego-10-wikiloc",
+          "poza-lodge",
+          "field-dec12q-plpin",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-walk",
+          "fieldq-drive-lodge"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Утро на Мачуке и обратная дорога",
+        "note": "После завтрака согласуйте тропу к заводи. Если проход закрыт или прошёл ливень, останьтесь в саду отеля. До выезда высушите палатку и проверьте крепления.",
+        "stops": [
+          "poza-blanca-lodge-machuca",
+          "san-mateo-poza-arcilla"
+        ],
+        "points": [
+          "poza-mateo-lodge",
+          "poza-mateo-arcilla",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "poza-lodge",
+          "field-dec12q-po0",
+          "field-dec12q-po1",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-machuca"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-angostura-colinas-2",
+    "kind": "trip",
+    "title": "Ангостура и Читария · SUP и ночь в куполе",
+    "native": "Embalse Angostura y Las Colinas desde Lindora",
+    "level": "easy",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "car",
+      "glamping",
+      "sup",
+      "lake",
+      "views",
+      "relax",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "glamping",
+      "lodge"
+    ],
+    "sources": [
+      "angostura-poc-sup-lake",
+      "field-dec12q-bi0",
+      "field-dec12q-bimap",
+      "drive-osrm-fossgis",
+      "field-dec12q-bi1",
+      "field-dec12q-bi5",
+      "field-dec12q-bik",
+      "field-dec12q-bi7"
+    ],
+    "summary": "Два дня на востоке Центральной долины без собственного лагеря. Утром гребля с согласованного берега, после обеда тёплое джакузи и утро с видом на вулкан.",
+    "plan": "Спросите у Casa Turire о доступе к воде и оборудовании. Сразу выберите номер в Читарии и подтвердите заезд. От берега до хозяйства по расчёту около 22 минут.",
+    "conditions": "Доступ к водохранилищу ограничен. При ветре и отказе организатора отложите SUP. Не выходите к плотине и не рассчитывайте на самостоятельный спуск.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → Ангостура → Las Colinas",
+        "note": "До Casa Turire почти два часа без пробок. Согласуйте доску, размер жилетов и подходящую акваторию. Высушите вещи, пообедайте и поднимитесь в Читарию по точке Waze хозяев.",
+        "stops": [
+          "angostura-atirro-flatwater-sup",
+          "turrialba-las-colinas-chitaria"
+        ],
+        "points": [
+          "lindora-public-start",
+          "angostura-casa-turire",
+          "las-colinas-chitaria"
+        ],
+        "sources": [
+          "angostura-poc-sup-lake",
+          "field-dec12q-bi0",
+          "field-dec12q-bimap",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-ang",
+          "fieldq-drive-ascend"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на финке → Линдора",
+        "note": "Спросите, где можно прогуляться по территории. Оставьте время на завтрак и выезд до 10, 11 или 12 часов по категории. Возвращайтесь засветло.",
+        "stops": [
+          "turrialba-las-colinas-chitaria"
+        ],
+        "points": [
+          "las-colinas-chitaria",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12q-bi1",
+          "field-dec12q-bi5",
+          "field-dec12q-bik",
+          "field-dec12q-bi7",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-chitaria"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-tres-equis-colinas-3",
+    "kind": "trip",
+    "title": "От Пакуаре в горы · автопалатка, купол и e-MTB за три дня",
+    "native": "Tres Equis, Chitaría y Turrialba en bici eléctrica",
+    "level": "moderate",
+    "days": 3,
+    "region": "central",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "glamping",
+      "hiking",
+      "river",
+      "horseback",
+      "ebike",
+      "mtb",
+      "cycling",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof",
+      "glamping",
+      "lodge"
+    ],
+    "sources": [
+      "tres-equis-chamber",
+      "tres-equis-camp-field",
+      "drive-osrm-fossgis",
+      "field-dec12q-bimap",
+      "field-dec12q-bi0",
+      "ebiking-turrialba-day-tour",
+      "ebiking-turrialba-home"
+    ],
+    "summary": "Выезд на финку над Пакуаре с разными ночёвками. Сначала поставьте машину с палаткой на согласованной площадке, затем переберитесь в Читарию. Перед возвращением можно взять электровелосипед с гидом.",
+    "plan": "Закрепите конкретный участок в Tres Equis, номер Las Colinas и время встречи в Турриальбе. Между ночёвками всего около 7 км, поэтому на второй день остаётся время на хозяйство.",
+    "conditions": "Нижняя часть участка может зависеть от погоды и клиренса. Для семьи с подростком заранее проверьте рост и возраст для велосипеда и лошадей. Выезд на воду в план не входит.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры на Finca Tres Equis",
+        "note": "Два с четвертью часа дороги без задержек. Попросите показать верхнюю площадку и разрешённую зону огня. Оставьте время разложить палатку до сумерек и проверить освещение.",
+        "stops": [
+          "tres-equis-pacuare-farm-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "tres-equis"
+        ],
+        "sources": [
+          "tres-equis-chamber",
+          "tres-equis-camp-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-tres"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Прогулка по финке → купол в Читарии",
+        "note": "Утром выберите доступную тропу или подтверждённую конную прогулку. Соберите лагерь. Между въездами около 11 минут. Заранее уточните, можно ли прибыть до заселения.",
+        "stops": [
+          "tres-equis-pacuare-farm-camp",
+          "turrialba-las-colinas-chitaria"
+        ],
+        "points": [
+          "tres-equis",
+          "las-colinas-chitaria"
+        ],
+        "sources": [
+          "tres-equis-chamber",
+          "field-dec12q-bimap",
+          "field-dec12q-bi0",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-dome"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Турриальба на электрическом MTB → домой",
+        "note": "Расплатитесь за номер до поездки. Утренний выезд с гидом согласуйте по точному месту встречи. После половины дня на холмах вернитесь в Линдору. На карте городская метка, встреча может быть в другом месте.",
+        "stops": [
+          "turrialba-ebike-halfday"
+        ],
+        "points": [
+          "las-colinas-chitaria",
+          "turrialba-city-anchor",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "ebiking-turrialba-day-tour",
+          "ebiking-turrialba-home",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-tur",
+          "fieldq-drive-turhome"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-silencio-luna-camp-5",
+    "kind": "trip",
+    "title": "Пять дней у Ареналя · две ночи на крыше, лава и Рио-Фрио",
+    "native": "Montaña de Azúcar, Mirador El Silencio y Casa Luna",
+    "level": "moderate",
+    "days": 5,
+    "region": "north",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "volcano",
+      "views",
+      "lake",
+      "river",
+      "thermal",
+      "wildlife",
+      "boat",
+      "forest",
+      "coffee"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm",
+      "transfer",
+      "boat"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "arenal-azucar-camp-host",
+      "arenal-azucar-camp-reviews",
+      "drive-osrm-fossgis",
+      "field-dec12q-elsilq1",
+      "field-dec12q-wikisil0",
+      "field-dec12q-wikisil4",
+      "field-dec12q-therm0",
+      "field-dec12q-fm",
+      "casa-luna-luna-grill-garden",
+      "field-dec12q-lunaexperiencia-nocturna",
+      "field-dec12q-lunarefugio-de-vida-cano-negro",
+      "field-dec12q-lunatrekking-a-caldera-volcanica-de-laguna-de-hule",
+      "field-dec12q-ahot",
+      "field-dec12q-lunatour-campesino"
+    ],
+    "summary": "Сначала два утра над озером, затем две ночи в Ла-Фортуне. На четвёртый день можно дать ногам отдых на лодке или пройти 8 км к вулканическим озёрам.",
+    "plan": "Подходящий старт с учётом закрытия лагеря по вторникам — четверг. Согласуйте две ночи в Montaña de Azúcar и две в Casa Luna. На длинную экскурсию оставьте один свободный день.",
+    "conditions": "Время на карте относится к поездкам на своей машине. Групповой трансфер и плавание в километраж не входят. При плохой погоде у термальной реки оставайтесь на суше.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → видовой лагерь у Ареналя",
+        "note": "Около 155 км и чуть больше трёх часов без остановок. Уточните назначенный участок с местом под крышную палатку. Проверьте положение навеса и место под лестницу.",
+        "stops": [
+          "arenal-azucar-view-fire"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-azucar-camp-entry"
+        ],
+        "sources": [
+          "arenal-azucar-camp-host",
+          "arenal-azucar-camp-reviews",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-azucar"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Лавовая петля с возвратом в лагерь",
+        "note": "Около 25 км на машине туда и обратно. Сверните автопалатку и договоритесь о сохранении места. Выберите один из кругов 4,45 или 5,35 км. Оставьте запас времени на дорогу до темноты.",
+        "stops": [
+          "arenal-silencio-tabacon-sainos-45",
+          "arenal-silencio-volcano-view-54",
+          "arenal-azucar-view-fire"
+        ],
+        "points": [
+          "arenal-azucar-camp-entry",
+          "mirador-silencio-office"
+        ],
+        "sources": [
+          "field-dec12q-elsilq1",
+          "field-dec12q-wikisil0",
+          "field-dec12q-wikisil4",
+          "arenal-azucar-camp-host",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-sil"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Чольин → Casa Luna",
+        "note": "Соберите лагерь. Если сухо и есть легальная парковка, осмотрите реку с берега. С детьми можно сразу ехать в гостиницу. До вечернего выезда за лягушками в 16:30 оставьте время для отдыха.",
+        "stops": [
+          "chollin-tabacon-thermal-river",
+          "fortuna-casa-luna-forest-luna-grill",
+          "luna-frog-night-dinner"
+        ],
+        "points": [
+          "arenal-azucar-camp-entry",
+          "chollin-tabacon-turn",
+          "casa-luna-fortuna-property"
+        ],
+        "sources": [
+          "field-dec12q-therm0",
+          "field-dec12q-fm",
+          "casa-luna-luna-grill-garden",
+          "field-dec12q-lunaexperiencia-nocturna",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-hot",
+          "fieldq-drive-toluna"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Лодка или поход на целый день",
+        "note": "Машина остаётся у отеля. В 07:30 выезд с трансфером либо в Лос-Чилес к лодке по Рио-Фрио, либо на тропу у Лагуны-де-Уле. Выберите одну программу. Оба варианта заканчиваются после 16 часов.",
+        "stops": [
+          "luna-cano-negro-rio-frio-boat",
+          "luna-hule-crater-hike-8"
+        ],
+        "points": [
+          "casa-luna-fortuna-property",
+          "frontier-los-chiles-cr",
+          "hule-shore"
+        ],
+        "sources": [
+          "field-dec12q-lunarefugio-de-vida-cano-negro",
+          "field-dec12q-lunatrekking-a-caldera-volcanica-de-laguna-de-hule",
+          "field-dec12q-ahot"
+        ],
+        "segments": []
+      },
+      {
+        "day": 5,
+        "title": "Ферма и обед → Линдора",
+        "note": "Заранее сдайте номер. Выберите раннюю смену 09:30–13:30 и подтвердите возврат за автомобилем. Если дорога загружена, пропустите экскурсию и выезжайте после завтрака.",
+        "stops": [
+          "luna-family-farm-halfday",
+          "fortuna-casa-luna-forest-luna-grill"
+        ],
+        "points": [
+          "casa-luna-fortuna-property",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12q-lunatour-campesino",
+          "casa-luna-luna-grill-garden",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-lunahome"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-garza-hermosa-surf-bikes-7",
+    "kind": "trip",
+    "title": "Семь дней у океана · Гарса, Гионес и Плая-Эрмоса",
+    "native": "Camping Mirella, Guiones y Bahía Hermosa desde Lindora",
+    "level": "moderate",
+    "days": 7,
+    "region": "nicoya",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "beach",
+      "cycling",
+      "surf",
+      "school",
+      "kayak",
+      "sup",
+      "boat",
+      "snorkel",
+      "fishing",
+      "relax"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "car",
+      "confirm",
+      "boat"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "garza-mirella-campcr",
+      "garza-mirella-nomad",
+      "drive-osrm-fossgis",
+      "field-dec12q-nfam",
+      "field-dec12q-nrent",
+      "gilded-surf-guiones-club",
+      "garza-experience-paddle",
+      "field-dec12q-ict",
+      "publisher-bosque-del-mar-hermosa",
+      "hermosa-bosque-del-mar-owner-contact",
+      "field-dec12q-bfood",
+      "field-dec12q-btour",
+      "hermosa-boattrips-local-julio",
+      "hermosa-julio-boats-contact"
+    ],
+    "summary": "Шесть ночей на двух базах. Три в машине с палаткой у Гарсы и три в отеле на Плая-Эрмоса. Для Гионес выбирайте велосипеды по отливу или урок сёрфинга. В Эрмосе оставьте отдельное утро под лодку.",
+    "plan": "В дороге два длинных дня и один прибрежный переезд. Заранее договоритесь с Mirella о трёх ночах и сохранении места во время выезда на машине. У отеля узнайте условия для детей и проката.",
+    "conditions": "Заезд к лагерю согласуйте по клиренсу после дождя. Ставьте машину только на территории кемпинга. Для каждого выхода в море проверьте прогноз и попросите жилеты по росту и весу участников.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к бухте Гарса",
+        "note": "Около 231 км и более пяти часов без отдыха. Оставьте запас на обед, заправку и поиск въезда засветло. Проверьте уклон, ветки, душ и доступ к розетке у своей площадки.",
+        "stops": [
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "garza-mirella-campcr",
+          "garza-mirella-nomad",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-garza"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "На отлив в Гионес и обратно",
+        "note": "Сверните палатку. До велоцентра и обратно около 15 км. Выберите полтора часа на велосипеде либо согласованное с инструктором занятие сёрфингом. Остаток дня оставьте на отдых в лагере.",
+        "stops": [
+          "guiones-nosara-family-beach-bikes",
+          "guiones-nosara-junior-bike-hire",
+          "guiones-gilded-surf-club-lessons",
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "garza-mirella-property",
+          "nosara-mtb-guiones-assembly",
+          "guiones-north-area"
+        ],
+        "sources": [
+          "field-dec12q-nfam",
+          "field-dec12q-nrent",
+          "gilded-surf-guiones-club",
+          "garza-mirella-campcr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-ride"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "День без дальней дороги в бухте Гарса",
+        "note": "Спросите организатора о старте на SUP или каяке. Пересечение с рыбацкими лодками и зону выхода согласуйте с гидом. При ветре спокойно проведите день на берегу.",
+        "stops": [
+          "garza-bay-sup-kayak",
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "garza-mirella-property",
+          "garza-bay-water-reference"
+        ],
+        "sources": [
+          "garza-experience-paddle",
+          "garza-mirella-campcr",
+          "field-dec12q-ict"
+        ],
+        "segments": []
+      },
+      {
+        "day": 4,
+        "title": "Из Гарсы в отель на Эрмосе",
+        "note": "Около 108 км и 2 ч 30 мин без остановок. Высушите тент, проверьте крепления, уточните дорожные ограничения. Заселитесь в Bosque del Mar и проверьте условия на воде.",
+        "stops": [
+          "hermosa-bosque-del-mar-beach-stay",
+          "hermosa-niromi-breakfast-beach"
+        ],
+        "points": [
+          "garza-mirella-property",
+          "hermosa-bosque-del-mar-hotel",
+          "hermosa-guanacaste-beach-approach"
+        ],
+        "sources": [
+          "publisher-bosque-del-mar-hermosa",
+          "hermosa-bosque-del-mar-owner-contact",
+          "field-dec12q-bfood",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-beach"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Каяк у отеля и завтрак у моря",
+        "note": "В 06:00 или позже уточните ветер. Если открыта выдача, выберите короткий круг в бухте. На завтрак возвращайтесь к 10 часам либо перенесите выход на согласованное время после еды.",
+        "stops": [
+          "hermosa-bosque-del-mar-sup-kayaks",
+          "hermosa-niromi-breakfast-beach"
+        ],
+        "points": [
+          "hermosa-bosque-del-mar-hotel",
+          "hermosa-guanacaste-beach-approach"
+        ],
+        "sources": [
+          "field-dec12q-btour",
+          "field-dec12q-bfood",
+          "field-dec12q-ict"
+        ],
+        "segments": []
+      },
+      {
+        "day": 6,
+        "title": "День с капитаном Хулио",
+        "note": "Сверьте место встречи и закажите одну программу. Для семьи подойдёт прогулка со снорклингом при спокойном море. Для рыбалки уточните лицензии и снасти. Шестой день можно поменять с пятым.",
+        "stops": [
+          "hermosa-julio-local-boat",
+          "hermosa-bosque-del-mar-beach-stay"
+        ],
+        "points": [
+          "hermosa-bosque-del-mar-hotel",
+          "hermosa-guanacaste-beach-approach"
+        ],
+        "sources": [
+          "hermosa-boattrips-local-julio",
+          "hermosa-julio-boats-contact",
+          "hermosa-bosque-del-mar-owner-contact"
+        ],
+        "segments": []
+      },
+      {
+        "day": 7,
+        "title": "Плая-Эрмоса → Линдора",
+        "note": "После завтрака до дома около 234 км и 4 ч 10 мин без остановок. До выезда проверьте автомобиль и запланируйте перерыв в середине пути.",
+        "stops": [
+          "hermosa-niromi-breakfast-beach",
+          "hermosa-bosque-del-mar-beach-stay"
+        ],
+        "points": [
+          "hermosa-bosque-del-mar-hotel",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12q-bfood",
+          "hermosa-bosque-del-mar-owner-contact",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "fieldq-drive-hermosa"
+        ]
+      }
+    ],
+    "regions": [
+      "nicoya",
+      "guanacaste"
+    ]
+  }
+]
