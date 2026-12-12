@@ -5,7 +5,7 @@ import {
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
 import { postTopics } from "../src/catalog.js";
-import { resolveTripRoutes } from "../src/tripPlans.js";
+import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
 import { matchesWeekend, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
@@ -123,6 +123,16 @@ const roofOptions = find({ campSleep: "roof" });
 assert(roofOptions.some(row => row.id === "monteverde-aquarius-rooftent"));
 assert(!roofOptions.some(row => row.id === "lucha-camping"));
 const designated = find({ campSleep: "roof", campFire: "designated" });
+for (const id of ["retos-irazu", "pochotel-sitio-mata-camp", "natural-camping-arenal-volcano", "el-castillo-fogata-camp"]) {
+  assert(designated.some(row => row.id === id && row.drive?.lindora && row.sleep.includes("roof")), id);
+  assert(!find({ campSleep: "roof", campFire: "private" }).some(row => row.id === id));
+}
+assert(!roofOptions.some(row => ["la-presa-rio-cuarto-camp", "arenal-eco-camp"].includes(row.id)));
+assert(!records.find(row => row.id === "la-presa-rio-cuarto-camp").campsite.pitches[0].price);
+for (const id of ["aserri-dragon-legua-loop-16", "aserri-dragon-camacho-uruca-19"]) {
+  const trail = find({ kmMin: "15", kmMax: "20", activity: "hiking" }).find(row => row.id === id);
+  assert(trail?.dossier.accessNotice && trail.dossier.track && !trail.dossier.line && !trail.dossier.connectStops);
+}
 assert(designated.some(row => row.id === "babsita-roof-estrella" && row.activities.includes("campfire")));
 assert(!designated.some(row => row.id === "junquillal"));
 assert(find({ campSleep: "roof", campFire: "prohibited" }).some(row => row.id === "junquillal"));
@@ -281,6 +291,24 @@ assert.equal(new Set(nights).size, 12);
 assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
+const byId = new Map(records.map(row => [row.id, row]));
+for (const [sourceId, counts] of [
+  ["lindora-irazu-turrialba-roof-3", [1, 1, 1]],
+  ["lindora-arenal-three-farms-4", [1, 1, 2, 2]],
+  [coasts.id, coasts.stages.map(stage => [6, 8, 16].includes(stage.day) ? 0 : 1)],
+]) {
+  const template = byId.get(sourceId);
+  const days = template.stages.map(stage => ({ entries: stage.stops.map(recordId => ({ recordId })) }));
+  const navigation = tripNavigation({ days, sourceId }, byId, atlas.lines);
+  assert(navigation.intact);
+  assert.deepEqual(navigation.days.map(day => (createGpx(day.title, [day], atlas).match(/<trk>/g) || []).length), counts);
+  days[0].entries = [{ recordId: "aserri-dragon-legua-loop-16" }];
+  const edited = tripNavigation({ days, sourceId }, byId, atlas.lines);
+  assert(!edited.intact && edited.days[0].edited && !edited.days[0].line);
+  assert(edited.days[0].accessNote && edited.days[0].stops[0].point === "dragon-legua");
+  assert(!edited.routes.some(route => route.line === atlas.lines[template.dossier.line]));
+  assert(edited.days[1].original && edited.days[1].line);
+}
 const tapantiRoad = coasts.dossier.stops.find(stop => stop.point === "tapanti-calle-road-approach");
 assert.deepEqual(atlas.lines["two-coasts-car-day-18"].coords.at(-1), tapantiRoad.coords);
 assert.deepEqual(atlas.lines["two-coasts-car-day-19"].coords[0], tapantiRoad.coords);

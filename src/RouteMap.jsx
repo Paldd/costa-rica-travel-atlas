@@ -35,6 +35,18 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
   const exportTitle = activeStage?.title || record.title;
   const hasTracks = openMapLines(exportLine, lines, sources).length > 0;
 
+  function showStop(index) {
+    const map = mapView.current?.map;
+    const marker = markers.current[index];
+    if (!map || !marker) return;
+    const center = marker.getLatLng();
+    const overlaps = markers.current.some(other => other !== marker
+      && map.project(other.getLatLng()).distanceTo(map.project(center)) < 28);
+    if (overlaps) map.setView(center, Math.max(17, map.getZoom()), { animate: false });
+    marker.openPopup();
+    setSelected(index);
+  }
+
   useEffect(() => {
     const map = createOsmMap(container.current);
 
@@ -133,10 +145,7 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
       <div ref={container} className="route-map-canvas" aria-label="Интерактивная карта" />
       <ol className="route-map-stops">
         {visibleStops.map(({ stop, index }) => <li key={`${stop.point}-${index}`}>
-          <button type="button" aria-pressed={selected === index} onClick={() => {
-            markers.current[index]?.openPopup();
-            setSelected(index);
-          }}>
+          <button type="button" aria-pressed={selected === index} onClick={() => showStop(index)}>
             <span className="stop-number" aria-hidden="true">{index + 1}</span>
             {stop.activity && <ActivityIcon activity={stop.activity} size={15} />}
             <span><strong>{stop.name}</strong><small>{stop.role}</small></span>

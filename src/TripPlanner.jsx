@@ -1,6 +1,6 @@
-import React, { useMemo } from "react";
-import { ArrowDown, ArrowUp, CalendarDays, Download, MapPin, Plus, X } from "lucide-react";
-import { appendTripDay, dateForDay } from "./tripPlans.js";
+import React, { lazy, Suspense, useMemo, useState } from "react";
+import { ArrowDown, ArrowUp, CalendarDays, Download, Map as MapIcon, MapPin, Plus, X } from "lucide-react";
+import { appendTripDay, dateForDay, tripNavigation } from "./tripPlans.js";
 import { durationLabel } from "./catalog.js";
 import { departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
 import { downloadFile, escapeMarkup as escapeHtml } from "./downloads.js";
@@ -77,14 +77,19 @@ function renderStop(record, sources, visited = false) {
     + preparation + "<p>Сверено " + escapeHtml(record.checked) + "</p></article>";
 }
 
-function downloadTrip(trip, records, sources) {
+function downloadTrip(trip, records, sources, navigation) {
   const name = escapeHtml(trip.name.trim() || "Поездка");
-  const overview = renderStop(records.get(trip.sourceId), sources);
+  const overview = navigation.intact ? renderStop(records.get(trip.sourceId), sources) : "";
   const sections = trip.days.map((day, index) => {
     const date = dateForDay(trip.startDate, index);
+    const map = navigation.days[index];
+    const pins = map.stops.map(stop => '<li><a href="https://www.google.com/maps/search/?api=1&amp;query='
+      + stop.coords.join(",") + '">' + escapeHtml(stop.name) + '</a> · ' + stop.coords.join(", ") + '</li>').join("");
     const items = day.entries.map(({ recordId, visited }) => renderStop(records.get(recordId), sources, visited)).join("");
     return "<section><h2>День " + (index + 1) + (date ? " · " + escapeHtml(date) : "")
-      + "</h2>" + (day.note ? '<p class="note">' + escapeHtml(day.note) + "</p>" : "") + items + "</section>";
+      + "</h2>" + (map.edited ? "<p>Остановки изменены. Проверьте заметку и новый путь.</p>" : "")
+      + (day.note ? '<p class="note">' + escapeHtml(day.note) + "</p>" : "")
+      + (pins && map.original ? "<h3>Ориентиры дня</h3><ol>" + pins + "</ol>" : "") + items + "</section>";
   }).join("");
   const html = '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
     + "<title>" + name + "</title><style>"
@@ -97,9 +102,30 @@ function downloadTrip(trip, records, sources) {
   downloadFile("costa-rica-trip.html", "text/html;charset=utf-8", html);
 }
 
-export default function TripPlanner({ atlas, plans, create, select, edit, remove, storageError, linkTo }) {
+const DayMap = lazy(() => import("./RouteMap.jsx"));
+
+function DayNavigation({ day, number, atlas, renderPhoto }) {
+  const [open, setOpen] = useState(false);
+  if (!day.stops.length) return null;
+  return <div className="trip-day-map">
+    <button type="button" className="button secondary" aria-expanded={open}
+      onClick={() => setOpen(value => !value)}>
+      <MapIcon size={17} aria-hidden="true" /> {open ? "Скрыть карту" : "Карта дня"}
+    </button>
+    <small>{day.line ? "Маршрут и точки" : "Только точки"} · {day.stops.length}</small>
+    {open && <Suspense fallback={<p role="status">Загружаем карту…</p>}>
+      {day.edited && <p>Состав дня изменился. На карте остались точки выбранных мест. Путь между ними нужно проложить заново.</p>}
+      <DayMap record={{ id: "trip-day-" + number, title: day.title, dossier: { accessNotice: { title: day.accessNote } } }}
+        stops={day.stops} line={day.line} lines={atlas.lines} sources={atlas.sources}
+        connectStops={false} renderPhoto={renderPhoto} />
+    </Suspense>}
+  </div>;
+}
+
+export default function TripPlanner({ atlas, plans, create, select, edit, remove, storageError, linkTo, renderPhoto }) {
   const records = useMemo(() => new Map(atlas.records.map(record => [record.id, record])), [atlas.records]);
   const trip = plans.trips.find(item => item.id === plans.activeId);
+  const navigation = useMemo(() => trip && tripNavigation(trip, records, atlas.lines), [trip, records, atlas.lines]);
   const savedMessage = storageError
     ? "Браузер не сохранил изменения. Скачайте план, прежде чем закрыть страницу."
     : "Планы и заметки хранятся в этом браузере. Скачанный файл открывается без сети.";
@@ -112,14 +138,7 @@ export default function TripPlanner({ atlas, plans, create, select, edit, remove
     </div>
   </section>;
 
-  const navigation = trip.days.flatMap((day, index) => day.entries.map(entry => ({
-    record: records.get(entry.recordId), prefix: `День ${index + 1}`,
-  })));
-  if (trip.sourceId) navigation.unshift({ record: records.get(trip.sourceId), prefix: "Основа поездки" });
-  const routes = navigation.filter(({ record }) => record?.dossier?.stops.length).map(({ record, prefix }) => ({
-    title: record.title, stops: record.dossier.stops, line: atlas.lines[record.dossier.line], prefix,
-    accessNote: record.dossier.accessNotice?.title,
-  }));
+  const { days, routes } = navigation;
 
   const change = transform => edit(trip.id, transform);
   function updateDay(dayIndex, transform) {
@@ -175,7 +194,7 @@ export default function TripPlanner({ atlas, plans, create, select, edit, remove
         </label>
       </div>
       <div className="trip-actions">
-        <button type="button" className="button primary" onClick={() => downloadTrip(trip, records, atlas.sources)}>
+        <button type="button" className="button primary" onClick={() => downloadTrip(trip, records, atlas.sources, navigation)}>
           <Download size={18} aria-hidden="true" /> Скачать план
         </button>
         {routes.length > 0 && <button type="button" className="button secondary"
@@ -190,11 +209,12 @@ export default function TripPlanner({ atlas, plans, create, select, edit, remove
       </div>
     </div>
 
-    <div className="trip-days">
+    <div className="trip-days" key={trip.id}>
       {trip.days.map((day, dayIndex) => {
         const date = dateForDay(trip.startDate, dayIndex);
         return <section key={dayIndex} className="trip-day">
           <h2><CalendarDays size={23} aria-hidden="true" /> День {dayIndex + 1}{date && <span>{date}</span>}</h2>
+          {days[dayIndex].edited && <p className="weekend-hint">Остановки изменены. Проверьте заметку и время в пути.</p>}
           <label className="trip-notes">Заметка на день
             <textarea rows={day.note.includes("\n") ? 4 : 2} value={day.note} onChange={event => {
               const note = event.target.value;
@@ -236,6 +256,7 @@ export default function TripPlanner({ atlas, plans, create, select, edit, remove
               </div>
             </li>;
           })}</ol> : <a href="#catalog" className="trip-day-empty">Подобрать остановку</a>}
+          <DayNavigation day={days[dayIndex]} number={dayIndex + 1} atlas={atlas} renderPhoto={renderPhoto} />
         </section>;
       })}
     </div>

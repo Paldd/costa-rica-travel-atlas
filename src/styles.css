@@ -250,7 +250,7 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .route-map-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(235px, 1fr); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
 .route-map-canvas { width: 100%; height: 360px; isolation: isolate; background: #e4ece0; }
 .route-map-marker, .stop-number { display: grid; place-items: center; border-radius: 50%; background: var(--forest); color: white; font: 600 .79rem var(--body); }
-.route-map-marker { border: 2px solid white; box-shadow: 0 1px 4px #203a36a0; }
+.leaflet-marker-icon.route-map-marker { display: grid; border: 2px solid white; box-shadow: 0 1px 4px #203a36a0; }
 .stop-number { width: 24px; height: 24px; flex-shrink: 0; }
 .route-map-stops { list-style: none; padding: 0 14px; margin: 0; max-height: 360px; overflow-y: auto; background: var(--white); }
 .route-map-stops li { padding: 11px 0; border-bottom: 1px solid var(--border); }
@@ -450,6 +450,12 @@ footer > div { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); f
 .trip-planner > .trip-actions { margin-top: 18px; }
 .trip-planner .button { gap: 6px; }
 .trip-days { display: grid; gap: 12px; margin: 17px 0; }
+.trip-day { min-width: 0; }
+.trip-day-map { margin-top: 14px; }
+.trip-day-map > button { min-height: 40px; padding: 7px 12px; margin-right: 10px; font-size: .9rem; }
+.trip-day-map > small { display: inline-block; margin: 7px 0; color: var(--muted); }
+.trip-day-map .route-map { margin: 16px 0 0; }
+.trip-day-map .route-map-heading h2 { font-size: 1.25rem; margin: 0; }
 .trip-day h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-bottom: 13px; }
 .trip-day h2 span { margin-left: auto; font: .86rem var(--body); color: var(--muted); }
 .trip-entries { display: grid; padding-left: 22px; gap: 10px; margin: 14px 0 0; }

@@ -199,6 +199,8 @@ function SearchFilters({ query, setQuery, active }) {
     </div>
     {weekend.sleep === "roof" && !weekend.fire && <p className="weekend-hint">
       <a href="#expeditions?activity=rooftent">Поездки с палаткой на крыше</a>
+      {" · "}<a href="#place/lindora-irazu-turrialba-roof-3">3 дня у Ирасу и Турриальбы</a>
+      {" · "}<a href="#place/lindora-arenal-three-farms-4">4 дня у Ареналя</a>
       {" · "}<a href="#place/lindora-overland-two-coasts-21">21 день между двумя побережьями</a>
     </p>}
     <div className="drive-filters">
@@ -1052,6 +1054,7 @@ function App() {
           initialCoverage={["apify", "apify-blocked", "apify-pending"].find(id => id === route.filters.get("coverage")) || ""} />
         : route.page === "trips" ? <Suspense fallback={<p className="loading" role="status">Загружаем поездки…</p>}>
           <TripPlanner atlas={atlas} plans={tripPlans} storageError={storageError} linkTo={placeInPlanner}
+            renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />}
             create={createTrip} select={id => updatePlans(state => ({ ...state, activeId: id }))}
             remove={id => updatePlans(state => {
               const trips = state.trips.filter(trip => trip.id !== id);

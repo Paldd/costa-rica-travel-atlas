@@ -1,0 +1,344 @@
+{
+  "retos-irazu": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Верхнее поле · Retos del Irazú",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "view",
+            "quiet",
+            "shower",
+            "toilet"
+          ],
+          "notes": "Путеводитель прямо указывает автопалатки и выделенные зоны огня. Дрова продают на месте. Навес, туалеты и душ доступны гостям. Просите фото конкретного ровного участка и уточняйте соседство больших групп.",
+          "sources": [
+            "retos-camp-guide-f",
+            "retos",
+            "retos-local"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "Ориентир для взрослого. Qué Buen Lugar приводит ₡3 000 для ребёнка. Уточните возраст и цену дров."
+          }
+        }
+      ]
+    }
+  },
+  "el-castillo-fogata-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Открытое поле над Эль-Кастильо",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "view",
+            "toilet",
+            "shower"
+          ],
+          "notes": "Справа от главной стоянки спускается тропа к крытому очагу со стульями примерно для шести человек. Отдельный очаг у машины не обещан. Кухня и душ на территории, уточните дрова и время выдачи ключа.",
+          "sources": [
+            "mirador-castillo-camp-guide-f",
+            "el-castillo-camp-host-listing"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "По карточке хозяев, заезд с 13:00, выезд до 11:00."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "point": "el-millon-via936-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 196,
+        "point": "el-millon-via936-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "natural-camping-arenal-volcano": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Открытая поляна или тень у деревьев",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "view",
+            "toilet",
+            "shower",
+            "drinking-water",
+            "kids"
+          ],
+          "notes": "На ферме разрешён огонь, место для него покажет хозяин. Отдельный очаг и гарантированную тишину у машины не обещают. Навесы резервируются отдельно. Спросите про сухое поле выше реки и проезд на нём после ливня.",
+          "sources": [
+            "natural-arenal-camp-guide-f",
+            "natural-arenal-camping-cr"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "С полудня до полудня по записи. Дневной вход без палатки ₡3 000 с человека."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 165,
+        "point": "natural-arenal-farm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 172,
+        "point": "natural-arenal-farm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pochotel-sitio-mata-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Травянистое поле у Pochotel",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "view",
+            "toilet",
+            "shower"
+          ],
+          "notes": "Путеводитель описывает стоянку автопалаток и места для костра. Привезите дрова. Просите удалённый от ресторана край поля и уточняйте, закрепят ли очаг за вашей группой. Для вечернего ветра возьмите тёплый слой.",
+          "sources": [
+            "pochotel-camp-guide-f",
+            "pavones-pochotel-guests"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 6000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "Цена путеводителя за человека. Подтвердите расчёт за ночь, детский тариф и доплату за машину."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 116,
+        "point": "pochotel-sitio-mata",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 98,
+        "point": "pochotel-sitio-mata",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "la-presa-rio-cuarto-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Наземная палатка у ранчо",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "notes": "Есть костровая зона, общая кухня, укрытия от дождя и маленький ресторан. На обычной машине доезжают до парковки. Не подтверждены стоянка на самом участке, раскрытие автопалатки и отдельный очаг.",
+          "sources": [
+            "presa-toro-camp-guide-f",
+            "presa-turistear-ict"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "checked": "2026-12-11"
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 115,
+        "point": "presa-colonia-toro",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 118,
+        "point": "presa-colonia-toro",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "aserri-dragon-legua-loop-16": {
+    "drive": {
+      "lindora": {
+        "minutes": 78,
+        "point": "dragon-legua",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 64,
+        "point": "dragon-legua",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "aserri-dragon-camacho-uruca-19": {
+    "drive": {
+      "lindora": {
+        "minutes": 78,
+        "point": "dragon-legua",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 64,
+        "point": "dragon-legua",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "la-muralla-santa-cruz-turrialba": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "muralla-santa-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 81,
+        "point": "muralla-santa-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "trillizas-muralla-turrialba-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "muralla-santa-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 81,
+        "point": "muralla-santa-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tilaran-manakin-viento-fresco": {
+    "drive": {
+      "lindora": {
+        "minutes": 221,
+        "point": "manakin-tilaran",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 233,
+        "point": "manakin-tilaran",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajos-caida-del-cielo-8": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajos-jurassic-gata-hike-8": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  }
+}

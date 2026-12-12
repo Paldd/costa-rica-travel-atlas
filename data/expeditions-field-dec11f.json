@@ -1,0 +1,270 @@
+[
+  {
+    "id": "lindora-irazu-turrialba-roof-3",
+    "kind": "trip",
+    "region": "central",
+    "title": "Ирасу и Турриальба · две ночи с палаткой на крыше",
+    "native": "Lindora · Irazú · Retos · Las Trillizas · Sitio Mata · Angostura",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "views",
+      "volcano",
+      "waterfall",
+      "sup",
+      "lake",
+      "cafe"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "retos-camp-guide-f",
+      "pochotel-camp-guide-f",
+      "irazu",
+      "trillizas-explore-local",
+      "angostura-poc-sup-lake",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Три дня из Линдоры с двумя горными лагерями. В первый вечер можно купить дрова на месте. Ко второму лагерю везите свои. На обратном пути предусмотрена остановка у Ангостуры.",
+    "plan": "Сначала подтвердите обе ночёвки на машине, затем забронируйте сектор Cráteres. После короткой тропы к каскадам остаётся время на переезд к Pochotel. Последнее утро можно провести на доске, если прокат подтвердит доступ.",
+    "conditions": "План для полноприводной машины. Около 240 км по дорожной сети до указанных ориентиров. Время не учитывает пробки, ворота, грунт и объезды. У обеих финок есть места для огня. Индивидуальность очага уточните.",
+    "distance": 239.7,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Кратеры Ирасу и лагерь Retos",
+        "note": "84,1 км, около 2 ч 23 мин по дорожной сети. Забронируйте утренний вход на вулкан. В лагере до темноты примерьте лестницу, узнайте, где можно зажечь огонь, и купите дрова на вечер.",
+        "stops": [
+          "irazu-craters",
+          "retos-irazu"
+        ],
+        "points": [
+          "lindora-public-start",
+          "irazu-craters-parking",
+          "retos-camp-entry"
+        ],
+        "sources": [
+          "irazu",
+          "reservas",
+          "retos-camp-guide-f",
+          "retos",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-irazu-turrialba-roof-3-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Водопады Las Trillizas и поляна Pochotel",
+        "note": "63,4 км, около 1 ч 44 мин по дорожной сети. Пройдите около 2 км по финке с разрешения хозяев. Линия доведёт до Calle Cinchona рядом с приёмной. После обеда двигайтесь к Ситио-Мата. Последние метры до Pochotel уточните у Эмилио.",
+        "stops": [
+          "las-trillizas-turrialba-walk-2",
+          "pochotel-sitio-mata-camp"
+        ],
+        "points": [
+          "retos-camp-entry",
+          "cinchona-trillizas-road",
+          "las-trillizas-reception",
+          "pochotel-sitio-mata"
+        ],
+        "sources": [
+          "trillizas-explore-local",
+          "trillizas-municipal-catalog",
+          "pochotel-camp-guide-f",
+          "pavones-pochotel-guests",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-irazu-turrialba-roof-3-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Утро у Ангостуры и возвращение",
+        "note": "92,2 км, около 2 ч 5 мин по дорожной сети. Сверьте с Casa Turire доступ для дневных гостей и прокат SUP или узнайте точку старта у POC. Без подтверждения оставьте утро для кофе в Pochotel и возвращайтесь в Линдору.",
+        "stops": [
+          "angostura-atirro-flatwater-sup",
+          "angostura-casa-turire-lodge"
+        ],
+        "points": [
+          "pochotel-sitio-mata",
+          "angostura-casa-turire",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "angostura-poc-sup-lake",
+          "angostura-turire-contact",
+          "pochotel-camp-guide-f",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-irazu-turrialba-roof-3-day-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-arenal-three-farms-4",
+    "kind": "trip",
+    "region": "north",
+    "title": "Ареналь на 4×4 · три ночи, лагуна и костёр над озером",
+    "native": "Lindora · Natural Camping · Parque Ecológico · El Castillo · Lindora",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "views",
+      "volcano",
+      "lake",
+      "fishing",
+      "kayak",
+      "sup",
+      "swim",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "natural-arenal-camping-cr",
+      "natural-arenal-camp-guide-f",
+      "arenal-camping",
+      "el-castillo-camp-host-listing",
+      "mirador-castillo-camp-guide-f",
+      "el-millon-camp-approach-osm-nov23",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Семейная петля на четыре дня. Две ночи на ферме у Рио-Буррито и одна на холме над Эль-Кастильо. В экопарк выезжаем днём, так что ночёвка на машине в самом парке не требуется.",
+    "plan": "На два дня забронируйте место на ферме и отдельно договоритесь о ключах и подъезде к Mirador El Castillo. С детьми оставьте на выбор рыбалку, лагуну или прогулку по лавовым тропам.",
+    "conditions": "Около 358 км с учётом подъёма и спуска по Calle El Millón. Если дорога на холм закрыта, оставайтесь ещё на ночь на первой базе по согласованию с хозяином и стройте возврат оттуда заново.",
+    "distance": 357.6,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Финка у Рио-Буррито",
+        "note": "122,8 км, около 2 ч 45 мин по дорожной сети. Заедьте к полудню. Попросите показать свободные места вдали от бассейна, уточните очаг и навес. К вечеру прогуляйтесь до смотровой. Первая ночь на ферме.",
+        "stops": [
+          "natural-camping-arenal-volcano"
+        ],
+        "points": [
+          "lindora-public-start",
+          "natural-arenal-farm"
+        ],
+        "sources": [
+          "natural-arenal-camping-cr",
+          "natural-arenal-camp-guide-f",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-arenal-three-farms-4-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Экопарк и обратно на ферму",
+        "note": "45,0 км, около 1 ч 10 мин по дорожной сети. Сложите автопалатку перед поездкой. Уточните, какой дневной билет даёт доступ к лагуне, каякам и SUP. К вечеру возвращайтесь на ту же поляну. Вторая ночь в Natural Camping.",
+        "stops": [
+          "arenal-eco-camp",
+          "natural-camping-arenal-volcano"
+        ],
+        "points": [
+          "natural-arenal-farm",
+          "arenal-eco-entry",
+          "arenal-eco-lagoon"
+        ],
+        "sources": [
+          "arenal-camping",
+          "natural-arenal-camping-cr",
+          "arenal-eco-arrival",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-arenal-three-farms-4-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Подъём в Mirador El Castillo",
+        "note": "33,9 км, около 52 мин по дорожной сети. Ещё 2,5 км по Calle El Millón без оценки времени. До выезда уточните состояние грунтовки. Получите ключ в согласованном месте. Поднимайтесь при дневном свете. К костровой зоне под навесом идите пешком с фонарями.",
+        "stops": [
+          "el-castillo-fogata-camp"
+        ],
+        "points": [
+          "natural-arenal-farm",
+          "el-millon-via936-turn",
+          "el-millon-camp-road-end",
+          "el-castillo-mirador-camp-entry"
+        ],
+        "sources": [
+          "el-castillo-camp-host-listing",
+          "mirador-castillo-camp-guide-f",
+          "el-millon-camp-approach-osm-nov23",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-arenal-three-farms-4-day-3",
+          "lindora-arenal-three-farms-4-day-3-last"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Утренняя прогулка и дорога домой",
+        "note": "150,9 км, около 3 ч 4 мин по дорожной сети. Ещё 2,5 км по Calle El Millón без оценки времени. Уточните у хозяев, открыта ли тропа к реке. Сверните сухое снаряжение до выезда в 11:00, согласуйте возврат ключа и закладывайте запас на путь в Центральную долину.",
+        "stops": [
+          "el-castillo-fogata-camp"
+        ],
+        "points": [
+          "el-castillo-mirador-camp-entry",
+          "el-millon-camp-road-end",
+          "el-millon-via936-turn",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mirador-castillo-camp-guide-f",
+          "el-castillo-camp-host-listing",
+          "el-millon-camp-approach-osm-nov23",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-arenal-three-farms-4-day-4-last",
+          "lindora-arenal-three-farms-4-day-4"
+        ]
+      }
+    ]
+  }
+]

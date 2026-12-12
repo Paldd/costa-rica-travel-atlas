@@ -720,6 +720,16 @@ def main():
                 ids = stage["points"]
                 if not isinstance(ids, list) or not ids or len(set(ids)) != len(ids) or not set(ids) <= map_points:
                     raise ValueError(f"Invalid map points for day {stage['day']} in {record['id']}")
+        if any("segments" in stage for stage in record.get("stages", [])):
+            route = lines[record["dossier"]["line"]]
+            ordered = []
+            for stage in record["stages"]:
+                for segment in stage.get("segments", []):
+                    if not set(lines[segment]["points"]) <= set(stage.get("points", [])):
+                        raise ValueError(f"Unmapped stop on day {stage['day']} in {record['id']}")
+                    ordered.append(segment)
+            if ordered != route["stages"]:
+                raise ValueError(f"Daily route segments out of order in {record['id']}")
     attach_stop_media(records, dossiers)
     attach_post_index(social, records, sources_by_id)
     out = ROOT / "public" / "atlas.json"
