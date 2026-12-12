@@ -12,6 +12,7 @@ import {
   campTripDays, checkedOn, departurePoints, driveDuration, lodgingLimits, matchingCampTrips, matchingLodging, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   bikeAccessLabels, upcomingFriday, weekendCriteria,
 } from "./weekend.js";
+import TripCamping from "./TripCamping.jsx";
 import { CampOutings, NearbyLodging, OutingFilters } from "./CampOutings.jsx";
 import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
 import { addRouteToTrip, editTrip, initialTripPlans, newTrip, resolveTripRoutes, saveTripPlans, selectNewTrip } from "./tripPlans.js";
@@ -750,6 +751,16 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         lines={atlas.lines} sources={atlas.sources} connectStops={dossier.connectStops}
         renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />} />
     </Suspense>}
+    {row.stages?.length > 0 && <TripCamping key={row.id + query.toString()} trip={row} byId={byId} query={query}
+      sources={atlas.sources} linkTo={(id, fields) => {
+        const next = new URLSearchParams(route.filters);
+        for (const key of ["campGuests", "campNights", "campSleep", "campFire"]) {
+          if (fields.has(key)) next.set(key, fields.get(key));
+          else next.delete(key);
+        }
+        for (const key of ["campDay", "campMinutes", "roofProof"]) next.delete(key);
+        return urlFor("place", next, id);
+      }} />}
     {campTrips.length > 0 && <section className="camp-trips">
       <h2>Поездки через этот кемпинг</h2>
       <p>Посмотрите план по дням и выберите «Взять за основу поездки», чтобы адаптировать его для семьи.</p>

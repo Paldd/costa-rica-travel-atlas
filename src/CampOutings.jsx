@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { campDirections as directions } from "./tripCamping.js";
 import { ArrowUpRight, CarFront, ChevronDown, CalendarPlus } from "lucide-react";
 import { activities, audiences, chosenActivities, difficulty } from "./catalog.js";
 import { checkedOn, dayActivities, departurePoints, driveDuration, matchingOutings, matchingPitches,
@@ -34,12 +35,6 @@ export function OutingFilters({ query, change, local = false }) {
 const kmLabel = value => value.toLocaleString("ru-RU", { maximumFractionDigits: 1 }) + " км";
 function roadLabel(link) {
   return `${driveDuration(link.minutes)} · ${kmLabel(link.meters / 1000)}`;
-}
-
-function directions(start, end) {
-  const params = new URLSearchParams({ api: "1", origin: start.coords.join(","),
-    destination: end.coords.join(","), travelmode: "driving" });
-  return "https://www.google.com/maps/dir/?" + params;
 }
 
 export function NearbyLodging({ camp, links, byId, linkTo, sources }) {

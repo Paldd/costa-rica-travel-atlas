@@ -395,6 +395,11 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .lodging-options .lodging-actions { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: .92rem; }
 .lodging-options small { display: block; margin-top: 10px; color: var(--muted); }
 .lodging-options > button { margin-top: 16px; border-radius: 8px; background: var(--forest); color: white; padding: 10px 16px; }
+.trip-camping > summary { cursor: pointer; font-weight: 650; color: var(--forest); font-size: 1.1rem; }
+.trip-camping[open] > summary { margin-bottom: 12px; }
+.trip-camping .drive-filters { margin: 12px 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+.trip-camping .lodging-actions { margin-top: 12px; }
+.trip-camping > button { margin: 6px 0; }
 .camp-trips, .author-tours { background: #f2f6ed; border-radius: 12px; padding: 16px 20px; margin: 18px 0; overflow-wrap: anywhere; }
 .camp-trips h2, .camp-trips p, .author-tours p { margin: 0 0 8px; }
 .camp-trips ul { display: grid; gap: 12px; list-style: none; padding: 0; margin: 16px 0 0; }

@@ -12,6 +12,8 @@
 
 На карте поездки с пересадками откройте «Участок на карте» и выберите день или отдельную дорогу. На день парома GPX содержит два дорожных участка и точки терминалов. На день выхода из Сьерпе в Корковадо выгружаются только ориентиры.
 
+В [семейной поездке](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14?campSleep=roof&campGuests=4&campMinutes=30) и [плане с Монтеверде](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15?campSleep=roof&campGuests=4&campMinutes=30) посмотрите раздел «Кемпинги по дням» под картой. Выберите день, палатку и допустимое время до экскурсии. Отдельно можно оставить площадки с разрешённым огнём. Скачайте таблицу с контактами, ссылками на дорогу и подтверждениями для каждой площадки. В самом ролике эти кемпинги не перечислены.
+
 Чтобы найти маршрут по ролику, вставьте ссылку Instagram в поле «Место, маршрут или ссылка». Параметры отслеживания при поиске удаляются. Для публикаций вне рейтинга сверенные имена авторов хранятся в `data/external-post-authors.tsv` отдельно от выборки Apify.
 
 На выходные с детьми посмотрите [Таргуа над Санта-Аной](https://paldd.github.io/costa-rica-travel-atlas/#place/santa-ana-targua-natural), [сбор ягод рядом с Картаго](https://paldd.github.io/costa-rica-travel-atlas/#place/cartago-red-rubies) или [короткие тропы в Гресии](https://paldd.github.io/costa-rica-travel-atlas/#place/grecia-bosque-nino-panorama). Если ночуете в [Selva Madre](https://paldd.github.io/costa-rica-travel-atlas/#place/selva-madre-rooftent-trout), до [тропы в Копее](https://paldd.github.io/costa-rica-travel-atlas/#place/copey-tierra-quetzales-4) около 18 минут без пробок.

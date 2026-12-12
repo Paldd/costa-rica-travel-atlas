@@ -1,5 +1,6 @@
 import { collections, libraryPosts, matchesAuthor, postCsv, postQuery } from "../src/postLibrary.js";
 import { pitchCsv, pitchRows } from "../src/pitchTable.js";
+import { campApproaches, tripCampCsv, tripPitchRows } from "../src/tripCamping.js";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
@@ -463,6 +464,30 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+{
+  const trip = byId.get("lindora-samy-family-coasts-14");
+  const approaches = campApproaches(trip, byId);
+  const select = qs => tripPitchRows(approaches, new URLSearchParams(qs), atlas.sources);
+  const roofRows = select("campSleep=roof");
+  assert(roofRows.every(row => ["host", "guide"].includes(row.pitch.roofEvidence?.kind)));
+  assert(roofRows.some(row => row.days.includes(4) && row.camp.id === "malpais-mar-azul-beach-camp"));
+  const short = select("campSleep=roof&campDay=2&campMinutes=15&campGuests=4");
+  assert(short.every(row => row.days.includes(2) && row.link.minutes <= 15));
+  assert(short.some(row => row.place.id === "mistico" && row.camp.id === "arenal-azucar-view-fire"));
+  const csv = tripCampCsv(trip, short, atlas.sources, "https://example.org/");
+  assert(csv.includes("#place/mistico") && csv.includes("maps/dir/"));
+  assert(!csv.includes("malpais-mar-azul"));
+  assert.deepEqual(campApproaches(byId.get("cartago-escapadita-transporte-2"), byId), []);
+  for (const t of records.filter(r => r.stages)) {
+    const links = campApproaches(t, byId);
+    const lines = tripPitchRows(links, new URLSearchParams("campSleep=roof"), atlas.sources);
+    for (const line of lines) {
+      assert(line.days.every(day => t.stages.some(s => s.day === day && s.stops.includes(line.place.id))));
+      assert(line.start.coords?.length === 2 && line.end.coords?.length === 2 && line.link.minutes <= 60);
+      assert(atlas.sources[line.pitch.roofEvidence.source].url);
+    }
+  }
+}
 {
   for (const key of ["barva-adventure-emtb-guided", "lindora-barva-camp-emtb-2"]) {
     assert.equal(byId.get(key).bikeAccess.kind, "check");
