@@ -1,0 +1,4842 @@
+{
+  "jaco-utv-rey-100": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "jaco-beach-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 110,
+        "point": "jaco-beach-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-outback-utv-monterrey": {
+    "drive": {
+      "lindora": {
+        "minutes": 166,
+        "point": "outback-arenal-atv-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 173,
+        "point": "outback-arenal-atv-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-la-pradera-atv": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dota-providencia-road-4x4": {
+    "drive": {
+      "lindora": {
+        "minutes": 128,
+        "point": "quetzales-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 110,
+        "point": "quetzales-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dota-tami-forest-glamping": {
+    "drive": {
+      "lindora": {
+        "minutes": 155,
+        "point": "providencia-dota-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 138,
+        "point": "providencia-dota-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "piedra-fuego-esparza-local-trails": {
+    "drive": {
+      "lindora": {
+        "minutes": 84,
+        "point": "piedra-fuego-esparza-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 95,
+        "point": "piedra-fuego-esparza-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "piedra-fuego-tecolote-10": {
+    "drive": {
+      "lindora": {
+        "minutes": 84,
+        "point": "piedra-fuego-esparza-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 95,
+        "point": "piedra-fuego-esparza-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "finca-koki": {
+    "drive": {
+      "lindora": {
+        "minutes": 42,
+        "point": "finca-koki",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 46,
+        "point": "finca-koki",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "los-quetzales": {
+    "drive": {
+      "lindora": {
+        "minutes": 128,
+        "point": "quetzales-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 110,
+        "point": "quetzales-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "savegre": {
+    "drive": {
+      "lindora": {
+        "minutes": 155,
+        "point": "savegre-dota-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 138,
+        "point": "savegre-dota-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "morpho-azul": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "hacienda-ceiba": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cahuita-trail": {
+    "drive": {
+      "lindora": {
+        "minutes": 203,
+        "point": "cahuita-kelly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 186,
+        "point": "cahuita-kelly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "playa-negra-caribe": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "punta-uva": {
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "punta-uva-shore-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 219,
+        "point": "punta-uva-shore-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "gandoca": {
+    "drive": {
+      "lindora": {
+        "minutes": 244,
+        "point": "manzanillo-refugio-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 227,
+        "point": "manzanillo-refugio-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "nalu-school": {
+    "drive": {
+      "lindora": {
+        "minutes": 349,
+        "point": "nalu-carmen-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 362,
+        "point": "nalu-carmen-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "senderos-colon-mtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 22,
+        "point": "senderos-colon-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 35,
+        "point": "senderos-colon-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monte-claro-nutria": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monte-claro-pizote": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monte-claro-colibri": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monte-claro-garza": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "monte-claro-access",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bijagual-waterfall-hike-7": {
+    "drive": {
+      "lindora": {
+        "minutes": 88,
+        "point": "wave3-bijagual-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 101,
+        "point": "wave3-bijagual-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bijagual-rooftent-visit": {
+    "drive": {
+      "lindora": {
+        "minutes": 88,
+        "point": "wave3-bijagual-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 101,
+        "point": "wave3-bijagual-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "vueltas-lodge-camp-dota": {
+    "drive": {
+      "lindora": {
+        "minutes": 125,
+        "point": "wave3-vueltas-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 108,
+        "point": "wave3-vueltas-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-finca-madre-tierra": {
+    "drive": {
+      "lindora": {
+        "minutes": 190,
+        "point": "wave3-belmar-contact",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 203,
+        "point": "wave3-belmar-contact",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "blue-morpho-bajos-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 99,
+        "point": "blue-morpho-bajos-lodge-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 106,
+        "point": "blue-morpho-bajos-lodge-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "samara-cocos-beach-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 299,
+        "point": "samara-cocos-camp-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 312,
+        "point": "samara-cocos-camp-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "vara-blanca-donde-lalo-tipis": {
+    "drive": {
+      "lindora": {
+        "minutes": 63,
+        "point": "vara-lalo-entry-ref",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 66,
+        "point": "vara-lalo-entry-ref",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "florencia-toculaca-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 126,
+        "point": "florencia-toculaca-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 133,
+        "point": "florencia-toculaca-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "barva-paso-llano-birri-cycle": {
+    "drive": {
+      "lindora": {
+        "minutes": 23,
+        "point": "barva-town-ride",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 20,
+        "point": "barva-town-ride",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "puerto-viejo-cahuita-ebike": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "maquenque-tres-amigos-guided-kayak": {
+    "drive": {
+      "lindora": {
+        "minutes": 200,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 192,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "maquenque-san-carlos-river-boat": {
+    "drive": {
+      "lindora": {
+        "minutes": 200,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 192,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "venado-caves-san-carlos": {
+    "drive": {
+      "lindora": {
+        "minutes": 179,
+        "point": "venado-caves-public-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 186,
+        "point": "venado-caves-public-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "angostura-casa-turire-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 113,
+        "point": "angostura-casa-turire",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 95,
+        "point": "angostura-casa-turire",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "angostura-atirro-flatwater-sup": {
+    "drive": {
+      "lindora": {
+        "minutes": 113,
+        "point": "angostura-casa-turire",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 95,
+        "point": "angostura-casa-turire",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pila-altamira-gigantes-24": {
+    "drive": {
+      "lindora": {
+        "minutes": 349,
+        "point": "amistad-altamira-station",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 331,
+        "point": "amistad-altamira-station",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pila-altamira-camp-weekend": {
+    "drive": {
+      "lindora": {
+        "minutes": 349,
+        "point": "amistad-altamira-station",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 331,
+        "point": "amistad-altamira-station",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pila-biolley-coffee-posada": {
+    "drive": {
+      "lindora": {
+        "minutes": 343,
+        "point": "amistad-biolley-asomobi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 325,
+        "point": "amistad-biolley-asomobi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pila-sabana-esperanza-72": {
+    "drive": {
+      "lindora": {
+        "minutes": 343,
+        "point": "amistad-biolley-asomobi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 325,
+        "point": "amistad-biolley-asomobi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pila-pittier-camp-and-falls": {
+    "drive": {
+      "lindora": {
+        "minutes": 359,
+        "point": "amistad-pittier-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 342,
+        "point": "amistad-pittier-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pila-cerro-pittier-15": {
+    "drive": {
+      "lindora": {
+        "minutes": 359,
+        "point": "amistad-pittier-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 342,
+        "point": "amistad-pittier-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "punta-uva-local-kayak": {
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "punta-uva-shore-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 219,
+        "point": "punta-uva-shore-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "gandoca-punta-mona-hike-boat": {
+    "drive": {
+      "lindora": {
+        "minutes": 244,
+        "point": "manzanillo-refugio-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 227,
+        "point": "manzanillo-refugio-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cahuita-sunrise-kayak-atec": {
+    "drive": {
+      "lindora": {
+        "minutes": 203,
+        "point": "cahuita-kelly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 186,
+        "point": "cahuita-kelly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bandera-casa-playa-rancho": {
+    "drive": {
+      "lindora": {
+        "minutes": 145,
+        "point": "bandera-casa-playa-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 158,
+        "point": "bandera-casa-playa-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-nayara-tented-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 167,
+        "point": "arenal-nayara-tented-camp-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 174,
+        "point": "arenal-nayara-tented-camp-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "irazu-nochebuena-guided-8": {
+    "drive": {
+      "lindora": {
+        "minutes": 83,
+        "point": "irazu-nochebuena-restaurant",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 66,
+        "point": "irazu-nochebuena-restaurant",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-miguel-surf-school-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 302,
+        "point": "san-miguel-nandayure-avenida",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 314,
+        "point": "san-miguel-nandayure-avenida",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "esterillos-playa-super-sol-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 123,
+        "point": "esterillos-super-sol-camp-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 135,
+        "point": "esterillos-super-sol-camp-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "providencia-senderos-retana-base": {
+    "drive": {
+      "lindora": {
+        "minutes": 155,
+        "point": "providencia-dota-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 138,
+        "point": "providencia-dota-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santateresa": {
+    "drive": {
+      "lindora": {
+        "minutes": 349,
+        "point": "nalu-carmen-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 362,
+        "point": "nalu-carmen-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-reserve": {
+    "drive": {
+      "lindora": {
+        "minutes": 194,
+        "point": "monteverde-visitor-centre",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "monteverde-visitor-centre",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "selvatura": {
+    "drive": {
+      "lindora": {
+        "minutes": 200,
+        "point": "selvatura-park-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 212,
+        "point": "selvatura-park-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "treetopia": {
+    "drive": {
+      "lindora": {
+        "minutes": 195,
+        "point": "treetopia-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 207,
+        "point": "treetopia-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "carara": {
+    "drive": {
+      "lindora": {
+        "minutes": 69,
+        "point": "carara-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 81,
+        "point": "carara-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "jaco-surf": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "jaco-beach-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 110,
+        "point": "jaco-beach-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "manuel-antonio": {
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "point": "manuel-antonio-puesto",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 188,
+        "point": "manuel-antonio-puesto",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "olan-capilla-cloud-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 334,
+        "point": "olan-tours-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 316,
+        "point": "olan-tours-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "olan-el-sitio-local-waterfalls": {
+    "drive": {
+      "lindora": {
+        "minutes": 334,
+        "point": "olan-tours-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 316,
+        "point": "olan-tours-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "olan-tinuk-summit-waterfall-24": {
+    "drive": {
+      "lindora": {
+        "minutes": 334,
+        "point": "olan-tours-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 316,
+        "point": "olan-tours-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bijagua-heliconias-bridges": {
+    "drive": {
+      "lindora": {
+        "minutes": 230,
+        "point": "bijagua-heliconias-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 237,
+        "point": "bijagua-heliconias-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "copey-cumbres-local-loop-10": {
+    "drive": {
+      "lindora": {
+        "minutes": 102,
+        "point": "copey-canon-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 85,
+        "point": "copey-canon-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-dam-el-castillo-mtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "arenal-dam",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "arenal-dam",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-tumbas-guided-mtb-24": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarapiqui-tirimbina-mtb-34": {
+    "drive": {
+      "lindora": {
+        "minutes": 131,
+        "point": "sarapiqui-tirimbina-town-mtb",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 130,
+        "point": "sarapiqui-tirimbina-town-mtb",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-gerardo-jardines-secretos-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 209,
+        "point": "san-gerardo-jardines-secretos-garden",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 192,
+        "point": "san-gerardo-jardines-secretos-garden",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "laurk-heredia-quiet-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 30,
+        "point": "laurk-san-isidro-town-orientation",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 18,
+        "point": "laurk-san-isidro-town-orientation",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "palmichal-finca-paraje-bendicion": {
+    "drive": {
+      "lindora": {
+        "minutes": 48,
+        "point": "nacientes-palmichal-lodge-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 60,
+        "point": "nacientes-palmichal-lodge-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "marsella-quebrada-gata-atv": {
+    "drive": {
+      "lindora": {
+        "minutes": 119,
+        "point": "toro-marsella-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 123,
+        "point": "toro-marsella-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "toro-gemelas-fantasticas-10": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tres-equis-pacuare-farm-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 132,
+        "point": "tres-equis",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 115,
+        "point": "tres-equis",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "toro-gata-media-canyoning": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "ebike-bajos-toro-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "osa-bolita-forest-trails": {
+    "drive": {
+      "lindora": {
+        "minutes": 384,
+        "point": "osa-dos-brazos-centro",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 383,
+        "point": "osa-dos-brazos-centro",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cano-negro-poponjoche-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 231,
+        "point": "cano-negro-community",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 237,
+        "point": "cano-negro-community",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-miguel-venecia-aguas-zarcas-ebike-24": {
+    "drive": {
+      "lindora": {
+        "minutes": 103,
+        "point": "ebike-north-san-miguel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 106,
+        "point": "ebike-north-san-miguel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "esparza-diablo-penas-blancas-ebike-42": {
+    "drive": {
+      "lindora": {
+        "minutes": 113,
+        "point": "ebike-esparza-penas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 126,
+        "point": "ebike-esparza-penas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "hacienda-vieja-san-mateo-ebike-40": {
+    "drive": {
+      "lindora": {
+        "minutes": 53,
+        "point": "ebike-hacienda-vieja",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 66,
+        "point": "ebike-hacienda-vieja",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "puro-mtb-sabana-ebike-rental": {
+    "drive": {
+      "lindora": {
+        "minutes": 18,
+        "point": "ebike-puromtb-sabana",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 7,
+        "point": "ebike-puromtb-sabana",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "chilamate-los-congos-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 126,
+        "point": "ebike-congos-camping-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 108,
+        "point": "ebike-congos-camping-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "piedades-cerro-azahar-ebike-39": {
+    "drive": {
+      "lindora": {
+        "minutes": 76,
+        "point": "san-ramon-piedades-sur-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 83,
+        "point": "san-ramon-piedades-sur-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarchi-bajos-toro-ebike-rider-report": {
+    "drive": {
+      "lindora": {
+        "minutes": 54,
+        "point": "ebike-sarchi-sur-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 61,
+        "point": "ebike-sarchi-sur-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "fortuna-sonafluca-family-ebike-22": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "ebike-la-fortuna-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "ebike-la-fortuna-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "puerto-viejo-playa-negra-short-ebike": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "buen-camino-san-mateo-emtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 56,
+        "point": "buen-camino-ride-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 68,
+        "point": "buen-camino-ride-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "jaco-pastor-diaz-ebike-4": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "jaco-walk-electric",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 110,
+        "point": "jaco-walk-electric",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "jaco-electech-pedal-rental": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "jaco-walk-electric",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 110,
+        "point": "jaco-walk-electric",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "la-suiza-atirro-pejibaye-pedelec-16": {
+    "drive": {
+      "lindora": {
+        "minutes": 115,
+        "point": "la-suiza",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 98,
+        "point": "la-suiza",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "aserri-san-gabriel-dragon-emtb-56": {
+    "drive": {
+      "lindora": {
+        "minutes": 58,
+        "point": "aserri-san-gabriel-church",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 43,
+        "point": "aserri-san-gabriel-church",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pochotal-bijagual-emtb-41": {
+    "drive": {
+      "lindora": {
+        "minutes": 106,
+        "point": "pochotal-ebike-start-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 118,
+        "point": "pochotal-ebike-start-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "upala-santa-clara-emtb-50": {
+    "drive": {
+      "lindora": {
+        "minutes": 199,
+        "point": "upala-central-ebike",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "upala-central-ebike",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "altagracia-santa-teresa-emtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "altagracia-entre-pueblos-emtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cartago-orosi-ujarras-ebike-52": {
+    "drive": {
+      "lindora": {
+        "minutes": 48,
+        "point": "cartago-basilica-angles",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 31,
+        "point": "cartago-basilica-angles",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "orosi-tucurrique-emtb-42": {
+    "drive": {
+      "lindora": {
+        "minutes": 69,
+        "point": "orosi-iglesia-colonial",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 52,
+        "point": "orosi-iglesia-colonial",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "baron-el-encanto-falls-07": {
+    "drive": {
+      "lindora": {
+        "minutes": 79,
+        "point": "encanto-baron-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 92,
+        "point": "encanto-baron-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dinoland-pura-vida-dry-slide": {
+    "drive": {
+      "lindora": {
+        "minutes": 106,
+        "point": "rio-agrio-dino-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 113,
+        "point": "rio-agrio-dino-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-ebike-sunrise": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-ebike-sunset": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-ebike-cloud-forest": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-ebike-tigre": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-rio-chiquito-lake-emtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santa-elena-tronadora-ebike-50": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "palmital-santa-elena-ebike-51": {
+    "drive": {
+      "lindora": {
+        "minutes": 135,
+        "point": "palmital-puntarenas-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 148,
+        "point": "palmital-puntarenas-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dota-cedral-san-marcos-ebike-39": {
+    "drive": {
+      "lindora": {
+        "minutes": 104,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 86,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-private-ebike-2-6": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cinchona-san-fernando-34": {
+    "drive": {
+      "lindora": {
+        "minutes": 79,
+        "point": "cinchona-trails-road-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 82,
+        "point": "cinchona-trails-road-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "maquenque-tres-amigos-safari-float": {
+    "drive": {
+      "lindora": {
+        "minutes": 200,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 192,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "maquenque-dawn-birding-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 200,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 192,
+        "point": "north-maquenque-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dota-santa-maria-canon-guarco-10": {
+    "drive": {
+      "lindora": {
+        "minutes": 105,
+        "point": "transtica-santa-maria-dota",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 87,
+        "point": "transtica-santa-maria-dota",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tres-rios-la-carpintera-12": {
+    "drive": {
+      "lindora": {
+        "minutes": 36,
+        "point": "carpintera-tres-rios-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 19,
+        "point": "carpintera-tres-rios-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "junquillal-malinches-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 308,
+        "point": "junquillal-malinches-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 320,
+        "point": "junquillal-malinches-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bejuco-garrobos-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 135,
+        "point": "bejuco-garrobos-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 147,
+        "point": "bejuco-garrobos-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bandera-flagside-surf": {
+    "drive": {
+      "lindora": {
+        "minutes": 147,
+        "point": "bandera-villa-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 160,
+        "point": "bandera-villa-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bandera-tortuga-feliz-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 147,
+        "point": "bandera-villa-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 160,
+        "point": "bandera-villa-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "malpais-mar-azul-beach-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 356,
+        "point": "malpais-mar-azul-camp-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 368,
+        "point": "malpais-mar-azul-camp-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "fortuna-arenal-glamping-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 159,
+        "point": "fortuna-arenal-glamping-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 166,
+        "point": "fortuna-arenal-glamping-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "puriscal-maravillas-guatuso-10": {
+    "drive": {
+      "lindora": {
+        "minutes": 59,
+        "point": "puriscal-maravillas-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "puriscal-maravillas-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-celeste-tubing": {
+    "drive": {
+      "lindora": {
+        "minutes": 184,
+        "point": "celeste-katira-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 191,
+        "point": "celeste-katira-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cano-negro-local-boat": {
+    "drive": {
+      "lindora": {
+        "minutes": 231,
+        "point": "cano-negro-community",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 237,
+        "point": "cano-negro-community",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mistico-night-walk-15": {
+    "drive": {
+      "lindora": {
+        "minutes": 184,
+        "point": "mistico-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 191,
+        "point": "mistico-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mistico-twilight-bridges-32": {
+    "drive": {
+      "lindora": {
+        "minutes": 184,
+        "point": "mistico-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 191,
+        "point": "mistico-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bella-vista-chindama-guided-16": {
+    "drive": {
+      "lindora": {
+        "minutes": 101,
+        "point": "chindama-qbl-road-orientation",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 83,
+        "point": "chindama-qbl-road-orientation",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "suerre-pozas-guacimo-camp-4x4": {
+    "drive": {
+      "lindora": {
+        "minutes": 94,
+        "point": "suerre-hamlet-osm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "suerre-hamlet-osm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "suerre-pozas-guacimo-mtb-9": {
+    "drive": {
+      "lindora": {
+        "minutes": 94,
+        "point": "suerre-hamlet-osm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "suerre-hamlet-osm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "suerre-pozas-guacimo-hike-17": {
+    "drive": {
+      "lindora": {
+        "minutes": 94,
+        "point": "suerre-hamlet-osm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "suerre-hamlet-osm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-fuego-forest-thermal": {
+    "drive": {
+      "lindora": {
+        "minutes": 167,
+        "point": "fuego-hotel-ruta-142",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 174,
+        "point": "fuego-hotel-ruta-142",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-fuego-go-adventure-tubing": {
+    "drive": {
+      "lindora": {
+        "minutes": 166,
+        "point": "fuego-park-registration",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 173,
+        "point": "fuego-park-registration",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-fuego-go-adventure-canopy": {
+    "drive": {
+      "lindora": {
+        "minutes": 166,
+        "point": "fuego-park-registration",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 173,
+        "point": "fuego-park-registration",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "vara-blanca-la-paz-roadside": {
+    "drive": {
+      "lindora": {
+        "minutes": 74,
+        "point": "lapaz-ruta126-view-reference",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "lapaz-ruta126-view-reference",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santa-ana-light-emtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 18,
+        "point": "ebike-puromtb-sabana",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 7,
+        "point": "ebike-puromtb-sabana",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guacima-puriscal-santa-ana-emtb-61": {
+    "drive": {
+      "lindora": {
+        "minutes": 35,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 47,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "el-silencio-del-campo": {
+    "drive": {
+      "lindora": {
+        "minutes": 162,
+        "point": "fortuna-el-silencio-hotel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 169,
+        "point": "fortuna-el-silencio-hotel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bogarin-trail-la-fortuna": {
+    "drive": {
+      "lindora": {
+        "minutes": 157,
+        "point": "fortuna-bogarin-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 164,
+        "point": "fortuna-bogarin-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarchi-carreta-central-park": {
+    "drive": {
+      "lindora": {
+        "minutes": 51,
+        "point": "sarchi-central-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 58,
+        "point": "sarchi-central-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-balsa-raft-atv": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "providencia-poceron-calle-la-piedra": {
+    "drive": {
+      "lindora": {
+        "minutes": 155,
+        "point": "providencia-dota-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 138,
+        "point": "providencia-dota-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mastatal-salto-el-indio-7": {
+    "drive": {
+      "lindora": {
+        "minutes": 105,
+        "point": "mastatal-siempre-verde-meeting",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 118,
+        "point": "mastatal-siempre-verde-meeting",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rancho-mastatal-permaculture-tour": {
+    "drive": {
+      "lindora": {
+        "minutes": 104,
+        "point": "mastatal-rancho-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 116,
+        "point": "mastatal-rancho-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-savia-canopy-lunch-breakfast": {
+    "drive": {
+      "lindora": {
+        "minutes": 190,
+        "point": "savia-belmar-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 203,
+        "point": "savia-belmar-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dinoland-rio-agrio": {
+    "drive": {
+      "lindora": {
+        "minutes": 106,
+        "point": "rio-agrio-dino-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 113,
+        "point": "rio-agrio-dino-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "chayote-cloud-forest-hike": {
+    "drive": {
+      "lindora": {
+        "minutes": 64,
+        "point": "chayote-lodge-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 71,
+        "point": "chayote-lodge-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "quelites-chayote-cafe": {
+    "drive": {
+      "lindora": {
+        "minutes": 64,
+        "point": "chayote-lodge-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 71,
+        "point": "chayote-lodge-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pozo-azul-toro-falls": {
+    "drive": {
+      "lindora": {
+        "minutes": 120,
+        "point": "pozo-toro-cascades-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 122,
+        "point": "pozo-toro-cascades-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-savia-ficus-nightfall": {
+    "drive": {
+      "lindora": {
+        "minutes": 190,
+        "point": "savia-belmar-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 203,
+        "point": "savia-belmar-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "orosi-cachi-224-32": {
+    "drive": {
+      "lindora": {
+        "minutes": 69,
+        "point": "cafe1743",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 52,
+        "point": "cafe1743",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "lagunillas-bajamar-gravel-21": {
+    "drive": {
+      "lindora": {
+        "minutes": 63,
+        "point": "lagunillas-gravel-road-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 76,
+        "point": "lagunillas-gravel-road-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "orotina-bajamar-trinidad-54": {
+    "drive": {
+      "lindora": {
+        "minutes": 47,
+        "point": "orotina",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 60,
+        "point": "orotina",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "ceiba-trinidad-cycling-18": {
+    "drive": {
+      "lindora": {
+        "minutes": 61,
+        "point": "orotina-ceiba",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 73,
+        "point": "orotina-ceiba",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "piedras-negras-orotina-gravel-50": {
+    "drive": {
+      "lindora": {
+        "minutes": 35,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 47,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "senderos-colon-mtb-laja-11": {
+    "drive": {
+      "lindora": {
+        "minutes": 22,
+        "point": "senderos-colon-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 35,
+        "point": "senderos-colon-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "senderos-rodeo-picagres-mtb-37": {
+    "drive": {
+      "lindora": {
+        "minutes": 22,
+        "point": "senderos-colon-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 35,
+        "point": "senderos-colon-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "poas-hacienda-alsacia-coffee-and-view": {
+    "drive": {
+      "lindora": {
+        "minutes": 40,
+        "point": "alsacia-coffee-visitor-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 43,
+        "point": "alsacia-coffee-visitor-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajos-el-silencio-night-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "silencio-bajos-onsite-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "silencio-bajos-onsite-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajos-el-silencio-waterfall-magic": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "silencio-bajos-onsite-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "silencio-bajos-onsite-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "naranjito-kstr-rescue-tour": {
+    "drive": {
+      "lindora": {
+        "minutes": 185,
+        "point": "kstr-naranjito-sanctuary-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "kstr-naranjito-sanctuary-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "naranjito-kstr-day-volunteer": {
+    "drive": {
+      "lindora": {
+        "minutes": 185,
+        "point": "kstr-naranjito-sanctuary-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "kstr-naranjito-sanctuary-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-manoa-thermal-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 169,
+        "point": "arenal-manoa-main-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 175,
+        "point": "arenal-manoa-main-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "upala-el-santuario-catarata": {
+    "drive": {
+      "lindora": {
+        "minutes": 276,
+        "point": "upala-santuario-la-liga",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 282,
+        "point": "upala-santuario-la-liga",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "upala-morpho-waterfall-mirador": {
+    "drive": {
+      "lindora": {
+        "minutes": 281,
+        "point": "upala-mapache-buenos-aires",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 288,
+        "point": "upala-mapache-buenos-aires",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "upala-blue-river-family-thermal": {
+    "drive": {
+      "lindora": {
+        "minutes": 275,
+        "point": "upala-blue-adventure",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 282,
+        "point": "upala-blue-adventure",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "puerto-viejo-paradise-caribbean": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-ramon-senderos-waterfalls-5": {
+    "drive": {
+      "lindora": {
+        "minutes": 69,
+        "point": "ramon-senderos-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 76,
+        "point": "ramon-senderos-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "montana-sagrada-pozo-verde-65": {
+    "drive": {
+      "lindora": {
+        "minutes": 121,
+        "point": "montana-sagrada-visitor-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 128,
+        "point": "montana-sagrada-visitor-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "millar-aves-la-luchita-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 88,
+        "point": "la-luchita",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 71,
+        "point": "la-luchita",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guarco-la-estrella-luchita-hike-24": {
+    "drive": {
+      "lindora": {
+        "minutes": 72,
+        "point": "guarco-la-estrella-settlement",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 55,
+        "point": "guarco-la-estrella-settlement",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guarco-piedra-luchita-mtb-59": {
+    "drive": {
+      "lindora": {
+        "minutes": 72,
+        "point": "guarco-la-estrella-settlement",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 55,
+        "point": "guarco-la-estrella-settlement",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tenorio-hideaway-tapir-river": {
+    "drive": {
+      "lindora": {
+        "minutes": 204,
+        "point": "nov24-hideaway-tapir-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 211,
+        "point": "nov24-hideaway-tapir-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-titoku-thermal-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 162,
+        "point": "nov24-titoku-thermal-complex",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 168,
+        "point": "nov24-titoku-thermal-complex",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "jaco-el-miro-view-hike-23": {
+    "drive": {
+      "lindora": {
+        "minutes": 99,
+        "point": "nov24-el-miro-puddlefish-landmark",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 111,
+        "point": "nov24-el-miro-puddlefish-landmark",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "la-marina-termales-del-bosque-daypass": {
+    "drive": {
+      "lindora": {
+        "minutes": 119,
+        "point": "quesada-termales-del-bosque-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 126,
+        "point": "quesada-termales-del-bosque-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-gato-la-marta-packraft-54": {
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "la-marta-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 94,
+        "point": "la-marta-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-atirro-quijote-packraft": {
+    "drive": {
+      "lindora": {
+        "minutes": 113,
+        "point": "quijote-lookout-camping",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 96,
+        "point": "quijote-lookout-camping",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-lomas-los-congos-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 165,
+        "point": "nov24-lomas-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 172,
+        "point": "nov24-lomas-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "el-jobo-casa-del-arbol-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 284,
+        "point": "el-jobo-hamlet-anchor",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 291,
+        "point": "el-jobo-hamlet-anchor",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "el-jobo-ascatur-chaperno-walk-15": {
+    "drive": {
+      "lindora": {
+        "minutes": 284,
+        "point": "el-jobo-hamlet-anchor",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 291,
+        "point": "el-jobo-hamlet-anchor",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarapiqui-campos-azules-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "sarapiqui-campos-azules-visitor-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 81,
+        "point": "sarapiqui-campos-azules-visitor-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarapiqui-tirimbina-forest-bridges-7": {
+    "drive": {
+      "lindora": {
+        "minutes": 131,
+        "point": "sarapiqui-tirimbina-lodge-entry-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 116,
+        "point": "sarapiqui-tirimbina-lodge-entry-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mosqueritos-dota-lake-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 94,
+        "point": "mosqueritos-rt2-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "mosqueritos-rt2-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santa-elena-reserve-local": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "st-elena",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tres-amigos-packraft-fortuna": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pejibaye-school-own-packraft": {
+    "drive": {
+      "lindora": {
+        "minutes": 110,
+        "point": "pejibaye-escuela-taus-landmark",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 93,
+        "point": "pejibaye-escuela-taus-landmark",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tolomuco-river-glamping": {
+    "drive": {
+      "lindora": {
+        "minutes": 124,
+        "point": "soc-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 121,
+        "point": "soc-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "laguna-hule-paddle-visit": {
+    "drive": {
+      "lindora": {
+        "minutes": 107,
+        "point": "hule-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 111,
+        "point": "hule-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "savegre-medio-20-rapids": {
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "savegre-el-brujo-community",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 236,
+        "point": "savegre-el-brujo-community",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rafiki-matapalo-glamping-kayak": {
+    "drive": {
+      "lindora": {
+        "minutes": 213,
+        "point": "rafiki-matapalo-beach-camp-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 211,
+        "point": "rafiki-matapalo-beach-camp-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "finca-koki-venado-33": {
+    "drive": {
+      "lindora": {
+        "minutes": 42,
+        "point": "finca-koki",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 46,
+        "point": "finca-koki",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "toucan-rescue-san-josecito": {
+    "drive": {
+      "lindora": {
+        "minutes": 33,
+        "point": "toucan-rescue-san-josecito-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 16,
+        "point": "toucan-rescue-san-josecito-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "esterillos-sirena-shore": {
+    "drive": {
+      "lindora": {
+        "minutes": 123,
+        "point": "esterillos-oeste-beach-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 136,
+        "point": "esterillos-oeste-beach-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "upala-mapache-thermal-hike": {
+    "drive": {
+      "lindora": {
+        "minutes": 281,
+        "point": "upala-mapache-buenos-aires",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 288,
+        "point": "upala-mapache-buenos-aires",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "upala-santa-maria-volcano-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 248,
+        "point": "upala-colonia-blanca-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 255,
+        "point": "upala-colonia-blanca-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajos-finca-dos-rios-cascades": {
+    "drive": {
+      "lindora": {
+        "minutes": 108,
+        "point": "bajos-dos-rios-farm-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 115,
+        "point": "bajos-dos-rios-farm-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "punta-leona-gigantes-butterfly": {
+    "drive": {
+      "lindora": {
+        "minutes": 89,
+        "point": "punta-leona-club-meeting",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 101,
+        "point": "punta-leona-club-meeting",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dota-es-dota-mtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 104,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 86,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santa-maria-copey-road-bike": {
+    "drive": {
+      "lindora": {
+        "minutes": 104,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 86,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "talamanca-community-guide-mtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "puerto-viejo-bike-manzanillo": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "orotina-ebike-55": {
+    "drive": {
+      "lindora": {
+        "minutes": 47,
+        "point": "orotina",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 60,
+        "point": "orotina",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "orotina-gravel-46": {
+    "drive": {
+      "lindora": {
+        "minutes": 57,
+        "point": "orotina-soda-nidia",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 70,
+        "point": "orotina-soda-nidia",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-cuarto-manantiales-falls-35": {
+    "drive": {
+      "lindora": {
+        "minutes": 120,
+        "point": "manantiales-upper-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 124,
+        "point": "manantiales-upper-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "laguna-hule-tinamu-view-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 105,
+        "point": "hule-tinamu-mirador",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 109,
+        "point": "hule-tinamu-mirador",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tenorio-la-aurora-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 202,
+        "point": "tenorio-la-aurora-camp-access-dec11b",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 209,
+        "point": "tenorio-la-aurora-camp-access-dec11b",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "las-catalinas-la-cresta-23": {
+    "drive": {
+      "lindora": {
+        "minutes": 298,
+        "point": "catalinas-trails-foot-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 311,
+        "point": "catalinas-trails-foot-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "las-catalinas-secreto-13": {
+    "drive": {
+      "lindora": {
+        "minutes": 298,
+        "point": "catalinas-trails-foot-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 311,
+        "point": "catalinas-trails-foot-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarchi-square-factory-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 51,
+        "point": "sarchi-central-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 58,
+        "point": "sarchi-central-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "manzanillo-yicel-shore": {
+    "drive": {
+      "lindora": {
+        "minutes": 243,
+        "point": "caribe-bike-manzanillo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "caribe-bike-manzanillo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "kalambu-village-villas": {
+    "drive": {
+      "lindora": {
+        "minutes": 163,
+        "point": "kalambu-village-park-area-dec11",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 170,
+        "point": "kalambu-village-park-area-dec11",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tarrazu-mercedes-breakfast-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 97,
+        "point": "las-mercedes-farm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 81,
+        "point": "las-mercedes-farm",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rivas-los-gigantes-6-km": {
+    "drive": {
+      "lindora": {
+        "minutes": 206,
+        "point": "rural-los-gigantes-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 188,
+        "point": "rural-los-gigantes-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rivas-los-gigantes-family-tent": {
+    "drive": {
+      "lindora": {
+        "minutes": 206,
+        "point": "rural-los-gigantes-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 188,
+        "point": "rural-los-gigantes-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-gerardo-rivas-gevi-thermal": {
+    "drive": {
+      "lindora": {
+        "minutes": 212,
+        "point": "rural-gevi-thermal-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 195,
+        "point": "rural-gevi-thermal-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pittier-asofac-agrotour-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 359,
+        "point": "amistad-pittier-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 342,
+        "point": "amistad-pittier-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-general-25-guided": {
+    "drive": {
+      "lindora": {
+        "minutes": 223,
+        "point": "general-juntas-public-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "general-juntas-public-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tilaran-tronadora-ebike-road": {
+    "drive": {
+      "lindora": {
+        "minutes": 211,
+        "point": "tilaran",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 223,
+        "point": "tilaran",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "encanto-summit-short": {
+    "drive": {
+      "lindora": {
+        "minutes": 130,
+        "point": "encanto-muni-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 143,
+        "point": "encanto-muni-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "aranjuez-encanto": {
+    "drive": {
+      "lindora": {
+        "minutes": 130,
+        "point": "encanto-muni-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 143,
+        "point": "encanto-muni-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "toro-vuelta-canyon": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "toro-vuelta-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 105,
+        "point": "toro-vuelta-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "finca-san-antonio-copey": {
+    "drive": {
+      "lindora": {
+        "minutes": 118,
+        "point": "copey-town-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 100,
+        "point": "copey-town-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "coopedota-santa-maria-coffee": {
+    "drive": {
+      "lindora": {
+        "minutes": 104,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 86,
+        "point": "coopedota-privilegios-cafe",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "esterillos-las-brisas-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 122,
+        "point": "las-brisas-esterillos-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 135,
+        "point": "las-brisas-esterillos-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "the-springs-arenal-hot-springs": {
+    "drive": {
+      "lindora": {
+        "minutes": 176,
+        "point": "springs-arenal-resort-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 183,
+        "point": "springs-arenal-resort-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "club-rio-arenal-tubing": {
+    "drive": {
+      "lindora": {
+        "minutes": 176,
+        "point": "springs-arenal-resort-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 183,
+        "point": "springs-arenal-resort-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "club-rio-arenal-inflatable-kayak": {
+    "drive": {
+      "lindora": {
+        "minutes": 176,
+        "point": "springs-arenal-resort-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 183,
+        "point": "springs-arenal-resort-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "fortuna-casa-luna-forest-luna-grill": {
+    "drive": {
+      "lindora": {
+        "minutes": 163,
+        "point": "casa-luna-fortuna-property",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 169,
+        "point": "casa-luna-fortuna-property",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "parador-punta-quepos-monkey-trail": {
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "point": "parador-punta-quepos-property",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 188,
+        "point": "parador-punta-quepos-property",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bribri-dos-aguas-waterfall": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-east-association-sup": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "arenal-dam",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "arenal-dam",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sarapiqui-rental-doki": {
+    "drive": {
+      "lindora": {
+        "minutes": 124,
+        "point": "soc-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 121,
+        "point": "soc-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "chorro-esquipulas-glamping": {
+    "drive": {
+      "lindora": {
+        "minutes": 199,
+        "point": "chorro-ecolodge-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 183,
+        "point": "chorro-ecolodge-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mora-ermitas-etapa-1": {
+    "drive": {
+      "lindora": {
+        "minutes": 37,
+        "point": "mora-balsilla-chucas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 50,
+        "point": "mora-balsilla-chucas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mora-ermitas-etapa-2": {
+    "drive": {
+      "lindora": {
+        "minutes": 46,
+        "point": "mora-llano-grande",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 58,
+        "point": "mora-llano-grande",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mora-ermitas-etapa-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 35,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 47,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mora-ermitas-etapa-4": {
+    "drive": {
+      "lindora": {
+        "minutes": 31,
+        "point": "mora-el-rodeo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 44,
+        "point": "mora-el-rodeo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mora-ermitas-etapa-5": {
+    "drive": {
+      "lindora": {
+        "minutes": 40,
+        "point": "mora-jaris",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 53,
+        "point": "mora-jaris",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cerro-dantas-10": {
+    "drive": {
+      "lindora": {
+        "minutes": 36,
+        "point": "monte-cruz-dantas-road-fork",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 29,
+        "point": "monte-cruz-dantas-road-fork",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bosque-hoja": {
+    "drive": {
+      "lindora": {
+        "minutes": 32,
+        "point": "hoja",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 25,
+        "point": "hoja",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-del-valle-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-roca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 83,
+        "point": "la-roca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sj-orotina-gravel": {
+    "drive": {
+      "lindora": {
+        "minutes": 35,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 47,
+        "point": "piedras-negras",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "laguna-hule-trail": {
+    "drive": {
+      "lindora": {
+        "minutes": 107,
+        "point": "hule-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 111,
+        "point": "hule-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cafe-1743-orosi": {
+    "drive": {
+      "lindora": {
+        "minutes": 69,
+        "point": "cafe1743",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 52,
+        "point": "cafe1743",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "casona-cafetal": {
+    "drive": {
+      "lindora": {
+        "minutes": 74,
+        "point": "casona",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 56,
+        "point": "casona",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "la-roca-pejibaye": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-roca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 83,
+        "point": "la-roca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "laguna-don-manuel-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 101,
+        "point": "don-manuel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 84,
+        "point": "don-manuel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajo-rodriguez-ranchito-atv-3h": {
+    "drive": {
+      "lindora": {
+        "minutes": 121,
+        "point": "ranchito-mio-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 128,
+        "point": "ranchito-mio-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bajo-rodriguez-ranchito-family-day-pass": {
+    "drive": {
+      "lindora": {
+        "minutes": 121,
+        "point": "ranchito-mio-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 128,
+        "point": "ranchito-mio-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "toro-amarillo-finca-san-rafael-25": {
+    "drive": {
+      "lindora": {
+        "minutes": 113,
+        "point": "finca-san-rafael-toro-road-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 120,
+        "point": "finca-san-rafael-toro-road-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sanramon-capilla-ambar-coffee": {
+    "drive": {
+      "lindora": {
+        "minutes": 84,
+        "point": "capilla-ambar-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 91,
+        "point": "capilla-ambar-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sanramon-eco-musas-waterfall-trails": {
+    "drive": {
+      "lindora": {
+        "minutes": 70,
+        "point": "lasmusas-eco-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "lasmusas-eco-arrival",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "chirripo": {
+    "drive": {
+      "lindora": {
+        "minutes": 214,
+        "point": "chirripo-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 196,
+        "point": "chirripo-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "lucha-bike": {
+    "drive": {
+      "lindora": {
+        "minutes": 96,
+        "point": "lucha-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 79,
+        "point": "lucha-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "lucha-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 96,
+        "point": "lucha-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 79,
+        "point": "lucha-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "oikoumene": {
+    "drive": {
+      "lindora": {
+        "minutes": 51,
+        "point": "oikoumene-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 33,
+        "point": "oikoumene-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "adventure-mtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 32,
+        "point": "adventure-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 28,
+        "point": "adventure-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "adventure-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 32,
+        "point": "adventure-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 28,
+        "point": "adventure-park-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "irazu-craters": {
+    "drive": {
+      "lindora": {
+        "minutes": 96,
+        "point": "irazu-craters-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 79,
+        "point": "irazu-craters-parking",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "braulio-quebrada": {
+    "drive": {
+      "lindora": {
+        "minutes": 68,
+        "point": "quebrada-sector-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 50,
+        "point": "quebrada-sector-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "la-paz-waterfalls": {
+    "drive": {
+      "lindora": {
+        "minutes": 71,
+        "point": "lapaz-reception-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 74,
+        "point": "lapaz-reception-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "lapaz-park-overview",
+      "notes": "08:00–17:00. Последний шаттл от выхода с водопадной тропы в 17:00."
+    }
+  },
+  "coffee-doka": {
+    "drive": {
+      "lindora": {
+        "minutes": 42,
+        "point": "doka-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 45,
+        "point": "doka-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "coffee-britt": {
+    "drive": {
+      "lindora": {
+        "minutes": 23,
+        "point": "britt-coffee-campus",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 19,
+        "point": "britt-coffee-campus",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-coladas": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "arenal-coladas-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "arenal-coladas-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-peninsula": {
+    "drive": {
+      "lindora": {
+        "minutes": 182,
+        "point": "arenal-peninsula-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 189,
+        "point": "arenal-peninsula-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-observatory": {
+    "drive": {
+      "lindora": {
+        "minutes": 193,
+        "point": "arenal-observatory-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 200,
+        "point": "arenal-observatory-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "mistico": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "arenal-dam",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "arenal-dam",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "fortuna-falls": {
+    "drive": {
+      "lindora": {
+        "minutes": 167,
+        "point": "fortuna-falls-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 174,
+        "point": "fortuna-falls-reception",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tenorio-celeste": {
+    "drive": {
+      "lindora": {
+        "minutes": 208,
+        "point": "tenorio-pilon-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 215,
+        "point": "tenorio-pilon-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tabacon": {
+    "drive": {
+      "lindora": {
+        "minutes": 170,
+        "point": "tabacon-hotel-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 177,
+        "point": "tabacon-hotel-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "eco-termales": {
+    "drive": {
+      "lindora": {
+        "minutes": 164,
+        "point": "ecotermales-baths",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 171,
+        "point": "ecotermales-baths",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "kalambu": {
+    "drive": {
+      "lindora": {
+        "minutes": 162,
+        "point": "kalambu-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 168,
+        "point": "kalambu-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "baldi": {
+    "drive": {
+      "lindora": {
+        "minutes": 162,
+        "point": "baldi-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 169,
+        "point": "baldi-main",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "baldi-daily-2027",
+      "notes": "Ежедневно 09:00–22:00. Уточните специальные условия для праздничных дат."
+    }
+  },
+  "arenal-pack": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "balsa-rafting": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pejibaye-pack": {
+    "drive": {
+      "lindora": {
+        "minutes": 110,
+        "point": "pejibaye-escuela-taus-landmark",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 93,
+        "point": "pejibaye-escuela-taus-landmark",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sixaola-guabito-bridge-almirante": {
+    "drive": {
+      "lindora": {
+        "minutes": 224,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "puerto-viejo-center",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "poas": {
+    "drive": {
+      "lindora": {
+        "minutes": 69,
+        "point": "poas-access-control",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "poas-access-control",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-lorenzo-wildcamp-roof": {
+    "drive": {
+      "lindora": {
+        "minutes": 118,
+        "point": "wildcamp-la-forestal-road-end",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 125,
+        "point": "wildcamp-la-forestal-road-end",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "turrialba-virtudes-campfire": {
+    "drive": {
+      "lindora": {
+        "minutes": 94,
+        "point": "finca-virtudes",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "finca-virtudes",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Наземная палатка у лагун с видом на вулкан",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "view",
+            "toilet"
+          ],
+          "notes": "Есть вода, электричество, туалет, парковка и тропы. Доступность питьевой воды, дров и тихой стоянки вдали от зоны пикника согласуйте с хозяином.",
+          "sources": [
+            "virtudes-camp-listing",
+            "virtudes-firsthand"
+          ],
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 3000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Цена в объявлении за человека за ночь. Возрастные ставки и доплаты уточняйте при бронировании."
+          }
+        }
+      ]
+    }
+  },
+  "curubande-don-rafa-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 256,
+        "point": "curubande-don-rafa-property-orientation",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 269,
+        "point": "curubande-don-rafa-property-orientation",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "osa-rio-verde-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 384,
+        "point": "osa-dos-brazos-centro",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 383,
+        "point": "osa-dos-brazos-centro",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "palo-seco-roof-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 163,
+        "point": "palo-seco-isla-shore-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 168,
+        "point": "palo-seco-isla-shore-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "murcielago-santa-elena-mtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 282,
+        "point": "murcielago-mainland-road-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 295,
+        "point": "murcielago-mainland-road-start",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "las-trillizas-roofcamp": {
+    "drive": {
+      "lindora": {
+        "minutes": 96,
+        "point": "cinchona-trillizas-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 79,
+        "point": "cinchona-trillizas-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "las-trillizas-turrialba-walk-2": {
+    "drive": {
+      "lindora": {
+        "minutes": 96,
+        "point": "cinchona-trillizas-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 79,
+        "point": "cinchona-trillizas-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-azucar-view-fire": {
+    "schedule": {
+      "weekdays": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "arenal-azucar-camp-host",
+      "notes": "Вторник выходной. Выезд во вторник после понедельника согласуйте отдельно."
+    }
+  },
+  "turrialba-pandora-virtudes-21": {
+    "drive": {
+      "lindora": {
+        "minutes": 94,
+        "point": "finca-virtudes",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "finca-virtudes",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-ciudad-esmeralda-35": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-secretas-la-vieja": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-bosque-lluvia": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-nocturno": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-aves-norteno": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-cocina-local": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-cuadras": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-rapel-canon": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sucre-volcanes-dormidos": {
+    "drive": {
+      "lindora": {
+        "minutes": 100,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 107,
+        "point": "la-vieja-sucre-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "altagracia-family-hacienda": {
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "altagracia-ficus-el-rio": {
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "altagracia-cienfuegos": {
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "alta-emtb-estate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santa-teresa-riders-surf-atv": {
+    "drive": {
+      "lindora": {
+        "minutes": 349,
+        "point": "nalu-carmen-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 362,
+        "point": "nalu-carmen-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "lindora-baldi-azucar-2": {
+    "schedule": {
+      "weekdays": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "arenal-azucar-camp-host",
+      "notes": "Дни старта с учётом закрытия лагеря во вторник. Понедельник исключён, пока не согласован выезд во вторник."
+    }
+  }
+}

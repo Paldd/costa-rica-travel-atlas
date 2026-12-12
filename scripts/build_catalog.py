@@ -145,6 +145,9 @@ def publication_path(value, platform):
     parts = url.path.strip("/").split("/")
     if platform == "Instagram":
         return parts if len(parts) in {2, 3} and parts[-2] in {"p", "reel"} else None
+    if platform == "Facebook" and url.path == "/permalink.php":
+        key = apify_key(value)
+        return ["permalink.php", key[1]] if key else None
     return parts if len(parts) >= 2 and parts[-2] in {"posts", "reel", "videos"} else None
 
 

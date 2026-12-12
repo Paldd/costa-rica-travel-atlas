@@ -174,6 +174,16 @@
           "vista-golfo-big-papa",
           "vista-golfo-11-cataratas"
         ]
+      },
+      {
+        "title": "За что платят отдельно",
+        "text": "Предложение на 4–6 декабря за ₡3 000 закончилось. Пакет Team Flex относится к групповым развлечениям. Перед выездом попросите стоимость именно ночёвки, подъём машины к палатке и перечень включённых услуг. Отдельно уточните, когда заканчиваются мероприятия в зоне кемпинга.",
+        "sources": [
+          "vista-golfo-camping",
+          "fb-vista-golfo-weekend-39-dec11g",
+          "fb-vista-golfo-weekend-48-dec11g",
+          "fb-vista-events-dec11g"
+        ]
       }
     ],
     "contacts": [
@@ -193,6 +203,9 @@
     ],
     "connectStops": false,
     "galleries": [
+      "fb-vista-golfo-weekend-39-dec11g",
+      "fb-vista-golfo-weekend-48-dec11g",
+      "fb-vista-events-dec11g",
       "vista-golfo-camping"
     ],
     "line": "vista-golfo-miramar-road"
@@ -296,6 +309,14 @@
           "islita-rio-ora-map",
           "islita-rio-ora-guided-kayak"
         ]
+      },
+      {
+        "title": "Что предлагает сам отель",
+        "text": "Отель указывает мангровый каяк в водной программе. Перед заказом уточните, идёт ли конкретный выезд по Рио-Ора, где старт и какой транспорт заберёт группу. Описанный здесь маршрут стороннего оператора может отличаться.",
+        "sources": [
+          "publisher-hotelpuntaislita-com",
+          "islita-operator-guide-2026"
+        ]
       }
     ],
     "contacts": [
@@ -306,12 +327,14 @@
       }
     ],
     "nearby": [
+      "punta-islita-family-base",
       "punta-islita-art-walk",
       "punta-islita-resort-ebike",
       "punta-islita-macaw-reserve-tour"
     ],
     "connectStops": false,
     "galleries": [
+      "publisher-hotelpuntaislita-com",
       "islita-rio-ora-kayak-report"
     ]
   },
@@ -364,6 +387,14 @@
           "publisher-hotelpuntaislita-com",
           "islita-operator-guide-2026"
         ]
+      },
+      {
+        "title": "Короткий выезд на e-bike",
+        "text": "Отель отдельно перечисляет e-bike и ATV. Для велопрогулки запросите именно bicicleta eléctrica, размер рамы, запас заряда, вариант на 2–3 часа с набором высоты и разрешение взять свой велосипед.",
+        "sources": [
+          "publisher-hotelpuntaislita-com",
+          "islita-operator-guide-2026"
+        ]
       }
     ],
     "contacts": [
@@ -377,6 +408,7 @@
       }
     ],
     "nearby": [
+      "punta-islita-family-base",
       "punta-islita-art-walk",
       "punta-islita-ora-mangrove-kayak",
       "punta-islita-macaw-reserve-tour",
@@ -384,6 +416,7 @@
     ],
     "connectStops": false,
     "galleries": [
+      "publisher-hotelpuntaislita-com",
       "islita-operator-guide-2026",
       "islita-hotel-art-trails-guide"
     ]

@@ -1858,7 +1858,11 @@
     "paths": [],
     "exactPaths": [
       "/altagracia/experiences/mountain-biking/",
-      "/altagracia/contact-us"
+      "/altagracia/contact-us",
+      "/altagracia/stay/",
+      "/altagracia/dine",
+      "/altagracia/hotel-policies/",
+      "/altagracia/experiences/ficus-tree-climbing/"
     ]
   },
   {
@@ -2917,6 +2921,7 @@
   {
     "name": "Hotel Punta Islita · сайт отеля и гостевые программы",
     "url": "https://www.hotelpuntaislita.com/",
+    "review": "publisher-hotelpuntaislita-com",
     "language": "en",
     "focus": "Официальный сайт гостиницы, от которой ведётся профиль Instagram. Брошюра 2026–2027 хранится отдельно.",
     "exactPaths": [
@@ -3227,5 +3232,46 @@
       "/tour/mangroves-kayak-tour-quepos",
       "/contact-us"
     ]
+  },
+  {
+    "name": "La Vieja Adventures · программы в Сукре",
+    "url": "https://www.laviejaadventures.com/info",
+    "review": "la-vieja-sucre-info",
+    "language": "es",
+    "focus": "Пешие и речные маршруты, экскурсии на квадроциклах, цены и связь с организатором.",
+    "paths": ["/tour/", "/en/tour/"],
+    "exactPaths": ["/info", "/en/tour/avistamiento-aves-norteno"]
+  },
+  {
+    "name": "Santa Teresa Riders · школа и прокат",
+    "url": "https://www.santateresariders.com/es/",
+    "review": "riders-santa-teresa-lesson",
+    "language": "es",
+    "focus": "Уроки сёрфинга, пакеты с суточной арендой ATV и место встречи.",
+    "exactPaths": ["/es/"]
+  },
+  {
+    "name": "Casa Chameleon · занятия в Лас-Каталинас",
+    "url": "https://www.casachameleonhotels.com/las-catalinas/",
+    "review": "chameleon-lc-host",
+    "language": "en",
+    "focus": "Программы La Estancia и прогулки на побережье.",
+    "exactPaths": ["/las-catalinas/", "/las-catalinas/guest-experiences/", "/las-catalinas/adventures/"]
+  },
+  {
+    "name": "Baldi · дневной вход и тарифы",
+    "url": "https://www.baldihotsprings.cr/day-pass/",
+    "review": "baldi-daily-2027",
+    "language": "en",
+    "focus": "Детские тарифы, праздничные даты, бассейны и часы входа.",
+    "exactPaths": ["/day-pass/", "/es/day-pass/"]
+  },
+  {
+    "name": "La Paz Waterfall Gardens · дневное посещение",
+    "url": "https://waterfallgardens.com/la_paz_waterfall_gardens/",
+    "review": "lapaz-park-overview",
+    "language": "en",
+    "focus": "Дата смены тарифов, тропы, водопады и время последнего шаттла.",
+    "exactPaths": ["/la_paz_waterfall_gardens/"]
   }
 ]

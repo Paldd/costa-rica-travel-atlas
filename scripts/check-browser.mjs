@@ -101,6 +101,16 @@ async function checkViewport(browser, width) {
     assert.match(await question.innerText(), /no se permiten fogatas/);
     assert.doesNotMatch(await question.innerText(), /uso exclusivo/);
 
+    for (const origin of ["lindora", "sanJose"]) {
+      await open(`catalog?campSleep=roof&sort=drive&origin=${origin}`);
+      const routes = page.locator(".route-card h3 a");
+      await routes.first().waitFor();
+      const times = (await routes.evaluateAll(nodes => nodes.map(a => a.hash.split("?")[0].split("/")[1])))
+        .map(id => records.get(id).drive?.[origin]?.minutes ?? Infinity);
+      assert(times.length >= 3 && Number.isFinite(times[2]));
+      assert.deepEqual(times, [...times].sort((a, b) => a - b));
+      await checkWidth();
+    }
     await open("catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&date=2026-12-11");
     await page.locator('.route-card h3 a[href*="place/coronado-el-iral-cajon-15"]').waitFor();
     await page.getByText(/Пятница.*по опубликованному графику/).first().waitFor();
@@ -201,6 +211,23 @@ async function checkViewport(browser, width) {
     await race.first().waitFor();
     assert.equal(await library.getByRole("combobox", { name: "Тема публикации" }).inputValue(), "trailrun");
     assert(await library.getByRole("checkbox", { name: "Только с карточкой атласа" }).isChecked());
+    await open("sources?posts=1&text=missing");
+    const countMissing = atlas.social.postIndex.filter(item => !item.hasText).length;
+    await library.getByText(`Найдено ${countMissing} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();
+    await library.getByRole("link", { name: /Сайт автора/ }).first().waitFor();
+    await library.getByRole("button", { name: "Сбросить" }).click();
+    const placeInput = library.getByRole("searchbox", { name: "Место или маршрут в публикации" });
+    await placeInput.fill("Pandora");
+    await library.getByRole("combobox", { name: "Подпись к публикации" }).selectOption("available");
+    const pandora = library.locator('a[href*="place/turrialba-pandora-virtudes-21"]');
+    await pandora.first().click();
+    await heading(records.get("turrialba-pandora-virtudes-21"));
+    await page.getByRole("link", { name: "К публикациям" }).click();
+    await pandora.first().waitFor();
+    assert.equal(await placeInput.inputValue(), "Pandora");
+    await placeInput.fill("Пандора");
+    await pandora.first().waitFor();
+    await checkWidth();
     await open("sources?coverage=apify");
     await page.locator(".apify-sample").first().waitFor();
     assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifySamples);
@@ -212,6 +239,11 @@ async function checkViewport(browser, width) {
     const profileFilter = page.getByRole("combobox", { name: "Материалы профиля" });
     await profileFilter.selectOption("apify-blocked");
     assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifyChecked - atlas.social.overview.apifySamples);
+    const alternatives = page.locator(".profiles-list .publisher-cards");
+    assert.equal(await alternatives.count(), atlas.social.overview.apifyChecked - atlas.social.overview.apifySamples);
+    await alternatives.first().locator("summary").click();
+    await alternatives.first().locator('a[href*="place/"]').first().waitFor();
+    await checkWidth();
     await profileFilter.selectOption("apify-pending");
     assert.equal(await page.locator(".profiles-list > div").count(), atlas.social.overview.profiles - atlas.social.overview.apifyChecked);
     await checkWidth();

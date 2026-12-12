@@ -196,6 +196,15 @@
           "green-cahuita-program-dec11e",
           "cahuita"
         ]
+      },
+      {
+        "title": "В подборке Visit Costa Rica",
+        "text": "Для прогулки вдоль моря посмотрите состояние береговой тропы в Кауите. После дождей уточните у сотрудников, до какой точки сегодня можно пройти.",
+        "sources": [
+          "cahuita",
+          "fb-visitcr-blue-45-dec11g",
+          "ig-visitcr-blue-46-dec11g"
+        ]
       }
     ],
     "contacts": [
@@ -253,7 +262,11 @@
       "cahuita-playa-negra-surf-lesson"
     ],
     "track": "cahuita-trail-km",
-    "line": "cahuita-trail"
+    "line": "cahuita-trail",
+    "galleries": [
+      "fb-visitcr-blue-45-dec11g",
+      "ig-visitcr-blue-46-dec11g"
+    ]
   },
   "cocles": {
     "stops": [
@@ -388,6 +401,7 @@
       }
     ],
     "nearby": [
+      "puerto-viejo-manzanillo-punta-uva-29",
       "cocles",
       "cahuita-trail",
       "tortuguero-no-car",

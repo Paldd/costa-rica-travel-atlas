@@ -103,7 +103,7 @@ p + p { margin-top: 12px; }
 .weekend-presets { display: flex; flex-wrap: wrap; gap: 7px; }
 .weekend-preset { min-height: 42px; padding: 7px 12px; border: 1px solid #78907e; border-radius: 8px; color: var(--forest); background: #e9eee5; font-size: .87rem; text-align: left; }
 .weekend-preset:hover { background: #dce8db; }
-.drive-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; padding: 10px 12px; border: 1px solid var(--border); background: var(--white); border-radius: 10px; }
+.drive-filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px 12px; padding: 10px 12px; border: 1px solid var(--border); background: var(--white); border-radius: 10px; }
 .drive-filters label, .weekend-number { display: grid; gap: 3px; min-width: 0; color: var(--forest); font-size: .85rem; }
 .drive-filters select, .drive-filters input, .weekend-number input {
   min-width: 0; width: 100%; min-height: 42px; padding: 6px 9px; border: 1px solid #78907e;
@@ -119,8 +119,10 @@ p + p { margin-top: 12px; }
 .camp-amenities > div { display: flex; flex-wrap: wrap; gap: 0 14px; }
 .camp-amenities label { display: inline-flex; min-height: 40px; align-items: center; gap: 5px; font-size: .85rem; cursor: pointer; }
 .camp-amenities input { accent-color: var(--forest); }
-@media (max-width: 580px) {
+@media (max-width: 760px) {
   .drive-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
   .weekend-preset { width: 100%; }
   .camp-filter-fields .select-filter { flex: 1 1 145px; min-width: 0; }
   .filter-subrow { flex-direction: column; gap: 5px; }
@@ -342,6 +344,7 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .post-library .profile-platform select { min-width: 0; max-width: 100%; min-height: 44px; }
 .post-library .profile-platform { min-width: 0; }
 .post-library .profile-filters { max-width: 930px; }
+.post-library .caption-filter { grid-column: span 2; }
 .post-scope { display: flex; align-items: center; gap: 7px 16px; flex-wrap: wrap; font-size: .9rem; margin: 12px 0; }
 .post-scope label { cursor: pointer; }
 .post-scope input { accent-color: var(--forest); }

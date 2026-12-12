@@ -319,6 +319,18 @@
           "koki",
           "poas-sinac"
         ]
+      },
+      {
+        "title": "Лагуна Ботос и фотографии из каньона",
+        "text": "По фотографиям Ботос нельзя судить об открытии тропы сегодня. В туман и дождь её могут закрыть отдельно от основной смотровой. Попросите у сотрудников актуальную схему в день визита. Снимки из каньона Мордор приведены для распознавания закрытой зоны.",
+        "sources": [
+          "poas-mordor-restricted",
+          "poas-access-rangers",
+          "botos-temporary-closures",
+          "poas-sinac",
+          "ig-laguna-botos-dec11g",
+          "ig-mordor-exclusion-dec11g"
+        ]
       }
     ],
     "contacts": [
@@ -339,7 +351,20 @@
       "la-paz-waterfalls"
     ],
     "track": "poas-map",
-    "line": "poas"
+    "line": "poas",
+    "galleries": [
+      "ig-laguna-botos-dec11g",
+      "ig-mordor-exclusion-dec11g"
+    ],
+    "accessNotice": {
+      "title": "Каньон Мордор закрыт для туризма",
+      "text": "Los Quemaderos, известный как Cañón de Mordor, находится в зоне ограниченного доступа. Пользуйтесь официальным входом и только теми тропами, которые открыл персонал парка. Маршрут к каньону в атлас не включён.",
+      "sources": [
+        "poas-mordor-restricted",
+        "poas-access-rangers",
+        "poas-sinac"
+      ]
+    }
   },
   "turrialba": {
     "stops": [
@@ -525,6 +550,24 @@
           "fb-peace-lodge-nov-facilities",
           "waterfall"
         ]
+      },
+      {
+        "title": "Как успеть на последний шаттл",
+        "text": "Парк открыт ежедневно с 08:00 до 17:00. На осмотр нужно минимум два часа. Для неспешного обхода с детьми лучше приехать с утра. В 17:00 отправляется последний шаттл с выхода тропы. Ноябрьская скидка из постов закончилась 15 ноября.",
+        "sources": [
+          "lapaz-park-overview",
+          "fb-la-paz-nov-83-dec11g",
+          "fb-la-paz-nov-84-dec11g",
+          "ig-lapaz-self-dec11g",
+          "ig-lapaz-water-dec11g"
+        ]
+      },
+      {
+        "title": "Смена цен с 16 декабря 2026 года",
+        "text": "До 15 декабря 2026 вход для взрослых и детей 3–12 лет стоит $56 и $40, для местных и резидентов $35 и $26. С 16 декабря 2026 по 15 декабря 2027 цены составят $57 и $41 либо $36 и $27. Семья резидентов из двух взрослых и двух детей заплатит $122 до смены тарифа и $126 после. Налоги добавят отдельно. Возьмите документы для льготной ставки.",
+        "sources": [
+          "lapaz-park-overview"
+        ]
       }
     ],
     "contacts": [
@@ -540,7 +583,13 @@
       "poas",
       "coffee-doka"
     ],
-    "track": "lapaz-trails"
+    "track": "lapaz-trails",
+    "galleries": [
+      "fb-la-paz-nov-83-dec11g",
+      "fb-la-paz-nov-84-dec11g",
+      "ig-lapaz-self-dec11g",
+      "ig-lapaz-water-dec11g"
+    ]
   },
   "coffee-doka": {
     "stops": [
@@ -1158,6 +1207,23 @@
           "baldi-tel",
           "arenal"
         ]
+      },
+      {
+        "title": "Вечерний визит с детьми",
+        "text": "С 09:00 до 22:00, вход покупают на стойке в день визита. Вечерняя подсветка включена в обычное посещение. Для полотенца нужен возвратный залог $10 наличными за штуку, аренда шкафчика $6,78. Еду и напитки с собой проносить нельзя.",
+        "sources": [
+          "baldi-daily-2027",
+          "fb-baldi-evening-54-dec11g",
+          "ig-baldi-evening-60-dec11g"
+        ]
+      },
+      {
+        "title": "Сколько стоит день для четверых",
+        "text": "Обычный вход по 9 декабря 2027 года с налогом — $52 взрослому и $39 ребёнку 5–10 лет. Двое взрослых и двое детей этого возраста заплатят $182. По национальному тарифу $35 и $27, всего $124. Вход с обедом по общему тарифу стоит $78 и $59. Дети до пяти лет бесплатно в пределах лимита курорта. На Пасхальную неделю уточняйте отдельные условия.",
+        "sources": [
+          "baldi-daily-2027",
+          "baldi-day-pass"
+        ]
       }
     ],
     "contacts": [
@@ -1169,6 +1235,7 @@
       }
     ],
     "nearby": [
+      "lindora-baldi-azucar-2",
       "kalambu",
       "tabacon",
       "family-arenal-5"
@@ -1176,6 +1243,10 @@
     "track": "baldi-day-pass",
     "videos": [
       "fb-baldi-operator-november-reel"
+    ],
+    "galleries": [
+      "fb-baldi-evening-54-dec11g",
+      "ig-baldi-evening-60-dec11g"
     ]
   },
   "balsa-rafting": {
@@ -1772,6 +1843,15 @@
           "brasilito-coast-field",
           "flamingo-marina-contact"
         ]
+      },
+      {
+        "title": "В подборке Visit Costa Rica",
+        "text": "Кончаль относится к тихоокеанской части подборки. Выбирая заезд через Брасилито, оставьте время на пешую часть.",
+        "sources": [
+          "ict-flamingo-conchal",
+          "fb-visitcr-blue-45-dec11g",
+          "ig-visitcr-blue-46-dec11g"
+        ]
       }
     ],
     "contacts": [
@@ -1792,7 +1872,11 @@
       "playa-grande"
     ],
     "track": "brasilito-coast-field",
-    "line": "conchal"
+    "line": "conchal",
+    "galleries": [
+      "fb-visitcr-blue-45-dec11g",
+      "ig-visitcr-blue-46-dec11g"
+    ]
   },
   "ocotal": {
     "stops": [

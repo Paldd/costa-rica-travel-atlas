@@ -218,7 +218,14 @@ function SearchFilters({ query, setQuery, active }) {
       <label>Дата поездки
         <input type="date" value={query.get("date") || ""} onChange={event => change("date", event.target.value)} />
       </label>
-      <p className="weekend-hint">Оценка до указанной в карточке точки без пробок, очередей и погранпереходов.</p>
+      <label>Порядок
+        <select value={query.get("sort") === "drive" ? "drive" : ""} onChange={event => change("sort", event.target.value)}>
+          <option value="">По умолчанию</option>
+          <option value="drive">Ближайшие</option>
+        </select>
+      </label>
+      <p className="weekend-hint">Время до указанной точки без пробок, очередей и погранпереходов.
+        {query.get("sort") === "drive" && !weekend.driveMax && " Места без расчёта показаны в конце."}</p>
     </div>
     <div className="filter-row">
       {filters.map(filter => filter.key === "activity"
@@ -639,7 +646,12 @@ function PostLibrary({ atlas, params, setQuery }) {
   returnParams.set("posts", "1");
   const { postIndex: items, profiles, overview } = atlas.social;
   const authors = useMemo(() => new Map(profiles.map(p => [p.url, p])), [profiles]);
-  const places = useMemo(() => new Map(atlas.records.map(p => [p.id, p.title])), [atlas.records]);
+  const places = useMemo(() => new Map(atlas.records.map(p => [p.id, p])), [atlas.records]);
+  const descriptions = useMemo(() => new Map(items.map(item => {
+    const source = atlas.sources[item.source];
+    const names = item.places.map(id => places.get(id)).map(p => p.title + " " + p.native);
+    return [item.url, fold([source?.title, source?.scope, ...names].join(" "))];
+  })), [items, places, atlas.sources]);
   const topics = useMemo(() => Object.entries(postTopics).map(([id, title]) =>
     [id, title, items.filter(item => item.topics.includes(id)).length])
     .filter(([, , count]) => count).sort((a, b) => a[1].localeCompare(b[1], "ru")), [items]);
@@ -654,9 +666,15 @@ function PostLibrary({ atlas, params, setQuery }) {
     return () => cancelAnimationFrame(id);
   }, [isLibrary, directProfile]);
   const term = fold(search.trim());
+  const place = params.get("place") || "";
+  const locationTerm = fold(place.trim());
+  const textFilter = ["missing", "available"].find(key => key === params.get("text")) || "";
   const linked = params.get("linked") === "1";
+  const hasFilters = Boolean(topic || search || network || linked || place || textFilter);
   const filtered = items.filter(item => (!topic || item.topics.includes(topic))
     && (!linked || item.places.length)
+    && (!textFilter || item.hasText === (textFilter === "available"))
+    && (!locationTerm || descriptions.get(item.url).includes(locationTerm))
     && item.profiles.some(url => (!network || authors.get(url).platform === network)
       && (directProfile ? directProfile === url : !term || fold(authors.get(url).name + " " + url).includes(term))));
   function change(key, value) {
@@ -667,7 +685,7 @@ function PostLibrary({ atlas, params, setQuery }) {
     setLimit(12);
     setQuery(next);
   }
-  return <details className="evidence-list post-library" ref={library} open={params.has("posts") || Boolean(topic || search || network || linked) || undefined}>
+  return <details className="evidence-list post-library" ref={library} open={params.has("posts") || hasFilters || undefined}>
     <summary>Публикации Instagram и Facebook · {items.length}<ChevronDown size={18} /></summary>
     <p>Текст есть у {overview.apifyWithText} публикаций из {overview.apifyProfilesWithText} профилей. Темы определены по словам в подписях. Ссылки на карточки с условиями поездки и контактами есть у {items.filter(item => item.places.length).length} из {items.length}.</p>
     <div className="profile-filters">
@@ -681,11 +699,21 @@ function PostLibrary({ atlas, params, setQuery }) {
         <option value="">Все темы</option>
         {topics.map(([id, name, count]) => <option key={id} value={id}>{name} ({count})</option>)}
       </select></div>
+      <label className="search-box"><MapPin size={18} aria-hidden="true" />
+        <input aria-label="Место или маршрут в публикации" type="search" placeholder="Место или маршрут"
+          value={place} onChange={e => change("place", e.target.value)} /></label>
+      <div className="profile-platform caption-filter"><select aria-label="Подпись к публикации" value={textFilter} onChange={e => change("text", e.target.value)}>
+        <option value="">Все публикации</option>
+        <option value="available">С текстом ({overview.apifyWithText})</option>
+        <option value="missing">Без текста ({items.length - overview.apifyWithText})</option>
+      </select></div>
     </div>
+    <p className="weekend-hint">Поиск места учитывает названия связанных карточек и описания источников.
+      {textFilter === "missing" && " По ссылке на сайт автора можно проверить его программы. Содержание поста без подписи не подтверждено."}</p>
     <div className="post-scope">
       <label><input type="checkbox" checked={linked} onChange={e => change("linked", e.target.checked ? "1" : "")} /> Только с карточкой атласа</label>
       <span role="status">Найдено {filtered.length} из {items.length}</span>
-      {(network || topic || search || linked) && <button type="button" onClick={() => {
+      {hasFilters && <button type="button" onClick={() => {
         setLimit(12);
         setQuery(new URLSearchParams({ posts: "1" }));
       }}>Сбросить</button>}
@@ -693,15 +721,18 @@ function PostLibrary({ atlas, params, setQuery }) {
     <ul className="post-results">
       {filtered.slice(0, limit).map(item => {
         const source = atlas.sources[item.source];
+        const sites = item.hasText ? [] : [...new Set(item.profiles.map(url =>
+          atlas.sources[authors.get(url).publisher?.site]?.url).filter(Boolean))];
         return <li key={item.url}>
           <span>{authors.get(item.profiles[0]).platform} · <time dateTime={item.published}>{checkedOn(item.published)}</time></span>
           <External href={item.url}>{source?.title || item.profiles.map(url => authors.get(url).name).join(" · ")}</External>
           {item.coauthorOnly && <span>Совместная публикация</span>}
           {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
           {!item.hasText && <span>Без доступной подписи</span>}
+          {sites.map(url => <External key={url} href={url}>Сайт автора · {new URL(url).hostname.replace(/^www\./, "")}</External>)}
           {source && <p>{source.scope}</p>}
           {item.places.map(id => <a key={id} href={urlFor("place", returnParams, id)}>
-            {places.get(id)} <ArrowRight size={14} aria-hidden="true" /></a>)}
+            {places.get(id).title} <ArrowRight size={14} aria-hidden="true" /></a>)}
         </li>;
       })}
     </ul>
@@ -710,11 +741,39 @@ function PostLibrary({ atlas, params, setQuery }) {
   </details>;
 }
 
+// Keep references to the publisher's website separate from evidence in a specific post.
+function publisherCards(atlas) {
+  const hosts = new Map(Object.values(atlas.sources).map(source =>
+    [source.id, new URL(source.url).hostname.toLowerCase().replace(/^www\./, "")]));
+  const sites = new Map(atlas.social.profiles.filter(row => row.publisher).map(row =>
+    [hosts.get(row.publisher.site), []]));
+  for (const card of atlas.records) {
+    const references = [...card.sources, ...card.dossier.sections.flatMap(section => section.sources)];
+    for (const host of new Set(references.map(ref => hosts.get(ref)))) sites.get(host)?.push(card);
+  }
+  return new Map(atlas.social.profiles.filter(row => row.publisher).map(row =>
+    [row.url, sites.get(hosts.get(row.publisher.site))]));
+}
+
+function PublisherCardLinks({ cards, coverage }) {
+  const [opened, setOpened] = useState(false);
+  if (!cards?.length) return null;
+  const back = new URLSearchParams({ from: "sources" });
+  if (coverage) back.set("coverage", coverage);
+  return <details className="profile-copy-items publisher-cards" onToggle={e => setOpened(e.currentTarget.open)}>
+    <summary>Карточки со ссылками на сайт · {cards.length}</summary>
+    {opened && <ul>{cards.map(card => <li key={card.id}>
+      <a href={urlFor("place", back, card.id)}>{card.title}</a>
+    </li>)}</ul>}
+  </details>;
+}
+
 function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
   const [query, setProfileSearch] = useState("");
   const [platform, setPlatform] = useState("");
   const [coverage, setCoverage] = useState(initialCoverage);
   const { overview, publisherReview } = atlas.social;
+  const cardsByAuthor = useMemo(() => publisherCards(atlas), [atlas]);
   const measurementDate = atlas.social.profiles[0]?.countChecked;
   const needle = fold(query.trim());
   const followerFormat = new Intl.NumberFormat("ru-RU");
@@ -732,6 +791,7 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
     (coverage !== "multiple-originals" || row.postLinks?.length > 1) &&
     (coverage !== "archive" || row.publisher?.archive) &&
     (coverage !== "publisher-pages" || row.publisher?.coverage?.pages?.length) &&
+    (coverage !== "publisher-cards" || cardsByAuthor.get(row.url)?.length) &&
     (coverage !== "copies" || row.copySample) &&
     (coverage !== "live" || row.liveCheck) &&
     (coverage !== "text-unconfirmed" || row.liveCheck && row.liveCheck.status !== "feed-visible") &&
@@ -802,6 +862,7 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
             <option value="copies">Есть прочитанные копии</option>
             <option value="archive">Есть архив сайта</option>
             <option value="publisher-pages">Есть прочитанные страницы сайта</option>
+            <option value="publisher-cards">Есть карточки по сайту</option>
             <option value="live">С отметкой проверки ленты</option>
             <option value="text-unconfirmed">Текст автора пока не подтверждён</option>
             <option value="live-pending">Без отметки проверки ленты</option>
@@ -840,6 +901,7 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
             {row.publisher?.coverage?.indexed != null && <span>В архиве прочитано {row.publisher.coverage.read} из {row.publisher.coverage.indexed} обнаруженных страниц</span>}
             {row.publisher?.coverage?.indexed === null && <span>Страницы из предыдущих обходов</span>}
           </div>
+          <PublisherCardLinks cards={cardsByAuthor.get(row.url)} coverage={coverage} />
           <ReadPublisherPages pages={row.publisher?.coverage?.pages} />
           {row.copySample?.items?.length > 0 && <details className="profile-copy-items">
             <summary>Что было в просмотренных публикациях</summary>
@@ -915,7 +977,10 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   const detailContext = context.toString();
   const linkTo = useCallback(id => urlFor("place", new URLSearchParams(detailContext), id), [detailContext]);
   const records = useMemo(() => {
+    const nearest = query.get("sort") === "drive";
+    const travelTime = row => row.drive?.[weekend.origin]?.minutes ?? Infinity;
     const sorted = [...atlas.records].sort((a, b) => {
+      if (nearest && travelTime(a) !== travelTime(b)) return travelTime(a) - travelTime(b);
       const aRank = prominent.includes(a.id) ? prominent.indexOf(a.id) : prominent.length;
       const bRank = prominent.includes(b.id) ? prominent.indexOf(b.id) : prominent.length;
       return aRank - bRank;
@@ -1051,7 +1116,9 @@ function App() {
           activePlan={activePlan} addRoute={id => updatePlans(state => addRouteToTrip(state, id))} useTemplate={createTrip} />
           : <div className="empty"><h1>Карточка не найдена</h1><a className="button primary" href="#catalog">К каталогу</a></div>
         : route.page === "sources" ? <SourcesPage key={route.filters.get("coverage") || "all"} atlas={atlas} params={route.filters} setQuery={setQuery}
-          initialCoverage={["apify", "apify-blocked", "apify-pending"].find(id => id === route.filters.get("coverage")) || ""} />
+          initialCoverage={["apify", "apify-blocked", "apify-pending", "publisher-cards", "posts", "missing",
+            "originals", "multiple-originals", "archive", "publisher-pages", "copies", "live", "text-unconfirmed",
+            "live-pending"].find(id => id === route.filters.get("coverage")) || ""} />
         : route.page === "trips" ? <Suspense fallback={<p className="loading" role="status">Загружаем поездки…</p>}>
           <TripPlanner atlas={atlas} plans={tripPlans} storageError={storageError} linkTo={placeInPlanner}
             renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />}

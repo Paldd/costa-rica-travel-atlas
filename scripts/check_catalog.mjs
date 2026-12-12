@@ -218,10 +218,26 @@ assert(find({ material: "missing-video" }).includes(channelOnlyCard));
 const turrialbaCamp = records.find(row => row.id === "las-trillizas-roofcamp");
 assert.deepEqual(turrialbaCamp.dossier.stops[0].coords, [9.9751212, -83.7055168]);
 assert.equal(turrialbaCamp.dossier.line, "las-trillizas-first-walk-osm");
-assert(turrialbaCamp.dossier.connectStops === false && turrialbaCamp.dossier.stops.length === 3);
+assert.equal(turrialbaCamp.dossier.connectStops, false);
+assert.deepEqual(turrialbaCamp.dossier.stops.map(stop => stop.point),
+  ["las-trillizas-reception", "las-trillizas-mapped-path-end", "las-trillizas-falls-area", "cinchona-trillizas-road"]);
+assert.equal(turrialbaCamp.drive.lindora.point, "cinchona-trillizas-road");
 const trillizasLine = atlas.lines[turrialbaCamp.dossier.line];
 assert.equal(trillizasLine.source, "osm-trillizas-farm-path");
-assert(!trillizasLine.coords.some(coords => coords.join() === turrialbaCamp.dossier.stops.at(-1).coords.join()));
+for (const stop of turrialbaCamp.dossier.stops.slice(2)) {
+  assert(!trillizasLine.coords.some(coords => coords.join() === stop.coords.join()));
+}
+const azucarCamp = records.find(row => row.id === "arenal-azucar-view-fire");
+assert(azucarCamp.activities.includes("rooftent") && azucarCamp.sleep.includes("roof"));
+assert(azucarCamp.campsite.pitches.some(pitch => pitch.sleep.includes("roof") && pitch.fire === "designated"));
+assert(!azucarCamp.schedule.weekdays.includes(2));
+const pandoraHike = records.find(row => row.id === "turrialba-pandora-virtudes-21");
+assert.equal(pandoraHike.distance, 20.68);
+assert(pandoraHike.dossier.accessNotice && !pandoraHike.dossier.line && !pandoraHike.dossier.track);
+const esmeraldaHike = records.find(row => row.id === "sucre-ciudad-esmeralda-35");
+assert.equal(esmeraldaHike.distance, 3.5);
+assert(!esmeraldaHike.dossier.line && !esmeraldaHike.dossier.track);
+assert.equal(esmeraldaHike.drive.lindora.point, "la-vieja-sucre-base");
 const monteCamp = records.find(row => row.id === "monte-sky-camping-orosi");
 assert.deepEqual(atlas.lines[monteCamp.dossier.line].stages, ["monte-sky-road-osm", "monte-sky-house-walk-osm"]);
 const lakeCamp = records.find(row => row.id === "mosqueritos-dota-lake-camp");
@@ -415,7 +431,13 @@ for (const profile of atlas.social.profiles) {
 }
 const publicReadPages = [...readPageByArchive.values()].flat();
 assert.equal(new Set(publicReadPages.map(page => page.url)).size, publisherReview.history ? publisherReview.pagesReadToDate : publisherReview.pagesRead);
-const publicationKey = (platform, url) => `${platform}:${new URL(url).pathname.split("/").filter(Boolean).at(-1)}`;
+const publicationKey = (platform, url) => {
+  const parsed = new URL(url);
+  const id = parsed.pathname === "/permalink.php"
+    ? parsed.searchParams.get("story_fbid") : parsed.pathname.split("/").filter(Boolean).at(-1);
+  assert(id, url);
+  return `${platform}:${id}`;
+};
 const confirmedPostKeys = new Set(atlas.social.profiles.flatMap(row =>
   (row.postLinks || []).map(link => publicationKey(row.platform, atlas.sources[link.source].url))));
 const pendingPostKeys = publisherReview.nativeCandidates.map(row => publicationKey(row.platform, row.url));

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "lindora-wildcamp-sucre-3",
+    "kind": "trip",
+    "region": "north",
+    "title": "Из Линдоры в Сукре · палатка на крыше, каскады и термы",
+    "native": "Lindora · San Ramón · Wildcamp · Sucre · Termales del Bosque",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "hiking",
+      "waterfall",
+      "thermal"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "wildcamp-camp-host-listing",
+      "wildcamp-yoko",
+      "la-vieja-sucre-info",
+      "sucre-bosque-lluvia-owner",
+      "sucre-secretas-la-vieja-owner",
+      "sucre-cocina-local-owner",
+      "quesada-termales-bosque-home",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Три дня с двумя разными ночёвками. Первая на лесной финке, вторая в гостинице у горячих источников. Средний день легко изменить под возраст детей и погоду.",
+    "plan": "Сначала подтвердите площадку Wildcamp и номер в Termales del Bosque. Затем выберите одну прогулку в Сукре и подходящее окно для обеда. Термы по дневному билету сами по себе не дают права на ночлег.",
+    "conditions": "У Wildcamp слабая связь. Заранее сохраните точку и номер хозяев. Личное кострище не подтверждено. Для реки сверяйте решение гида. Вместо каскадов можно выбрать короткий выход и кухню.",
+    "distance": 232.3,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Сан-Рамон и ночёвка в лесу",
+        "note": "85,5 км, около 1 ч 58 мин за рулём. В Сан-Рамоне купите продукты. Скачайте карту до поворота к La Forestal, договоритесь о встрече с хозяевами и приезжайте до сумерек. Оставшийся от дороги участок проезжайте по их указаниям.",
+        "stops": [
+          "san-lorenzo-wildcamp-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "san-ramon-central-area",
+          "wildcamp-la-forestal-road-end",
+          "san-lorenzo-wildcamp-pin"
+        ],
+        "sources": [
+          "wildcamp-camp-host-listing",
+          "wildcamp-yoko",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-wildcamp-sucre-3-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Из лагеря на ферму в Сукре и к термам",
+        "note": "57,1 км, около 1 ч 30 мин за рулём. После завтрака сверните палатку. В Сукре выберите прогулку на час или каскады на 2–3 часа. Пообедайте на ферме, затем переезжайте к термам с ночёвкой в номере.",
+        "stops": [
+          "sucre-bosque-lluvia",
+          "sucre-secretas-la-vieja",
+          "sucre-cocina-local",
+          "la-marina-termales-del-bosque-daypass"
+        ],
+        "points": [
+          "wildcamp-la-forestal-road-end",
+          "la-vieja-sucre-base",
+          "quesada-termales-del-bosque-entrance",
+          "san-lorenzo-wildcamp-pin"
+        ],
+        "sources": [
+          "la-vieja-sucre-info",
+          "sucre-secretas-la-vieja-owner",
+          "sucre-bosque-lluvia-owner",
+          "sucre-cocina-local-owner",
+          "quesada-termales-bosque-home",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-wildcamp-sucre-3-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Тихое утро и возвращение",
+        "note": "89,7 км, около 1 ч 58 мин за рулём. Проверьте, включено ли утреннее посещение терм после ночёвки. После завтрака возвращайтесь в Линдору, оставив запас на дождь и поток выходного дня.",
+        "stops": [
+          "la-marina-termales-del-bosque-daypass"
+        ],
+        "points": [
+          "quesada-termales-del-bosque-entrance",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "quesada-termales-bosque-home",
+          "quesada-termales-bosque-contact",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-wildcamp-sucre-3-day-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-baldi-azucar-2",
+    "kind": "trip",
+    "region": "north",
+    "title": "Ареналь за два дня · Baldi и ночёвка над озером",
+    "native": "Lindora · Baldi Hot Springs · Montaña de Azúcar",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "views",
+      "lake",
+      "thermal",
+      "swim"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "arenal-azucar-camp-host",
+      "pampacruz-rooftop-guide-dec11b",
+      "baldi-daily-2027",
+      "baldi-day-pass",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Семейный круг из Линдоры. Днём термальные бассейны, к вечеру панорама озера с открытой площадки и ужин у согласованного очага под навесом.",
+    "plan": "Выберите даты без вторника. Сначала закрепите участок под машину и ранчо. В Baldi можно купить дневной вход по прибытии. Если хочется остаться там до ночи, перенесите кемпинг на другой день.",
+    "conditions": "Кемпинг по вторникам закрыт. Разрешение на крышную палатку подтверждено, индивидуальное кострище возле автомобиля нужно согласовать. Дорога дольше трёх часов в каждую сторону с учётом остановок.",
+    "distance": 307.3,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Термы утром, озеро к закату",
+        "note": "155,7 км, около 3 ч 10 мин за рулём. Выехав рано, проведите в Baldi несколько часов. После обеда переезжайте к кемпингу засветло, проверьте участок с хозяином и только затем раскрывайте палатку.",
+        "stops": [
+          "baldi",
+          "arenal-azucar-view-fire"
+        ],
+        "points": [
+          "lindora-public-start",
+          "baldi-main",
+          "arenal-azucar-camp-entry"
+        ],
+        "sources": [
+          "baldi-daily-2027",
+          "arenal-azucar-camp-host",
+          "pampacruz-rooftop-guide-dec11b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-baldi-azucar-2-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Завтрак над озером и обратный путь",
+        "note": "151,7 км, около 3 ч 1 мин за рулём. Пока не собрались облака, оставьте время на панораму. Высушите палатку, узнайте время освобождения места и выезжайте до плотного обратного потока.",
+        "stops": [
+          "arenal-azucar-view-fire"
+        ],
+        "points": [
+          "arenal-azucar-camp-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arenal-azucar-camp-host",
+          "pampacruz-rooftop-guide-dec11b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-baldi-azucar-2-day-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-virtudes-pandora-2",
+    "kind": "trip",
+    "region": "central",
+    "title": "Турриальба · палатка в Las Virtudes и день у каньона",
+    "native": "Lindora · La Pastora · Las Virtudes · Cañón de Pandora",
+    "level": "hard",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "hiking",
+      "forest",
+      "waterfall",
+      "views"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "virtudes-camp-listing",
+      "virtudes-firsthand",
+      "pandora-virtudes-2026",
+      "pandora-2025",
+      "pandora-guide-21",
+      "turrialba-site-contact",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Поездка для взрослых с подготовкой. Первый день проходит у лагун, на второй запланирован сопровождаемый выход на 20,68 км. Километраж автомобиля указан отдельно.",
+    "plan": "Сначала согласуйте маршрут с гидом, владельцем и администрацией охраняемой зоны. Если доступа нет, замените каньон на день на самой ферме. На длинный выход лучше оставить резервную вторую ночь.",
+    "conditions": "Обычная палатка на земле. Допуск крышной палатки и закреплённое за семьёй кострище не подтверждены. При тумане, позднем возвращении или усталости отложите обратный выезд.",
+    "distance": 157.9,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Ла-Пастора и лагерь у лагун",
+        "note": "78,8 км, около 1 ч 52 мин за рулём. Заедьте на ферму днём. Сверьте с проводником завтрашний допуск и точку встречи. Поставьте палатку, погуляйте по разрешённым тропам. Запланируйте ранний сон.",
+        "stops": [
+          "turrialba-virtudes-campfire"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-pastora-turn-230",
+          "finca-virtudes"
+        ],
+        "sources": [
+          "virtudes-camp-listing",
+          "virtudes-firsthand",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-virtudes-pandora-2-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Длинный пеший день и дорога назад",
+        "note": "79,1 км, около 1 ч 52 мин за рулём. Линия на карте показывает возвращение после пешей части. На поход отдельно потребуется до 10 часов. Ещё до старта договоритесь о резервной ночёвке и водителе, который не участвовал в длинном переходе.",
+        "stops": [
+          "turrialba-pandora-virtudes-21",
+          "turrialba-virtudes-campfire"
+        ],
+        "points": [
+          "finca-virtudes",
+          "la-pastora-turn-230",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "pandora-virtudes-2026",
+          "pandora-guide-21",
+          "virtudes-camp-listing",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-virtudes-pandora-2-day-2"
+        ]
+      }
+    ]
+  }
+]
