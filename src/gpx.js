@@ -1,4 +1,5 @@
 import { downloadFile, escapeMarkup } from "./downloads.js";
+import { osmUrl, roadPlan, serviceDistance, serviceEvidence, serviceLabel, supplyNote } from "./roadServices.js";
 
 const attribution = "https://www.openstreetmap.org/copyright";
 const osmSource = /^https:\/\/(?:(?:www\.)?openstreetmap\.org|routing\.openstreetmap\.de)\//;
@@ -20,6 +21,15 @@ export function createGpx(name, routes, { lines, sources }) {
       const title = label(route.prefix, stop.name);
       const details = label(stop.role, stop.note, route.accessNote);
       waypoints.push(`<wpt ${latLon(stop.coords)}><name>${xml(title)}</name><desc>${xml(details)}</desc>${sourceLink(sources[stop.source])}</wpt>`);
+    }
+    if (route.includeServices) {
+      for (const item of roadPlan(route.line, lines)?.items || []) {
+        const title = label(route.prefix, serviceLabel(item), item.name);
+        const details = label(serviceDistance(item), serviceEvidence(item), supplyNote);
+        const location = sourceLink({ url: osmUrl(item), title: "© OpenStreetMap contributors · ODbL" });
+        waypoints.push(`<wpt ${latLon(item.coords)}><name>${xml(title)}</name><desc>${xml(details)}</desc>`
+          + `${sourceLink(sources[item.source])}${location}<type>${item.kind}</type></wpt>`);
+      }
     }
     for (const segment of openMapLines(route.line, lines, sources)) {
       const trackPoints = segment.coords.map(point => `<trkpt ${latLon(point)}/>`);

@@ -66,6 +66,9 @@
           "aquarius-camp-host",
           "aquarius-tripadvisor-road",
           "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "aquarius-trip-drive-1"
         ]
       },
       {
@@ -85,6 +88,10 @@
           "montetours-ebike-tigre",
           "eltigre-ebike-park",
           "aquarius-camp-host"
+        ],
+        "segments": [
+          "aquarius-trip-drive-2",
+          "aquarius-trip-drive-2b"
         ]
       },
       {
@@ -103,6 +110,9 @@
           "curi",
           "curi-monteverde-chamber",
           "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "aquarius-trip-drive-3"
         ]
       }
     ]

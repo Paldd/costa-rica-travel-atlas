@@ -22,6 +22,7 @@ import "./styles.css";
 
 const PitchTable = lazy(() => import("./PitchTable.jsx"));
 const AtlasMap = lazy(() => import("./AtlasMap.jsx"));
+import { StageSupplies } from "./RoadSupplies.jsx";
 const RouteMap = lazy(() => import("./RouteMap.jsx"));
 const TripPlanner = lazy(() => import("./TripPlanner.jsx"));
 const asset = name => import.meta.env.BASE_URL + name;
@@ -764,6 +765,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         {row.stages?.length > 0 && <ol className="stages">{row.stages.map(stage => <li key={stage.day}>
           <strong>{row.stageUnit === "stage" ? "Этап" : "День"} {stage.day} · {stage.title}</strong>
           <p>{stage.note}</p>
+          <StageSupplies stage={stage} line={line} atlas={atlas} singleDay={row.stages.length === 1} />
           {Boolean(stage.stops.length || stage.sources?.length) && <div className="stage-links">
             {stage.stops.map(stop => <a key={stop} href={urlFor("place", route.filters, stop)}>{byId.get(stop)?.title}<ArrowRight size={13} /></a>)}
             {stage.sources?.map(id => <External key={id} href={atlas.sources[id].url}>{atlas.sources[id].title}</External>)}

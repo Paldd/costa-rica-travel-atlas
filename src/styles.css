@@ -645,3 +645,45 @@ footer > div { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); f
 .bike-access small { display: block; margin-top: 8px; }
 .bike-access.restricted { border-color: #b84a1e; background: #fff0df; color: #63351a; }
 .outing-filters .outing-bike { grid-column: span 2; }
+
+/* Optional waypoints stay separate from the numbered trip stops. */
+.road-switch { display: flex; margin: 0 0 12px; }
+.road-switch label, .road-counts, .road-counts span, .road-type, .road-links, .road-links button {
+  display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px;
+}
+.road-switch label, .stage-supplies summary {
+  font-weight: 600; font-size: .88rem; color: var(--deep); cursor: pointer;
+}
+.road-switch label { gap: 6px 10px; min-height: 40px; }
+.road-switch input { width: 18px; height: 18px; margin: 0; accent-color: var(--forest); }
+.road-counts { gap: 4px 12px; vertical-align: middle; }
+.road-counts span:first-child, .road-type.fuel { color: #8a4512; }
+.road-counts span:last-child, .road-type.market { color: #185876; }
+.stage-supplies { margin: 6px 0; }
+.stage-supplies summary { padding: 7px 0; }
+.stage-supplies .road-counts { margin-left: 6px; }
+.road-supplies { margin: 12px 0; color: var(--ink); }
+.road-supplies p, .stages .road-supplies p, .road-warning, .stages .road-warning {
+  color: var(--muted); font-size: .85rem; margin: 6px 0 10px;
+}
+.road-supplies ul {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 280px), 1fr)); gap: 10px;
+  padding: 0; margin: 0; list-style: none;
+}
+.route-map .road-supplies ul { max-height: 395px; overflow: auto; }
+.road-supplies ul li {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 13px 15px; margin: 0;
+  border-radius: 12px; background: var(--white); border: 1px solid var(--border); overflow-wrap: anywhere;
+}
+.road-type { font-weight: 700; font-size: .79rem; }
+.road-supplies small { color: var(--muted); font-size: .8rem; }
+.road-links { gap: 2px 12px; margin-top: auto; padding-top: 4px; font-size: .81rem; }
+.road-links button, .road-links a { color: var(--forest); min-height: 28px; line-height: 1.4; padding: 5px 0; }
+.road-links button { font: inherit; border: 0; background: none; cursor: pointer; font-weight: 600; }
+.road-links button:hover { text-decoration: underline; }
+.leaflet-marker-icon.road-pin {
+  display: grid; place-items: center; border: 2px solid white; border-radius: 6px; color: white;
+  font: 700 10px var(--body); box-shadow: 0 1px 5px #203a3659;
+}
+.road-pin.fuel { background-color: #944817; }
+.road-pin.market { background-color: #185876; }

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "lindora-indigo-san-luis-emtb-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "regions": [],
+    "title": "Две ночи на крыше в Сан-Луисе · e‑MTB и лесная финка",
+    "native": "Lindora · Finca Indigo · Santa Elena · MonteTours · Finca Ecológica San Luis",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "hiking",
+      "wildlife",
+      "cycling",
+      "mtb",
+      "ebike",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "cg-indigo-j",
+      "indigo-san-luis-address",
+      "monteverde-chamber-visit",
+      "drive-osrm-fossgis",
+      "montetours-ebike-cloud",
+      "san-luis-eco-owner",
+      "san-luis-eco-reviews",
+      "san-luis-eco-mvmap",
+      "san-luis-eco-google",
+      "monteverde-606-road-field-video"
+    ],
+    "summary": "На три дня из Линдоры с одной базой в долине Сан-Луис. Оставьте обе ночи за Finca Indigo. Утро второго дня отведите на 3,5 часа на e‑MTB, третьего — на прогулку с биноклем и домашнюю пиццу на другой финке.",
+    "plan": "Сначала запросите у Indigo ночёвку для машины с палаткой, затем забронируйте велосипеды и договоритесь о посещении Finca Ecológica. В километраж входят только автомобильные участки. Для семей с детьми младше 12 лет замените катание прогулкой по территории с разрешения хозяев.",
+    "conditions": "К последнему спуску на гравийной дороге рекомендована машина с высоким клиренсом. Уточните проходимость в дождь. Для велодня нужны навыки MTB среднего уровня. Перевозка до старта и отдельный очаг не подтверждены.",
+    "distance": 281.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры на поляну у огорода",
+        "note": "Дорога 125,1 км, около 3 ч 02 мин без пробок и остановок. Купите продукты на два завтрака и ужин до спуска в долину. От футбольного поля следуйте присланной хозяевами схеме. Поставьте машину на согласованное ровное место и проверьте, хватает ли пространства под лестницу. Короткую прогулку оставьте на светлое время.",
+        "stops": [
+          "monteverde-indigo-san-luis-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "monteverde-san-luis-sports"
+        ],
+        "sources": [
+          "cg-indigo-j",
+          "indigo-san-luis-address",
+          "monteverde-chamber-visit",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-indigo-san-luis-emtb-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утренний e‑MTB из Санта-Элены",
+        "note": "Дорога 20,5 км, около 0 ч 46 мин без пробок и остановок. Выезд на велосипеде в 08:00. Заранее согласуйте трансфер или сложите палатку и выезжайте с запасом на парковку и подгонку шлема. Около 11:30 завершите катание. Пообедайте в посёлке и вернитесь в свой лагерь. Если тропы размокли, обсудите перенос занятия и останьтесь на финке.",
+        "stops": [
+          "monteverde-ebike-cloud-forest",
+          "monteverde-indigo-san-luis-roof"
+        ],
+        "points": [
+          "monteverde-san-luis-sports",
+          "st-elena"
+        ],
+        "sources": [
+          "montetours-ebike-cloud",
+          "cg-indigo-j",
+          "monteverde-chamber-visit",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-indigo-san-luis-emtb-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Птицы и пицца в Сан-Луисе",
+        "note": "Дорога 135,8 км, около 3 ч 05 мин без пробок и остановок. Сверните лагерь и сообщите хозяевам об отъезде. В соседней Finca Ecológica начните с площадок для наблюдения за птицами. Выберите вместе с гидом одну тропу по состоянию грунта, закажите обед и оставьте запас светлого времени на дорогу домой.",
+        "stops": [
+          "monteverde-finca-ecologica-san-luis"
+        ],
+        "points": [
+          "monteverde-san-luis-sports",
+          "san-luis-ecologica-node",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "san-luis-eco-owner",
+          "san-luis-eco-reviews",
+          "san-luis-eco-mvmap",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-indigo-san-luis-emtb-3-drive-3"
+        ]
+      }
+    ]
+  }
+]

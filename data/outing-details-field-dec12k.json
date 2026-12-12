@@ -1,0 +1,155 @@
+{
+  "monteverde-finca-ecologica-san-luis": {
+    "drive": {
+      "lindora": {
+        "minutes": 194,
+        "point": "san-luis-ecologica-node",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 207,
+        "point": "san-luis-ecologica-node",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Своя палатка в лесной долине",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "Хозяева описывают простой лагерь по записи. Возьмите весь комплект для ночёвки. Спросите, где оставить машину, есть ли туалет ночью и можно ли готовить. Для подъезда с низким клиренсом запросите фото дороги.",
+          "sources": [
+            "san-luis-eco-owner",
+            "san-luis-eco-mvmap"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "garita-pura-van-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 27,
+        "point": "garita-van-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 34,
+        "point": "garita-van-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка при базе проката · по запросу",
+          "fire": "unknown",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "kitchen",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Фотографии и описание показывают кемперы и зону огня. Сначала получите подтверждение работы лагеря, типа палатки и права ночевать без аренды. Правила огня и приватность не установлены.",
+          "sources": [
+            "pura-van-garita-pitchup",
+            "pura-van-garita-site",
+            "pura-van-garita-contact"
+          ],
+          "checked": "2026-12-12",
+          "roofEvidence": {
+            "kind": "vehicle",
+            "source": "pura-van-garita-pitchup",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    }
+  },
+  "moin-tiger-land-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 153,
+        "point": "tiger-land-limon",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 136,
+        "point": "tiger-land-limon",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Лагерь с видом на Карибское море",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "view"
+          ],
+          "notes": "Место для собственной палатки и въезд согласуйте лично. Цена стоянки в отчёте не даёт тарифа за ночь. Уточните состояние площадки и где проходит граница частной территории.",
+          "sources": [
+            "moin-tiger-park4night",
+            "moin-tiger-map"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "lindora-indigo-san-luis-emtb-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 182,
+        "point": "monteverde-san-luis-sports",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 195,
+        "point": "monteverde-san-luis-sports",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "bikeAccess": {
+      "kind": "tour",
+      "stage": 2,
+      "notes": "На второй день поездка с гидом MonteTours на e‑MTB с 08:00. Прокат и настройка входят в программу. Для участников от 12 лет с навыками среднего уровня. Любое самостоятельное катание на территории финок согласуйте отдельно.",
+      "sources": [
+        "montetours-ebike-cloud"
+      ],
+      "checked": "2026-12-12"
+    }
+  }
+}

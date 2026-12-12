@@ -5,6 +5,7 @@ import {
   accessModes, activities, audiences, countries, difficulty, kinds, lodging, mapsLink, publisherCards, regions, resolveRecordId, sourceKinds, visibleRecords,
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
+import { roadPlan, stageLine } from "../src/roadServices.js";
 import { distanceKm, matchingClosures, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
 import { followingDay, matchingCampTrips, matchingLodging, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
@@ -461,6 +462,37 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+{
+  const trip = byId.get("lindora-indigo-san-luis-emtb-3");
+  const line = atlas.lines[trip.dossier.line];
+  assert.equal(trip.bikeAccess.stage, 2);
+  assert.deepEqual(trip.stages.flatMap(stage => stage.segments), line.stages);
+  const plan = roadPlan(line, atlas.lines);
+  const days = trip.stages.map(stage => roadPlan(stageLine(stage, line, atlas.lines, false), atlas.lines));
+  assert(plan.fuel && plan.markets && days.every(day => day.fuel));
+  assert.equal(plan.items.length, new Set(days.flatMap(d => d.items.map(item => item.id))).size);
+  const route = { title: trip.title, stops: trip.dossier.stops, line };
+  const plain = createGpx(trip.title, [route], atlas);
+  const marked = createGpx(trip.title, [{ ...route, includeServices: true }], atlas);
+  assert.equal((marked.match(/<wpt /g) || []).length, trip.dossier.stops.length + plan.items.length);
+  assert.equal(marked.slice(marked.indexOf("<trk>")), plain.slice(plain.indexOf("<trk>")));
+  assert(!roadPlan({ ...line, stages: [], water: true }, atlas.lines));
+  assert(!roadPlan(undefined, atlas.lines));
+  assert(roadPlan({ source: "drive-osrm-fossgis", coords: [[9, -84], [10, -84]] }, {}).warning);
+  for (const leg of Object.values(atlas.lines).filter(segment => segment.services)) {
+    assert(!leg.water && leg.source === "drive-osrm-fossgis");
+    let previous = 0;
+    for (const item of leg.services) {
+      assert(item.km >= previous && item.offset >= 0 && item.offset <= (item.kind === "fuel" ? 220 : 350));
+      assert(atlas.sources[item.source] && item.coords.every(Number.isFinite));
+      previous = item.km;
+    }
+  }
+  const single = byId.get("lindora-zarcero-ramon-1");
+  const road = atlas.lines[single.dossier.line];
+  assert.equal(stageLine(single.stages[0], road, atlas.lines, true), road);
+  assert(!stageLine(single.stages[0], road, atlas.lines, false));
+}
 const closures = text => matchingClosures(atlas.closedPlaces, text).map(place => place.id);
 for (const name of ["La Cayetana", "Финка Кайетана", "Cayetana, Coris", "cayétana"]) {
   assert.deepEqual(closures(name), ["cayetana-coris"]);

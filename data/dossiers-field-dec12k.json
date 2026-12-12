@@ -1,0 +1,308 @@
+{
+  "monteverde-finca-ecologica-san-luis": {
+    "stops": [
+      {
+        "point": "san-luis-ecologica-node",
+        "role": "Семейная финка",
+        "note": "Ориентир из двух карт. Точное место парковки, поляны и вход на тропы укажут хозяева."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Где свернуть с Ла-Трочи",
+        "text": "Из Монтеверде спускайтесь по La Trocha до Minisuper El Alto. Сразу за магазином поверните налево, проедьте мимо кампуса Университета Джорджии и ищите вывеску финки. Сверьте расположение ворот и место выгрузки с семьёй до выезда. На последнем участке неровная дорога.",
+        "sources": [
+          "san-luis-eco-owner",
+          "san-luis-eco-google",
+          "osm-node-5310301801"
+        ]
+      },
+      {
+        "title": "Как выбрать прогулку",
+        "text": "В региональном справочнике указаны семь троп и площадки для наблюдения за птицами. Дневное окно с 07:00 до 16:00 стоит подтвердить вместе с временем заезда. С детьми начните у кормушек. За длинным выходом обратитесь к гиду и уточните, какие тропы открыты и сколько занимает обратный путь.",
+        "sources": [
+          "san-luis-eco-mvmap",
+          "san-luis-eco-owner"
+        ]
+      },
+      {
+        "title": "Что отмечают гости",
+        "text": "В отзыве за январь 2025 года на Tripadvisor путешественники рассказывают, как семья помогала различать птиц у кормушек. После дождя на тропах была грязь. В другом отзыве гостям понравилась пицца. Эти впечатления относятся к дневным визитам. По ним нельзя судить о тишине в лагере ночью.",
+        "sources": [
+          "san-luis-eco-reviews"
+        ]
+      },
+      {
+        "title": "На утро и на вечер",
+        "text": "На обед у хозяев есть Zelmi’s Pizza, другие блюда нужно заказать заранее. Ужин, питьевую воду, налобный фонарь, непромокаемую обувь, защиту от насекомых и сухой слой для утра возьмите с собой. Прежде чем идти к Río San Luis, спросите о состоянии реки. Можно провести весь день на сухих тропах.",
+        "sources": [
+          "san-luis-eco-owner",
+          "san-luis-eco-home"
+        ]
+      },
+      {
+        "title": "Что спросить у хозяев",
+        "text": "Подтвердите цену за человека и за машину, место для палатки, доступ к туалету и воде ночью, расстояние от парковки, допустимость огня и время закрытия ворот. Если ночуете на машине, запросите фото ровной площадки со свободным местом под лестницу. В этой долине есть и другая финка, Indigo.",
+        "sources": [
+          "san-luis-eco-owner",
+          "san-luis-eco-mvmap",
+          "cg-indigo-j"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Семья Лейтон Мендес · Finca Ecológica",
+        "source": "san-luis-eco-owner",
+        "note": "Ночёвка, еда и выход с проводником. На сайте указан этот телефон и почта.",
+        "phone": "+506 8518 6129",
+        "email": "fincaesl@gmail.com",
+        "url": "https://fincaesl.wixsite.com/fincaecologica/visit"
+      },
+      {
+        "name": "Финка · WhatsApp из Monteverde Map",
+        "source": "san-luis-eco-mvmap",
+        "note": "Отдельный номер в местном справочнике. Укажите название финки и дату визита.",
+        "phone": "+506 8388 3791",
+        "whatsapp": "https://wa.me/50683883791",
+        "url": "https://www.monteverdemap.com/empresas/finca"
+      }
+    ],
+    "galleries": [
+      "san-luis-eco-reviews",
+      "san-luis-eco-home",
+      "san-luis-eco-mvmap"
+    ],
+    "nearby": [
+      "lindora-indigo-san-luis-emtb-3",
+      "monteverde-indigo-san-luis-roof",
+      "monteverde-aquarius-rooftent",
+      "monteverde-ebike-cloud-forest"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "garita-pura-van-camp": {
+    "stops": [
+      {
+        "point": "garita-van-camp",
+        "role": "База проката в Ла-Гарите",
+        "note": "Метка в центре территории. До выезда запросите актуальное расположение ворот и способ связи по прибытии."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что можно увидеть заранее",
+        "text": "Откройте фотографии самого лагеря на Pitchup. На них есть въезд и зона костра. Галерея Pura Van посвящена в основном прокату. По снимкам нельзя заключить, что у каждой машины свой очаг.",
+        "sources": [
+          "pura-van-garita-pitchup",
+          "pura-van-gallery"
+        ]
+      },
+      {
+        "title": "Кухня и вечер",
+        "text": "В справочнике упомянуты общие гриль и небольшая кухня. В примечании на карте также перечислены душ и электричество. Уточните, что работает сейчас, платят ли за пользование и разрешат ли в этот вечер огонь. Возьмите свою воду и готовый ужин.",
+        "sources": [
+          "pura-van-garita-pitchup",
+          "pura-van-garita-site"
+        ]
+      },
+      {
+        "title": "С машиной и детьми",
+        "text": "Попросите фото ровного места для машины со свободной стороной под лестницу. Спросите, где проходит движение кемперов, далеко ли туалет и закрываются ли ворота на ночь. Тишина в часы выдачи прокатных машин не подтверждена.",
+        "sources": [
+          "pura-van-garita-contact",
+          "pura-van-garita-list",
+          "pura-van-garita-site"
+        ]
+      },
+      {
+        "title": "Вопрос прокату по-испански",
+        "text": "¿Sigue abierto el camping de La Garita para quienes llegamos en carro propio, sin alquilar una van? ¿Podemos abrir una tienda de techo junto al carro? ¿El fogón es exclusivo de la parcela o compartido? ¿Cuánto cuesta la noche con niños?",
+        "sources": [
+          "pura-van-garita-contact",
+          "pura-van-garita-pitchup"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Pura Van · прокат в Алахуэле",
+        "source": "pura-van-garita-contact",
+        "note": "Официальный номер проката. В первом сообщении укажите, на своей ли машине приедете.",
+        "phone": "+506 6169 4748",
+        "whatsapp": "https://wa.me/50661694748",
+        "url": "https://puravan.com/contact-campervan/",
+        "email": "info@puravan.com"
+      }
+    ],
+    "galleries": [
+      "pura-van-garita-pitchup",
+      "pura-van-gallery"
+    ],
+    "nearby": [
+      "la-garita-rescate-sanctuary-trails",
+      "guacima-entre-santos",
+      "atenas-prados-private-fire"
+    ],
+    "connectStops": false,
+    "videos": [
+      "pura-van-tutorial"
+    ]
+  },
+  "moin-tiger-land-camp": {
+    "stops": [
+      {
+        "point": "tiger-land-limon",
+        "role": "Ориентир у побережья",
+        "note": "Точки Park4night и OpenStreetMap разнесены примерно на 30 м. На месте ищите въезд на участок и уточняйте границы лагеря."
+      }
+    ],
+    "sections": [
+      {
+        "title": "К чему относится цена",
+        "text": "В записи от 26 августа 2026 года ₡4 000 стоят в поле оплаты стоянки. Неизвестно, входит ли ночёвка, за кого или за какой срок взимают плату. Перед поездкой проверьте, есть ли новые отзывы.",
+        "sources": [
+          "moin-tiger-park4night"
+        ]
+      },
+      {
+        "title": "Что взять для осмотра",
+        "text": "У автора отмечены вода, туалет, возможное подключение к электричеству, Wi-Fi и мусорный бак. Возьмите запас питьевой воды, автономный свет, защиту от дождя и насекомых. Значок воды не гарантирует её качество в день поездки.",
+        "sources": [
+          "moin-tiger-park4night",
+          "moin-tiger-map-camp"
+        ]
+      },
+      {
+        "title": "Запасная ночёвка",
+        "text": "При поездке на юг заранее свяжитесь с Icaco в Бананито или Babsita у Плайя-Эстрелья. Второй вариант отдельно описывает ночёвку с палаткой на автомобиле. Это самостоятельные лагеря в другом районе побережья.",
+        "sources": [
+          "moin-tiger-park4night",
+          "campcr-icaco-bananito",
+          "babsita-camping-direct"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tiger Land · запись сообщества",
+        "source": "moin-tiger-park4night",
+        "note": "Проверьте сообщения о работе площадки. Это ссылка на публикацию путешественника. Прямой телефон хозяина не установлен.",
+        "url": "https://park4night.com/es/place/715470"
+      }
+    ],
+    "galleries": [
+      "moin-tiger-park4night"
+    ],
+    "nearby": [
+      "icaco-bananito-camp",
+      "babsita-roof-estrella"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "lindora-indigo-san-luis-emtb-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и возвращение",
+        "note": "Terrazas Lindora. К расчёту добавьте дорогу от дома и остановки."
+      },
+      {
+        "point": "monteverde-san-luis-sports",
+        "role": "Встреча в Сан-Луисе",
+        "note": "Точка у футбольного поля в Bajo San Luis. По справочнику финка примерно в 300 м севернее. Получите точный пин, особенно если подходите по гравию с юга."
+      },
+      {
+        "point": "st-elena",
+        "role": "Санта-Элена · район встречи",
+        "note": "Ориентир посёлка. Точку, примерно в пяти минутах на машине, гид присылает после записи."
+      },
+      {
+        "point": "san-luis-ecologica-node",
+        "role": "Семейная финка",
+        "note": "Ориентир из двух карт. Точное место парковки, поляны и вход на тропы укажут хозяева."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как выбрать площадку",
+        "text": "Путеводитель описывает ровную траву рядом с огородом, общую кухню с газовой плитой, грили и горячий душ. Запросите два фото одного места, с машиной и с раскрытой лестницей. Спросите, разрешён ли огонь, где находится очаг и пользуется ли им ещё кто-то.",
+        "sources": [
+          "cg-indigo-j"
+        ]
+      },
+      {
+        "title": "Бюджет для двоих",
+        "text": "В путеводителе для Indigo указано ₡5 000 или $10 за человека. Если это цена за ночь, то за две ночи на двоих получится ₡20 000. Отдельно заложите $218 на два места в велогруппе. Уточните вход, стоимость гида и еды на второй финке, парковку и возможный трансфер.",
+        "sources": [
+          "cg-indigo-j",
+          "montetours-ebike-cloud",
+          "san-luis-eco-owner"
+        ]
+      },
+      {
+        "title": "Катание и план на дождь",
+        "text": "Гид подбирает трассу при встрече. На карте указан центр Санта-Элены. Оператор присылает место сбора, до которого от центра около пяти минут на машине. Возьмите обувь под плоскую педаль и сменную одежду. Если велопрогулку отменят, спросите про экскурсию по саду при лагере.",
+        "sources": [
+          "montetours-ebike-cloud",
+          "cg-indigo-j",
+          "monteverde-chamber-visit"
+        ]
+      },
+      {
+        "title": "Два разных въезда",
+        "text": "Метка Indigo у футбольного поля служит ориентиром. До ворот остаётся частный подъезд. На третий день вам нужен указатель Finca Ecológica, дальше кампуса Университета Джорджии. В видео показан район дороги 606. Места установки палатки и веломаршрут в нём не показаны.",
+        "sources": [
+          "san-luis-eco-owner",
+          "san-luis-eco-google",
+          "indigo-san-luis-address",
+          "monteverde-606-road-field-video"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca Indigo Monteverde · Bajo San Luis",
+        "source": "cg-indigo-j",
+        "note": "Запросите пин въезда, фото свободного места, итоговый тариф для вашей группы и условия разведения огня.",
+        "whatsapp": "https://wa.me/18328004269",
+        "phone": "+18328004269",
+        "url": "https://www.facebook.com/profile.php?id=100085691802614"
+      },
+      {
+        "name": "MonteTours · выезды в Монтеверде",
+        "source": "montetours-ebike-cloud",
+        "note": "Назовите рост и навыки каждого участника. Запросите актуальные время, размер группы и ночную парковку при необходимости.",
+        "url": "https://montetours.com/monteverde-mountain-ebike-tours/",
+        "phone": "+506 8568 8850",
+        "email": "info@montetours.com"
+      },
+      {
+        "name": "Семья Лейтон Мендес · Finca Ecológica",
+        "source": "san-luis-eco-owner",
+        "note": "Ночёвка, еда и выход с проводником. На сайте указан этот телефон и почта.",
+        "phone": "+506 8518 6129",
+        "email": "fincaesl@gmail.com",
+        "url": "https://fincaesl.wixsite.com/fincaecologica/visit"
+      }
+    ],
+    "galleries": [
+      "cg-indigo-j",
+      "montetours-ebike-cloud",
+      "san-luis-eco-reviews",
+      "san-luis-eco-home"
+    ],
+    "nearby": [
+      "monteverde-indigo-san-luis-roof",
+      "monteverde-ebike-cloud-forest",
+      "monteverde-finca-ecologica-san-luis"
+    ],
+    "connectStops": false,
+    "line": "lindora-indigo-san-luis-emtb-3-stages",
+    "videos": [
+      "monteverde-606-road-field-video"
+    ]
+  }
+}

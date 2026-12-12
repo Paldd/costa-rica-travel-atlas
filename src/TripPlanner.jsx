@@ -5,6 +5,7 @@ import { durationLabel } from "./catalog.js";
 import { bikeAccessLabels, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
 import { downloadFile, escapeMarkup as escapeHtml } from "./downloads.js";
 import { downloadGpx } from "./gpx.js";
+import { osmUrl, roadPlan, serviceDistance, serviceEvidence, serviceLabel, serviceUrl, supplyNote } from "./roadServices.js";
 import AccessNotice from "./AccessNotice.jsx";
 const cardUrl = id => new URL("#place/" + encodeURIComponent(id), window.location.href).href;
 
@@ -79,7 +80,20 @@ function renderStop(record, sources, visited = false) {
     + preparation + "<p>Сверено " + escapeHtml(record.checked) + "</p></article>";
 }
 
-function downloadTrip(trip, records, sources, navigation) {
+function renderSupplies(plan, sources) {
+  if (!plan) return "";
+  const items = plan.items.map(item => {
+    const name = serviceLabel(item) + " · " + item.name;
+    return '<li><a href="' + escapeHtml(serviceUrl(item)) + '">' + escapeHtml(name) + "</a> · "
+      + item.coords.join(", ") + "<br>" + escapeHtml(serviceDistance(item)) + "<br>"
+      + '<a href="' + escapeHtml(sources[item.source].url) + '">' + escapeHtml(serviceEvidence(item)) + "</a> · "
+      + '<a href="' + escapeHtml(osmUrl(item)) + '">© OpenStreetMap</a></li>';
+  }).join("");
+  return "<h3>Заправки и магазины</h3>" + (plan.warning ? "<p>" + escapeHtml(plan.warning) + "</p>" : "")
+    + (items ? "<ul>" + items + "</ul><p>" + escapeHtml(supplyNote) + "</p>" : "");
+}
+
+function downloadTrip(trip, records, { sources, lines }, navigation) {
   const name = escapeHtml(trip.name.trim() || "Поездка");
   const overview = navigation.intact ? renderStop(records.get(trip.sourceId), sources) : "";
   const sections = trip.days.map((day, index) => {
@@ -91,7 +105,8 @@ function downloadTrip(trip, records, sources, navigation) {
     return "<section><h2>День " + (index + 1) + (date ? " · " + escapeHtml(date) : "")
       + "</h2>" + (map.edited ? "<p>Остановки изменены. Проверьте заметку и новый путь.</p>" : "")
       + (day.note ? '<p class="note">' + escapeHtml(day.note) + "</p>" : "")
-      + (pins && map.original ? "<h3>Ориентиры дня</h3><ol>" + pins + "</ol>" : "") + items + "</section>";
+      + (pins && map.original ? "<h3>Ориентиры дня</h3><ol>" + pins + "</ol>" : "")
+      + renderSupplies(roadPlan(map.line, lines), sources) + items + "</section>";
   }).join("");
   const html = '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
     + "<title>" + name + "</title><style>"
@@ -196,7 +211,7 @@ export default function TripPlanner({ atlas, plans, create, select, edit, remove
         </label>
       </div>
       <div className="trip-actions">
-        <button type="button" className="button primary" onClick={() => downloadTrip(trip, records, atlas.sources, navigation)}>
+        <button type="button" className="button primary" onClick={() => downloadTrip(trip, records, atlas, navigation)}>
           <Download size={18} aria-hidden="true" /> Скачать план
         </button>
         {routes.length > 0 && <button type="button" className="button secondary"

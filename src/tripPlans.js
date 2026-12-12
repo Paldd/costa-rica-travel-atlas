@@ -1,4 +1,5 @@
 import { resolveRecordId } from "./catalog.js";
+import { stageLine } from "./roadServices.js";
 
 const storageKey = "cr-atlas-trips-v1";
 const emptyDay = () => ({ note: "", entries: [] });
@@ -82,9 +83,7 @@ export function tripNavigation(trip, records, lines) {
     const useStage = original && stage.points?.length;
     const stops = useStage ? stage.points.map(id => points.get(id)).filter(Boolean)
       : [...new Map(cards.flatMap(row => row.dossier.stops.map(stop => [stop.point, stop]))).values()];
-    const ids = useStage && stage.segments;
-    const line = ids?.length > 1 ? { ...lines[route.line], stages: ids, note: lines[ids[0]].note }
-      : ids?.length ? lines[ids[0]] : undefined;
+    const line = useStage ? stageLine(stage, lines[route.line], lines, stages.length === 1) : undefined;
     const title = useStage ? `${prefix} · ${stage.title}` : prefix;
     const notices = [useStage && route.accessNotice, ...cards.map(row => row.dossier.accessNotice)];
     const accessNote = [...new Set(notices.filter(Boolean).map(notice => notice.title))].join(" · ");

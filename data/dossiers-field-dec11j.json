@@ -320,6 +320,15 @@
           "san-luis-sports-map",
           "indigo-san-luis-address"
         ]
+      },
+      {
+        "title": "Соседняя финка с тропами",
+        "text": "В долине работают два разных хозяйства. Заезд автомобиля с палаткой указан у Finca Indigo, а тропы и обед в Zelmi’s Pizza относятся к Finca Ecológica San Luis. Согласуйте их независимо. На выезд к тропам надо будет собрать палатку на крыше.",
+        "sources": [
+          "cg-indigo-j",
+          "san-luis-eco-owner",
+          "san-luis-eco-mvmap"
+        ]
       }
     ],
     "contacts": [
@@ -336,6 +345,8 @@
       "cg-indigo-j"
     ],
     "nearby": [
+      "lindora-indigo-san-luis-emtb-3",
+      "monteverde-finca-ecologica-san-luis",
       "monteverde-ebike-cloud-forest",
       "monteverde-santamaria-night-rooftent",
       "higueron-roof",

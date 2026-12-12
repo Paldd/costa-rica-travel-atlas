@@ -4,6 +4,8 @@ import { Camera, Download } from "lucide-react";
 import { createOsmMap, routePathStyle } from "./osmMap.js";
 import { downloadGpx, openMapLines } from "./gpx.js";
 import ActivityIcon from "./ActivityIcon.jsx";
+import { SupplyList, SupplySwitch } from "./RoadSupplies.jsx";
+import { roadPlan, serviceLabel, serviceDistance } from "./roadServices.js";
 
 const mapUrl = ([lat, lon]) => `https://www.google.com/maps/search/?api=1&query=${lat},${lon}`;
 const osmPointUrl = ([lat, lon]) => `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=16/${lat}/${lon}`;
@@ -12,6 +14,8 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
   const container = useRef(null);
   const markers = useRef([]);
   const mapView = useRef(null);
+  const supplyMarkers = useRef(new Map());
+  const [showSupplies, setShowSupplies] = useState(false);
   const [selected, setSelected] = useState(null);
   const [stageId, setStageId] = useState("");
   const stages = useMemo(() => {
@@ -32,6 +36,7 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
   const lineSource = sources[activeStage?.source || line?.source];
   const stageSource = sources[activeStage?.stageSource];
   const exportLine = activeStage?.coords ? activeStage : line;
+  const supplies = useMemo(() => roadPlan(exportLine, lines), [exportLine, lines]);
   const exportTitle = activeStage?.title || record.title;
   const hasTracks = openMapLines(exportLine, lines, sources).length > 0;
 
@@ -96,6 +101,39 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
     };
   }, [stops, line, stages, connectStops]);
 
+  useEffect(() => {
+    if (!showSupplies || !supplies?.items.length) return;
+    const map = mapView.current.map;
+    const group = L.layerGroup().addTo(map);
+    const pins = supplyMarkers.current;
+    for (const item of supplies.items) {
+      const title = serviceLabel(item) + " · " + item.name;
+      const popup = document.createElement("span");
+      popup.textContent = title + " · " + serviceDistance(item);
+      const icon = L.divIcon({
+        className: "road-pin " + item.kind,
+        html: item.kind === "fuel" ? "АЗС" : "М",
+        iconSize: [27, 23],
+      });
+      const marker = L.marker(item.coords, { icon, title, zIndexOffset: -100 })
+        .addTo(group).bindPopup(popup);
+      marker.on("popupopen", () => setSelected(null));
+      pins.set(item.id, marker);
+    }
+    return () => {
+      pins.clear();
+      group.remove();
+    };
+  }, [showSupplies, supplies, stops, line, stages, connectStops]);
+
+  function showSupply(item) {
+    const marker = supplyMarkers.current.get(item.id);
+    if (!marker) return;
+    container.current.scrollIntoView({ block: "center" });
+    mapView.current.map.setView(item.coords, 17, { animate: false });
+    marker.openPopup();
+  }
+
   function focusStage(id) {
     setStageId(id);
     setSelected(null);
@@ -128,7 +166,7 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
       <button type="button" className="button secondary" onClick={() => {
         const suffix = activeStage ? `-${activeStage.id}` : "";
         downloadGpx(`${record.id}${suffix}.gpx`, exportTitle,
-          [{ title: exportTitle, line: exportLine, stops: visibleStops.map(({ stop }) => stop),
+          [{ title: exportTitle, line: exportLine, includeServices: showSupplies, stops: visibleStops.map(({ stop }) => stop),
             accessNote: record.dossier.accessNotice?.title }], { lines, sources });
       }}><Download size={16} aria-hidden="true" /> {hasTracks ? "Скачать GPX" : "Скачать точки GPX"}</button>
     </div>
@@ -141,6 +179,7 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
       </label>
       {stageSource && <a href={stageSource.url} target="_blank" rel="noopener noreferrer">{line?.network ? "О тропах" : line?.alternatives ? "О варианте" : "Описание этапа"} ↗</a>}
     </div>}
+    <SupplySwitch plan={supplies} enabled={showSupplies} toggle={setShowSupplies} />
     <div className="route-map-layout">
       <div ref={container} className="route-map-canvas" aria-label="Интерактивная карта" />
       <ol className="route-map-stops">
@@ -161,6 +200,7 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
         </li>)}
       </ol>
     </div>
+    {showSupplies && Boolean(supplies?.items.length) && <SupplyList plan={supplies} sources={sources} focus={showSupply} />}
     <div className="route-map-links">
       {line ? <span>{activeStage?.note || line.note} <a href={lineSource.url} target="_blank" rel="noopener noreferrer">
         {line.source === "osm-cr-points" ? "Данные маршрута © OpenStreetMap" : lineSource.title} ↗

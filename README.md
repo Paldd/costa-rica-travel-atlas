@@ -4,6 +4,10 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Заправки и магазины в дороге
+
+Откройте [три дня с палаткой на крыше и e‑MTB в долине Сан-Луис](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-indigo-san-luis-emtb-3). Выберите день и включите «На карте и в GPX». Под картой появятся заправки и магазины, ссылки на источники и кнопки приближения. В плане по дням эти же точки можно открыть в разделе «По пути». Доступ к заправке и запас воды в магазине проверьте до выезда.
+
 ## Электровелосипеды и семейные выходные
 
 [Где парк разрешает e-bike](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=ebike&bikeAccess=park) · [19 маршрутов Пинильи с внешними треками](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Pinilla&activity=mtb&detail=track) · [Видео в библиотеке публикаций](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&format=video)

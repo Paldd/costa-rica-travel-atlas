@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from editorial_urls import canonical, host
+from road_services import LINK_FIELDS, SERVICE_FIELDS, attach_services
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -862,6 +863,9 @@ def main():
                     ordered.append(segment)
             if ordered != route["stages"]:
                 raise ValueError(f"Daily route segments out of order in {record['id']}")
+    attach_services(lines, sources_by_id,
+                    read_table(DATA / "road-services.tsv", SERVICE_FIELDS),
+                    read_table(DATA / "road-service-links.tsv", LINK_FIELDS))
     attach_camp_trips(records)
     attach_camp_links(records, sources_by_id)
     attach_camp_links(records, sources_by_id, lodging=True)
