@@ -14,6 +14,17 @@ export const roofProofLabels = {
   vehicle: "Есть въезд, палатку уточнить",
 };
 
+// Some listings publish their WhatsApp link as their only contact page.
+// Keep the contact tied to this pitch. Nearby guides can also have a number.
+export function pitchWhatsApp(pitch, contacts) {
+  for (const contact of contacts) {
+    if (!pitch.sources.includes(contact.source)) continue;
+    const url = contact.whatsapp || contact.url;
+    if (/^https:\/\/wa\.me\/[1-9]\d{7,14}$/.test(url)) return { name: contact.name, url };
+  }
+  return null;
+}
+
 export function pitchSleepLabel(pitch) {
   return pitch.sleep.map(id => id === "roof"
     ? roofProofLabels[pitch.roofEvidence?.kind] || "Уточнить палатку на крыше"

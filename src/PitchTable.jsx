@@ -58,7 +58,11 @@ export default function PitchTable({ records, criteria, sources, linkTo, distanc
                 {c.phone && <small>{c.phone}</small>}
                 {c.email && <small>{c.email}</small>}
                 {c.whatsapp && <small><a target="_blank" rel="noopener noreferrer" href={c.whatsapp}>WhatsApp</a></small>}
-                {c.url && <small><a target="_blank" rel="noopener noreferrer" href={c.url}>Страница контакта</a></small>}
+                {c.url && c.url !== c.whatsapp && <small>
+                  <a target="_blank" rel="noopener noreferrer" href={c.url}>
+                    {c.url.startsWith("https://wa.me/") ? "WhatsApp" : "Страница контакта"}
+                  </a>
+                </small>}
                 <small>{c.note}</small>
               </div>)}
             </details>}

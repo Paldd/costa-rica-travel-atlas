@@ -191,6 +191,12 @@ async function checkViewport(browser, width) {
     await open("place/camp-camping-herradura-sol-y-luna");
     await heading(records.get("camp-camping-herradura-sol-y-luna"));
     assert.equal(await hostDraft.locator("a").count(), 0);
+    await open("place/poas-caprina-roof-camp?campSleep=roof");
+    await heading(records.get("poas-caprina-roof-camp"));
+    await hostDraft.locator("summary").click();
+    const roofUrl = new URL(await hostDraft.locator("a").getAttribute("href"));
+    assert.equal(roofUrl.pathname, "/50671140678");
+    assert.match(roofUrl.searchParams.get("text"), /tienda de techo/);
     await open("place/finca-koki");
     await heading(records.get("finca-koki"));
     await hostDraft.last().locator("summary").click();

@@ -7,7 +7,7 @@ import {
 import { createGpx } from "../src/gpx.js";
 import { distanceKm, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
-import { matchesWeekend, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
+import { matchesWeekend, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -515,6 +515,14 @@ assert(!roofOptions.includes(herraduraCamp));
 assert(find({ campSleep: "roof", roofProof: "vehicle" }).includes(herraduraCamp));
 assert(!herraduraCamp.dossier.contacts.some(c => c.whatsapp));
 assert(!byId.get("camp-rvincr-la-paz-rio-celeste").dossier.contacts.some(c => c.whatsapp));
+const caprina = byId.get("poas-caprina-roof-camp");
+const pitchHost = pitchWhatsApp(caprina.campsite.pitches[0], caprina.dossier.contacts);
+assert.equal(pitchHost.url, "https://wa.me/50671140678");
+assert.equal(pitchWhatsApp(herraduraCamp.campsite.pitches[0], herraduraCamp.dossier.contacts), null);
+assert.equal(pitchWhatsApp({ sources: ["other"] }, caprina.dossier.contacts), null);
+for (const url of ["https://example.org/wa.me/50671140678", "https://wa.me/123", "https://wa.me/50671140678?text=hello"]) {
+  assert.equal(pitchWhatsApp({ sources: ["a"] }, [{ source: "a", url }]), null);
+}
 const kokiPitches = byId.get("finca-koki").campsite.pitches;
 assert.equal(kokiPitches.length, 2);
 assert(kokiPitches.every(pitch => pitch.requestName && pitch.fire === "designated"));

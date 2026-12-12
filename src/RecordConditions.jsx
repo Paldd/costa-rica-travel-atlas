@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import {
   checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
-  pitchPrice, pitchPrivacy, pitchSleepLabel, scheduleLabel,
+  pitchPrice, pitchPrivacy, pitchSleepLabel, pitchWhatsApp, scheduleLabel,
 } from "./weekend.js";
 
 function SourceLinks({ ids, sources }) {
@@ -75,7 +75,7 @@ function HostQuestions({ pitch, query, contacts }) {
   };
   const party = quantity(guests, "persona", "personas");
   const stay = quantity(nights, "noche", "noches");
-  const host = contacts.find(row => pitch.sources.includes(row.source) && /^https:\/\/wa\.me\/506[0-9]{8}$/.test(row.whatsapp));
+  const host = pitchWhatsApp(pitch, contacts);
   const message = [
     `¡Hola! ¿Tienen disponibilidad para acampar${pitch.requestName ? " en " + pitch.requestName : ""}${date ? " el " + date.replaceAll(".", "/") : ""}${stay ? " por " + stay : ""}${party ? " para " + party : ""}?`,
     roof
@@ -117,10 +117,10 @@ function HostQuestions({ pitch, query, contacts }) {
     <p lang="es">{message}</p>
     <div className="host-actions">
       <button className="button secondary" type="button" onClick={copyMessage}>Скопировать вопросы</button>
-      {host && <a className="button primary" href={`${host.whatsapp}?text=${encodeURIComponent(message)}`}
+      {host && <a className="button primary" href={`${host.url}?text=${encodeURIComponent(message)}`}
         target="_blank" rel="noopener noreferrer">Открыть черновик в WhatsApp</a>}
     </div>
-    {host && <div className="host-hint">Текст откроется в WhatsApp для проверки. Отправка вручную.</div>}
+    {host && <div className="host-hint">Получатель — {host.name}. Текст можно проверить до отправки.</div>}
     <span role="status">{status}</span>
   </details>;
 }
