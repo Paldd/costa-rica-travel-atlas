@@ -105,7 +105,7 @@ export function CampOutings({ camp, byId, query, sources, linkTo, create }) {
     const dayOne = [
       origin && departurePoints[weekend.origin] + " → лагерь ≈ " + driveDuration(origin.minutes) + ".",
       [pitch.name, pitchSleepLabel(pitch), pitchFire[pitch.fire], pitchPrice(pitch.price)].filter(Boolean).join(" · "),
-      pitchEstimate(pitch, weekend.guests, 1), pitch.price?.note, pitch.notes, scheduleLabel(camp, arrival),
+      pitchEstimate(pitch, weekend.guests, 1, weekend.ages), pitch.price?.note, pitch.notes, scheduleLabel(camp, arrival),
     ];
     const dayTwo = [
       "На машине ≈ " + roadLabel(link) + " в одну сторону.",

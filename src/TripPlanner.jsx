@@ -2,7 +2,7 @@ import React, { lazy, Suspense, useMemo, useState } from "react";
 import { ArrowDown, ArrowUp, CalendarDays, Download, Map as MapIcon, MapPin, Plus, X } from "lucide-react";
 import { appendTripDay, dateForDay, tripNavigation } from "./tripPlans.js";
 import { durationLabel } from "./catalog.js";
-import { bikeAccessLabels, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
+import { bikeAccessLabels, departurePoints, driveDuration, familyRateText, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
 import { downloadFile, escapeMarkup as escapeHtml } from "./downloads.js";
 import { downloadGpx } from "./gpx.js";
 import { osmUrl, roadPlan, serviceDistance, serviceEvidence, serviceLabel, serviceUrl, supplyNote } from "./roadServices.js";
@@ -25,6 +25,7 @@ function renderCampPitches(record, sources) {
       pitchPrice(pitch.price) || "Тариф уточнить",
     ].filter(Boolean).join(" · ");
     return "<h5>" + escapeHtml(pitch.name) + "</h5><p>" + escapeHtml(facts) + "</p>"
+      + (pitch.price?.family ? "<p>" + escapeHtml(familyRateText(pitch.price)) + "</p>" : "")
       + (pitch.price?.note ? "<p>" + escapeHtml(pitch.price.note) + "</p>" : "")
       + (pitch.notes ? "<p>" + escapeHtml(pitch.notes) + "</p>" : "")
       + "<p>Сверено " + escapeHtml(pitch.checked) + "</p>"

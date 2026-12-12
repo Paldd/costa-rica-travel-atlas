@@ -127,6 +127,24 @@ def read_outing_details(sources, points, record_ids):
                             if fee in price and (price["unit"] != "person-night" or price["currency"] != "CRC"
                                                  or type(price[fee]) is not int or price[fee] < 0):
                                 raise ValueError(f"Invalid {fee} for {key}: {pitch['name']}")
+                        if "family" in price:
+                            rate = price["family"]
+                            if (price["unit"] not in {"person-night", "adult-night"}
+                                    or any(k in price for k in ("followingNight", "vehicleFee", "pitchFee"))
+                                    or rate.get("category") not in {"standard", "national", "international"}
+                                    or rate.get("source") not in pitch["sources"] or not calendar_date(rate.get("checked"))
+                                    or type(rate.get("adult")) is not int or rate["adult"] <= 0
+                                    or (rate["category"] == "standard" and rate["adult"] != price["amount"])
+                                    or type(rate.get("fullFrom")) is not int or not 1 <= rate["fullFrom"] <= 18
+                                    or not isinstance(rate.get("bands"), list) or not rate["bands"]):
+                                raise ValueError(f"Check family price and nightly basis for {key}")
+                            last = -1
+                            for band in rate["bands"]:
+                                if (not isinstance(band, list) or len(band) != 3 or not all(type(n) is int for n in band)
+                                        or not last < band[0] <= band[1] < rate["fullFrom"]
+                                        or not 0 <= band[2] <= rate["adult"]):
+                                    raise ValueError(f"Check overlapping or invalid child prices for {key}")
+                                last = band[1]
                         amount = price["amount"]
                         if (type(amount) not in {int, float} or not math.isfinite(amount) or amount < 0
                                 or price["currency"] not in {"CRC", "USD"}

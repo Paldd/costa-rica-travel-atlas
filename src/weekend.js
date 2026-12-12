@@ -202,14 +202,16 @@ export function weekendCriteria(params) {
   const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
   const price = limitValue(params, "campPriceMax");
   const size = limitValue(params, "campGuests");
+  const ages = params.get("campAges") || "";
+  const familyOnly = params.get("campFamily") === "1";
   const nights = limitValue(params, "campNights") ?? 1;
   const guests = Number.isSafeInteger(size) && size > 0 ? size : null;
   const driveMax = limitValue(params, "driveMax");
   const date = calendarDay(params.get("date"));
   return {
-    sleep, roofProof, fire, privacy, access, amenities, price, guests, nights,
+    sleep, roofProof, fire, privacy, access, amenities, price, guests, nights, ages, familyOnly,
     outing, campTrip, lodgingMax,
-    strictCamp: Boolean(lodgingMax || campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
+    strictCamp: Boolean(ages.trim() || familyOnly || lodgingMax || campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     bikeAccess: option(params, "bikeAccess", bikeAccessLabels),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
@@ -236,6 +238,8 @@ export function matchingPitches(record, criteria) {
     && (!criteria.privacy || pitch.privacy === criteria.privacy)
     // A minimum for a discounted rate is not a booking minimum.
     && (!criteria.guests || !pitch.minGuests || pitch.minGuests <= criteria.guests)
+    && (!criteria.familyOnly || (pitch.price?.family && (!criteria.ages.trim() ||
+      familyEstimate(pitch, criteria.guests, criteria.nights, criteria.ages).total !== undefined)))
     && (!criteria.access || pitch.access?.includes(criteria.access))
     && criteria.amenities.every(value => pitch.amenities?.includes(value))
     && (criteria.price === null || (pitch.price?.currency === "CRC" && pitch.price.unit
@@ -323,8 +327,61 @@ const priceUnits = {
   vehicle: "за машину",
 };
 
+const rateNames = {
+  national: "тариф Nacional", international: "для иностранных гостей", standard: "базовый тариф",
+};
+
+function money(amount, currency) {
+  const number = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 2 }).format(amount);
+  return number + " " + (currency === "CRC" ? "₡" : currency);
+}
+
+// Children count toward the number of guests and any booking minimum, even if free.
+export function familyParty(input, guests) {
+  if (!input?.trim()) return null;
+  const parts = input.trim().split(/\s*[,;]\s*|\s+/);
+  if (parts.some(age => !/^(?:[0-9]|1[0-7])$/.test(age))) {
+    return { error: "Укажите полные годы от 0 до 17 через пробел или запятую." };
+  }
+  if (!Number.isSafeInteger(guests) || guests <= parts.length) {
+    return { error: "Включите в общее число гостей всех детей и хотя бы одного взрослого." };
+  }
+  return { ages: parts.map(Number), adults: guests - parts.length };
+}
+
+export function familyRateText(price) {
+  const rate = price?.family;
+  if (!rate) return "";
+  const bands = rate.bands.map(([min, max, amount]) =>
+    `${min === max ? min : min + "–" + max} ${max === 1 ? "год" : max >= 2 && max <= 4 ? "года" : "лет"} — ${amount ? money(amount, price.currency) : "бесплатно"}`);
+  return [rateNames[rate.category], "за ночь", ...bands, "с " + rate.fullFrom + " лет — " + money(rate.adult, price.currency)].join(" · ");
+}
+
+export function familyEstimate(pitch, guests, nights, input) {
+  const party = familyParty(input, guests);
+  if (!party || party.error) return { message: party?.error || "" };
+  if (guests < pitch.minGuests) return { message: "Гостей меньше минимума для бронирования." };
+  if (!Number.isSafeInteger(nights) || nights < 1) return { message: "Укажите целое число ночей от одной." };
+  const price = pitch.price;
+  const rate = price?.family;
+  if (!rate) return { message: "Уточните у хозяев детский тариф за ночь." };
+  // Never extend an explicit bracket to nearby ages omitted by the source.
+  const fees = party.ages.map(age => age >= rate.fullFrom ? rate.adult
+    : rate.bands.find(([min, max]) => age >= min && age <= max)?.[2]);
+  const missing = party.ages.filter((age, i) => fees[i] === undefined);
+  if (missing.length) return { message: "Нет цены для возраста " + [...new Set(missing)].join(", ") + " лет. Уточните у хозяев." };
+  const total = (party.adults * rate.adult + fees.reduce((sum, amount) => sum + amount, 0)) * nights;
+  if (!Number.isSafeInteger(total)) return { message: "Проверьте количество гостей и ночей." };
+  const component = n => money(n, price.currency);
+  const compact = fees.map(fee => fee ? component(fee) : "бесплатно").join(" + ");
+  return { total, currency: price.currency,
+    message: [`≈ ${component(total)} за ${guests} чел. × ${nights} ноч.`, rateNames[rate.category],
+      `за ночь ${party.adults} × ${component(rate.adult)} + ${compact}`, "без доплат"].join(" · ") };
+}
+
 // Only nightly rates with a clear base can be scaled to the full party.
-export function pitchEstimate(pitch, guests, nights = 1) {
+export function pitchEstimate(pitch, guests, nights = 1, ages = "") {
+  if (pitch && ages.trim()) return familyEstimate(pitch, guests, nights, ages).message;
   const price = pitch?.price;
   if (!price || !Number.isSafeInteger(guests) || guests < 1 || guests < pitch.minGuests
     || !Number.isSafeInteger(nights) || nights < 1) return "";

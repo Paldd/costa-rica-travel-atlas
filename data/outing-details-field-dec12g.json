@@ -186,7 +186,21 @@
             "currency": "CRC",
             "amount": 5000,
             "unit": "adult-night",
-            "note": "В справочнике за ребёнка до 15 лет указано ₡3 000 за ночь. Сверьте тариф с владельцем."
+            "note": "В справочнике за ребёнка до 15 лет указано ₡3 000 за ночь. Сверьте тариф с владельцем.",
+            "family": {
+              "adult": 5000,
+              "category": "standard",
+              "fullFrom": 15,
+              "bands": [
+                [
+                  0,
+                  14,
+                  3000
+                ]
+              ],
+              "source": "soley-casa-camping-contact",
+              "checked": "2026-12-12"
+            }
           }
         }
       ]
@@ -392,7 +406,8 @@
           "notes": "В справочнике указаны ранчо, душ, электричество, решётки и места под крышей. Для тарифа позвоните +506 8392 4288. Если берёте большую семейную палатку, запросите ширину навеса и размер свободной площадки.",
           "sources": [
             "esterillos-playa-site-directory",
-            "esterillos-playa-camper-field"
+            "esterillos-playa-camper-field",
+            "yoko-dec12r-y24"
           ],
           "checked": "2026-12-12"
         }
@@ -428,7 +443,26 @@
             "currency": "CRC",
             "amount": 5000,
             "unit": "person-night",
-            "note": "Дети 4–12 лет ₡2 500, младше четырёх бесплатно. Для групп запрашивают отдельную цену."
+            "note": "Дети 4–12 лет ₡2 500, младше четырёх бесплатно. Для групп запрашивают отдельную цену.",
+            "family": {
+              "adult": 5000,
+              "category": "standard",
+              "fullFrom": 13,
+              "bands": [
+                [
+                  0,
+                  3,
+                  0
+                ],
+                [
+                  4,
+                  12,
+                  2500
+                ]
+              ],
+              "source": "quijote-camping-cr",
+              "checked": "2026-12-12"
+            }
           }
         }
       ]
@@ -469,14 +503,34 @@
           "notes": "У ранчо стол, стулья, свет и розетка. Уточните часы тишины и вечерний вход до внесения указанной в справочнике предоплаты 25%. Подъезд заканчивается на стоянке кемпинга.",
           "sources": [
             "bejuco-garrobos-camping-cr",
-            "bejuco-garrobos-camper-report"
+            "bejuco-garrobos-camper-report",
+            "yoko-dec12r-y19"
           ],
           "checked": "2026-12-12",
           "price": {
-            "currency": "CRC",
             "amount": 5000,
-            "unit": "person",
-            "note": "Дети от 6 до 12 лет ₡2 500, младше шести бесплатно. Уточните, за какой срок рассчитана цена."
+            "unit": "person-night",
+            "currency": "CRC",
+            "note": "Nacional по YöKö. До 6 лет бесплатно, в 6–12 лет ₡2 500. Согласуйте, даёт ли задаток право выбора конкретного места.",
+            "family": {
+              "adult": 5000,
+              "category": "national",
+              "fullFrom": 13,
+              "bands": [
+                [
+                  0,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  12,
+                  2500
+                ]
+              ],
+              "source": "yoko-dec12r-y19",
+              "checked": "2026-12-12"
+            }
           }
         }
       ]
@@ -562,7 +616,8 @@
           "notes": "С 15:00 до 12:00 следующего дня. Есть места под навесом и прокат палаток. Для костра уточните точное место, дрова и правила на случай ветра. Вход на тропы Прусии оформляют отдельно.",
           "sources": [
             "prusia-clavelito-camp-host",
-            "prusia-clavelito-camp-reviews"
+            "prusia-clavelito-camp-reviews",
+            "yoko-dec12r-y30"
           ],
           "checked": "2026-12-12",
           "price": {
@@ -597,7 +652,8 @@
           "notes": "Можно запросить навес. Есть общая кухня, душ, электричество и Wi-Fi. Для похода на пляж Колония отдельно проверьте часы и тариф доступа в нацпарк Марино-Бальена.",
           "sources": [
             "uvita-el-chaman-camp-host",
-            "marino"
+            "marino",
+            "yoko-dec12r-y13"
           ],
           "checked": "2026-12-12",
           "price": {
@@ -892,12 +948,14 @@
           ],
           "privacy": "unknown",
           "amenities": [
-            "toilet"
+            "toilet",
+            "electricity"
           ],
           "notes": "Здесь есть ранчо, санитарные помещения и грили. Заранее согласуйте место вдали от дневной парковки, тёплый ночлег и часы работы кухни. Дорога на карте доводит до поворота с трассы.",
           "sources": [
             "mosqueritos-camp-list",
-            "mosqueritos-camp-review"
+            "mosqueritos-camp-review",
+            "yoko-dec12r-y35"
           ],
           "checked": "2026-12-12",
           "price": {
@@ -1012,7 +1070,8 @@
           "notes": "Доезжать на полном приводе. Есть ранчо, вода, санитарный блок и душ. Ориентир на карте относится к району. Попросите финку прислать координаты ворот и подтвердить проезд после дождей.",
           "sources": [
             "south-coto-camping-palo-hueco",
-            "south-coto-muni-palo-hueco"
+            "south-coto-muni-palo-hueco",
+            "yoko-dec12r-y34"
           ],
           "checked": "2026-12-12",
           "price": {

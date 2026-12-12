@@ -342,7 +342,21 @@
             "amount": 5000,
             "unit": "person-night",
             "note": "Официально до 6 лет бесплатно. Сверх ночлега ₡3 000 за машину в день или ₡5 000 за маленький кемпер. Узнайте категорию автопалатки и число оплачиваемых дней.",
-            "currency": "CRC"
+            "currency": "CRC",
+            "family": {
+              "adult": 5000,
+              "category": "standard",
+              "fullFrom": 6,
+              "bands": [
+                [
+                  0,
+                  5,
+                  0
+                ]
+              ],
+              "source": "arrecife-host-terms",
+              "checked": "2026-12-12"
+            }
           },
           "roofEvidence": {
             "kind": "guide",
@@ -504,7 +518,21 @@
             "amount": 10,
             "unit": "person-night",
             "note": "По Camping.cr до пяти лет бесплатно. В YöKö это ставка для иностранных гостей. Путеводитель даёт другую цену, ₡6 000. Согласуйте расчёт и доплату за машину.",
-            "currency": "USD"
+            "currency": "USD",
+            "family": {
+              "adult": 10,
+              "category": "international",
+              "fullFrom": 5,
+              "bands": [
+                [
+                  0,
+                  4,
+                  0
+                ]
+              ],
+              "source": "piratas-place-camping-location",
+              "checked": "2026-12-12"
+            }
           },
           "roofEvidence": {
             "kind": "guide",
@@ -722,7 +750,8 @@
           "sources": [
             "cg-cabuya-fernando-morales-camp-j",
             "cabuya-fernando-morales-listing",
-            "cabuya-fernando-morales-field"
+            "cabuya-fernando-morales-field",
+            "yoko-dec12r-y15"
           ],
           "access": [],
           "amenities": [
@@ -739,7 +768,7 @@
             "roof",
             "tent"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "price": {
             "amount": 6000,
             "unit": "person",

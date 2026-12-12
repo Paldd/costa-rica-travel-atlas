@@ -195,7 +195,26 @@
             "currency": "CRC",
             "amount": 6000,
             "unit": "person-night",
-            "note": "До 12 лет включительно полцены, младше трёх бесплатно. Спросите про багаж на лодке."
+            "note": "До 12 лет включительно полцены, младше трёх бесплатно. Спросите про багаж на лодке.",
+            "family": {
+              "adult": 6000,
+              "category": "standard",
+              "fullFrom": 13,
+              "bands": [
+                [
+                  0,
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  12,
+                  3000
+                ]
+              ],
+              "source": "local-camping-cacao-beach-cr",
+              "checked": "2026-12-12"
+            }
           }
         }
       ]
@@ -286,7 +305,8 @@
             "4x4"
           ],
           "sources": [
-            "local-eco-camping-papagayo-cr"
+            "local-eco-camping-papagayo-cr",
+            "yoko-dec12r-y27"
           ],
           "checked": "2026-12-12",
           "notes": "Можно приехать с питомцем. Уточните наличие тени, правила у ресторана и где оставить собаку, если вся семья уходит на воду.",
@@ -337,7 +357,8 @@
             "4x4"
           ],
           "sources": [
-            "local-finca-ecocentro-la-esmeralda-cr"
+            "local-finca-ecocentro-la-esmeralda-cr",
+            "yoko-dec12r-y31"
           ],
           "checked": "2026-12-12",
           "notes": "Расчёт заканчивается на дороге почти в 300 м от метки. Запросите последние повороты, состояние подъёма и условия въезда на велосипеде.",
@@ -637,7 +658,8 @@
           ],
           "sources": [
             "local-camping-herradura-sol-y-luna-cr",
-            "pitchup-herradura-sol-y-luna"
+            "pitchup-herradura-sol-y-luna",
+            "yoko-dec12r-y16"
           ],
           "checked": "2026-12-12",
           "notes": "Есть свидетельство ночёвки в машине. Раскрытие палатки на крыше, свободное место сбоку для лестницы, очаг и эксклюзивность участка хозяева должны подтвердить.",
@@ -645,7 +667,21 @@
             "currency": "CRC",
             "amount": 6000,
             "unit": "person-night",
-            "note": "Цена опубликована с февраля 2023, до трёх лет бесплатно. Запросите новый тариф и плату за машину."
+            "note": "Льгота до трёх лет взята из тарифа февраля 2023 года. Взрослая ставка совпадает с YöKö. До оплаты перепроверьте детскую цену и доплату за машину.",
+            "family": {
+              "adult": 6000,
+              "category": "national",
+              "fullFrom": 3,
+              "bands": [
+                [
+                  0,
+                  2,
+                  0
+                ]
+              ],
+              "source": "local-camping-herradura-sol-y-luna-cr",
+              "checked": "2026-12-12"
+            }
           },
           "roofEvidence": {
             "kind": "vehicle",
@@ -835,7 +871,21 @@
             "currency": "CRC",
             "amount": 8500,
             "unit": "person-night",
-            "note": "У YöKö цена для категории nacional, младше 12 лет ₡3 000. У Costa Rider указано ₡8 000. Запросите тариф на ваши даты."
+            "note": "У YöKö цена для категории nacional, младше 12 лет ₡3 000. У Costa Rider указано ₡8 000. Запросите тариф на ваши даты.",
+            "family": {
+              "adult": 8500,
+              "category": "national",
+              "fullFrom": 12,
+              "bands": [
+                [
+                  0,
+                  11,
+                  3000
+                ]
+              ],
+              "source": "yoko-rancho-victoria-coyote-guanacaste-d",
+              "checked": "2026-12-12"
+            }
           }
         }
       ]

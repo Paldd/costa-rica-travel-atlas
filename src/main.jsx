@@ -14,7 +14,7 @@ import {
 } from "./weekend.js";
 import TripCamping from "./TripCamping.jsx";
 import { CampOutings, NearbyLodging, OutingFilters } from "./CampOutings.jsx";
-import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
+import { CampPitches, DepartureEstimates, FamilyPricing, RoutePlanningNotes } from "./RecordConditions.jsx";
 import { addRouteToTrip, editTrip, initialTripPlans, newTrip, resolveTripRoutes, saveTripPlans, selectNewTrip } from "./tripPlans.js";
 import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
 import AccessNotice from "./AccessNotice.jsx";
@@ -194,6 +194,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     ["Наземная палатка", { campSleep: "tent" }],
     ["Отдельная площадка для своей компании", { campSleep: "tent", campPrivacy: "private", sort: "drive" }],
     ["Палатка на крыше", { campSleep: "roof" }],
+    ["Кемпинги с детским тарифом", { campFamily: "1", sort: "drive" }],
     ["Поездки по дням с палаткой на крыше", { kind: "trip", sleep: "roof", detail: "line" }],
     ["Автопалатка и костёр", { campSleep: "roof", campFire: "allowed", sort: "drive" }],
     ["Палатка на крыше и отель до 30 мин", { campSleep: "roof", lodgingMax: "30", sort: "drive" }],
@@ -375,6 +376,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
             onChange={event => change("campPriceMax", event.target.value)} />
         </label>
       </div>
+      <FamilyPricing fields={query} change={change} />
       <div className="camp-filter-fields">
         <SelectFilter filter={{ key: "lodgingMax", label: "Запасной ночлег", options: lodgingLimits }} query={query} change={change} />
         <SelectFilter filter={{ key: "campTrip", label: "Поездки через кемпинг", options: campTripDays }} query={query} change={change} />
@@ -394,7 +396,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
       {weekend.sleep === "roof" && <p className="weekend-hint">{weekend.roofProof === "vehicle"
         ? "Здесь подтверждён въезд в лагерь. До поездки спросите, можно ли раскрыть палатку на крыше и выдвинуть лестницу."
         : "В этой подборке палатка на крыше прямо упомянута в источнике. Личное кострище проверяем отдельно для той же площадки."}</p>}
-      <p id="guests-hint" className="weekend-hint">Укажите число гостей, чтобы увидеть примерную стоимость по полному тарифу. По умолчанию считаем одну ночь. Детские скидки и дополнительные услуги уточните у хозяев. Фильтр «Тариф до» сравнивает исходные цены. Места с большим минимумом гостей скроем.</p>
+      <p id="guests-hint" className="weekend-hint">По умолчанию считаем одну ночь. «Тариф до» сравнивает базовую ставку. Площадки с большим минимумом гостей скроем.</p>
       <p className="weekend-hint">Тариф может быть за человека, площадку или ночь. Единица расчёта указана в карточке.</p>
     </details>
     <div className="filter-subrow">
@@ -494,7 +496,7 @@ function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outing
         <a href={urlFor("place", context, row.id)}>{outingIndex.get(dayChoices[0].id).title}</a>
         {dayChoices.length > 1 && <small>Ещё вариантов · {dayChoices.length - 1}</small>}
       </div>}
-      <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} guests={weekend.guests} nights={weekend.nights} pitch={matchingPitches(row, weekend)[0]} />
+      <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} guests={weekend.guests} nights={weekend.nights} ages={weekend.ages} pitch={matchingPitches(row, weekend)[0]} />
       <AccessNotice notice={row.dossier?.accessNotice} />
       <div className="card-media-meta">
         {stops.length > 0 && <span><MapIcon size={14} aria-hidden="true" />{stops.length === 1 ? "Точка на карте" : `Карта · ${stops.length}`}</span>}
@@ -754,7 +756,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
     {row.stages?.length > 0 && <TripCamping key={row.id + query.toString()} trip={row} byId={byId} query={query}
       sources={atlas.sources} linkTo={(id, fields) => {
         const next = new URLSearchParams(route.filters);
-        for (const key of ["campGuests", "campNights", "campSleep", "campFire"]) {
+        for (const key of ["campGuests", "campNights", "campAges", "campFamily", "campSleep", "campFire"]) {
           if (fields.has(key)) next.set(key, fields.get(key));
           else next.delete(key);
         }

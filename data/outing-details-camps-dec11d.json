@@ -18,11 +18,12 @@
             "shower",
             "view"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "camp-tronadora",
             "tronadora-voz-guanacaste-camping",
-            "tronadora-bahia-peninsula-listing"
+            "tronadora-bahia-peninsula-listing",
+            "yoko-dec12r-y9"
           ],
           "notes": "Попросите место с видом на озеро и уточните ветер, розетку и время закрытия въезда. В разных публикациях цены расходятся. Условия льготного тарифа Nomad сверяйте отдельно. Решётка для еды не даёт разрешения на костёр.",
           "price": {
@@ -295,11 +296,12 @@
             "shower",
             "view"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "cola-ballena-camp-listing",
             "cola-ballena-roof-types",
-            "cola-ballena-camper-report"
+            "cola-ballena-camper-report",
+            "yoko-dec12r-y10"
           ],
           "notes": "Попросите участок на твёрдом грунте вне низины. Справочник описывает укрытия от дождя, электричество и воду. Вход в национальный парк оплачивается по его правилам.",
           "price": {
@@ -334,13 +336,14 @@
             "toilet",
             "shower"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "junquillal-trails",
             "junquillal-booking",
             "junquillal-roof-local",
             "pampacruz-rooftop-guide-dec11b",
-            "junquillal-association"
+            "junquillal-association",
+            "yoko-dec12r-y4"
           ],
           "notes": "Администрация ACG запрещает любой костёр на всей территории, включая пляж и зону кемпинга. Для готовки допустимы только газ или уголь. У размеченных мест есть столы, решётки и мойка.",
           "roofEvidence": {
@@ -644,11 +647,12 @@
             "shower",
             "view"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "garza-mirella-campcr",
             "garza-mirella-nomad",
-            "garza-mirella-field"
+            "garza-mirella-field",
+            "yoko-dec12r-y22"
           ],
           "notes": "Полевой отчёт упоминает огонь у берега. Текущего разрешения для участка автомобиля нет. Попробуйте заранее согласовать место в тени с нужной высотой веток и подъезд к финке.",
           "price": {
@@ -826,7 +830,21 @@
             "amount": 10,
             "currency": "USD",
             "unit": "person-night",
-            "note": "На сайте лагеря для палаток и автодомов одинаковый тариф. Дети младше 7 лет бесплатно."
+            "note": "На сайте лагеря для палаток и автодомов одинаковый тариф. Дети младше 7 лет бесплатно.",
+            "family": {
+              "adult": 10,
+              "category": "standard",
+              "fullFrom": 7,
+              "bands": [
+                [
+                  0,
+                  6,
+                  0
+                ]
+              ],
+              "source": "babsita-camping-direct",
+              "checked": "2026-12-12"
+            }
           },
           "roofEvidence": {
             "kind": "guide",
@@ -897,20 +915,36 @@
           ],
           "amenities": [
             "toilet",
-            "shower"
+            "shower",
+            "kitchen"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "alouatta-cahuita-roof-listed",
             "alouatta-cahuita-car-camper",
-            "alouatta-cahuita-contact-map"
+            "alouatta-cahuita-contact-map",
+            "yoko-dec12r-y3"
           ],
           "notes": "У хозяев стоянка для кемперов выделена отдельно. Уточните состояние съезда с Ruta 36, доступ к общей кухне, время работы душа и возможность совместить ночёвку с подвесными мостами.",
           "price": {
             "amount": 5000,
-            "unit": "person",
+            "unit": "person-night",
             "currency": "CRC",
-            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+            "note": "Nacional по YöKö. Детям 2–10 лет ₡2 000. До двух лет запросите цену.",
+            "family": {
+              "adult": 5000,
+              "category": "national",
+              "fullFrom": 11,
+              "bands": [
+                [
+                  2,
+                  10,
+                  2000
+                ]
+              ],
+              "source": "yoko-dec12r-y3",
+              "checked": "2026-12-12"
+            }
           },
           "roofEvidence": {
             "kind": "guide",

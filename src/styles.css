@@ -142,6 +142,13 @@ p + p { margin-top: 12px; }
 .drive-filters .schedule-filter input { flex: none; width: 19px; height: 19px; min-height: 0; margin: 0; accent-color: var(--forest); }
 .schedule-filter p { margin: 0; }
 .weekend-number { width: 8rem; max-width: 100%; }
+.family-pricing { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 18px; margin-block: 10px; }
+.family-pricing .weekend-number { width: 11rem; }
+.family-pricing .family-filter { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; color: var(--forest); font-size: .9rem; font-weight: 600; }
+.family-filter input { flex: none; width: 19px; height: 19px; margin: 0; accent-color: var(--forest); }
+.family-pricing .weekend-hint { flex: 1 1 260px; margin: 0; }
+.family-pricing input[aria-invalid=true] { border-color: #a34629; }
+.family-pricing:has([aria-invalid=true]) .weekend-hint { color: #923815; }
 .weekend-hint { color: var(--muted); font-size: .82rem; }
 .camp-filters[open] { padding: 7px 12px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--white); }
 .extra-filters > .camp-filter-fields, .extra-filters > .distance-filters { align-items: end; }

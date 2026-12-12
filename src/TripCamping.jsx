@@ -1,11 +1,12 @@
 import React, { useState } from "react";
 import { downloadFile } from "./downloads.js";
 import { campApproaches, campDirections, tripCampCsv, tripPitchRows } from "./tripCamping.js";
+import { FamilyPricing } from "./RecordConditions.jsx";
 import { checkedOn, driveDuration, pitchFire, pitchSleep, roofProofLabels } from "./weekend.js";
 
 function initialChoices(query, options, sources) {
   const fields = new URLSearchParams();
-  for (const key of ["campGuests", "campNights", "campFire", "campSleep", "campMinutes", "campDay"]) {
+  for (const key of ["campGuests", "campNights", "campAges", "campFamily", "campFire", "campSleep", "campMinutes", "campDay"]) {
     if (query.get(key)) fields.set(key, query.get(key));
   }
   if (!Object.hasOwn(pitchSleep, fields.get("campSleep"))) {
@@ -59,6 +60,7 @@ export default function TripCamping({ trip, byId, query, sources, linkTo }) {
       <label>Ночей на площадке<input type="number" inputMode="numeric" min="1" placeholder="1"
         value={fields.get("campNights") || ""} onChange={e => change("campNights", e.target.value)} /></label>
     </div>
+    <FamilyPricing fields={fields} change={change} />
     <p role="status">Кемпингов · {count}. Вариантов подъезда с площадок · {results.length}.</p>
     {roof && <p>Показываем только площадки, где хозяева или путеводитель прямо указывают палатку на крыше.</p>}
     {!results.length ? <p>Такого сочетания в проверенных данных нет. Попробуйте другой день или измените условия.</p> :
@@ -75,6 +77,7 @@ export default function TripCamping({ trip, byId, query, sources, linkTo }) {
             <span>{start.name} → {end.name}</span>
             {row.price && <p>{row.price}</p>}
             {row.estimate && <div className="stay-estimate">{row.estimate}</div>}
+            {row.ageSource && <small><a href={row.ageSource.url} target="_blank" rel="noreferrer">Детский тариф · {checkedOn(pitch.price.family.checked)}</a> · {row.ageRate}</small>}
             {pitch.price?.note && <small>{pitch.price.note}</small>}
             <div className="lodging-actions">
               <a href={campDirections(start, end)} target="_blank" rel="noreferrer">Дорога от лагеря ↗</a>

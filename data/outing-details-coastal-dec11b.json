@@ -173,20 +173,28 @@
           "amenities": [
             "toilet",
             "shower",
-            "view"
+            "view",
+            "electricity"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "malpais-mar-azul-camp-guide",
             "malpais-mar-azul-reviews",
             "coastal-camper-field-coast-b",
-            "pampacruz-rooftop-guide-dec11b"
+            "pampacruz-rooftop-guide-dec11b",
+            "yoko-dec12r-y20"
           ],
           "notes": "Автопутешественники описывают ночёвку с крышной палаткой. Попросите пин ворот и подтвердите возможность поставить машину на выбранном участке.",
           "roofEvidence": {
             "kind": "guide",
             "source": "pampacruz-rooftop-guide-dec11b",
             "checked": "2026-12-12"
+          },
+          "price": {
+            "amount": 7000,
+            "unit": "person-night",
+            "currency": "CRC",
+            "note": "Тариф Nacional в YöKö. Запросите стоимость для других гостей и парковки автопалатки."
           }
         }
       ]

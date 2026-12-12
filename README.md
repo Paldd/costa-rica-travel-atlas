@@ -4,6 +4,19 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Сколько стоит ночёвка с детьми
+
+[Сравнить кемпинги с тарифами по возрасту](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campFamily=1&view=table&sort=drive). Укажите общее число гостей, возраст каждого ребёнка и число ночей. Чтобы увидеть варианты с неполным прайсом, снимите флажок «Только с расчётом для детей». В таблице есть дата проверки и ссылка на источник.
+
+| Задача | Пример |
+| --- | --- |
+| Найти места для машины с палаткой | [Двое взрослых и дети 5 и 11 лет, две ночи](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&campFamily=1&campGuests=4&campAges=5%2C11&campNights=2&view=table&sort=drive) |
+| Ночевать рядом с мостами Místico | [День 2 из Линдоры, до 30 минут до входа](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14?campDay=2&campMinutes=30&campSleep=roof&campFamily=1&campGuests=4&campAges=5%2C11&campNights=2) |
+| Сравнить базы для Кауиты | [День 12, три ночи на Карибах](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14?campDay=12&campSleep=roof&campFamily=1&campGuests=4&campAges=5%2C11&campNights=3) |
+| Провести день на Бастиментосе | [Из Коста-Рики на пять дней](https://paldd.github.io/costa-rica-travel-atlas/#place/sixaola-bocas-colon-bastimentos-family-5) с [выездом в Tranquilo Bay](https://paldd.github.io/costa-rica-travel-atlas/#place/bocas-tranquilo-bay-family-kayak) |
+
+Возраст в примерах условный. Категорию Nacional, парковку, доплаты и доступ к очагу уточните у хозяев. В карточке можно подготовить вопрос на испанском. Для поиска автопалатки и личного кострища оба условия должны выполняться на одной площадке.
+
 ## Выезды из Линдоры
 
 | Срок | План поездки | Ночёвки |

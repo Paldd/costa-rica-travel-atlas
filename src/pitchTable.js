@@ -1,6 +1,6 @@
 import {
   departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire,
-  pitchEstimate, pitchPrice, pitchPrivacy, pitchSleepLabel, roofProofLabels,
+  familyRateText, pitchEstimate, pitchPrice, pitchPrivacy, pitchSleepLabel, roofProofLabels,
 } from "./weekend.js";
 
 import { encodeCsv } from "./csv.js";
@@ -23,7 +23,11 @@ export function pitchRows(records, criteria, sources) {
       access: pitch.access.map(id => pitchAccess[id]).join(" · "),
       amenities: pitch.amenities.map(id => pitchAmenities[id]).join(" · "),
       price: pitchPrice(pitch.price),
-      estimate: pitchEstimate(pitch, criteria.guests, criteria.nights),
+      estimate: pitchEstimate(pitch, criteria.guests, criteria.nights, criteria.ages),
+      ageRate: familyRateText(pitch.price),
+      ageSource: sources[pitch.price?.family?.source],
+      ageInput: criteria.ages,
+      familyOnly: criteria.familyOnly,
       refs: pitch.sources.map(id => sources[id]),
     }));
   });
@@ -37,6 +41,8 @@ export function pitchCsv(rows, origin, baseUrl) {
     "Контакты", "Карточка", "Сверено", "Источники",
     "Установка на крыше", "Источник по автопалатке", "Дата проверки автопалатки", "Минимум гостей для брони", "Ориентир за проживание",
   ];
+  const family = rows.some(row => row.familyOnly || row.ageInput?.trim());
+  if (family) header.push("Возраст детей", "Цена по возрасту", "Источник детского тарифа", "Тариф сверен");
   const values = rows.map(row => [
     row.record.title, row.pitch.name, row.sleep, row.drive?.minutes,
     row.stop?.name, row.stop?.note, row.pin, row.access, row.fire, row.privacy,
@@ -45,6 +51,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     new URL("#place/" + row.record.id, baseUrl).href, row.pitch.checked,
     row.refs.map(s => s.url).join(" | "),
     row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked, row.pitch.minGuests, row.estimate,
+    ...(family ? [row.ageInput, row.ageRate, row.ageSource?.url, row.pitch.price?.family?.checked] : []),
   ]);
     return encodeCsv(header, values);
 }

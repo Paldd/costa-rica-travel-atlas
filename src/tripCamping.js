@@ -50,15 +50,18 @@ export function campDirections(start, end) {
 }
 
 export function tripCampCsv(trip, rows, sources, baseUrl) {
+  const family = rows.some(row => row.familyOnly || row.ageInput?.trim());
   const placeUrl = id => new URL("#place/" + id, baseUrl).href;
   return encodeCsv(["Поездка", "Дни с этим местом", "Кемпинг", "Площадка", "Точка выезда", "Место", "Конечный ориентир",
     "Минут от лагеря без пробок", "Км от лагеря", "Дорога", "Палатка", "Подъезд", "Костёр", "Приватность", "Удобства",
     "Тариф", "Ориентир за проживание", "Условия тарифа", "Примечание", "Контакты", "Кемпинг в атласе", "Место в атласе",
-    "Источники площадки", "Проверка площадки", "Расчёт дороги", "Дата расчёта", "Поездка в атласе"],
+    "Источники площадки", "Проверка площадки", "Расчёт дороги", "Дата расчёта", "Поездка в атласе",
+    ...(family ? ["Возраст детей", "Цена по возрасту", "Источник детского тарифа", "Тариф сверен"] : [])],
   rows.map(r => [trip.title, r.days.join(", "), r.camp.title, r.pitch.name, r.start.name, r.place.title, r.end.name,
     r.link.minutes, (r.link.meters / 1000).toFixed(1), campDirections(r.start, r.end), r.sleep, r.access, r.fire, r.privacy, r.amenities,
     r.price, r.estimate, r.pitch.price?.note, r.pitch.notes,
     r.contacts.map(c => [c.name, c.phone, c.whatsapp, c.email, c.url].filter(Boolean).join(" · ")).join(" | "),
     placeUrl(r.camp.id), placeUrl(r.place.id), r.refs.map(s => s.url).join(" | "), r.pitch.checked,
-    sources[r.link.source].url, r.link.checked, placeUrl(trip.id)]));
+    sources[r.link.source].url, r.link.checked, placeUrl(trip.id),
+    ...(family ? [r.ageInput, r.ageRate, r.ageSource?.url, r.pitch.price?.family?.checked] : [])]));
 }

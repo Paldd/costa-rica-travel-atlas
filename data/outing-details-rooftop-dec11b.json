@@ -58,18 +58,36 @@
           ],
           "amenities": [
             "toilet",
-            "shower"
+            "shower",
+            "electricity",
+            "kitchen"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "parrita-rosa-host-dec11b",
             "pampacruz-rooftop-guide-dec11b",
-            "parrita-rosa-host-map-dec11b"
+            "parrita-rosa-host-map-dec11b",
+            "yoko-dec12r-y26"
           ],
           "price": {
             "amount": 6000,
             "currency": "CRC",
-            "unit": "person-night"
+            "unit": "person-night",
+            "family": {
+              "adult": 6000,
+              "category": "national",
+              "fullFrom": 11,
+              "bands": [
+                [
+                  3,
+                  10,
+                  3000
+                ]
+              ],
+              "source": "parrita-rosa-host-dec11b",
+              "checked": "2026-12-12"
+            },
+            "note": "При бронировании за 48 часов подтвердите детский тариф от 3 до 10 лет, стоимость ночёвки для малышей и доступ к каякам."
           },
           "notes": "Решётки под готовку есть по данным хозяев. Условия открытого огня и приватность спрашивайте отдельно. В опубликованном тарифе ₡6 000 взрослый, ₡3 000 ребёнок 3–10 лет.",
           "roofEvidence": {

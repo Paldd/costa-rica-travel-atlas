@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import {
-  bikeAccessLabels, checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
+  bikeAccessLabels, checkedOn, departurePoints, driveDuration, familyParty, familyRateText, pitchAccess, pitchAmenities, pitchFire,
   pitchEstimate, pitchPrice, pitchPrivacy, pitchSleepLabel, pitchWhatsApp, scheduleLabel,
 } from "./weekend.js";
 
@@ -11,10 +11,29 @@ function SourceLinks({ ids, sources }) {
   </div>;
 }
 
-export function RoutePlanningNotes({ record, origin, date, pitch, guests, nights }) {
+export function FamilyPricing({ fields, change }) {
+  const ages = fields.get("campAges") || "";
+  const party = familyParty(ages, Number(fields.get("campGuests")));
+  return <div className="family-pricing">
+    <label className="weekend-number">Возраст детей, лет
+      <input type="text" placeholder="Например, 3, 7" value={ages} maxLength={100}
+        onChange={e => change("campAges", e.target.value)} aria-invalid={Boolean(party?.error)} />
+    </label>
+    <label className="family-filter">
+      <input type="checkbox" checked={fields.get("campFamily") === "1"}
+        onChange={e => change("campFamily", e.target.checked ? "1" : "")} />
+      Только с расчётом для детей
+    </label>
+    <p aria-live="polite" className="weekend-hint">{party?.error || (party
+      ? `Взрослых — ${party.adults}, детей — ${party.ages.length}. Сверьте категорию тарифа, доплаты за машину и место.`
+      : "Включите детей в общее число гостей. Введите возраст каждого через запятую. Без возраста считаем всех по полной цене.")}</p>
+  </div>;
+}
+
+export function RoutePlanningNotes({ record, origin, date, pitch, guests, nights, ages }) {
   const drive = record.drive?.[origin];
   const schedule = scheduleLabel(record, date);
-  const estimate = pitchEstimate(pitch, guests, nights);
+  const estimate = pitchEstimate(pitch, guests, nights, ages);
   if (!drive && !schedule && !pitch && !record.bikeAccess) return null;
   return <ul className="card-planning-notes">
     {drive && <li>≈ {driveDuration(drive.minutes)} · {departurePoints[origin]}</li>}
@@ -69,9 +88,13 @@ function HostQuestions({ pitch, query, contacts }) {
   const [arrival, setArrival] = useState(query.get("date") || "");
   const [guests, setGuests] = useState(query.get("campGuests") || "");
   const [nights, setNights] = useState(query.get("campNights") || "");
-  const estimate = pitchEstimate(pitch, Number(guests), Number(nights || 1));
-  const [family, setFamily] = useState(["family-small", "family-mid", "family-teen"].includes(query.get("audience")));
+  const [ages, setAges] = useState(query.get("campAges") || "");
+  const [family, setFamily] = useState(Boolean(ages.trim()) || ["family-small", "family-mid", "family-teen"].includes(query.get("audience")));
+  const partyInfo = family && familyParty(ages, Number(guests));
   const [roof, setRoof] = useState(query.get("campSleep") === "roof" || (!query.get("campSleep") && pitch.sleep.includes("roof")));
+  const estimate = pitch.sleep.includes(roof ? "roof" : "tent")
+    ? pitchEstimate(pitch, Number(guests), Number(nights || 1), family ? ages : "")
+    : guests && "Для этого типа палатки уточните возможность размещения и цену.";
   const date = checkedOn(arrival);
   const quantity = (value, one, many) => {
     const n = Number(value);
@@ -91,7 +114,10 @@ function HostQuestions({ pitch, query, contacts }) {
       : pitch.fire === "shared" ? "¿En qué horario se puede usar la zona común de fogatas?"
       : "¿Se permite hacer fogata en esas fechas? ¿El fogón está en la misma parcela y es de uso exclusivo? ¿Ofrecen leña?",
     "¿Hace falta un 4x4 después de la lluvia? ¿Me pueden enviar una foto de la parcela y la ubicación exacta de la entrada?",
-    family ? "¿Admiten niños y cuánto pagan según la edad?" : "",
+    partyInfo?.ages ? `Edades de los niños en años cumplidos: ${partyInfo.ages.join(", ")}. ¿Qué tarifa se aplica a cada uno?`
+      : family ? "¿Admiten niños y cuánto pagan según la edad?" : "",
+    partyInfo?.ages && pitch.price?.family?.category === "national"
+      ? "¿A quiénes se aplica la tarifa nacional y qué documento se necesita para acreditarla?" : "",
     "¿Cuánto cuesta la estancia completa, incluido el parqueo? ¿Qué incluye y a qué hora se puede entrar y salir? ¡Gracias!",
   ].filter(Boolean).join("\n");
   async function copyMessage() {
@@ -110,6 +136,8 @@ function HostQuestions({ pitch, query, contacts }) {
       <label>Дата заезда<input type="date" value={arrival} onChange={event => setArrival(event.target.value)} /></label>
       <label>Ночей<input type="number" min="1" inputMode="numeric" value={nights} onChange={event => setNights(event.target.value)} /></label>
       <label>Всего гостей<input type="number" min="1" inputMode="numeric" value={guests} onChange={event => setGuests(event.target.value)} /></label>
+      {family && <label>Возраст детей, лет<input type="text" value={ages} placeholder="Например, 3, 7"
+        maxLength={100} onChange={event => setAges(event.target.value)} /></label>}
       <label>Спросить про палатку<select value={roof ? "roof" : "tent"} onChange={event => setRoof(event.target.value === "roof")}>
         <option value="tent">На земле</option>
         <option value="roof">На крыше</option>
@@ -152,6 +180,8 @@ export function CampPitches({ record, sources, query }) {
           <div><dt>Удобства</dt><dd>{pitch.amenities?.map(id => pitchAmenities[id]).join(" · ") || "Удобства уточнить"}</dd></div>
           <div><dt>Цена</dt><dd>{pitchPrice(pitch.price) || "Тариф уточнить"}</dd></div>
         </dl>
+        {pitch.price?.family && <p><strong>С детьми</strong> · {familyRateText(pitch.price)}<br />
+          <a href={sources[pitch.price.family.source].url} target="_blank" rel="noreferrer">Тариф по возрасту · {checkedOn(pitch.price.family.checked)}</a></p>}
         {pitch.price?.note && <p>{pitch.price.note}</p>}
         {pitch.notes && <p>{pitch.notes}</p>}
         {pitch.checked && <p className="check-date">Сверено {checkedOn(pitch.checked)}</p>}

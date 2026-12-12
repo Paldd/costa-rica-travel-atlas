@@ -61,16 +61,31 @@
           "notes": "Справа от главной стоянки спускается тропа к крытому очагу со стульями примерно для шести человек. Отдельный очаг у машины не обещан. Кухня и душ на территории, уточните дрова и время выдачи ключа.",
           "sources": [
             "mirador-castillo-camp-guide-f",
-            "el-castillo-camp-host-listing"
+            "el-castillo-camp-host-listing",
+            "yoko-dec12r-y25"
           ],
           "privacy": "unknown",
           "fire": "designated",
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "price": {
             "amount": 5000,
             "currency": "CRC",
             "unit": "person-night",
-            "note": "По карточке хозяев, заезд с 13:00, выезд до 11:00."
+            "note": "До 9 лет бесплатно, вход с 13:00, выезд до 11:00. Выбор конкретного навеса и доступ машины уточните заранее.",
+            "family": {
+              "adult": 5000,
+              "category": "national",
+              "fullFrom": 9,
+              "bands": [
+                [
+                  0,
+                  8,
+                  0
+                ]
+              ],
+              "source": "yoko-dec12r-y25",
+              "checked": "2026-12-12"
+            }
           },
           "roofEvidence": {
             "kind": "guide",

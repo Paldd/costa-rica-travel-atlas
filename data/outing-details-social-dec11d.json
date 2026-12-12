@@ -107,7 +107,26 @@
             "amount": 50,
             "currency": "USD",
             "unit": "adult-night",
-            "note": "Включая налог и Day Pass. Детям 6–10 лет $40, младше шести бесплатно. Это тариф с палаткой парка."
+            "note": "Включая налог и Day Pass. Детям 6–10 лет $40, младше шести бесплатно. Это тариф с палаткой парка.",
+            "family": {
+              "adult": 50,
+              "category": "standard",
+              "fullFrom": 11,
+              "bands": [
+                [
+                  0,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  10,
+                  40
+                ]
+              ],
+              "source": "arenal-eco-camp-details",
+              "checked": "2026-12-12"
+            }
           }
         }
       ]

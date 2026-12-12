@@ -715,7 +715,8 @@
       "bocas-jager-knights-catamaran",
       "bocas-salt-creek-community-walk",
       "bocas-old-bank-wizard-walk",
-      "sixaola-bocas-colon-bastimentos-family-5"
+      "sixaola-bocas-colon-bastimentos-family-5",
+      "bocas-tranquilo-bay-family-kayak"
     ]
   },
   "bocas-old-bank-wizard-walk": {
@@ -855,7 +856,8 @@
     "nearby": [
       "bocas-old-bank-wizard-walk",
       "bocas-coral-zapatillas-boat",
-      "sixaola-bocas-colon-bastimentos-family-5"
+      "sixaola-bocas-colon-bastimentos-family-5",
+      "bocas-tranquilo-bay-family-kayak"
     ]
   },
   "bocas-jager-knights-catamaran": {
@@ -1046,6 +1048,12 @@
         "role": "Община Кебрада-Саль",
         "note": "Гид сообщит свой причал и программу. Координаты показывают поселение.",
         "activity": "history"
+      },
+      {
+        "point": "bocas-tranquilo-bay-area",
+        "role": "Tranquilo Bay · район базы",
+        "note": "Приблизительная метка лоджа. Выходите у согласованного с гидом причала. Морской путь определит капитан.",
+        "activity": "kayak"
       }
     ],
     "connectStops": false,
@@ -1098,6 +1106,14 @@
           "frontier-pa-border-list-2026",
           "bocas-ferry-contacts",
           "bocas-car-ferry-rates"
+        ]
+      },
+      {
+        "title": "День 4 · на Бастиментос с детьми от пяти лет",
+        "text": "Вместо отдельных экскурсий выберите единый выезд в Tranquilo Bay. Два взрослых и два ребёнка 5–15 лет заплатят по опубликованной сетке $301,74 с налогом. В стоимость входят обед и снаряжение. Проверьте трансфер с Исла-Колон. Воскресенье в программе выходной.",
+        "sources": [
+          "tranq-day",
+          "tranq-visit"
         ]
       }
     ],
@@ -1174,7 +1190,8 @@
       "sixaola-bocas-estrellas-zapatilla-4",
       "sixaola-bocas-family-3",
       "bocas-almirante-isla-colon-car-ferry",
-      "bocas-jager-knights-catamaran"
+      "bocas-jager-knights-catamaran",
+      "bocas-tranquilo-bay-family-kayak"
     ],
     "line": "bocas-family-five-map"
   },
