@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import {
   accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
-  lodging, mapsLink, postTopics, regions, resolveRecordId, secondaryFilters, sourceKinds, visibleRecords,
+  lodging, mapsLink, nearbySearch, postTopics, regions, resolveRecordId, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
   checkedOn, departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
@@ -131,7 +131,43 @@ function SelectFilter({ filter, query, change }) {
   </label>;
 }
 
-function SearchFilters({ query, setQuery, active }) {
+function NearbyControls({ row, query, setQuery, nearby }) {
+  const stops = row.dossier.stops;
+  const first = stops.find(stop => stop.point !== "lindora-public-start") || stops[0];
+  const [local, setLocal] = useState({ point: first.point, radius: 10 });
+  const point = nearby?.center.point || local.point;
+  const radius = nearby?.radius || local.radius;
+  const values = new URLSearchParams({ near: row.id, point, radius });
+  function change(key, value) {
+    if (!nearby) return setLocal(state => ({ ...state, [key]: value }));
+    const next = new URLSearchParams(query);
+    if (key) next.set(key, value);
+    else for (const name of values.keys()) next.delete(name);
+    setQuery(next);
+  }
+  return <section className="nearby-search" aria-label="Поиск поблизости">
+    <div className="nearby-heading"><MapPin size={18} aria-hidden="true" />
+      {nearby ? <a href={urlFor("place", query, row.id)}>{row.title}</a> : <strong>Что есть поблизости</strong>}
+    </div>
+    <div className="nearby-controls">
+      <label>Остановка
+        <select value={point} onChange={e => change("point", e.target.value)}>
+          {stops.map((stop, idx) => <option key={stop.point} value={stop.point}>{idx + 1}. {stop.name}</option>)}
+        </select>
+      </label>
+      <label>Радиус
+        <select value={radius} onChange={e => change("radius", e.target.value)}>
+          {searchRadii.map(km => <option key={km} value={km}>{km} км</option>)}
+        </select>
+      </label>
+      {nearby ? <button className="quiet-button" type="button" onClick={() => change()}><X size={16} />Убрать радиус</button>
+        : <a className="button primary" href={urlFor("catalog", values)}>Найти рядом <ArrowRight size={16} /></a>}
+    </div>
+    <p>По прямой до первой точки каждой карточки. Реальный путь может быть длиннее, особенно через горы и заливы.</p>
+  </section>;
+}
+
+function SearchFilters({ query, setQuery, active, nearby }) {
   const [activityOpen, setActivityOpen] = useState(false);
   const [detailsOpen, setDetailsOpen] = useState(() => secondaryFilters.some(filter => query.has(filter.key)));
   const activityButton = useRef(null);
@@ -166,6 +202,9 @@ function SearchFilters({ query, setQuery, active }) {
   function chooseTrip(values) {
     const next = new URLSearchParams(values);
     if (query.has("view")) next.set("view", query.get("view"));
+    if (nearby && !values.driveMax) {
+      for (const name of ["near", "point", "radius"]) if (query.has(name)) next.set(name, query.get(name));
+    }
     setDetailsOpen(false);
     setQuery(next);
   }
@@ -187,6 +226,7 @@ function SearchFilters({ query, setQuery, active }) {
     activityButton.current?.focus();
   }
   return <section className="search-area" aria-label="Фильтры каталога">
+    {nearby && <NearbyControls key={nearby.base.id} row={nearby.base} query={query} setQuery={setQuery} nearby={nearby} />}
     <label className="search-box" htmlFor="route-search">
       <Search size={23} strokeWidth={1.6} aria-hidden="true" />
       <span className="visually-hidden">Поиск маршрута, места или активности</span>
@@ -201,6 +241,7 @@ function SearchFilters({ query, setQuery, active }) {
       <a href="#expeditions?activity=rooftent">Поездки с палаткой на крыше</a>
       {" · "}<a href="#place/lindora-irazu-turrialba-roof-3">3 дня у Ирасу и Турриальбы</a>
       {" · "}<a href="#place/lindora-arenal-three-farms-4">4 дня у Ареналя</a>
+      {" · "}<a href="#place/lindora-grecia-miramar-monteverde-roof-5">5 дней через Гресию и Монтеверде</a>
       {" · "}<a href="#place/lindora-overland-two-coasts-21">21 день между двумя побережьями</a>
     </p>}
     <div className="drive-filters">
@@ -220,8 +261,8 @@ function SearchFilters({ query, setQuery, active }) {
       </label>
       <label>Порядок
         <select value={query.get("sort") === "drive" ? "drive" : ""} onChange={event => change("sort", event.target.value)}>
-          <option value="">По умолчанию</option>
-          <option value="drive">Ближайшие</option>
+          <option value="">{nearby ? "По радиусу" : "По умолчанию"}</option>
+          <option value="drive">{nearby ? "По времени от старта" : "Ближайшие"}</option>
         </select>
       </label>
       <p className="weekend-hint">Время до указанной точки без пробок, очередей и погранпереходов.
@@ -316,7 +357,7 @@ function SaveButton({ row, saved, toggle, large = false }) {
   </button>;
 }
 
-function RouteCard({ row, lines, context, saved, toggle, weekend }) {
+function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway }) {
   const photo = photoFor(row);
   const [failedPhoto, setFailedPhoto] = useState(null);
   const activity = mainActivity(row);
@@ -336,6 +377,9 @@ function RouteCard({ row, lines, context, saved, toggle, weekend }) {
         <SaveButton row={row} saved={saved} toggle={toggle} />
       </div>
       <div className="card-meta">
+        {Number.isFinite(kmAway) && <span className="nearby-distance">
+          {kmAway === 0 ? "Та же точка" : kmAway < 0.1 ? "Менее 100 м по прямой" : kmAway.toLocaleString("ru-RU", { maximumFractionDigits: 1 }) + " км по прямой"}
+        </span>}
         <span><MapPin size={15} aria-hidden="true" />{row.countries?.length > 1 ? row.countries.map(id => countries[id]).join(" · ") : regions[row.region]}</span>
         <span><Mountain size={15} aria-hidden="true" />{difficulty[row.level]}</span>
         <span><Clock3 size={15} aria-hidden="true" />{durationLabel(row.days)}
@@ -573,6 +617,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         lines={atlas.lines} sources={atlas.sources} connectStops={dossier.connectStops}
         renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />} />
     </Suspense>}
+    {dossier?.stops.length > 0 && <NearbyControls key={row.id} row={row} />}
     <div className="detail-body">
       <section>
         <h2>Как спланировать</h2>
@@ -976,6 +1021,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   if (page !== "catalog") context.set("from", page);
   const detailContext = context.toString();
   const linkTo = useCallback(id => urlFor("place", new URLSearchParams(detailContext), id), [detailContext]);
+  const nearby = useMemo(() => nearbySearch(atlas.records, query), [atlas, searchKey]);
   const records = useMemo(() => {
     const nearest = query.get("sort") === "drive";
     const travelTime = row => row.drive?.[weekend.origin]?.minutes ?? Infinity;
@@ -985,8 +1031,8 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
       const bRank = prominent.includes(b.id) ? prominent.indexOf(b.id) : prominent.length;
       return aRank - bRank;
     });
-    return visibleRecords(sorted, query, page, saved);
-  }, [atlas, searchKey, saved, page]);
+    return visibleRecords(sorted, query, page, saved, nearby);
+  }, [atlas, searchKey, saved, page, nearby]);
   const title = page === "expeditions" ? "Экспедиции" : page === "saved" ? "Сохранённое" : "Каталог маршрутов";
   const roofWithFire = weekend.sleep === "roof" && weekend.fire === "private";
   const otherPitches = roofWithFire && !records.length ? [
@@ -1007,7 +1053,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   }
   return <>
     {page === "catalog" ? <Hero /> : <div className="subpage-heading"><h1>{title}</h1></div>}
-    <SearchFilters query={query} setQuery={setQuery} active={active} />
+    <SearchFilters query={query} setQuery={setQuery} active={active} nearby={nearby} />
     <div className="catalog-heading">
       <div>
         {page === "catalog" && <h2>{title}</h2>}
@@ -1036,7 +1082,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
       </div>
     </div> : <>
       {map && <Suspense fallback={<p className="loading" role="status">Загружаем карту…</p>}>
-        <AtlasMap records={records} lines={atlas.lines} sources={atlas.sources} linkTo={linkTo}
+        <AtlasMap records={records} lines={atlas.lines} sources={atlas.sources} linkTo={linkTo} nearby={nearby}
           current={query.get("region")} onSelect={region => {
             const next = new URLSearchParams(query);
             if (region && region !== query.get("region")) next.set("region", region);
@@ -1046,7 +1092,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
       </Suspense>}
       <div className="cards">
         {records.slice(0, limit).map(row => <RouteCard key={row.id} row={row} lines={atlas.lines}
-          context={context} saved={saved} toggle={toggle} weekend={weekend} />)}
+          context={context} saved={saved} toggle={toggle} weekend={weekend} kmAway={nearby?.km.get(row.id)} />)}
       </div>
       {records.length > limit && <div className="more-row">
         <button type="button" className="button secondary" onClick={() => setLimit(count => count + 18)}>Показать ещё</button>

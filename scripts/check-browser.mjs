@@ -68,13 +68,32 @@ async function checkViewport(browser, width) {
     await filtered.first().locator(".activity-nature").waitFor();
     await checkWidth();
 
+    await open("place/lindora-grecia-miramar-monteverde-roof-5");
+    const nearby = page.locator(".nearby-search");
+    await nearby.getByLabel("Остановка").selectOption("santamaria-night-park");
+    await nearby.getByLabel("Радиус").selectOption("5");
+    await checkWidth();
+    await capture("near-stop", nearby);
+    await nearby.getByRole("link", { name: "Найти рядом" }).click();
+    await page.locator(".nearby-distance").first().waitFor();
+    await page.getByRole("button", { name: "Палатка на крыше", exact: true }).click();
+    await page.locator('.route-card h3 a[href*="place/monteverde-santamaria-night-rooftent"]').waitFor();
+    assert.match(page.url(), /point=santamaria-night-park/);
+    await checkWidth();
+    await page.locator(".view-toggle button").last().click();
+    await page.locator('.leaflet-overlay-pane path[stroke-dasharray="6 5"]').first().waitFor({ state: "attached" });
+    await nearby.getByRole("button", { name: "Убрать радиус" }).click();
+    await nearby.waitFor({ state: "detached" });
+    assert(!page.url().includes("near="));
+    assert.match(page.url(), /campSleep=roof/);
     await open("catalog?campSleep=tent&campFire=private&driveMax=60");
     const prados = page.locator('.route-card h3 a[href*="place/atenas-prados-private-fire"]');
     await prados.waitFor();
     await prados.click();
     await page.getByRole("heading", { name: "Площадки и правила кемпинга" }).waitFor();
     await page.getByText("Личное кострище", { exact: true }).waitFor();
-    await page.getByRole("link", { name: "Исправить карту", exact: true }).waitFor();
+    await page.locator(".dossier-links").getByRole("link", { name: "Исправить карту", exact: true }).waitFor();
+    await page.getByRole("region", { name: "Карта маршрута" }).getByRole("link", { name: "Исправить карту", exact: true }).waitFor();
     await checkWidth();
 
     await open("catalog?q=Babsita&campSleep=roof&campFire=private&date=2026-12-19");

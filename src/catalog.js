@@ -28,6 +28,7 @@ export const activities = {
   utv: "Багги и UTV", atv: "Квадроциклы ATV", "scenic-flight": "Обзорные полёты",
   car: "Автомобильные поездки", border: "Через границу", canopy: "Канопи", canyoning: "Каньонинг",
   horseback: "Конные прогулки", surf: "Сёрфинг",
+  wakeboard: "Вейкборд", wakesurf: "Вейксёрфинг", "water-ski": "Водные лыжи", "tow-tube": "Тюбинг за катером",
   school: "Школы сёрфинга", windsurf: "Виндсёрфинг", kitesurf: "Кайтсёрфинг", wingfoil: "Вингфойл",
   rafting: "Рафтинг", packraft: "Пакрафт", sup: "SUP",
   kayak: "Каяк", canoe: "Каноэ", boat: "Лодки", "own-craft": "Со своей лодкой или SUP", catamaran: "Катамаран",
@@ -170,7 +171,32 @@ function hasMaterial(record, material) {
   }
 }
 
-export function visibleRecords(records, filters, scope, saves) {
+export const searchRadii = [5, 10, 25, 50];
+
+export function distanceKm([lat, lon], [toLat, toLon]) {
+  const rad = Math.PI / 180;
+  const h = Math.sin((toLat - lat) * rad / 2) ** 2 +
+    Math.cos(lat * rad) * Math.cos(toLat * rad) * Math.sin((toLon - lon) * rad / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(Math.min(1, h)));
+}
+
+export function nearbySearch(records, filters) {
+  const id = filters.get("near");
+  if (!id) return null;
+  const base = records.find(row => row.id === id);
+  const stops = base?.dossier?.stops;
+  if (!stops?.length) return null;
+  const center = stops.find(stop => stop.point === filters.get("point")) || stops[0];
+  const radius = Number(filters.get("radius"));
+  const km = new Map();
+  for (const row of records) {
+    const start = row.dossier?.stops[0];
+    if (row.id !== id && start) km.set(row.id, distanceKm(center.coords, start.coords));
+  }
+  return { base, center, km, radius: searchRadii.includes(radius) ? radius : 10 };
+}
+
+export function visibleRecords(records, filters, scope, saves, nearby = nearbySearch(records, filters)) {
   const tokens = fold(filters.get("q") || "").trim().split(/\s+/).filter(Boolean);
   const region = filters.get("region");
   const country = filters.get("country");
@@ -185,7 +211,8 @@ export function visibleRecords(records, filters, scope, saves) {
   const material = filters.get("material");
   const km = distanceLimits[filters.get("km")];
   const weekend = weekendCriteria(filters);
-  return records.filter(record => {
+  const results = records.filter(record => {
+    if (nearby && !(nearby.km.get(record.id) <= nearby.radius)) return false;
     if (scope === "expeditions" && record.kind !== "trip") return false;
     if (scope === "saved" && !saves.has(record.id)) return false;
     if (country && !(record.countries || ["cr"]).includes(country)) return false;
@@ -209,6 +236,8 @@ export function visibleRecords(records, filters, scope, saves) {
     const searchable = searchText(record);
     return tokens.every(token => searchable.includes(token));
   });
+  if (nearby && filters.get("sort") !== "drive") results.sort((a, b) => nearby.km.get(a.id) - nearby.km.get(b.id));
+  return results;
 }
 
 const mapCountryNames = { cr: "Costa Rica", pa: "Panamá", ni: "Nicaragua" };

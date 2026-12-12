@@ -104,8 +104,24 @@ p + p { margin-top: 12px; }
 .weekend-preset { min-height: 42px; padding: 7px 12px; border: 1px solid #78907e; border-radius: 8px; color: var(--forest); background: #e9eee5; font-size: .87rem; text-align: left; }
 .weekend-preset:hover { background: #dce8db; }
 .drive-filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px 12px; padding: 10px 12px; border: 1px solid var(--border); background: var(--white); border-radius: 10px; }
-.drive-filters label, .weekend-number { display: grid; gap: 3px; min-width: 0; color: var(--forest); font-size: .85rem; }
-.drive-filters select, .drive-filters input, .weekend-number input {
+.nearby-search { margin: 16px 0; min-width: 0; padding: 16px 18px; border: 1px solid #bfcebb; border-radius: 14px; background: #edf2e8; }
+.search-area .nearby-search { margin: 0; }
+.nearby-heading { display: flex; align-items: center; gap: 7px; color: var(--forest); font: bold 1.18rem/1.35 var(--serif); }
+.nearby-heading svg { flex: none; }
+.nearby-heading a { text-underline-offset: 3px; }
+.nearby-controls { display: grid; grid-template-columns: minmax(0, 1fr) 106px auto; align-items: end; gap: 8px 14px; margin-top: 8px; }
+.nearby-controls select { text-overflow: ellipsis; }
+.nearby-controls .button, .nearby-controls .quiet-button { min-height: 42px; gap: 7px; justify-content: center; padding-block: 6px; }
+.nearby-search p { margin: 9px 0 0; color: var(--muted); font-size: .82rem; }
+.nearby-distance { color: var(--forest); font-weight: 700; }
+@media (max-width: 650px) {
+  .nearby-search { padding: 13px; }
+  .nearby-controls { grid-template-columns: 94px minmax(0, 1fr); gap: 7px; }
+  .nearby-controls label:first-child { grid-column: 1 / -1; }
+  .nearby-controls .button { padding-inline: 6px; font-size: 1rem; }
+}
+.drive-filters label, .weekend-number, .nearby-controls label { display: grid; gap: 3px; min-width: 0; color: var(--forest); font-size: .85rem; }
+.drive-filters select, .drive-filters input, .weekend-number input, .nearby-controls select {
   min-width: 0; width: 100%; min-height: 42px; padding: 6px 9px; border: 1px solid #78907e;
   border-radius: 7px; color: var(--ink); background: var(--white); font-size: .94rem;
 }

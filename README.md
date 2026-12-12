@@ -4,7 +4,15 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Поиск вокруг остановки
+
+Под картой любой карточки выберите остановку и радиус 5, 10, 25 или 50 км. Нажмите «Найти рядом». В каталоге можно добавить условия для стоянки, выбрать вид спорта и переключиться на карту. Радиус считается по прямой до первой метки каждой другой карточки. Для лагеря такой меткой иногда служит посёлок или поворот с шоссе. Фактический подъезд проверяйте в описании.
+
+Пример для [пяти дней из Линдоры через Гресию и Мирамар](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-grecia-miramar-monteverde-roof-5) — [стоянки с палаткой на крыше в 5 км от финки Santamaría](https://paldd.github.io/costa-rica-travel-atlas/#catalog?near=lindora-grecia-miramar-monteverde-roof-5&point=santamaria-night-park&radius=5&campSleep=roof&view=map) и [маршруты на электровелосипеде в том же радиусе](https://paldd.github.io/costa-rica-travel-atlas/#catalog?near=lindora-grecia-miramar-monteverde-roof-5&point=santamaria-night-park&radius=5&activity=ebike).
+
 ## Выезды из Линдоры
+
+Для [трёх дней над Ареналем](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-el-castillo-wake-3) есть варианты с вейкбордом, вейксёрфингом и водными лыжами. Для [трёх дней в Курубанде](https://paldd.github.io/costa-rica-travel-atlas/#place/curubande-roof-wheels-canyon-3) — e-MTB, канопи и речной тюбинг. В обоих случаях наличие отдельного очага у машины нужно уточнить у владельца.
 
 [Ближайшие стоянки для палатки на крыше](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&sort=drive) отсортированы по времени в пути. Можно выбрать Сан-Хосе в поле «Откуда едем». При ограничении времени в дороге остаются только карточки с расчётом. Без ограничения места с неизвестным временем показаны в конце.
 

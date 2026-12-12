@@ -1,0 +1,619 @@
+{
+  "sabana-oka": {
+    "drive": {
+      "lindora": {
+        "minutes": 302,
+        "source": "drive-osrm-fossgis",
+        "point": "oka-ujarras",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 285,
+        "source": "drive-osrm-fossgis",
+        "point": "oka-ujarras",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "oka-laguna": {
+    "drive": {
+      "lindora": {
+        "minutes": 302,
+        "source": "drive-osrm-fossgis",
+        "point": "oka-ujarras",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 285,
+        "source": "drive-osrm-fossgis",
+        "point": "oka-ujarras",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-volcano-wake": {
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "source": "drive-osrm-fossgis",
+        "point": "el-castillo",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 196,
+        "source": "drive-osrm-fossgis",
+        "point": "el-castillo",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-volcano-charter": {
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "source": "drive-osrm-fossgis",
+        "point": "el-castillo",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 196,
+        "source": "drive-osrm-fossgis",
+        "point": "el-castillo",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-paddle": {
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "source": "drive-osrm-fossgis",
+        "point": "el-castillo",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 196,
+        "source": "drive-osrm-fossgis",
+        "point": "el-castillo",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-sky": {
+    "drive": {
+      "lindora": {
+        "minutes": 187,
+        "source": "drive-osrm-fossgis",
+        "point": "arenal-sky-entry",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 194,
+        "source": "drive-osrm-fossgis",
+        "point": "arenal-sky-entry",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-sky-aerial-hand": {
+    "drive": {
+      "lindora": {
+        "minutes": 187,
+        "source": "drive-osrm-fossgis",
+        "point": "arenal-sky-entry",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 194,
+        "source": "drive-osrm-fossgis",
+        "point": "arenal-sky-entry",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guachipelin-canyon-canopy": {
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "guachipelin-canyon-owner",
+      "notes": "Каждый день в 08:00, 09:15, 13:00 и 15:00. Нужны свободные места и подтверждение оператора."
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 266,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guachipelin-canyon-rio-negro": {
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "guachipelin-canyon-combo",
+      "notes": "Ежедневно, старты в 09:15, 11:30 и 12:30. Бронирование по наличию мест."
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 266,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guachipelin": {
+    "drive": {
+      "lindora": {
+        "minutes": 266,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "rio-negro-guachipelin-tubing": {
+    "drive": {
+      "lindora": {
+        "minutes": 266,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "guachipelin-emtb-base": {
+    "drive": {
+      "lindora": {
+        "minutes": 266,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "source": "drive-osrm-fossgis",
+        "point": "guachipelin-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monteverde-santamaria-night-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Ровная стоянка у леса",
+          "sleep": [
+            "roof"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "quiet",
+            "toilet",
+            "shower"
+          ],
+          "notes": "В отзыве января 2025 года отмечены спокойная ночь и горячий душ. Узнайте, где парковать высокую машину и насколько близко будут другие группы.",
+          "sources": [
+            "pampacruz-rooftop-guide-dec11b",
+            "santamaria-rtt-park4night"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 10,
+            "currency": "USD",
+            "unit": "person-night",
+            "note": "Историческая цена в Park4Night. Хозяева её на текущую дату не подтвердили."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 190,
+        "source": "drive-osrm-fossgis",
+        "point": "santamaria-night-park",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 202,
+        "source": "drive-osrm-fossgis",
+        "point": "santamaria-night-park",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "miramar-sassenberg-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Стоянка на горной финке",
+          "sleep": [
+            "roof"
+          ],
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "view"
+          ],
+          "notes": "Формат подтверждает путеводитель по путешествиям с автопалаткой. Запросите фото именно с места парковки, стоимость, допустимую высоту и отдельное подтверждение ночёвки.",
+          "sources": [
+            "pampacruz-rooftop-guide-dec11b",
+            "sassenberg-instalaciones-map",
+            "sassenberg-hacienda-miramar"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "checked": "2026-12-11"
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 116,
+        "source": "drive-osrm-fossgis",
+        "point": "sassenberg-municipal-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 128,
+        "source": "drive-osrm-fossgis",
+        "point": "sassenberg-municipal-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "grecia-yayaz-overland": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка за воротами у Гресии",
+          "sleep": [
+            "roof"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "view"
+          ],
+          "notes": "По путеводителю подъезд асфальтированный и ворота закрываются вечером. Вид, расстояние до соседей и место для лестницы подтвердите по свежему снимку.",
+          "sources": [
+            "pampacruz-rooftop-guide-dec11b",
+            "yayaz-grecia-triptap",
+            "yayaz-grecia-kayak-location"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "checked": "2026-12-11"
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 56,
+        "source": "drive-osrm-fossgis",
+        "point": "yayaz-achiote-area",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 60,
+        "source": "drive-osrm-fossgis",
+        "point": "yayaz-achiote-area",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "manuel-antonio-shana-family-biesanz": {
+    "drive": {
+      "lindora": {
+        "minutes": 186,
+        "source": "drive-osrm-fossgis",
+        "point": "shana-hotel-area",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 185,
+        "source": "drive-osrm-fossgis",
+        "point": "shana-hotel-area",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-jose-museo-ninos-interactive": {
+    "drive": {
+      "lindora": {
+        "minutes": 22,
+        "source": "drive-osrm-fossgis",
+        "point": "sj-museo-ninos-calle4",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 3,
+        "source": "drive-osrm-fossgis",
+        "point": "sj-museo-ninos-calle4",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-jose-museo-ninos-navidad-2026": {
+    "drive": {
+      "lindora": {
+        "minutes": 22,
+        "source": "drive-osrm-fossgis",
+        "point": "sj-museo-ninos-calle4",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 3,
+        "source": "drive-osrm-fossgis",
+        "point": "sj-museo-ninos-calle4",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "san-jose-teatro-plaza-cultura": {
+    "drive": {
+      "lindora": {
+        "minutes": 21,
+        "source": "drive-osrm-fossgis",
+        "point": "san-jose-plaza-de-la-cultura",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 1,
+        "source": "drive-osrm-fossgis",
+        "point": "san-jose-plaza-de-la-cultura",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "catalinas-sup": {
+    "drive": {
+      "lindora": {
+        "minutes": 298,
+        "source": "drive-osrm-fossgis",
+        "point": "pura-vida-ride",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 310,
+        "source": "drive-osrm-fossgis",
+        "point": "pura-vida-ride",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "palo-verde": {
+    "drive": {
+      "lindora": {
+        "minutes": 253,
+        "source": "drive-osrm-fossgis",
+        "point": "palo-verde-ranger-station",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 266,
+        "source": "drive-osrm-fossgis",
+        "point": "palo-verde-ranger-station",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "jaguar-rescue": {
+    "drive": {
+      "lindora": {
+        "minutes": 229,
+        "source": "drive-osrm-fossgis",
+        "point": "jaguar-rescue-gate",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 212,
+        "source": "drive-osrm-fossgis",
+        "point": "jaguar-rescue-gate",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "maverick": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "source": "drive-osrm-fossgis",
+        "point": "los-suenos-marina-point",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 111,
+        "source": "drive-osrm-fossgis",
+        "point": "los-suenos-marina-point",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tamarindo-langosta-pedelec-6": {
+    "drive": {
+      "lindora": {
+        "minutes": 310,
+        "source": "drive-osrm-fossgis",
+        "point": "tamarindo-estuary-road-reference",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 323,
+        "source": "drive-osrm-fossgis",
+        "point": "tamarindo-estuary-road-reference",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "sabana-ride-cultural-dec13-2026": {
+    "schedule": {
+      "weekdays": [
+        7
+      ],
+      "starts": "2026-12-13",
+      "ends": "2026-12-13",
+      "source": "delfino-agenda-sabana-202612",
+      "notes": "Только воскресенье 13 декабря 2026 года, 10:30–17:30. Уточняйте изменения в афише.",
+      "checked": "2026-12-11"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 19,
+        "source": "drive-osrm-fossgis",
+        "point": "la-sabana-park-center",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 9,
+        "source": "drive-osrm-fossgis",
+        "point": "la-sabana-park-center",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "garita-zoave-navidad-2026": {
+    "schedule": {
+      "weekdays": [
+        6
+      ],
+      "starts": "2026-12-12",
+      "ends": "2026-12-12",
+      "source": "fb-la-garita-rescate-sanctuary-trails-182-dec11i",
+      "notes": "Только суббота 12 декабря 2026 года. Время мастерских уточняйте у центра.",
+      "checked": "2026-12-11"
+    }
+  },
+  "arenal-los-lagos-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 163,
+        "source": "drive-osrm-fossgis",
+        "point": "los-lagos-site-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 170,
+        "source": "drive-osrm-fossgis",
+        "point": "los-lagos-site-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-los-lagos-canopy": {
+    "drive": {
+      "lindora": {
+        "minutes": 163,
+        "source": "drive-osrm-fossgis",
+        "point": "los-lagos-site-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 170,
+        "source": "drive-osrm-fossgis",
+        "point": "los-lagos-site-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "arenal-volcano-lodge-gardens": {
+    "drive": {
+      "lindora": {
+        "minutes": 164,
+        "source": "drive-osrm-fossgis",
+        "point": "volcano-lodge-waze",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 171,
+        "source": "drive-osrm-fossgis",
+        "point": "volcano-lodge-waze",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tamarindo-selvatico-villas-bikes": {
+    "drive": {
+      "lindora": {
+        "minutes": 314,
+        "source": "drive-osrm-fossgis",
+        "point": "tamarindo-selvatico-reference",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 326,
+        "source": "drive-osrm-fossgis",
+        "point": "tamarindo-selvatico-reference",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "miramar-vista-golfo-big-papa": {
+    "drive": {
+      "lindora": {
+        "minutes": 115,
+        "source": "drive-osrm-fossgis",
+        "point": "vista-golfo-main-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 128,
+        "source": "drive-osrm-fossgis",
+        "point": "vista-golfo-main-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  }
+}

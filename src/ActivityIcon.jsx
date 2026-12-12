@@ -149,6 +149,19 @@ const TrailRun = sportIcon(<>
   <path d="m6 10 4-3 4 1 2 4h4m-7-4-3 6 5 3-1 4m-4-7-3 5H3M2 14h3m13 5h4" />
 </>);
 
+const Wakeboard = sportIcon(<>
+  <circle cx="9" cy="4" r="1.65" />
+  <path d="m22 4-6 4-2-1m3 3-1-2-4 1-4-2-3 6 5 1 1 4m-5-5-2 5M2 17q2 3 8 2t8-4m-6 7q5 0 9-4" />
+</>);
+const WaterSkis = sportIcon(<>
+  <circle cx="11" cy="4" r="1.6" />
+  <path d="M22 5 16 8H9l-3 5h6l3 4M6 13l-2 5M1 18h8l2-1m0 1h8l2-2M3 22l3-1 3 1 3-1 3 1 3-1 3 1" />
+</>);
+const TowTube = sportIcon(<>
+  <circle cx="9" cy="6" r="2" />
+  <ellipse cx="10" cy="15" rx="8" ry="3.5" />
+  <path d="M5 12 8 9h3l3 3m1 2 7-6M2 21l3-1 3 1 3-1 3 1 3-1 4 1" />
+</>);
 const Windsurf = sportIcon(<>
   <path d="M3 18h18l-3 2H6l-3-2Zm8 0V3l7 12h-7m0-11-5 11h5M3 23l3-1 3 1 3-1 3 1 3-1 3 1" />
 </>);
@@ -199,6 +212,9 @@ const groups = [
   ["water", Kite, "kitesurf"],
   ["water", Wingfoil, "wingfoil"],
   ["water", Surfboard, "surf"],
+  ["water", Wakeboard, "wakeboard", "wakesurf"],
+  ["water", WaterSkis, "water-ski"],
+  ["water", TowTube, "tow-tube"],
   ["water", SurfLesson, "school"],
   ["water", Raft, "rafting"],
   ["water", Packraft, "packraft"],

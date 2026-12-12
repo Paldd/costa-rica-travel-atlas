@@ -4,7 +4,7 @@ import {
   accessModes, activities, audiences, countries, difficulty, kinds, lodging, mapsLink, regions, resolveRecordId, sourceKinds, visibleRecords,
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
-import { postTopics } from "../src/catalog.js";
+import { distanceKm, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
 import { matchesWeekend, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
@@ -109,6 +109,24 @@ for (const row of records) {
 }
 
 const find = (query, view = "catalog", saves = new Set()) => visibleRecords(records, new URLSearchParams(query), view, saves);
+const alpineLoop = "lindora-grecia-miramar-monteverde-roof-5";
+const baseQuery = { near: alpineLoop, point: "santamaria-night-park", radius: "5" };
+const nearMonteverde = nearbySearch(records, new URLSearchParams(baseQuery));
+assert.equal(distanceKm([10, -84], [10, -84]), 0);
+assert(Math.abs(distanceKm([10, -84], [11, -84]) - 111.195) < 0.01);
+const inRadius = find(baseQuery);
+assert(inRadius.length && inRadius.every((row, i) => row.id !== alpineLoop && nearMonteverde.km.get(row.id) <= 5 &&
+  (!i || nearMonteverde.km.get(inRadius[i - 1].id) <= nearMonteverde.km.get(row.id))));
+assert(find({ ...baseQuery, campSleep: "roof" }).some(row => row.id === "monteverde-santamaria-night-rooftent"));
+assert(find({ ...baseQuery, activity: "ebike" }).some(row => row.id === "monteverde-ebike-cloud-forest"));
+assert.equal(find({ ...baseQuery, activity: "wakeboard" }).length, 0);
+assert.equal(nearbySearch(records, new URLSearchParams({ near: "unknown" })), null);
+assert.equal(nearbySearch(records, new URLSearchParams({ ...baseQuery, radius: "-1" })).radius, 10);
+assert.equal(atlas.lines[nearMonteverde.base.dossier.line].stages.length, 5);
+for (const activity of ["wakeboard", "wakesurf", "tow-tube", "water-ski"]) {
+  assert(find({ activity }).some(row => row.id === "arenal-volcano-wake"));
+}
+assert.equal(records.find(row => row.id === "sabana-oka").dossier.track, "oka-dubondi-21");
 const roofAndFire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "private" }));
 const separatePitches = [
   { sleep: ["tent"], fire: "private" },

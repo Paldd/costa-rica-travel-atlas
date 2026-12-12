@@ -641,6 +641,15 @@
           "fb-cr-parques-prusia-archive-nov23",
           "irazu-map"
         ]
+      },
+      {
+        "title": "Куда идти за деревом на фотографиях",
+        "text": "К известному дереву туристический институт предлагает связку El Roble, El Puma и Los Abuelos. Следите за стрелками и цветами на развилках. Упоминаемые 16 км относятся ко всей сети троп. Отдельный круг есть в подборке в конце карточки.",
+        "sources": [
+          "fb-prusia-284-dec11i",
+          "prusia-ict-visitor-guide",
+          "ict-prusia-trail-names-visitor-guide"
+        ]
       }
     ],
     "contacts": [
@@ -653,14 +662,15 @@
       }
     ],
     "nearby": [
+      "prusia-el-roble-loop-75",
       "retos-irazu",
       "irazu-craters",
-      "prusia-el-roble-loop-75",
       "rio-loro-cartago-forest",
       "oikoumene"
     ],
     "track": "irazu-map",
     "galleries": [
+      "fb-prusia-284-dec11i",
       "fb-archive-vamos-prusia"
     ]
   },
@@ -996,6 +1006,17 @@
           "santa-rosa",
           "naranjo-acg-field"
         ]
+      },
+      {
+        "title": "Санта-Роса · виды и история",
+        "text": "В короткую поездку включите Ла-Касону и доступную тропу сухого леса. Кадры заката не подтверждают вечерний доступ в музей или проезд к пляжам. Упомянутый вместе с парком Эль-Фаральон — отдельный археологический объект. Для него нужен собственный план подъезда.",
+        "sources": [
+          "fb-santa-rosa-casona-157-dec11i",
+          "ig-santa-rosa-casona-175-dec11i",
+          "ig-santa-rosa-casona-209-dec11i",
+          "santa-rosa",
+          "acg"
+        ]
       }
     ],
     "contacts": [
@@ -1017,6 +1038,11 @@
     "photos": [
       "casona-santa-rosa",
       "santa-rosa-dry-forest"
+    ],
+    "galleries": [
+      "fb-santa-rosa-casona-157-dec11i",
+      "ig-santa-rosa-casona-175-dec11i",
+      "ig-santa-rosa-casona-209-dec11i"
     ]
   },
   "santa-rosa-camp": {
@@ -1591,6 +1617,15 @@
           "ig-guachi-guest-nov-dec11f",
           "guachi-activities-faq-age"
         ]
+      },
+      {
+        "title": "Каньон на выбор",
+        "text": "Если хочется успеть к водопаду в тот же день, подойдёт двухчасовой выход на тросах. Для отдыха после каньона есть отдельная программа на 4,5 часа с обедом и термами. Место регистрации подтвердите в Adventure Center.",
+        "sources": [
+          "guachipelin-canyon-owner",
+          "guachipelin-canyon-combo",
+          "fb-guachipelin-canyon-dec11i"
+        ]
       }
     ],
     "contacts": [
@@ -1601,6 +1636,9 @@
       }
     ],
     "nearby": [
+      "guachipelin-canyon-canopy",
+      "guachipelin-canyon-rio-negro",
+      "curubande-roof-wheels-canyon-3",
       "chorreras-guachipelin-walk",
       "chorreras-pozas-861",
       "rincon-pailas",
@@ -1612,6 +1650,9 @@
     "track": "guachipelin-faq",
     "galleries": [
       "chorreras-guachipelin-gallery"
+    ],
+    "videos": [
+      "fb-guachipelin-canyon-dec11i"
     ]
   },
   "junquillal": {
@@ -2144,6 +2185,16 @@
           "arenal-elcastillo-sup",
           "ict-sup"
         ]
+      },
+      {
+        "title": "Озеро или крупный план вулкана",
+        "text": "Для совмещения вулкана и озера выберите сектор Península, уточнив открытые смотровые и время входа. Кадры из ленты показывают весь район, поэтому по ним нельзя определить старт тропы и вид с конкретной площадки.",
+        "sources": [
+          "ig-arenal-peninsula-256-dec11i",
+          "fb-arenal-peninsula-273-dec11i",
+          "arenal",
+          "reservas"
+        ]
       }
     ],
     "contacts": [
@@ -2154,6 +2205,8 @@
       }
     ],
     "nearby": [
+      "arenal-volcano-wake",
+      "lindora-el-castillo-wake-3",
       "arenal-coladas",
       "arenal-paddle",
       "tronadora-weekend-roof"
@@ -2161,6 +2214,10 @@
     "track": "arenal-sinac-map",
     "photos": [
       "arenal-open-aerial"
+    ],
+    "galleries": [
+      "ig-arenal-peninsula-256-dec11i",
+      "fb-arenal-peninsula-273-dec11i"
     ]
   },
   "arenal-observatory": {

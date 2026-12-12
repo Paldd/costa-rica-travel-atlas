@@ -1,0 +1,550 @@
+[
+  {
+    "id": "lindora-el-castillo-wake-3",
+    "kind": "trip",
+    "region": "north",
+    "title": "Две ночи над Ареналем · палатка, катер и гондола",
+    "native": "Lindora · Camping y Mirador El Castillo · Volcano Watersports · Sky Adventures",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "lake",
+      "boat",
+      "wakeboard",
+      "wakesurf",
+      "water-ski",
+      "tow-tube",
+      "views",
+      "camping",
+      "rooftent",
+      "campfire",
+      "car",
+      "volcano",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "mirador-castillo-camp-guide-f",
+      "el-castillo-camp-host-listing",
+      "arenal-volcano-precios",
+      "arenal-volcano-contact",
+      "arenal-volcano-faq",
+      "sky-tram-owner",
+      "sky-tram-terms",
+      "el-millon-camp-approach-osm-nov23",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Три дня из Линдоры на 4×4 с одной базой. Два вечера у палатки с видом на озеро, между ними тренировка за катером. На обратном пути подъём на гондоле к смотровой.",
+    "plan": "Забронируйте одно и то же место на две ночи. Сразу узнайте у команды катера о трансфере от ворот, чтобы не складывать палатку посреди поездки. На второй день выбирайте короткое занятие или аренду на компанию.",
+    "conditions": "Около 320 км с повторным спуском к озеру. Для крутых 2,5 км по гравию каждый раз добавляйте запас времени. Костровая зона расположена отдельно от машин. Приватность участка и разрешение на огонь в конкретный вечер уточняйте.",
+    "distance": 320.4,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к палатке над озером",
+        "note": "154,3 км, около 3 ч 9 мин по дорожной сети. Ещё 2,5 км по Calle El Millón без оценки времени. Подтвердите получение ключей в El Capiro. После 13:00 проверьте ровное место для колёс, боковой запас под лестницу и тропу к крытому очагу. Обратный путь до машины осмотрите засветло.",
+        "stops": [
+          "el-castillo-fogata-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "el-millon-via936-turn",
+          "el-millon-camp-road-end",
+          "el-castillo-mirador-camp-entry"
+        ],
+        "sources": [
+          "el-castillo-camp-host-listing",
+          "mirador-castillo-camp-guide-f",
+          "el-millon-camp-approach-osm-nov23",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-el-castillo-wake-3-day-1",
+          "lindora-el-castillo-wake-3-day-1-last"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на катере у Эль-Кастильо",
+        "note": "2,8 км, около 8 мин по дорожной сети. Если забирают от лагеря, можно оставить палатку раскрытой с согласия хозяина. Для самостоятельной поездки придётся собрать её, спуститься и вечером вернуться. Добавьте время на два гравийных участка и дорогу до согласованного причала.",
+        "stops": [
+          "arenal-volcano-wake",
+          "arenal-volcano-charter",
+          "el-castillo-fogata-camp"
+        ],
+        "points": [
+          "el-castillo-mirador-camp-entry",
+          "el-millon-camp-road-end",
+          "el-millon-via936-turn",
+          "el-castillo"
+        ],
+        "sources": [
+          "arenal-volcano-contact",
+          "arenal-volcano-precios",
+          "arenal-volcano-faq",
+          "el-castillo-camp-host-listing",
+          "mirador-castillo-camp-guide-f",
+          "el-millon-camp-approach-osm-nov23",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-el-castillo-wake-3-day-2-descent",
+          "lindora-el-castillo-wake-3-day-2",
+          "lindora-el-castillo-wake-3-day-2-climb"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Гондола над лесом и дорога домой",
+        "note": "153,3 км, около 3 ч 10 мин по дорожной сети. Ещё 2,5 км по Calle El Millón без оценки времени. Сверните лагерь до 11:00 и согласуйте возврат ключей. Заложите 15 минут на регистрацию в парке. Для гондолы и канопи действуют разные билеты. До Линдоры отправляйтесь после смотровой.",
+        "stops": [
+          "arenal-sky-aerial-hand",
+          "arenal-sky"
+        ],
+        "points": [
+          "el-castillo-mirador-camp-entry",
+          "el-millon-camp-road-end",
+          "el-millon-via936-turn",
+          "arenal-sky-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "sky-tram-owner",
+          "sky-tram-terms",
+          "el-castillo-camp-host-listing",
+          "el-millon-camp-approach-osm-nov23",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-el-castillo-wake-3-day-3-last",
+          "lindora-el-castillo-wake-3-day-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "curubande-roof-wheels-canyon-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "title": "Курубанде · палатка у реки, e-MTB и каньон",
+    "native": "Finca Don Rafa · Guachipelín · Río Blanco · Río Negro",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "mtb",
+      "ebike",
+      "canopy",
+      "river",
+      "thermal",
+      "tubing"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "donrafa-stay-coast-b",
+      "donrafa-camp-guide-coast-b",
+      "guachipelin-canyon-combo",
+      "guachipelin-emtb-option",
+      "guachipelin-rio-negro-tubing",
+      "guachipelin-contact-directions"
+    ],
+    "summary": "Две ночи на финке Don Rafa с выездами на асьенду Гуачипелин. Первый день для лагеря, второй для велосипеда и каньона, на третий можно спуститься по реке на тюбинге.",
+    "plan": "Сначала договоритесь о стоянке для машины с палаткой и повторном въезде. Для двух утренних выездов выясните цену местного трансфера. Заранее запросите прокат электровелосипеда нужного размера.",
+    "conditions": "Участки у реки и наличие дров уточняйте у хозяина. Индивидуальное кострище не подтверждено. Прокат, канопи и сплав бронируют по отдельности. На карте показаны ориентиры, точный въезд на финку даёт хозяин.",
+    "stages": [
+      {
+        "day": 1,
+        "title": "Поставить лагерь в Курубанде",
+        "note": "Приезжайте с запасом света. Проверьте обратный подъём на 4×4, площадку под лестницу, доступ к душу, дрова и часы тишины.",
+        "stops": [
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "curubande-park",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "donrafa-stay-coast-b",
+          "donrafa-camp-guide-coast-b"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на велосипеде, после обеда над каньоном",
+        "note": "Попросите короткую разрешённую петлю и время на возврат инвентаря до канопи в 13:00. Если на два активных блока нет времени, замените их одним пакетом с обедом и термами.",
+        "stops": [
+          "guachipelin-emtb-base",
+          "guachipelin-canyon-canopy",
+          "guachipelin-canyon-rio-negro"
+        ],
+        "points": [
+          "guachipelin-lodge",
+          "guachipelin-thermal-point"
+        ],
+        "sources": [
+          "guachipelin-emtb-option",
+          "guachipelin-canyon-owner",
+          "guachipelin-canyon-combo"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Рио-Негро и возвращение",
+        "note": "Согласуйте с хозяевами время выезда и хранение вещей. От Adventure Center есть автобус в 09:30 к началу тюбинга. До старта подтвердите уровень воды и допуск всей группы. На программу отведите 2,5 часа.",
+        "stops": [
+          "rio-negro-guachipelin-tubing"
+        ],
+        "points": [
+          "guachipelin-lodge"
+        ],
+        "sources": [
+          "guachipelin-rio-negro-tubing",
+          "donrafa-stay-coast-b"
+        ]
+      }
+    ],
+    "distance": null
+  },
+  {
+    "id": "sixaola-bocas-estrellas-zapatilla-4",
+    "kind": "trip",
+    "region": "bocas",
+    "countries": [
+      "cr",
+      "pa"
+    ],
+    "title": "Бокас за четыре дня · Эстрелья, Корал и Сапатилья",
+    "native": "Puerto Viejo · Sixaola · Guabito · Almirante · Isla Colón · Boca del Drago · Cayos Zapatillas",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "boat",
+      "border",
+      "snorkel",
+      "beach",
+      "wildlife",
+      "hiking"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "boat"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "frontier-caribe-shuttle",
+      "frontier-mepe-sixaola",
+      "bocas-panabocas-ticket",
+      "bocas-estrella-local-guide",
+      "bocas-zapatilla-bocas-tours",
+      "bocas-miambiente-bastimentos",
+      "frontier-pa-tourist-faq",
+      "frontier-cr-minors",
+      "frontier-pa-border-list-2026",
+      "ig-depth-dflwki8xscm",
+      "ig-depth-dfgfypooatd"
+    ],
+    "summary": "Из Пуэрто-Вьехо без машины на три ночи в Бокас-Таун. Один день для прогулки к морским звёздам, второй для катера и снорклинга. Дни на воде и на берегу можно поменять местами по прогнозу.",
+    "plan": "Договоритесь о трансфере через Сиксаолу или разделите дорогу на автобус, переход границы, переезд в Альмиранте и пассажирскую лодку. Отель выбирайте в пешей доступности от причалов. Для сравнения приведено групповое предложение из Сан-Хосе.",
+    "conditions": "Перед оплатой сверьте условия въезда по гражданству, разрешения для выезда детей и право возвращения в Коста-Рику. Панама на час впереди. Морские остановки зависят от погоды и доступа в нацпарк. Карта показывает ориентиры без навигационной линии в море.",
+    "stages": [
+      {
+        "day": 1,
+        "title": "Пуэрто-Вьехо → Сиксаола → остров Колон",
+        "note": "Выезд утром. После обоих пограничных контролей продолжайте из Гуабито в Альмиранте. Сверьте местное время и причал лодки на Колон. На вечер оставьте только заселение и ужин.",
+        "stops": [
+          "sixaola-guabito-bridge-almirante",
+          "bocas-almirante-isla-colon-lancha"
+        ],
+        "points": [
+          "puerto-viejo-center",
+          "bocas-sixaola-bus",
+          "bocas-sixaola-dgme",
+          "bocas-guabito-control",
+          "bocas-almirante-lancha",
+          "bocas-colon-lancha"
+        ],
+        "sources": [
+          "frontier-caribe-shuttle",
+          "frontier-mepe-sixaola",
+          "bocas-panabocas-ticket",
+          "frontier-pa-tourist-faq",
+          "frontier-cr-minors",
+          "frontier-pa-border-list-2026"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Бока-дель-Драго и Плайя-Эстрелья",
+        "note": "Из парка Симона Боливара отправляйтесь на colectivo к Драго. От остановки до пляжа около 15–20 минут пешком. Заранее узнайте последний обратный рейс. Наблюдайте за морскими звёздами, оставляя их в воде и не трогая.",
+        "stops": [
+          "bocas-drago-estrella-coast-walk"
+        ],
+        "points": [
+          "bocas-drago-walk",
+          "bocas-estrella-walk"
+        ],
+        "sources": [
+          "bocas-estrella-local-guide",
+          "bocas-estrella-visit-ca"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Катер к Сапатилье через Кайо-Корал",
+        "note": "По программе Bocas Tours регистрация в 09:30 рядом с рестораном Buena Vista на Calle 3, отправление в 10:00. Примерно шесть часов на бухту дельфинов, обед на Корал и снорклинг. Встреча с дельфинами не гарантирована.",
+        "stops": [
+          "bocas-coral-zapatillas-boat"
+        ],
+        "points": [
+          "bocas-colon-lancha",
+          "bocas-cayo-coral",
+          "bocas-zapatilla-landing"
+        ],
+        "sources": [
+          "bocas-zapatilla-bocas-tours",
+          "bocas-miambiente-bastimentos"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Утренний катер и возвращение",
+        "note": "Попросите отель подтвердить посадку на первый подходящий катер. Оставьте запас на пересадку в Альмиранте и оба контроля. До выезда из Бокас проверьте, что успеете на обратный автобус из Сиксаолы.",
+        "stops": [
+          "bocas-almirante-isla-colon-lancha",
+          "sixaola-guabito-bridge-almirante"
+        ],
+        "points": [
+          "bocas-colon-lancha",
+          "bocas-almirante-lancha",
+          "bocas-guabito-control",
+          "bocas-sixaola-dgme",
+          "bocas-sixaola-bus",
+          "puerto-viejo-center"
+        ],
+        "sources": [
+          "frontier-caribe-shuttle",
+          "frontier-mepe-sixaola",
+          "bocas-panabocas-ticket",
+          "frontier-pa-tourist-faq",
+          "frontier-cr-minors",
+          "frontier-pa-border-list-2026"
+        ]
+      }
+    ],
+    "distance": null
+  },
+  {
+    "id": "lindora-grecia-miramar-monteverde-roof-5",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Три финки с палаткой на крыше · от Гресии до Монтеверде",
+    "native": "Lindora · Doka · Casa Yayaz · Sarchí · Hacienda Sassenberg · Finca Santamaría · Reserva Santa Elena",
+    "level": "moderate",
+    "days": 5,
+    "distance": 335.9,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "coffee",
+      "views",
+      "forest",
+      "hiking",
+      "wildlife",
+      "ebike",
+      "mtb"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "roof"
+    ],
+    "sources": [
+      "pampacruz-rooftop-guide-dec11b",
+      "doka",
+      "yayaz-grecia-triptap",
+      "sarchi-kientzler-owner",
+      "sassenberg-hacienda-miramar",
+      "sassenberg-montes-de-oro-map",
+      "santamaria-rtt-park4night",
+      "santamaria-chamber-night-monteverde",
+      "santa-elena-community-tickets-2026",
+      "montetours-ebike-cloud",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Кольцо из Линдоры на пять дней и четыре ночи. Начало у кофеен и садов, затем виды на залив Никоя и два вечера в облачном лесу. В Монтеверде можно выбирать между пешими тропами и утренним e-MTB.",
+    "plan": "Согласуйте одну ночь на Calle Achiote, одну над Мирамаром и две у Santamaría. До подтверждения всех трёх парковок держите запасной вариант. На карте есть отдельные дорожные этапы на каждый день.",
+    "conditions": "Примерно 336 км до ориентиров на дорогах. Для дождливых горных участков план рассчитан на 4×4. У всех трёх площадок формат автопалатки описан в путеводителе. Наличие мест, возможность развести огонь и тишину в конкретные даты уточняйте напрямую.",
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → кофе у Поаса → Гресия",
+        "note": "42,2 км, около 1 ч 11 мин по дорожной сети. Начните с экскурсии и дегустации на Hacienda Doka. Забронируйте время заранее, чтобы попасть на Calle Achiote до закрытия ворот. Первая ночь в Casa Yayaz.",
+        "stops": [
+          "coffee-doka",
+          "grecia-yayaz-overland"
+        ],
+        "points": [
+          "lindora-public-start",
+          "doka-entry",
+          "yayaz-achiote-area"
+        ],
+        "sources": [
+          "doka",
+          "doka-operator-contact",
+          "yayaz-grecia-triptap",
+          "yayaz-grecia-kayak-location",
+          "pampacruz-rooftop-guide-dec11b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-grecia-miramar-monteverde-roof-5-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Сады Сарчи и закат над заливом",
+        "note": "92,7 км, около 2 ч 16 мин по дорожной сети. Сад Else Kientzler открывается в 08:00. Выделите час или больше на дорожки, затем остановитесь у расписной повозки. После обеда в Мирамаре сверьте въезд на Hacienda Sassenberg. До заката выберите стоянку и осмотрите тропы.",
+        "stops": [
+          "sarchi-else-kientzler-garden",
+          "sarchi-carreta-central-park",
+          "miramar-sassenberg-rooftent"
+        ],
+        "points": [
+          "yayaz-achiote-area",
+          "sarchi-kientzler-entry",
+          "sarchi-central-park",
+          "miramar-town",
+          "sassenberg-municipal-pin"
+        ],
+        "sources": [
+          "sarchi-kientzler-owner",
+          "sarchi-carreta-owner",
+          "sassenberg-montes-de-oro-map",
+          "sassenberg-hacienda-miramar",
+          "sassenberg-hacienda-senderos",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-grecia-miramar-monteverde-roof-5-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Из Мирамара в облачный лес",
+        "note": "57,4 км, около 1 ч 46 мин по дорожной сети. После короткой прогулки по асьенде возвращайтесь через Мирамар. В Санта-Элене закупите продукты и подтвердите у Santamaría место сразу на две ночи. К сумеркам договоритесь о выходе на финке с гидом.",
+        "stops": [
+          "miramar-sassenberg-rooftent",
+          "monteverde-santamaria-night-rooftent"
+        ],
+        "points": [
+          "sassenberg-municipal-pin",
+          "miramar-town",
+          "st-elena",
+          "santamaria-night-park"
+        ],
+        "sources": [
+          "sassenberg-instalaciones-map",
+          "sassenberg-hacienda-senderos",
+          "santamaria-chamber-night-monteverde",
+          "santamaria-rtt-park4night",
+          "pampacruz-rooftop-guide-dec11b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-grecia-miramar-monteverde-roof-5-day-3"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Прогулка по заповеднику Санта-Элена",
+        "note": "11,0 км, около 27 мин по дорожной сети. Основной вариант ведёт к приёмной заповедника и обратно. Выбирайте тропу у кассы по состоянию грунта. Для группы с опытом MTB есть другая программа от Санта-Элены с выездом в 08:00. Если выбираете велосипеды, запросите место встречи вместо поездки к заповеднику.",
+        "stops": [
+          "monteverde-santamaria-night-rooftent",
+          "santa-elena-reserve-local",
+          "monteverde-ebike-cloud-forest"
+        ],
+        "points": [
+          "santamaria-night-park",
+          "st-elena-reserva"
+        ],
+        "sources": [
+          "santamaria-rtt-park4night",
+          "santa-elena-community-tickets-2026",
+          "santa-elena-community-trails",
+          "montetours-ebike-cloud",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-grecia-miramar-monteverde-roof-5-day-4"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Спокойный завтрак и возвращение",
+        "note": "132,6 км, около 2 ч 47 мин по дорожной сети. Просушите тент под навесом, сложите лестницу и проверьте с хозяином выезд через ворота. На горном спуске и в трафике перед Центральной долиной заложите остановки сверх расчётного времени.",
+        "stops": [
+          "monteverde-santamaria-night-rooftent"
+        ],
+        "points": [
+          "santamaria-night-park",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "santamaria-rtt-park4night",
+          "santamaria-chamber-night-monteverde",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-grecia-miramar-monteverde-roof-5-day-5"
+        ]
+      }
+    ]
+  }
+]

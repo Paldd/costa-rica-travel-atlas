@@ -65,7 +65,7 @@ function markerPopup(entries, linkTo, selectRoute) {
   return popup;
 }
 
-export default function AtlasMap({ records, lines, sources, current, onSelect, linkTo }) {
+export default function AtlasMap({ records, lines, sources, current, onSelect, linkTo, nearby }) {
   const container = useRef(null);
   const view = useRef(null);
   const previewLink = useRef(null);
@@ -117,15 +117,24 @@ export default function AtlasMap({ records, lines, sources, current, onSelect, l
       }
     }
 
-    if (points.length) map.fitBounds(points.map(point => point.coords), { padding: [40, 38], maxZoom: 13 });
+    const circle = nearby && L.circle(nearby.center.coords, {
+      radius: nearby.radius * 1000, color: "#a95619", weight: 2, dashArray: "6 5", fillOpacity: 0.06, interactive: false,
+    }).addTo(map);
+    const origin = nearby && L.circleMarker(nearby.center.coords, {
+      radius: 9, color: "#a95619", weight: 3, fill: true, fillColor: "#fffefa", fillOpacity: 1, interactive: false,
+    }).addTo(map);
+    if (circle) map.fitBounds(circle.getBounds(), { padding: [10, 10] });
+    else if (points.length) map.fitBounds(points.map(point => point.coords), { padding: [40, 38], maxZoom: 13 });
     drawPins();
     map.on("zoomend", drawPins);
     return () => {
       map.off("zoomend", drawPins);
       map.closePopup();
       pins.clearLayers();
+      circle?.remove();
+      origin?.remove();
     };
-  }, [points, records, linkTo]);
+  }, [points, records, linkTo, nearby]);
 
   useEffect(() => {
     const { map, preview } = view.current;

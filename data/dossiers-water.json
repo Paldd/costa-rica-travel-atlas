@@ -463,6 +463,15 @@
           "nuevo-arenal-ramp-town-field",
           "tilaran-lago-arenal-visitor-conditions"
         ]
+      },
+      {
+        "title": "Прокат на стороне Эль-Кастильо",
+        "text": "У Volcano Watersports указано $55 за 2,5 часа на SUP или каяке до IVA. Уточните, за единицу снаряжения или участника указана сумма, где забирать жилеты и какой участок доступен в конкретный день. Для катера действует другая сетка цен.",
+        "sources": [
+          "arenal-volcano-precios",
+          "arenal-volcano-faq",
+          "arenal-volcano-contact"
+        ]
       }
     ],
     "contacts": [
@@ -491,6 +500,9 @@
       }
     ],
     "nearby": [
+      "arenal-volcano-wake",
+      "arenal-volcano-charter",
+      "lindora-el-castillo-wake-3",
       "arenal-fishing",
       "tronadora-roof",
       "laguna-hule-trail",
@@ -500,6 +512,9 @@
     ],
     "photos": [
       "arenal-open-aerial"
+    ],
+    "galleries": [
+      "arenal-volcano-precios"
     ]
   },
   "arenal-pack": {
@@ -744,6 +759,25 @@
           "danta-doorway-own-kayak",
           "catalinas-contact"
         ]
+      },
+      {
+        "title": "Плайя-Данта на закате",
+        "text": "Планируйте возвращение SUP по согласованному с прокатом времени, а закат оставьте для прогулки пешком по берегу. Перед выходом уточните ветер и доступный участок бухты у Pura Vida Ride.",
+        "sources": [
+          "fb-catalinas-sup-133-dec11i",
+          "ig-catalinas-sup-149-dec11i",
+          "catalinas-water",
+          "las-catalinas-danta-visit-direct"
+        ]
+      },
+      {
+        "title": "19 декабря 2026 · после пляжа",
+        "text": "С 15:00 до 19:00 на Plaza Mercado анонсированы живая музыка и занятия для семей. Это отдельное событие в посёлке. Уточните доступ, парковку и место встречи у организатора.",
+        "sources": [
+          "fb-catalinas-dec19-292-dec11i",
+          "fb-catalinas-dec19-293-dec11i",
+          "ig-catalinas-dec19-312-dec11i"
+        ]
       }
     ],
     "contacts": [
@@ -762,6 +796,11 @@
       "danta-dantita-own-kayak"
     ],
     "galleries": [
+      "fb-catalinas-dec19-292-dec11i",
+      "fb-catalinas-dec19-293-dec11i",
+      "ig-catalinas-dec19-312-dec11i",
+      "fb-catalinas-sup-133-dec11i",
+      "ig-catalinas-sup-149-dec11i",
       "catalinas-pvr-public-2026"
     ]
   },
@@ -1013,6 +1052,16 @@
           "quepos-gran-gallo",
           "incopesca-sport-fishing-card"
         ]
+      },
+      {
+        "title": "11–12 декабря 2026 · турнир в марине",
+        "text": "По программе регистрация команд была 10 декабря. В дни ловли лодки могли выйти после 06:00, зачётное время с 07:30 до 15:30. Чартер оплачивался отдельно от взноса. Для семейной рыбалки в другие дни уточните собственное окно, число человек и стоимость лодки у экипажа.",
+        "sources": [
+          "fb-quepos-boat-126-dec11i",
+          "fb-quepos-boat-127-dec11i",
+          "marina-pez-vela-invitational-2026",
+          "marina"
+        ]
       }
     ],
     "contacts": [
@@ -1034,6 +1083,10 @@
       "quepos-catamaran",
       "sierpe-fishing",
       "manuel-antonio-claro-que-si"
+    ],
+    "galleries": [
+      "fb-quepos-boat-126-dec11i",
+      "fb-quepos-boat-127-dec11i"
     ]
   },
   "quepos-catamaran": {
