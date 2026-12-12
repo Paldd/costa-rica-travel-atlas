@@ -1,6 +1,6 @@
 {
-  "archives": 180,
-  "archivesRead": 177,
+  "archives": 185,
+  "archivesRead": 182,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -45,8 +45,32 @@
       "read": 6
     },
     "alta-emtb-programs": {
-      "indexed": 2,
+      "indexed": 6,
       "pages": [
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Luxury Casitas & All-Inclusive Stays | Hacienda AltaGracia",
+          "url": "https://auberge.com/altagracia/stay/"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Hotel Information",
+          "url": "https://auberge.com/altagracia/hotel-policies/"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Ficus Tree Climbing",
+          "url": "https://auberge.com/altagracia/experiences/ficus-tree-climbing/"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Costa Rican Dining & Culinary Experiences | Hacienda AltaGracia",
+          "url": "https://auberge.com/altagracia/dine/"
+        },
         {
           "checked": "2026-11-23",
           "title": "Electric Mountain Biking",
@@ -58,7 +82,7 @@
           "url": "https://auberge.com/altagracia/contact-us/"
         }
       ],
-      "read": 2
+      "read": 6
     },
     "altagracia-marvin-experience": {
       "indexed": 1,
@@ -211,6 +235,24 @@
       ],
       "read": 9
     },
+    "baldi-daily-2027": {
+      "indexed": 2,
+      "pages": [
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Pase del día – Baldi Hot Springs",
+          "url": "https://www.baldihotsprings.cr/es/day-pass/"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Day Pass – Baldi Hot Springs",
+          "url": "https://www.baldihotsprings.cr/day-pass/"
+        }
+      ],
+      "read": 2
+    },
     "bike-outlet-electric-collection": {
       "indexed": 4,
       "pages": [
@@ -251,6 +293,20 @@
     "bocas-visit-classic-boat": {
       "indexed": 16,
       "pages": [
+        {
+          "checked": "2026-12-12",
+          "published": "2026-12-11",
+          "readThisRun": true,
+          "title": "Money in Bocas del Toro: Cash, Cards, ATMs & Tipping Tips",
+          "url": "https://go.bocasdeltoro.travel/blog/money-in-bocas-del-toro/"
+        },
+        {
+          "checked": "2026-12-12",
+          "published": "2026-12-11",
+          "readThisRun": true,
+          "title": "Dinero en Bocas del Toro: efectivo, tarjetas, cajeros y propinas",
+          "url": "https://go.bocasdeltoro.travel/es/blog-es/dinero-en-bocas-del-toro/"
+        },
         {
           "checked": "2026-12-10",
           "published": "2026-12-09",
@@ -889,6 +945,11 @@
         }
       ],
       "read": 1
+    },
+    "chameleon-lc-host": {
+      "indexed": 3,
+      "pages": [],
+      "read": 0
     },
     "cinchona-trails-operator": {
       "indexed": 1,
@@ -1987,6 +2048,54 @@
         }
       ],
       "read": 2
+    },
+    "la-vieja-sucre-info": {
+      "indexed": 10,
+      "pages": [
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Visitor Information, Prices and Directions | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/info"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Rain in Nature | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/lluvia-en-la-naturaleza"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Hike to Dormant Volcanoes | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/caminata-volcanes-dormidos"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Ciudad Esmeralda Canyon & Waterfall Hike in San Carlos | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/tour-ciudad-esmeralda"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Birdwatching Tour | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/avistamiento-aves-norteno"
+        }
+      ],
+      "read": 5
+    },
+    "lapaz-park-overview": {
+      "indexed": 1,
+      "pages": [
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "About the Park",
+          "url": "https://waterfallgardens.com/la_paz_waterfall_gardens/"
+        }
+      ],
+      "read": 1
     },
     "las-mercedes-farm-owner": {
       "indexed": 1,
@@ -4736,7 +4845,7 @@
       "read": 4
     },
     "publisher-archive-misticopark-com": {
-      "indexed": 0,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-12-01",
@@ -4894,7 +5003,7 @@
           "url": "https://misticopark.com/tours/birding-guided-tour/"
         }
       ],
-      "read": 0
+      "read": 15
     },
     "publisher-archive-museo-exhibitions": {
       "indexed": 33,
@@ -5103,7 +5212,6 @@
         {
           "checked": "2026-12-11",
           "published": "2026-12-10",
-          "readThisRun": true,
           "title": "¡La magia de la Navidad se vive en el Museo de los Niños y con entradas a tan solo ₡1.000! - Museo de los Niños",
           "url": "https://museocr.org/ninos/la-magia-de-la-navidad-se-vive-en-el-museo-de-los-ninos-y-con-entradas-a-tan-solo-%e2%82%a11-000/"
         },
@@ -5659,7 +5767,6 @@
         {
           "checked": "2026-12-11",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "El Camino del Inca",
           "url": "https://ticosapata.com/2026/08/30/el-camino-del-inca/"
         },
@@ -7910,6 +8017,18 @@
       ],
       "read": 1
     },
+    "riders-santa-teresa-lesson": {
+      "indexed": 1,
+      "pages": [
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "Clases de Surf y Renta de Cuadras (ATV) en Santa Teresa, Costa Rica | Santa Teresa Riders",
+          "url": "https://www.santateresariders.com/es/"
+        }
+      ],
+      "read": 1
+    },
     "rio-perdido-activity-index": {
       "indexed": 15,
       "pages": [
@@ -8208,7 +8327,6 @@
       "pages": [
         {
           "checked": "2026-12-11",
-          "readThisRun": true,
           "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
           "url": "https://www.elsilenciolodge.com/es/blog/vacaciones-familiares-de-lujo-en-costa-rica-generaciones-en-contacto-con-la-naturaleza"
         },
@@ -8666,7 +8784,6 @@
       "pages": [
         {
           "checked": "2026-12-11",
-          "readThisRun": true,
           "title": "Undersea Hunter Nov 28-Dec 8, 2026 | Cocos Island Trip Report | Sea Hunter",
           "url": "https://underseahunter.com/trip-report/nov-28-dec-8-2026-cocos-island-trip-report-sea-hunter/"
         },
@@ -9050,7 +9167,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-11",
+  "dayUtc": "2026-12-12",
   "history": true,
   "nativeCandidates": [
     {
@@ -9733,8 +9850,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 16,
-  "pagesRead": 4,
-  "pagesReadToDate": 1493,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48734174925"
+  "pagesChecked": 75,
+  "pagesRead": 15,
+  "pagesReadToDate": 1508,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48925384014"
 }
