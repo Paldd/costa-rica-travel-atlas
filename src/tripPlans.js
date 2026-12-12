@@ -55,7 +55,7 @@ export function newTrip(record) {
   return {
     id: crypto.randomUUID(),
     name: record?.title || "Новая поездка",
-    startDate: "",
+    startDate: record?.startDate || "",
     sourceId: record?.id || "",
     days: stages.length ? stages.map(stage => ({
       note: [stage.title, stage.note].filter(Boolean).join("\n"),

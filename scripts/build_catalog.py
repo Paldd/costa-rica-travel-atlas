@@ -598,6 +598,42 @@ def attach_stop_media(records, dossiers):
                 dossier["stageCover"] = {**photo, "caption": f"Остановка · {photo['caption']}"}
 
 
+def attach_camp_outings(records, sources):
+    """Attach one-way road estimates between known stops, never a straight-line fallback."""
+    ids = {record["id"]: record for record in records}
+    fields = ("camp", "activity", "origin", "destination", "minutes", "meters", "checked")
+    source = "drive-osrm-fossgis"
+    if source not in sources:
+        raise ValueError("Missing road attribution")
+    seen = set()
+    for row in read_table(DATA / "camp-outings.tsv", fields):
+        key = (row["camp"], row["activity"])
+        camp, activity = (ids.get(item) for item in key)
+        if (key in seen or not camp or not camp.get("campsite") or not activity
+                or activity["kind"] not in {"place", "trail"} or activity["days"] > 1
+                or activity.get("campsite") or key[0] == key[1]):
+            raise ValueError(f"Invalid camp and day activity: {key}")
+        seen.add(key)
+        if any(site["dossier"].get("accessNotice") for site in (camp, activity)):
+            continue  # Withdraw connections immediately when a restriction is published.
+        for site, field in ((camp, "origin"), (activity, "destination")):
+            point = row[field]
+            anchor = site.get("drive", {}).get("lindora", {}).get("point")
+            if (point not in {stop["point"] for stop in site["dossier"]["stops"]}
+                    or (anchor and point != anchor) or (not anchor and field == "origin")):
+                raise ValueError(f"Check road point for {key}: {point}")
+        minutes, meters = int(row["minutes"]), int(row["meters"])
+        if not 1 <= minutes <= 60 or not 100 <= meters <= 120000 or row["origin"] == row["destination"]:
+            raise ValueError(f"Invalid road estimate for {key}")
+        camp.setdefault("outings", []).append({
+            "id": row["activity"], "point": row["destination"], "minutes": minutes,
+            "meters": meters, "checked": date.fromisoformat(row["checked"]).isoformat(), "source": source,
+        })
+    for camp in records:
+        if camp.get("outings"):
+            camp["outings"].sort(key=lambda link: (link["minutes"], link["meters"], link["id"]))
+
+
 def main():
     sources = list(read_sources())
     sources_by_id = {source["id"]: source for source in sources}
@@ -757,6 +793,7 @@ def main():
                     ordered.append(segment)
             if ordered != route["stages"]:
                 raise ValueError(f"Daily route segments out of order in {record['id']}")
+    attach_camp_outings(records, sources_by_id)
     attach_stop_media(records, dossiers)
     attach_post_index(social, records, sources_by_id)
     out = ROOT / "public" / "atlas.json"

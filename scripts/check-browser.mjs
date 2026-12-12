@@ -777,6 +777,47 @@ async function checkViewport(browser, width) {
     await page.locator(".detail-photo figcaption a").first().waitFor();
     await checkWidth();
 
+    await open("place/jaco-best-western-day-pass");
+    await page.getByText(/₡123 000 в будни/).first().waitFor();
+    assert(await page.locator('a[href*="bestwesternjacobeach.com/es/offers/pase-diario"]').count());
+    await checkWidth();
+    await open("catalog?campSleep=roof&outing=emtb&outingMax=30");
+    await page.locator(".outing-preview").first().waitFor();
+    assert.equal(await page.locator(".outing-filters select").first().inputValue(), "emtb");
+    await checkWidth();
+
+    await open("catalog?campSleep=roof&campFire=allowed&driveMax=120&outing=hiking&outingMax=15&outingMinKm=7&outingMaxKm=8&date=2026-12-18");
+    const irazuLink = page.locator('.route-card h3 a[href*="place/retos-irazu"]');
+    await irazuLink.waitFor();
+    assert.match(await page.locator(".outing-preview").first().innerText(), /Из лагеря/);
+    await checkWidth();
+    await irazuLink.click();
+    const outingPanel = page.locator(".camp-outings");
+    await outingPanel.waitFor();
+    const routeNames = outingPanel.locator(".outing-description > a");
+    assert.equal(await routeNames.count(), 1);
+    assert.equal(await routeNames.first().innerText(), records.get("prusia-el-roble-loop-75").title);
+    const navHref = new URL(await outingPanel.locator(".outing-road a").first().getAttribute("href"));
+    assert.equal(navHref.searchParams.get("origin"), records.get("retos-irazu").dossier.stops.find(s => s.point === "retos-camp-entry").coords.join(","));
+    assert.equal(navHref.searchParams.get("destination"), records.get("prusia").dossier.stops.find(s => s.point === "prusia-entry").coords.join(","));
+    await outingPanel.getByLabel("Занятие", {exact:true}).selectOption("ebike");
+    await outingPanel.getByText(/Подходящих вариантов/).waitFor();
+    await outingPanel.getByLabel("Занятие", {exact:true}).selectOption("hiking");
+    await checkWidth();
+    await capture("camp-outing", outingPanel);
+    await outingPanel.getByRole("button", { name: "План на 2 дня" }).first().click();
+    await page.locator(".trip-day").last().waitFor();
+    assert.equal(await page.locator(".trip-day").count(), 2);
+    await page.reload();
+    await page.locator(".trip-day").last().waitFor();
+    assert.equal(await page.getByLabel("Дата начала").inputValue(), "2026-12-18");
+    assert.match(await page.locator(".trip-day").first().locator("textarea").inputValue(), /Retos del Irazú/);
+    assert.match(await page.locator(".trip-day").last().locator("textarea").inputValue(), /в одну сторону/);
+    const weekendPlan = await exportText(page.getByRole("button", {name:"Скачать план"}));
+    assert(weekendPlan.includes("Retos del Irazú") && weekendPlan.includes("в одну сторону"));
+    const weekendTracks = await exportText(page.getByRole("button", {name:"Скачать GPX поездки"}));
+    assert(weekendTracks.includes("<wpt ") && weekendTracks.includes("<trkseg>"));
+    await checkWidth();
     assert.deepEqual(errors, []);
     console.log(width + " px: catalog, media, route and stage GPX, published sources and access notices passed.");
   } finally {

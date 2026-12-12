@@ -7,7 +7,7 @@ import {
 import { createGpx } from "../src/gpx.js";
 import { distanceKm, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
-import { matchesWeekend, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
+import { followingDay, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -540,6 +540,49 @@ for (const id of ["uvita-art-villas-coco-4x4", "cocles-le-cameleon-family-stay",
   assert(hotel.dossier.videos.length && hotel.dossier.contacts.length && hotel.dossier.stops.length);
   const mentions = atlas.social.postIndex.filter(item => item.places.includes(id));
   assert(mentions.length >= 3 && mentions.every(post => post.hasText && hotel.reportSources.includes(post.source)));
+}
+assert.equal(followingDay("2026-12-31"), "2027-01-01");
+assert.equal(followingDay("2027-02-29"), "");
+const fromCamp = find({ campSleep: "roof", campFire: "allowed", driveMax: 120, outing: "ebike", outingMax: 30 });
+assert(fromCamp.some(row => row.id === "retos-irazu"));
+assert(!fromCamp.some(row => row.id === "poas-caprina-roof-camp"));
+const irazuCamp = byId.get("retos-irazu");
+const matchTrail = params => matchingOutings(irazuCamp, byId, outingCriteria(new URLSearchParams(params)));
+assert(matchTrail({ outing: "hiking", outingMinKm: 7, outingMaxKm: 8, outingMax: 15 })
+  .some(link => link.id === "prusia-el-roble-loop-75"));
+assert(!matchTrail({ outing: "ebike", outingMax: 15 }).length);
+assert(!matchTrail({ outing: "hiking", outingMinKm: 50, outingMax: 15 }).length);
+const emtbSites = find({ campSleep: "roof", outing: "emtb", outingMax: 30 });
+assert(emtbSites.length > 0 && emtbSites.length < find({ campSleep: "roof", outing: "ebike", outingMax: 30 }).length);
+for (const site of emtbSites) {
+  const matched = matchingOutings(site, byId, outingCriteria(new URLSearchParams("outing=emtb&outingMax=30")));
+  assert(matched.length && matched.every(item => item.minutes <= 30 &&
+    ["mtb", "ebike"].every(tag => byId.get(item.id).activities.includes(tag))));
+}
+const gardens = byId.get("arenal-nayara-gardens-family");
+const springs = byId.get("arenal-nayara-springs-adults");
+assert(gardens.audience.includes("family-small") && !springs.audience.some(a => ["family-small", "family-mid", "family-teen"].includes(a)));
+assert(!byId.get("fortuna-amor-arenal-trails").audience.includes("family-mid"));
+assert.equal(byId.get("jaco-best-western-day-pass").days, 1);
+for (const place of [gardens, springs, byId.get("fortuna-amor-arenal-trails"), byId.get("jaco-best-western-day-pass")]) {
+  assert(place.dossier.videos.length && place.dossier.contacts.length && place.drive.lindora.minutes);
+  assert(atlas.social.postIndex.some(post => post.places.includes(place.id) && post.hasText));
+}
+const testRoad = matchTrail({})[0];
+const sampleStop = byId.get(testRoad.id);
+const closedOnSaturday = new Map([[testRoad.id, { ...sampleStop, schedule: { weekdays: [5] } }]]);
+assert(!matchingOutings(irazuCamp, closedOnSaturday, outingCriteria(new URLSearchParams("date=2026-12-18"))).length);
+assert(matchingOutings(irazuCamp, closedOnSaturday, outingCriteria(new URLSearchParams("date=2026-12-17"))).length);
+for (const camp of records.filter(r => r.outings)) {
+  assert(camp.campsite && !camp.dossier.accessNotice);
+  let last = 0;
+  for (const item of camp.outings) {
+    const target = byId.get(item.id);
+    assert(Number.isInteger(item.minutes) && item.minutes >= last && item.minutes <= 60);
+    assert(target.dossier.stops.some(s => s.point === item.point) && !target.dossier.accessNotice);
+    assert(atlas.sources[item.source]?.kind === "map" && item.checked);
+    last = item.minutes;
+  }
 }
 const troja = find({ activity: "hiking", kmMin: 15, kmMax: 20, driveMax: 120, q: "La Troja" });
 assert.deepEqual(troja.map(row => row.id), ["acosta-troja-crestones-15"]);

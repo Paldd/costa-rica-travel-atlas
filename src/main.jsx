@@ -9,9 +9,10 @@ import {
   lodging, mapsLink, nearbySearch, postTopics, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
-  checkedOn, departurePoints, driveDuration, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  checkedOn, departurePoints, driveDuration, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   upcomingFriday, weekendCriteria,
 } from "./weekend.js";
+import { CampOutings, OutingFilters } from "./CampOutings.jsx";
 import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
 import { addRouteToTrip, editTrip, initialTripPlans, newTrip, resolveTripRoutes, saveTripPlans, selectNewTrip } from "./tripPlans.js";
 import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
@@ -190,6 +191,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     ["Палатка на крыше", { campSleep: "roof" }],
     ["Поездки по дням с палаткой на крыше", { kind: "trip", sleep: "roof", detail: "line" }],
     ["Автопалатка и костёр", { campSleep: "roof", campFire: "allowed", sort: "drive" }],
+    ["С крышей на выходные · e-bike до 30 мин", { campSleep: "roof", outing: "ebike", outingMax: "30", sort: "drive" }],
     ["Крышная палатка + личное кострище", { campSleep: "roof", campFire: "private" }],
     ["В пятницу · пешком 15–20 км · до часа от Линдоры", {
       activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60", date: upcomingFriday(),
@@ -357,6 +359,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
             onChange={event => change("campPriceMax", event.target.value)} />
         </label>
       </div>
+      <OutingFilters query={query} change={change} />
       <fieldset className="camp-amenities">
         <legend>На одной площадке</legend>
         <div>
@@ -417,7 +420,8 @@ function SaveButton({ row, saved, toggle, large = false }) {
   </button>;
 }
 
-function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway }) {
+function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outingIndex }) {
+  const dayChoices = outingIndex && matchingOutings(row, outingIndex, weekend.outing);
   const photo = photoFor(row);
   const [failedPhoto, setFailedPhoto] = useState(null);
   const activity = mainActivity(row);
@@ -451,6 +455,11 @@ function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway }) {
         </span>}
       </div>
       <p>{row.summary}</p>
+      {dayChoices?.length > 0 && <div className="outing-preview">
+        <strong>Из лагеря · {driveDuration(dayChoices[0].minutes)}</strong>
+        <a href={urlFor("place", context, row.id)}>{outingIndex.get(dayChoices[0].id).title}</a>
+        {dayChoices.length > 1 && <small>Ещё вариантов · {dayChoices.length - 1}</small>}
+      </div>}
       <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} pitch={matchingPitches(row, weekend)[0]} />
       <AccessNotice notice={row.dossier?.accessNotice} />
       <div className="card-media-meta">
@@ -697,6 +706,8 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         lines={atlas.lines} sources={atlas.sources} connectStops={dossier.connectStops}
         renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />} />
     </Suspense>}
+    {row.outings?.length > 0 && <CampOutings key={row.id + query.toString()} camp={row} byId={byId} query={query}
+      sources={atlas.sources} linkTo={id => urlFor("place", route.filters, id)} create={useTemplate} />}
     {dossier?.stops.length > 0 && <NearbyControls key={row.id} row={row} />}
     <div className="detail-body">
       <section>
@@ -1106,6 +1117,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   displayQuery.delete("view");
   const active = displayQuery.size > 0;
   const weekend = weekendCriteria(query);
+  const outingIndex = useMemo(() => weekend.outing.active ? new Map(atlas.records.map(row => [row.id, row])) : null, [atlas, weekend.outing.active]);
   const context = new URLSearchParams(query);
   if (page !== "catalog") context.set("from", page);
   const detailContext = context.toString();
@@ -1187,7 +1199,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
       </Suspense>}
       <div className="cards">
         {records.slice(0, limit).map(row => <RouteCard key={row.id} row={row} lines={atlas.lines}
-          context={context} saved={saved} toggle={toggle} weekend={weekend} kmAway={nearby?.km.get(row.id)} />)}
+          context={context} saved={saved} toggle={toggle} outingIndex={outingIndex} weekend={weekend} kmAway={nearby?.km.get(row.id)} />)}
       </div>
       {records.length > limit && <div className="more-row">
         <button type="button" className="button secondary" onClick={() => setLimit(count => count + 18)}>Показать ещё</button>

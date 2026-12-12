@@ -100,7 +100,55 @@ function option(params, key, labels) {
   return Object.hasOwn(labels, value) && value !== "unknown" ? value : "";
 }
 
+export const dayActivities = {
+  hiking: "Пешие прогулки", trailrun: "Трейлраннинг", ebike: "Электровелосипед",
+  emtb: "Горный электровелосипед (e-MTB)", mtb: "MTB", gravel: "Гравийный велосипед", "road-bike": "Шоссе",
+  cycling: "Велопрогулки", waterfall: "Водопады", thermal: "Термальные источники",
+  kayak: "Каяк", sup: "SUP", rafting: "Рафтинг", boat: "Лодки", catamaran: "Катамараны",
+  fishing: "Рыбалка", surf: "Сёрфинг", packraft: "Пакрафт",
+};
+
+export function followingDay(date) {
+  const day = calendarDay(date);
+  if (!day) return "";
+  day.setUTCDate(day.getUTCDate() + 1);
+  return day.toISOString().slice(0, 10);
+}
+
+export function outingCriteria(params) {
+  const activity = option(params, "outing", dayActivities);
+  const limit = limitValue(params, "outingMax");
+  const minutes = [15, 30, 45, 60].includes(limit) ? limit : null;
+  const from = limitValue(params, "outingMinKm");
+  const to = limitValue(params, "outingMaxKm");
+  const date = followingDay(params.get("date"));
+  return {
+    active: Boolean(activity || minutes || from !== null || to !== null),
+    activity, minutes, from, to, date,
+    audience: params.get("audience"), scheduledOnly: Boolean(date && params.get("scheduled") === "1"),
+  };
+}
+
+// Time, sport, length and opening date have to match a single activity.
+export function matchingOutings(camp, byId, criteria) {
+  if (!camp.outings || camp.dossier?.accessNotice) return [];
+  return camp.outings.filter(link => {
+    const place = byId.get(link.id);
+    if (!place || place.dossier?.accessNotice || link.minutes > (criteria.minutes || 60)) return false;
+    if (criteria.activity === "emtb") {
+      if (!place.activities.includes("mtb") || !place.activities.includes("ebike")) return false;
+    } else if (criteria.activity && !place.activities.includes(criteria.activity)) return false;
+    if (criteria.audience && !place.audience.includes(criteria.audience)) return false;
+    if ((criteria.from !== null || criteria.to !== null) && !Number.isFinite(place.distance)) return false;
+    if (criteria.from !== null && place.distance < criteria.from) return false;
+    if (criteria.to !== null && place.distance > criteria.to) return false;
+    const status = scheduleStatus(place, criteria.date);
+    return status !== "closed" && (!criteria.scheduledOnly || status === "scheduled");
+  });
+}
+
 export function weekendCriteria(params) {
+  const outing = outingCriteria(params);
   const selected = option(params, "campSleep", pitchSleep);
   const roofProof = selected === "tent" ? "" : option(params, "roofProof", roofProofLabels);
   const sleep = roofProof ? "roof" : selected;
@@ -115,7 +163,8 @@ export function weekendCriteria(params) {
   const date = calendarDay(params.get("date"));
   return {
     sleep, roofProof, fire, privacy, access, amenities, price, guests,
-    strictCamp: Boolean(sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
+    outing,
+    strictCamp: Boolean(outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
     kmMin: limitValue(params, "kmMin"),
