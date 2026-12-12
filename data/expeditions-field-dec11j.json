@@ -3,7 +3,7 @@
     "id": "lindora-pura-calma-pozo-verde-2",
     "kind": "trip",
     "region": "north",
-    "title": "Две высоты Сан-Карлоса · палатка, Посо-Верде и термы",
+    "title": "Две высоты Сан-Карлоса · палатка, лес и термы",
     "native": "Lindora · San Vicente · Montaña Sagrada · Termales del Bosque",
     "level": "moderate",
     "days": 2,
@@ -13,7 +13,6 @@
       "rooftent",
       "campfire",
       "hiking",
-      "lake",
       "thermal",
       "forest",
       "views",
@@ -41,9 +40,10 @@
       "drive-osrm-fossgis",
       "montana-sagrada-coopelesca",
       "montana-sagrada-reserve-map-j",
-      "quesada-termales-bosque-home"
+      "quesada-termales-bosque-home",
+      "mount-dec12u-msc4"
     ],
-    "summary": "Два дня на северном склоне с одной ночёвкой под облаками. В первый вечер можно посидеть у огня. Утром есть два варианта к лагуне, а после похода можно спуститься в термальные бассейны.",
+    "summary": "Два дня на северном склоне с ночёвкой под облаками. Вечер у огня, утром короткая прогулка в заповеднике и спуск к термальным бассейнам.",
     "plan": "Выезжайте в субботу после завтрака, закажите поздний обед в Сан-Висенте и разбейте лагерь до тумана. На воскресенье попросите самый ранний вход в Montaña Sagrada. Если устали после тропы, вернитесь домой без терм.",
     "conditions": "Костровая зона указана в описании. Действующее разрешение, приватность и дрова подтверждает Габи. По понедельникам заповедник обычно закрыт. Время за рулём не включает подъезд от кафе к участку.",
     "distance": 213.2,
@@ -71,10 +71,12 @@
       {
         "day": 2,
         "title": "Облачный лес и тёплая вода",
-        "note": "129,6 км, около 3 ч 19 мин по дорожной сети. Сложите палатку до выезда. От района кафе до посетительского центра около 37 минут по дорогам. Пройдите 4,3 км или все 6,5 км, затем выделите около 42 минут на переезд в термы. На обратную дорогу из La Marina нужно ещё около двух часов.",
+        "note": "За рулём около 129,6 км и 3 ч 19 мин. Сложите палатку. От района кафе до центра заповедника около 37 минут. Выберите Universal или Canto de las Aves, затем спускайтесь к термам. Лагуна в план не входит.",
         "stops": [
           "montana-sagrada-pozo-verde-65",
-          "la-marina-termales-del-bosque-daypass"
+          "la-marina-termales-del-bosque-daypass",
+          "montana-sagrada-canto-aves-26",
+          "montana-sagrada-universal-bosque"
         ],
         "points": [
           "san-vicente-dulcelina",
@@ -86,7 +88,8 @@
           "montana-sagrada-coopelesca",
           "montana-sagrada-reserve-map-j",
           "quesada-termales-bosque-home",
-          "drive-osrm-fossgis"
+          "drive-osrm-fossgis",
+          "mount-dec12u-msc4"
         ],
         "segments": [
           "lindora-pura-calma-pozo-verde-2-day-2"

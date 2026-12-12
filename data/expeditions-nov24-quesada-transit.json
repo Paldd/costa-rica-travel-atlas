@@ -10,7 +10,6 @@
     "activities": [
       "hiking",
       "forest",
-      "lake",
       "thermal",
       "swim",
       "history",
@@ -41,10 +40,11 @@
       "quesada-termales-bosque-home",
       "quesada-termales-bosque-contact",
       "quesada-visitor-center-car-osm",
-      "quesada-thermal-car-osm"
+      "quesada-thermal-car-osm",
+      "mount-dec12u-msc4"
     ],
     "summary": "Четыре дня из Сан-Хосе с одной базой в Сьюдад-Кесаде. Между городами автобус, от города к лесу и термам два заранее согласованных трансфера.",
-    "plan": "Заселитесь в центре или согласуйте проживание у терм с отдельными трансферами. На горный день выберите 4,3 или 6,5 км. Обратный автобус подтверждайте перед выездом.",
+    "plan": "Заселитесь в центре или согласуйте проживание у терм с отдельными трансферами. На горный день выберите короткую тропу и обед. Подтвердите время обратного автобуса.",
     "conditions": "Montaña Sagrada работает со вторника по воскресенье. Поменяйте дни местами, если горный день выпадает на понедельник или сильный дождь. Для детей согласуйте размер кресел в трансфере и условия терм.",
     "distance": null,
     "stages": [
@@ -70,19 +70,21 @@
       },
       {
         "day": 2,
-        "title": "Облачный лес и лагуна Посо-Верде",
-        "note": "Согласованный трансфер к Coopelesca. Выберите 4,3 км туда и обратно или 6,5 км по четырём тропам. Для семьи заранее назначьте время обратной машины.",
+        "title": "Облачный лес Монтанья-Саграда",
+        "note": "Закажите подвоз до центра Coopelesca. Спросите об открытых лесных тропах. Короткий вариант Universal занимает 400 м в одну сторону, Canto de las Aves около 1,3 км. Заранее назначьте время обратной машины.",
         "stops": [
-          "montana-sagrada-pozo-verde-65"
+          "montana-sagrada-pozo-verde-65",
+          "montana-sagrada-canto-aves-26",
+          "montana-sagrada-universal-bosque"
         ],
         "points": [
           "quesada-plaza-buses",
-          "montana-sagrada-visitor-center",
-          "montana-sagrada-pozo-verde-lake"
+          "montana-sagrada-visitor-center"
         ],
         "sources": [
           "montana-sagrada-coopelesca",
-          "quesada-visitor-center-car-osm"
+          "quesada-visitor-center-car-osm",
+          "mount-dec12u-msc4"
         ]
       },
       {

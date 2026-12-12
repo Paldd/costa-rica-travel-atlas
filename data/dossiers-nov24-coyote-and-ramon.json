@@ -764,24 +764,11 @@
     "stops": [
       {
         "point": "montana-sagrada-visitor-center",
-        "role": "Центр Coopelesca · въезд, тропы и ресторан",
-        "note": "Выберите короткий маршрут или обход четырёх троп. До старта спросите время последнего возвращения."
-      },
-      {
-        "point": "montana-sagrada-pozo-verde-lake",
-        "role": "Laguna Pozo Verde · ориентир озера",
-        "note": "К берегу идите по открытым отрезкам, указанным в центре. Точка относится к поверхности озера."
+        "role": "Центр Montaña Sagrada",
+        "note": "Узнайте о состоянии отдельных троп и времени возврата. Оставайтесь в пределах открытых участков леса."
       }
     ],
     "sections": [
-      {
-        "title": "Два варианта прогулки",
-        "text": "Coopelesca указывает 4,3 км до озера и обратно по кратчайшему пути. Полная связка четырёх троп составляет 6,5 км. С детьми начните с короткой версии и уточните перепады после дождя.",
-        "sources": [
-          "montana-sagrada-coopelesca",
-          "montana-sagrada-alternate-track"
-        ]
-      },
       {
         "title": "Дождь и лес",
         "text": "Возьмите тёплый слой, дождевик, обувь с протектором и воду. В тумане оставьте запас времени для подъезда и возврата. Для наблюдения за птицами идите утром и держитесь открытых троп.",
@@ -798,6 +785,42 @@
           "montana-sagrada-coopelesca",
           "montana-sagrada-operator-pin"
         ]
+      },
+      {
+        "title": "Билет или день с обедом",
+        "text": "В форме обычного входа указано ₡3 500 для взрослого, ₡2 000 для ребёнка и ₡2 500 для студента. С обедом по Pase del Día соответственно ₡7 500, ₡6 000 и ₡6 500. Пример для двоих взрослых с двумя детьми по детскому тарифу даёт ₡11 000 за вход или ₡27 000 с обедом. В обоих случаях есть парковка. Сверьте возраст и итог в форме.",
+        "sources": [
+          "mount-dec12u-msc4",
+          "mount-dec12u-msc2"
+        ]
+      },
+      {
+        "title": "Группа и срок брони",
+        "text": "Чтобы поставить в расписание прогулку с гидом, хозяева просят минимум четырёх взрослых и обращение за десять дней или раньше. Назовите программу, состав, возраст детей и язык. При обычном посещении эти групповые условия не применяются.",
+        "sources": [
+          "mount-dec12u-msc4",
+          "mount-dec12u-msc0",
+          "mount-dec12u-msc1",
+          "mount-dec12u-msc3"
+        ]
+      },
+      {
+        "title": "Как читать ролики про Хуан-Кастро-Бланко",
+        "text": "Подборка снимков национального парка охватывает разные участки. В ноябрьском видео Hiking Tiquicia показан вид с Платанара на Сьюдад-Кесаду и Ареналь. Входной билет в Montaña Sagrada не даёт права восхождения на вулкан. Вопросы о разрешённом подходе адресуйте администрации охраняемой территории.",
+        "sources": [
+          "mount-dec12u-ictmont",
+          "ig-depth-dfz_i2ys6qy",
+          "fb-parques-juan-castro-gallery",
+          "mount-dec12u-msc4"
+        ]
+      },
+      {
+        "title": "Посо-Верде пока исключена из плана",
+        "text": "На обзорной странице доступ к озеру назван сезонным. В ответе на вопрос о проходе к Laguna Pozo Verde на странице покупки билета заповедник сообщает о закрытии на неопределённый срок. Не выходите на участок к озеру до прямого подтверждения открытия от Coopelesca. Объявленная дистанция 6,5 км относится к полной сети, включая сезонную часть.",
+        "sources": [
+          "mount-dec12u-msc4",
+          "montana-sagrada-coopelesca"
+        ]
       }
     ],
     "contacts": [
@@ -811,18 +834,24 @@
       }
     ],
     "galleries": [
+      "mount-dec12u-msc4",
       "montana-sagrada-coopelesca",
-      "montana-sagrada-alternate-track"
+      "mount-dec12u-msc2"
     ],
     "videos": [
-      "montana-sagrada-pasc-field-film"
+      "montana-sagrada-pasc-field-film",
+      "fb-parques-juan-castro-gallery"
     ],
-    "track": "montana-sagrada-alternate-track",
     "trackKind": "route",
     "connectStops": false,
     "nearby": [
       "lindora-pura-calma-pozo-verde-2",
-      "ciudad-quesada-without-car-4"
+      "ciudad-quesada-without-car-4",
+      "montana-sagrada-canto-aves-26",
+      "montana-sagrada-universal-bosque",
+      "lindora-montana-sagrada-zarcero-1",
+      "montana-sagrada-night-walk",
+      "montana-sagrada-birds-4h"
     ]
   }
 }

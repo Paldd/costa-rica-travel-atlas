@@ -4,6 +4,13 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## В горы с палаткой и без машины
+
+- [Вулкан Барва с наземной палаткой](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-barva-tent-crater-2) и [прогулка у кратера с выездом на e-MTB в частном парке](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-barva-crater-bike-2) ведут к разным лагерям. Условия оплаты и подъезда смотрите в карточках.
+- Для машины с палаткой на крыше есть [три дня в Доте](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-selva-madre-suenos-3) и [два дня в долине Атирро](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-quijote-pochotel-roof-2). Для поездки без машины есть [праздничные выезды к озеру с лодками](https://paldd.github.io/costa-rica-travel-atlas/#place/dota-sitios-ticos-holiday-26).
+- В Пурискале можно выбрать [12 км по Рио-Негро](https://paldd.github.io/costa-rica-travel-atlas/#place/puriscal-rio-negro-12), [16 км к Лас-Хемелас с проводником](https://paldd.github.io/costa-rica-travel-atlas/#place/zapaton-las-gemelas-16) или [какао и короткую прогулку с детьми](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-cangreja-cacao-day).
+- Для [Монтанья-Саграда](https://paldd.github.io/costa-rica-travel-atlas/#place/montana-sagrada-pozo-verde-65) выбраны лесные тропы. В [ответах заповедника](https://reservamontanasagrada.com/actividades/entrada-general/) переход к озеру Посо-Верде отмечен как закрытый. Доступ проверен по опубликованным правилам 12 декабря 2026 года.
+
 ## Выходные из Линдоры и полное кольцо по Никое
 
 - [Кемпинги до 30 минут от Линдоры с расчётом на семью](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=tent&driveMax=30&sort=drive&view=table&campGuests=4&campNights=1&campFamily=1&campAges=5%2C11). Время рассчитано до дорожного ориентира без пробок. Если ничего не найдено, можно расширить поиск до часа с теми же условиями.

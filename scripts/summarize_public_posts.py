@@ -14,6 +14,7 @@ from pathlib import Path
 
 from build_catalog import apify_key
 from import_social import normalized
+from post_place_leads import PlaceLeads, write_leads
 from review_social_posts import TOPICS, profile_key
 
 patterns = {key: re.compile(r"\b(?:" + value + r")\b") for key, value in TOPICS.items()}
@@ -61,8 +62,15 @@ def main():
     cli.add_argument("--daily", type=int, help="Limit the queue to a rotating UTC calendar batch of this size")
     cli.add_argument("--merge", action="store_true", help="Carry over untested atlas receipts verbatim")
     cli.add_argument("--out", type=Path, default=Path(".cache/public-post-checks.tsv"))
+    cli.add_argument("--leads", type=Path, help="Separate, redacted review queue for unlinked captions")
     args = cli.parse_args()
-    social = json.loads(args.atlas.read_text())["social"]
+    if args.leads and (not args.files or args.leads.resolve() in
+                       {p.resolve() for p in [args.atlas, args.out, args.queue, args.receipts, *args.files] if p}):
+        cli.error("--leads requires fresh widgets and a separate output file")
+    atlas = json.loads(args.atlas.read_text())
+    matcher = PlaceLeads(atlas["records"]) if args.leads else None
+    leads = []
+    social = atlas["social"]
     posts = social["postIndex"] + social["additionalPosts"]
     indexed = {apify_key(post["url"]): post for post in posts}
     if not indexed or None in indexed or len(indexed) != len(posts):
@@ -103,6 +111,8 @@ def main():
                 cli.error("Unexpected or duplicate widget result")
             # Use the individual receipt date, never re-date cached reads.
             rows[key] = summarize(indexed[key], widget, widget["checked"])
+            if matcher and (lead := matcher.candidate(indexed[key], rows[key], widget.get("caption"))):
+                leads.append(lead)
     if not rows:
         cli.error("No checked posts")
     fresh = len(rows)
@@ -119,6 +129,8 @@ def main():
                          ",".join(receipt["credited"]) or "-", ",".join(receipt["topics"]) or "-"]
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text("".join("\t".join(rows[k]) + "\n" for k in sorted(rows)), encoding="utf-8")
+    if args.leads:
+        write_leads(args.leads, leads)
     print(fresh, "fresh receipts,", len(rows) - fresh, "carried forward,", len(indexed) - len(rows), "absent")
 
 

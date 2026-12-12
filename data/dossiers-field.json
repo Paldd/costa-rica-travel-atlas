@@ -826,8 +826,13 @@
     "stops": [
       {
         "point": "sacramento-waypoint",
-        "role": "Последний населённый ориентир Sacramento",
-        "note": "Касса и горный подъезд находятся дальше. Сверьте парковку и высоту клиренса."
+        "role": "Сакраменто · проверка подъезда",
+        "note": "До выезда получите подтверждение проезда до ворот. Если последние километры закрыты, не планируйте приехать с палаткой к самому посту."
+      },
+      {
+        "point": "barva-sinac-station",
+        "role": "Вход в национальный парк",
+        "note": "Здесь уточняют парковку, доступные тропы и место установки палатки. Координаты поста не обозначают место для костра."
       },
       {
         "point": "barva-lagoon-view",
@@ -853,22 +858,69 @@
           "sinac",
           "reservas"
         ]
+      },
+      {
+        "title": "Не перепутать два парка",
+        "text": "Из Эредии маршрут проходит через Barva, San José de la Montaña, Paso Llano и Sacramento. SINAC рекомендует полный привод и указывает 8 км пешком от конечной автобуса до ворот. Частный Adventure Park Barva находится ниже и принимает гостей по своим правилам.",
+        "sources": [
+          "mount-dec12u-barway",
+          "mount-dec12u-bartrav",
+          "barva-ap-camp-official"
+        ]
+      },
+      {
+        "title": "Пятница и выходные",
+        "text": "Для ночёвки SINAC перечисляет пятницу, субботу, воскресенье и официальные праздники. В специальных условиях лагеря стоит заезд до 15:00. Бронируйте отдельно через контакт Cruz Roja и попросите подтвердить выезд на следующий день.",
+        "sources": [
+          "braulio",
+          "mount-dec12u-barcontact"
+        ]
+      },
+      {
+        "title": "За что платит семья",
+        "text": "SINAC указывает ₡5 000 за ночь с человека и ₡2 800 за машину. Для четырёх человек при полной ставке это ₡22 800 за одну ночь с парковкой. Входные билеты в сектор оплачиваются онлайн отдельно. Уточните детские ставки и нужен ли повторный билет на второй день.",
+        "sources": [
+          "braulio",
+          "mount-dec12u-barks"
+        ]
       }
     ],
     "contacts": [
       {
-        "name": "SINAC · Parque Nacional Braulio Carrillo",
-        "source": "braulio",
-        "note": "Режим конкретного сектора, открытые тропы и состояние горного подъезда."
+        "name": "SINAC · администрация Braulio Carrillo",
+        "source": "mount-dec12u-barcontact",
+        "note": "Подтвердите день работы сектора, открытые тропы и состояние дороги до поста.",
+        "email": "brauliocarrillo.info@sinac.go.cr",
+        "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/contacto.aspx"
+      },
+      {
+        "name": "Cruz Roja · кемпинг Volcán Barva",
+        "source": "mount-dec12u-barcontact",
+        "note": "Согласуйте ночь, въезд, парковку, количество палаток и ограничения на приготовление еды.",
+        "phone": "+506 6471 4446",
+        "email": "tiendavolcanbarva@cruzroja.or.cr",
+        "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/contacto.aspx"
       }
     ],
     "nearby": [
       "adventure-camp",
       "adventure-mtb",
       "braulio-quebrada",
-      "barva-paso-llano-birri-cycle"
+      "barva-paso-llano-birri-cycle",
+      "braulio-barva-forest-camp",
+      "lindora-barva-tent-crater-2",
+      "barva-pikout-dec22-26",
+      "lindora-barva-crater-bike-2"
     ],
-    "track": "braulio-sectors-map"
+    "track": "braulio-sectors-map",
+    "galleries": [
+      "mount-dec12u-bartrav"
+    ],
+    "videos": [
+      "mount-dec12u-barvy",
+      "mount-dec12u-barvy2",
+      "braulio-barva-qbl-video"
+    ]
   },
   "cloudbridge": {
     "stops": [
@@ -962,6 +1014,20 @@
           "quetzales-ict",
           "queta"
         ]
+      },
+      {
+        "title": "Как уложиться в полчаса",
+        "text": "SINAC указывает у входа короткий участок по цементному покрытию на 480 м, примерно 30 минут. Попадаются металлические ступени. На линейный Sendero Ojo de Agua в описании отведено около двух часов. Выберите одну прогулку до спуска в Сан-Херардо.",
+        "sources": [
+          "queta"
+        ]
+      },
+      {
+        "title": "Время и тариф SINAC",
+        "text": "Парк сообщает о работе с 08:00 до 16:00, входе до 14:00, питьевой воде, парковке и санузлах. Взрослый резидент или гражданин платит ₡1 130, ребёнок 2–12 лет ₡565. Для нерезидентов $11,30 и $5,65 соответственно. Сверьте доступ перед выездом.",
+        "sources": [
+          "queta"
+        ]
       }
     ],
     "contacts": [
@@ -977,7 +1043,14 @@
       "savegre",
       "finca-san-antonio-copey",
       "coopedota-santa-maria-coffee",
-      "dota-roof-trout-coffee-2"
+      "dota-roof-trout-coffee-2",
+      "dota-jaboncillo-laguna-bruja",
+      "suenos-bosque-savegre-family-stay",
+      "suenos-bosque-bridge-3",
+      "lindora-bosque-quetzales-1",
+      "lindora-bosque-savegre-2",
+      "lindora-selva-madre-suenos-3",
+      "lindora-don-manuel-bosque-3"
     ],
     "track": "quetzales-directions"
   },

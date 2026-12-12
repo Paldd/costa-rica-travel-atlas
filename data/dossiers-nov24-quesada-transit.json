@@ -228,13 +228,8 @@
       },
       {
         "point": "montana-sagrada-visitor-center",
-        "role": "Montaña Sagrada · вход Coopelesca",
-        "note": "Водителю отправьте точку входа, заранее договоритесь о месте и часе возврата."
-      },
-      {
-        "point": "montana-sagrada-pozo-verde-lake",
-        "role": "Laguna Pozo Verde · ориентир озера",
-        "note": "К берегу идите по открытому варианту тропы, указанному в центре заповедника."
+        "role": "Центр Montaña Sagrada",
+        "note": "Узнайте о состоянии отдельных троп и времени возврата. Оставайтесь в пределах открытых участков леса."
       },
       {
         "point": "quesada-termales-del-bosque-entrance",
@@ -278,6 +273,14 @@
           "quesada-visitor-center-car-osm",
           "quesada-thermal-car-osm",
           "quesada-moovit-atlantico-current"
+        ]
+      },
+      {
+        "title": "Посо-Верде пока исключена из плана",
+        "text": "На обзорной странице доступ к озеру назван сезонным. В ответе на вопрос о проходе к Laguna Pozo Verde на странице покупки билета заповедник сообщает о закрытии на неопределённый срок. Не выходите на участок к озеру до прямого подтверждения открытия от Coopelesca. Объявленная дистанция 6,5 км относится к полной сети, включая сезонную часть.",
+        "sources": [
+          "mount-dec12u-msc4",
+          "montana-sagrada-coopelesca"
         ]
       }
     ],
@@ -341,7 +344,9 @@
       "san-jose-quesada-atlantico-bus",
       "ciudad-quesada-market-centre-walk",
       "montana-sagrada-pozo-verde-65",
-      "la-marina-termales-del-bosque-daypass"
+      "la-marina-termales-del-bosque-daypass",
+      "montana-sagrada-canto-aves-26",
+      "montana-sagrada-universal-bosque"
     ]
   }
 }

@@ -13,6 +13,34 @@ import review_social_posts as review
 
 
 class ReviewTest(unittest.TestCase):
+    def test_redacted_place_leads(self):
+        from post_place_leads import PlaceLeads, write_leads
+        post = {"places": []}
+        receipt = ["Instagram", "D0123456789", "2026-12-12", "read", "-", "camping"]
+        lookup = PlaceLeads([
+            {"kind": "place", "id": "camp", "native": "Finca El Árbol · Dota"},
+            {"kind": "trip", "id": "tour", "native": "Finca El Árbol · circuito"},
+            {"kind": "trail", "id": "one", "native": "Cerro Sin Nombre · norte"},
+            {"kind": "trail", "id": "two", "native": "Cerro Sin Nombre · sur"},
+            {"kind": "place", "id": "agency", "native": "Costa Rica Mochilera · paseo"},
+        ])
+        for caption in ["Finca El Arbol!", "#FincaElÁrbol", "@finca_el.arbol", "FINCA—EL—ÁRBOL"]:
+            self.assertEqual(lookup.matches(caption), ["camp"])
+        self.assertEqual(lookup.matches("Finca el arbolito, Cerro Sin Nombre y Costa Rica Mochilera"), [])
+        caption = "Camping en Finca El Árbol. Contacto @outside 123456789"
+        row = lookup.candidate(post, receipt, caption)
+        self.assertEqual(row[3:], ("card", "camp", "camping", "unconfirmed"))
+        self.assertIsNone(lookup.candidate({"places": ["known"]}, receipt, caption))
+        self.assertIsNone(lookup.candidate(post, [*receipt[:3], "unavailable", "-", "-"], None))
+        self.assertEqual(lookup.candidate(post, receipt, "Catarata Los Girasoles")[3], "place")
+        self.assertEqual(lookup.candidate(post, receipt, "camping a la vista")[3], "topic")
+        self.assertIsNone(lookup.candidate(post, [*receipt[:5], "-"], "PLAYA DE"))
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "queue.tsv"
+            write_leads(path, [row])
+            self.assertEqual(path.read_text().splitlines()[1].split("\t"), list(row))
+            self.assertNotRegex(path.read_text(), "outside|Contacto|Árbol")
+
     def test_public_embed_evidence(self):
         from read_native_embeds import CaptionWidget
         from summarize_public_posts import summarize

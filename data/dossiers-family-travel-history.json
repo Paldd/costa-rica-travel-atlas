@@ -266,6 +266,15 @@
           "poas-caprina-host",
           "poas-caprina-nomad-trip"
         ]
+      },
+      {
+        "title": "Подъезд и вода после дождя",
+        "text": "На видео Teletica показана поездка в Сабана-Редонда. В репортаже упоминаются грунтовка, проезд на легковой машине или 4×4, небольшой пруд и душевые. Для автопалатки перед выездом попросите снять последние метры подъезда к выбранной террасе и уточните, не размокла ли площадка.",
+        "sources": [
+          "film-caprina-teletica",
+          "mount-dec12u-foto0",
+          "poas-caprina-host"
+        ]
       }
     ],
     "contacts": [
@@ -291,7 +300,10 @@
       "yoko-poas-caprina-roof-camp-j",
       "poas-caprina-nomad-trip"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "videos": [
+      "mount-dec12u-foto0"
+    ]
   },
   "atenas-prados-private-fire": {
     "stops": [
@@ -551,7 +563,10 @@
       }
     ],
     "track": "sanramon-libertad-camp-host",
-    "nearby": [],
+    "nearby": [
+      "sanramon-salto-victoria-7",
+      "sanramon-roca-vista-fire-camp"
+    ],
     "galleries": [
       "yoko-sanramon-libertad-farm-camp-j",
       "sanramon-libertad-camp-host",

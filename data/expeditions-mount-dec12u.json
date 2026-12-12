@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "lindora-bosque-quetzales-1",
+    "kind": "trip",
+    "title": "В облачный лес и к лодкам за один день",
+    "native": "Lindora · Los Quetzales · lago de Sueños del Bosque",
+    "level": "moderate",
+    "days": 1,
+    "region": "mountains",
+    "activities": [
+      "forest",
+      "hiking",
+      "lake",
+      "boat",
+      "hanging-bridges",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "queta",
+      "mount-dec12u-scmp",
+      "mount-dec12u-su",
+      "mount-dec12u-scd"
+    ],
+    "summary": "Короткая тропа в горах и обед у озера. Вместо длинного похода вся семья может прогуляться у моста и успеть обратно в Линдору к вечеру.",
+    "plan": "Планируйте выезд из Линдоры около 05:30 с запасом на остановки. У поста SINAC выберите получасовую прогулку. Затем спуститесь в долину на заранее согласованный дневной визит в лодж.",
+    "conditions": "Получите согласие лоджа на визит без проживания и на лодку. Дорога туда и обратно занимает больше пяти часов без пауз. Если выезд поздний, выберите одну точку.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Два разных леса за день",
+        "note": "К 08:00 подъезжайте к посту, после прогулки спускайтесь в долину Савегре. В полдень обед, затем лодка или берег. Возвращение запланируйте не позднее середины дня.",
+        "stops": [
+          "los-quetzales",
+          "suenos-bosque-rowboat",
+          "suenos-bosque-bridge-3"
+        ],
+        "points": [
+          "lindora-public-start",
+          "quetzales-entry",
+          "dota-suenos-lodge-area"
+        ],
+        "sources": [
+          "queta",
+          "mount-dec12u-scmp",
+          "mount-dec12u-su",
+          "mount-dec12u-scd"
+        ],
+        "segments": [
+          "dota-u-drive-quetz",
+          "dota-u-drive-down",
+          "dota-u-drive-up"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-bosque-savegre-2",
+    "kind": "trip",
+    "title": "Савегре с детьми · мост, форель и домик на озере",
+    "native": "Lindora · Los Quetzales · San Gerardo de Dota",
+    "level": "easy",
+    "days": 2,
+    "region": "mountains",
+    "activities": [
+      "multi",
+      "forest",
+      "hiking",
+      "lake",
+      "boat",
+      "hanging-bridges",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "queta",
+      "mount-dec12u-scmp",
+      "mount-dec12u-sufam",
+      "mount-dec12u-su",
+      "mount-dec12u-scd"
+    ],
+    "summary": "Спокойные выходные без переезда между гостиницами. В первый день можно сравнить горный лес с долиной Савегре. Утро второго дня полностью свободно от дороги.",
+    "plan": "Забронируйте семейный дом, уточните, какие тропы открыты постояльцам и как записаться на лодку. Длинную прогулку оставьте на утро выезда.",
+    "conditions": "Нужны отдельные условия от SINAC и лоджа. Если ребёнку тяжело на ступенях или высоте, у озера проще остаться на берегу. Вещи и навигацию подготовьте перед отъездом.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Облачный лес и ужин в долине",
+        "note": "Выберите у рейнджера короткий участок или Ojo de Agua. Спуститесь до гостиницы засветло. Посмотрите на форель с берега и договоритесь о лодке.",
+        "stops": [
+          "los-quetzales",
+          "suenos-bosque-savegre-family-stay",
+          "suenos-bosque-rowboat"
+        ],
+        "points": [
+          "lindora-public-start",
+          "quetzales-entry",
+          "dota-suenos-lodge-area"
+        ],
+        "sources": [
+          "queta",
+          "mount-dec12u-scmp",
+          "mount-dec12u-sufam",
+          "mount-dec12u-su"
+        ],
+        "segments": [
+          "dota-u-drive-quetz",
+          "dota-u-drive-down"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро у моста",
+        "note": "Ранний завтрак, короткий выход на мост либо полная тропа, затем лодка при подходящей погоде. После обеда проверьте дорогу и выезжайте домой.",
+        "stops": [
+          "suenos-bosque-bridge-3",
+          "suenos-bosque-rowboat",
+          "suenos-bosque-savegre-family-stay"
+        ],
+        "points": [
+          "dota-suenos-lodge-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-scmp",
+          "mount-dec12u-su",
+          "mount-dec12u-scd"
+        ],
+        "segments": [
+          "dota-u-drive-up"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-selva-madre-suenos-3",
+    "kind": "trip",
+    "title": "Дота · ночь на крыше и ночь у озера",
+    "native": "Lindora · Truchas Selva Madre · Los Quetzales · Sueños del Bosque",
+    "level": "moderate",
+    "days": 3,
+    "region": "mountains",
+    "activities": [
+      "multi",
+      "camping",
+      "rooftent",
+      "fishing",
+      "views",
+      "forest",
+      "hiking",
+      "lake",
+      "boat",
+      "hanging-bridges",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "selva-madre-roof-camp",
+      "selva-madre-local-contact",
+      "selva-madre-point-and-reviews",
+      "selva-madre-los-robles-walk",
+      "queta",
+      "mount-dec12u-scmp",
+      "mount-dec12u-sufam",
+      "mount-dec12u-su",
+      "mount-dec12u-scd"
+    ],
+    "summary": "Три дня с двумя разными ночёвками. Начните с форелевой фермы и палатки на холме. После утра в облачном лесу перенесите вещи в тёплый домик у озера.",
+    "plan": "Согласуйте стоянку в Selva Madre и отдельно домик в Сан-Херардо. После первой ночи оставьте время просушить и убрать палатку. Для второго вечера машина у воды не нужна.",
+    "conditions": "Палатку на крыше предполагается разложить только в Selva Madre. Доступ к рыбалке и правила огня подтвердите заранее. Возьмите тёплый спальник и сухую смену для детей.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Поставить лагерь на холме",
+        "note": "Утром дорога на ферму, заселение и обед. Узнайте стоимость вылова форели и приготовления. К середине дня выберите ровную площадку под автомобиль.",
+        "stops": [
+          "selva-madre-rooftent-trout"
+        ],
+        "points": [
+          "lindora-public-start",
+          "truchas-selva-madre-local"
+        ],
+        "sources": [
+          "selva-madre-roof-camp",
+          "selva-madre-local-contact",
+          "selva-madre-point-and-reviews",
+          "selva-madre-los-robles-walk"
+        ],
+        "segments": [
+          "dota-u-drive-trout"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Из палатки в домик",
+        "note": "После завтрака снимите лагерь. От фермы до парка около 14 км. Погуляйте в высокогорье и спуститесь к лоджу на вторую ночь. Если сборы затянулись, пропустите длинную тропу.",
+        "stops": [
+          "selva-madre-rooftent-trout",
+          "los-quetzales",
+          "suenos-bosque-savegre-family-stay"
+        ],
+        "points": [
+          "truchas-selva-madre-local",
+          "quetzales-entry",
+          "dota-suenos-lodge-area"
+        ],
+        "sources": [
+          "queta",
+          "mount-dec12u-scmp",
+          "mount-dec12u-sufam",
+          "mount-dec12u-su"
+        ],
+        "segments": [
+          "dota-u-drive-bird",
+          "dota-u-drive-down"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Без спешки вдоль озера",
+        "note": "Начните с наблюдения за птицами. Между завтраком и выездом выберите одну активность, лодку или поход к мосту. После обеда возвращайтесь по Ruta 2.",
+        "stops": [
+          "suenos-bosque-rowboat",
+          "suenos-bosque-bridge-3"
+        ],
+        "points": [
+          "dota-suenos-lodge-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-scmp",
+          "mount-dec12u-su",
+          "mount-dec12u-scd"
+        ],
+        "segments": [
+          "dota-u-drive-up"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-don-manuel-bosque-3",
+    "kind": "trip",
+    "title": "Две лагуны Доты · палатка на земле и домик",
+    "native": "Laguna Don Manuel · Los Quetzales · Sueños del Bosque",
+    "level": "moderate",
+    "days": 3,
+    "region": "mountains",
+    "activities": [
+      "multi",
+      "camping",
+      "forest",
+      "hiking",
+      "lake",
+      "boat",
+      "hanging-bridges",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "don-manuel-owner",
+      "don-manuel-report",
+      "queta",
+      "mount-dec12u-scmp",
+      "mount-dec12u-sufam",
+      "mount-dec12u-su",
+      "mount-dec12u-scd"
+    ],
+    "summary": "Ночь у Laguna Don Manuel и ночь в домике ниже по долине. На первой базе можно спокойно пройти берег, на второй есть гребные лодки и небольшой водопад.",
+    "plan": "Спросите про место под наземную палатку на первую ночь. Возьмите непромокаемое дно, сменную одежду и отдельную сумку с сухими вещами для лоджа.",
+    "conditions": "Условия аренды лодки относятся ко второй остановке. Подъезд с палаткой на крыше и личный костёр у Laguna Don Manuel не подтверждены. Запасной вариант на дождь согласуйте заранее.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Берег Laguna Don Manuel",
+        "note": "Доезжайте до согласованного въезда, поставьте палатку до прогулки. Обойдите доступную часть берега и уточните время выезда у хозяев.",
+        "stops": [
+          "laguna-don-manuel-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "don-manuel"
+        ],
+        "sources": [
+          "don-manuel-owner",
+          "don-manuel-report"
+        ],
+        "segments": [
+          "dota-u-drive-don"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Подъём к лесу и спуск на Савегре",
+        "note": "От первой базы до поста парка около 34 км. После короткой тропы сделайте обеденную остановку и оставьте время на заселение у озера.",
+        "stops": [
+          "laguna-don-manuel-camp",
+          "los-quetzales",
+          "suenos-bosque-savegre-family-stay"
+        ],
+        "points": [
+          "don-manuel",
+          "quetzales-entry",
+          "dota-suenos-lodge-area"
+        ],
+        "sources": [
+          "queta",
+          "mount-dec12u-scmp",
+          "mount-dec12u-sufam",
+          "mount-dec12u-su"
+        ],
+        "segments": [
+          "dota-u-drive-quet",
+          "dota-u-drive-down"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Без спешки вдоль озера",
+        "note": "Начните с наблюдения за птицами. Между завтраком и выездом выберите одну активность, лодку или поход к мосту. После обеда возвращайтесь по Ruta 2.",
+        "stops": [
+          "suenos-bosque-rowboat",
+          "suenos-bosque-bridge-3"
+        ],
+        "points": [
+          "dota-suenos-lodge-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-scmp",
+          "mount-dec12u-su",
+          "mount-dec12u-scd"
+        ],
+        "segments": [
+          "dota-u-drive-up"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-cangreja-cacao-day",
+    "kind": "trip",
+    "title": "Мастаталь с детьми · шоколад и короткая лесная петля",
+    "native": "Lindora · La Iguana Chocolate · Plinia",
+    "level": "moderate",
+    "days": 1,
+    "region": "central",
+    "activities": [
+      "hiking",
+      "forest",
+      "cafe",
+      "river"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "mount-dec12u-cang0",
+      "mount-dec12u-ig1",
+      "mount-dec12u-chof",
+      "mount-dec12u-chot",
+      "puriscal-la-cangreja-sinac"
+    ],
+    "summary": "Семейный день в Пурискале с главным событием на ферме какао. На обратном пути при раннем финише можно зайти в парк Ла-Кангреха на короткую прогулку.",
+    "plan": "Выезжайте около 06:30. Проедьте мимо входа в парк на экскурсию к 10:00. Завершение около 12:30. Согласуйте быстрый обед или возьмите свой перекус, если хотите успеть на тропу.",
+    "conditions": "Подходит с понедельника по субботу после подтверждения экскурсии. В парк пускают до 14:00, выход до 16:00. При задержке пропустите парк, длинный Río Negro сюда не помещается.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Мастерская и лес на обратном пути",
+        "note": "От поворота близ парка до фермы около 10 км в одну сторону. Узнайте условия посещения Plinia по дороге туда. Вернитесь на пост до окончания входа и согласуйте короткую петлю.",
+        "stops": [
+          "mastatal-iguana-chocolate",
+          "puriscal-plinia-loop"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-cangreja-station",
+          "mastatal-iguana-farm"
+        ],
+        "sources": [
+          "mount-dec12u-cang0",
+          "mount-dec12u-ig1",
+          "mount-dec12u-chof",
+          "mount-dec12u-chot",
+          "puriscal-la-cangreja-sinac"
+        ],
+        "segments": [
+          "dota-u-drive-puris",
+          "dota-u-drive-choc",
+          "dota-u-drive-returnch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-zapaton-rey-day",
+    "kind": "trip",
+    "title": "Сапатон из Линдоры · две каскадные чаши за день",
+    "native": "Lindora · Puriscal · Zapatón · El Rey y La Princesa",
+    "level": "moderate",
+    "days": 1,
+    "region": "central",
+    "activities": [
+      "hiking",
+      "views",
+      "waterfall",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "mount-dec12u-cang0",
+      "mount-dec12u-reyc",
+      "mount-dec12u-rey1",
+      "sinac-community-rancho-quemado",
+      "mount-dec12u-zblog"
+    ],
+    "summary": "Поездка с проводником местной общины. Начните с завтрака у хозяев, выберите подходящую длину спуска и оставьте обед на обратную дорогу.",
+    "plan": "Согласуйте раннюю встречу, выезжайте примерно за три часа до неё. Следуйте по Ruta 239 через пост La Cangreja. Перед последними километрами к тропе дождитесь гида.",
+    "conditions": "Карта рассчитана до ориентира в посёлке. Трансфер к водопадам согласовывается отдельно. Если с детьми не укладываетесь в световой день, выбирайте ночёвку.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Встреча в общине и водопады",
+        "note": "За постом парка держитесь маршрута, который пришлёт проводник. Отведите запас на пешую часть, подъём после обеда и возвращение через Пурискаль.",
+        "stops": [
+          "zapaton-rey-princesa"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-cangreja-station",
+          "zapaton-church"
+        ],
+        "sources": [
+          "mount-dec12u-cang0",
+          "mount-dec12u-reyc",
+          "mount-dec12u-rey1",
+          "sinac-community-rancho-quemado",
+          "mount-dec12u-zblog"
+        ],
+        "segments": [
+          "dota-u-drive-puris",
+          "dota-u-drive-zvisit",
+          "dota-u-drive-zhome"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-zapaton-rey-cacao-2",
+    "kind": "trip",
+    "title": "Сапатон и Мастаталь · водопады, ночлег в общине и какао",
+    "native": "Zapatón · El Rey · La Iguana Chocolate",
+    "level": "moderate",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "waterfall",
+      "forest",
+      "cafe",
+      "hiking",
+      "views"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "confirm"
+    ],
+    "sources": [
+      "mount-dec12u-cang0",
+      "mount-dec12u-reyc",
+      "mount-dec12u-rey1",
+      "sinac-community-rancho-quemado",
+      "mount-dec12u-ig1",
+      "mount-dec12u-chot",
+      "mount-dec12u-chof"
+    ],
+    "summary": "Два дня в гостях у местных семей. В первый день прогулка к водопадам с проводником из Сапатона. На второй можно сделать шоколад своими руками в Мастатале.",
+    "plan": "Начните с доступной даты утренней мастерской. Накануне запросите ночлег, завтрак и встречу у команды водопадов. До выезда уточните, какой именно вариант проживания предлагают.",
+    "conditions": "Подходит, например, для пятницы и субботы. На воскресное утро ферма стандартный тур не обещает. Ночёвку с машиной и костёр в Сапатоне не предполагаем.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Два водопада и вечер на месте",
+        "note": "После встречи уточните, на чём добраться до начала тропы. Пройдите доступную часть с проводником, пообедайте и заселитесь до темноты.",
+        "stops": [
+          "zapaton-rey-princesa"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-cangreja-station",
+          "zapaton-church"
+        ],
+        "sources": [
+          "mount-dec12u-cang0",
+          "mount-dec12u-reyc",
+          "mount-dec12u-rey1",
+          "sinac-community-rancho-quemado"
+        ],
+        "segments": [
+          "dota-u-drive-puris",
+          "dota-u-drive-zvisit"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на плантации",
+        "note": "Заранее договоритесь о завтраке. До фермы примерно полчаса без остановок и задержек. Выйдите из дома с запасом к 10:00, после мастерской пообедайте и возвращайтесь через парк.",
+        "stops": [
+          "mastatal-iguana-chocolate"
+        ],
+        "points": [
+          "zapaton-church",
+          "mastatal-iguana-farm",
+          "la-cangreja-station",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-ig1",
+          "mount-dec12u-cang0",
+          "mount-dec12u-chot",
+          "mount-dec12u-chof"
+        ],
+        "segments": [
+          "dota-u-drive-izg",
+          "dota-u-drive-returnch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-la-cangreja-mastatal-4",
+    "kind": "trip",
+    "title": "Четыре дня в Мастатале · ферма, ручьи и лес",
+    "native": "Rancho Mastatal · La Cangreja · La Iguana Chocolate",
+    "level": "hard",
+    "days": 4,
+    "region": "central",
+    "activities": [
+      "multi",
+      "forest",
+      "hiking",
+      "river",
+      "cafe",
+      "wildlife"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "mount-dec12u-cang0",
+      "mastatal-rancho-tours-owner",
+      "mastatal-rancho-stay-faq",
+      "mount-dec12u-rma",
+      "mastatal-rancho-hikes-owner",
+      "puriscal-la-cangreja-sinac",
+      "mount-dec12u-ig1",
+      "mount-dec12u-chot",
+      "mount-dec12u-chof"
+    ],
+    "summary": "Три ночи на одной ферме и отдельный день на линейный переход с гидом. Это позволяет утром выйти в лес без долгой дороги из столицы и к вечеру вернуться на ту же базу.",
+    "plan": "Согласуйте три ночи у ранчо, проводника и доставку к началу тропы. Для мастерской удобно начать поездку в четверг, тогда третий день приходится на субботу.",
+    "conditions": "Переход с тремя ручьями зависит от уровня воды. Транспорт к началу перехода и путь через лес в автомобильную линию не включены. При высокой воде замените переход прогулкой на ферме.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Прибытие и знакомство с фермой",
+        "note": "Езжайте через пост La Cangreja. После заселения устройте короткую экскурсию по хозяйству, проверьте условия завтрашнего выхода.",
+        "stops": [
+          "mastatal-rancho-cabin",
+          "rancho-mastatal-permaculture-tour"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-cangreja-station",
+          "mastatal-rancho-reception"
+        ],
+        "sources": [
+          "mount-dec12u-cang0",
+          "mastatal-rancho-tours-owner",
+          "mastatal-rancho-stay-faq",
+          "mount-dec12u-rma"
+        ],
+        "segments": [
+          "dota-u-drive-puris",
+          "dota-u-drive-rancho"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Пять часов с проводником",
+        "note": "Оставьте машину на базе. По согласованию с ранчо доберитесь к посту парка. Подтвердите маршрут у сотрудников и возвращайтесь пешком только вместе с гидом.",
+        "stops": [
+          "mastatal-la-cangreja-crossing",
+          "mastatal-rancho-cabin"
+        ],
+        "points": [
+          "la-cangreja-station",
+          "mastatal-rancho-reception"
+        ],
+        "sources": [
+          "mastatal-rancho-hikes-owner",
+          "puriscal-la-cangreja-sinac",
+          "mount-dec12u-rma"
+        ],
+        "segments": []
+      },
+      {
+        "day": 3,
+        "title": "Знакомство с какао",
+        "note": "После завтрака короткий переезд на La Iguana. Экскурсия с 10:00, потом обед и обратно на ранчо. Оставьте вторую половину дня для отдыха.",
+        "stops": [
+          "mastatal-iguana-chocolate",
+          "mastatal-rancho-cabin"
+        ],
+        "points": [
+          "mastatal-rancho-reception",
+          "mastatal-iguana-farm"
+        ],
+        "sources": [
+          "mount-dec12u-ig1",
+          "mastatal-rancho-tours-owner",
+          "mount-dec12u-chot",
+          "mount-dec12u-chof",
+          "mount-dec12u-rma"
+        ],
+        "segments": [
+          "dota-u-drive-finca",
+          "dota-u-drive-chma"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Выезд через Пурискаль",
+        "note": "После сдачи домика возвращайтесь той же дорогой. По времени и состоянию троп можно добавить короткий круг у входа в парк.",
+        "stops": [
+          "mastatal-rancho-cabin",
+          "puriscal-plinia-loop"
+        ],
+        "points": [
+          "mastatal-rancho-reception",
+          "la-cangreja-station",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-cang0",
+          "puriscal-la-cangreja-sinac",
+          "mount-dec12u-rma"
+        ],
+        "segments": [
+          "dota-u-drive-mastret"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-zapaton-gemelas-2",
+    "kind": "trip",
+    "title": "Лас-Хемелас · ночёвка перед походом на 16 км",
+    "native": "Zapatón · Catarata Las Gemelas · 16 km",
+    "level": "hard",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "hiking",
+      "waterfall",
+      "forest",
+      "river"
+    ],
+    "audience": [
+      "friends",
+      "mens",
+      "family-adults"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "confirm"
+    ],
+    "sources": [
+      "mount-dec12u-cang0",
+      "mount-dec12u-reyc",
+      "mount-dec12u-gm",
+      "sinac-community-rancho-quemado"
+    ],
+    "summary": "Вечер на территории общины и полный день на пеший маршрут для компании от четырёх подготовленных взрослых. В первый день не нужно совмещать длинный переезд и спуск к воде.",
+    "plan": "Получите подтверждение ночлега и раннего завтрака. Вечером согласуйте время старта, продолжительность и возможность ещё одной ночи в случае позднего возвращения.",
+    "conditions": "Оставьте запасной день. Если гид ожидает поздний финиш, продлите проживание и отложите дорогу домой. Карта не содержит пешеходного трека внутри территории.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Добраться до базы до темноты",
+        "note": "Держитесь старой дороги через Пурискаль. На месте проверьте обувь, запас еды, воду и условия выхода с гидом.",
+        "stops": [
+          "zapaton-las-gemelas-16"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-cangreja-station",
+          "zapaton-church"
+        ],
+        "sources": [
+          "mount-dec12u-cang0",
+          "mount-dec12u-reyc",
+          "mount-dec12u-gm",
+          "sinac-community-rancho-quemado"
+        ],
+        "segments": [
+          "dota-u-drive-puris",
+          "dota-u-drive-zvisit"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Длинный день с гидом",
+        "note": "Выйдите в согласованное время. До старта определите момент разворота с учётом погоды и возвращения к машине. Дорога до Линдоры займёт ещё около двух с половиной часов без остановок.",
+        "stops": [
+          "zapaton-las-gemelas-16"
+        ],
+        "points": [
+          "zapaton-church",
+          "la-cangreja-station",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-reyc",
+          "mount-dec12u-gm",
+          "sinac-community-rancho-quemado"
+        ],
+        "segments": [
+          "dota-u-drive-zhome"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-victoria-ambar-day",
+    "kind": "trip",
+    "title": "Пьедадес-Сур · водопад утром и кофе в саду",
+    "native": "El Socorro · Salto La Victoria · Capilla Ámbar",
+    "level": "hard",
+    "days": 1,
+    "region": "central",
+    "activities": [
+      "hiking",
+      "waterfall",
+      "coffee",
+      "cafe",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "mount-dec12u-vit0",
+      "capilla-ambar-spaces",
+      "mount-dec12u-slv",
+      "mount-dec12u-vit1",
+      "capilla-ambar-contact"
+    ],
+    "summary": "Выезд на один день из Линдоры. Сначала самый трудоёмкий участок, семикилометровый поход к водопаду и обратно, затем спокойная остановка в саду Capilla Ámbar.",
+    "plan": "Договоритесь о раннем старте у владельца водопада. От ворот до часовни по дороге около 11 км. Выбирайте посещение без жёсткой привязки ко времени, чтобы спокойно закончить подъём.",
+    "conditions": "Пин водопада из старого полевого отчёта. Запросите окончательную точку встречи. Если возвращение затянулось, откажитесь от второй остановки.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Спуск с гидом и остановка на кофе",
+        "note": "Возьмите запас воды и сухую одежду в машину. Пройдите пешую часть с гидом. После обеда уточните часы работы сада и возвращайтесь домой через Пьедадес-Сур.",
+        "stops": [
+          "sanramon-salto-victoria-7",
+          "sanramon-capilla-ambar-coffee"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sanramon-la-victoria-road",
+          "capilla-ambar-main"
+        ],
+        "sources": [
+          "mount-dec12u-vit0",
+          "capilla-ambar-spaces",
+          "mount-dec12u-slv",
+          "mount-dec12u-vit1",
+          "capilla-ambar-contact"
+        ],
+        "segments": [
+          "dota-u-drive-vista",
+          "dota-u-drive-sal",
+          "dota-u-drive-cafe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-roca-victoria-2",
+    "kind": "trip",
+    "title": "Roca Vista · палатка у гор и поход к Ла-Виктории",
+    "native": "Lindora · Capilla Ámbar · Roca Vista · Salto La Victoria",
+    "level": "hard",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "campfire",
+      "coffee",
+      "views",
+      "hiking",
+      "waterfall",
+      "forest"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "capilla-ambar-spaces",
+      "sanramon-roca-vista-camp-field",
+      "capilla-ambar-contact",
+      "mount-dec12u-vit0",
+      "mount-dec12u-slv",
+      "mount-dec12u-vit1"
+    ],
+    "summary": "Вечер на видовой стоянке у Сан-Рамона и отдельное утро на тропе к водопаду. До ориентира у водопада от лагеря около 6,4 км по дороге.",
+    "plan": "Один запрос сделайте в лагерь на место с костровой зоной, второй хозяину водопада на прогулку. В первый день заезжайте через Capilla Ámbar, на второй выезжайте из лагеря рано.",
+    "conditions": "Уточните грунтовый подъезд после дождя. Для машины с палаткой на крыше нужен отдельный ответ Roca Vista. У самого водопада ночёвка не предусмотрена.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Сад, кофе и лагерь",
+        "note": "После прогулки по саду короткий переезд на площадку Roca Vista. Засветло проверьте, где оставить машину, место под тент и где можно разжечь огонь.",
+        "stops": [
+          "sanramon-capilla-ambar-coffee",
+          "sanramon-roca-vista-fire-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "capilla-ambar-main",
+          "sanramon-roca-vista-entry"
+        ],
+        "sources": [
+          "capilla-ambar-spaces",
+          "sanramon-roca-vista-camp-field",
+          "capilla-ambar-contact"
+        ],
+        "segments": [
+          "dota-u-drive-caph",
+          "dota-u-drive-slope"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Эль-Сокорро и обратная дорога",
+        "note": "Снимите лагерь до встречи с гидом, проверьте пин ворот. Утренний спуск требует запаса сил на обратный подъём. После похода переоденьтесь и возвращайтесь в Линдору.",
+        "stops": [
+          "sanramon-roca-vista-fire-camp",
+          "sanramon-salto-victoria-7"
+        ],
+        "points": [
+          "sanramon-roca-vista-entry",
+          "sanramon-la-victoria-road",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-vit0",
+          "mount-dec12u-slv",
+          "mount-dec12u-vit1"
+        ],
+        "segments": [
+          "dota-u-drive-salto",
+          "dota-u-drive-home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-sanramon-ebike-victoria-3",
+    "kind": "trip",
+    "title": "Сан-Рамон · e‑MTB на 49 км и два вечера в палатке",
+    "native": "San Ramón · Piedades Sur · Roca Vista · Salto La Victoria",
+    "level": "hard",
+    "days": 3,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "campfire",
+      "ebike",
+      "cycling",
+      "mtb",
+      "gravel",
+      "views",
+      "hiking",
+      "waterfall"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "ebike-san-ramon-2024-field",
+      "sanramon-roca-vista-camp-field",
+      "san-ramon-muni-aventura",
+      "osm-cr-points",
+      "mount-dec12u-vit0",
+      "mount-dec12u-slv",
+      "mount-dec12u-vit1"
+    ],
+    "summary": "Три дня для тренированной компании. Первый день займёт веломаршрут по холмам. Второй оставьте на отдых у лагеря, в третий спуститесь к водопаду с проводником.",
+    "plan": "Проверьте трек и оставьте автомобиль на согласованной парковке у старта. До выезда запросите место на две ночи и время, до которого успеете въехать после тренировки.",
+    "conditions": "Дорога до лагеря и пин у водопада рассчитаны для автомобиля. Велосипедный трек хранится в карточке первого дня. При задержке сократите тренировку, чтобы успеть поставить палатку до темноты.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Сан-Рамона на 48,81 км",
+        "note": "Рано утром доберитесь до города. Для поездки используйте трек автора. После возврата к машине закрепите велосипеды и проедьте ещё около 13 км до лагеря.",
+        "stops": [
+          "san-ramon-piedades-sur-ebike-49",
+          "sanramon-roca-vista-fire-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "san-ramon-central-area",
+          "sanramon-roca-vista-entry"
+        ],
+        "sources": [
+          "ebike-san-ramon-2024-field",
+          "sanramon-roca-vista-camp-field",
+          "san-ramon-muni-aventura",
+          "osm-cr-points"
+        ],
+        "segments": [
+          "dota-u-drive-ramon",
+          "dota-u-drive-rocas"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "День запаса у лагеря",
+        "note": "Дайте ногам отдохнуть. Попросите показать короткие тропы и смотровую. Просушите снаряжение и согласуйте завтрашнюю встречу в Эль-Сокорро.",
+        "stops": [
+          "sanramon-roca-vista-fire-camp"
+        ],
+        "points": [
+          "sanramon-roca-vista-entry"
+        ],
+        "sources": [
+          "sanramon-roca-vista-camp-field"
+        ],
+        "segments": []
+      },
+      {
+        "day": 3,
+        "title": "Эль-Сокорро и обратная дорога",
+        "note": "Снимите лагерь до встречи с гидом, проверьте пин ворот. Утренний спуск требует запаса сил на обратный подъём. После похода переоденьтесь и возвращайтесь в Линдору.",
+        "stops": [
+          "sanramon-roca-vista-fire-camp",
+          "sanramon-salto-victoria-7"
+        ],
+        "points": [
+          "sanramon-roca-vista-entry",
+          "sanramon-la-victoria-road",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-vit0",
+          "mount-dec12u-slv",
+          "mount-dec12u-vit1"
+        ],
+        "segments": [
+          "dota-u-drive-salto",
+          "dota-u-drive-home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-quijote-pochotel-roof-2",
+    "kind": "trip",
+    "title": "Атирро с детьми · Quijote днём, палатка на крыше вечером",
+    "native": "Lindora · Finca Quijote · Pochotel Sitio Mata",
+    "level": "moderate",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "views",
+      "river",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "quijote-camping-cr",
+      "pochotel-camp-guide-f",
+      "mount-dec12u-soc248",
+      "quijote-camping-guide"
+    ],
+    "summary": "Финка с панорамой и короткими прогулками, затем выезд на отдельную площадку, где в справочнике прямо указаны автопалатки. Между ними около 13 км дороги.",
+    "plan": "За два дня свяжитесь с обеими базами. Днём выбирайте ранчо или берег у Quijote. До середины дня отправляйтесь в Pochotel, чтобы засветло проверить грунт и поставить машину.",
+    "conditions": "Костровая зона у лагеря есть, личный очаг по этим данным не гарантирован. При сильном дожде согласуйте другой заезд или вариант проживания у хозяев до выезда.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "По тропам финки и к лагерю",
+        "note": "Сначала согласованная дневная прогулка. Уточните правила пикника и не оставляйте детей у воды без присмотра. После обеда переезд к назначенному въезду Pochotel.",
+        "stops": [
+          "atirro-quijote-picnic",
+          "pochotel-sitio-mata-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "quijote-lookout-camping",
+          "pochotel-sitio-mata"
+        ],
+        "sources": [
+          "quijote-camping-cr",
+          "pochotel-camp-guide-f",
+          "mount-dec12u-soc248",
+          "quijote-camping-guide"
+        ],
+        "segments": [
+          "dota-u-drive-fincaq",
+          "dota-u-drive-tapir"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро без будильника",
+        "note": "Уточните у хозяев, где погулять на территории. Просушите палатку и уберите мусор. Возвращайтесь в сторону Картаго с запасом на трафик.",
+        "stops": [
+          "pochotel-sitio-mata-camp"
+        ],
+        "points": [
+          "pochotel-sitio-mata",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "pochotel-camp-guide-f"
+        ],
+        "segments": [
+          "dota-u-drive-casa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-quijote-gravel-2",
+    "kind": "trip",
+    "title": "Пехибайе · палатка на финке и 32,6 км на велосипеде",
+    "native": "Finca Quijote · La Suiza · Atirro · Pejibaye",
+    "level": "moderate",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "hiking",
+      "gravel",
+      "road-bike",
+      "cycling",
+      "ebike",
+      "views",
+      "river"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "quijote-camping-cr",
+      "quijote-camping-guide",
+      "mount-dec12u-soc248",
+      "atirro-bike-corridor-osm",
+      "atirro-place-map",
+      "atirro-bike-countryside",
+      "atirro-camino-stage7",
+      "ebiking-turrialba-day-tour",
+      "cr-law-10651-pedelec"
+    ],
+    "summary": "Два дня с наземной палаткой у Атирро. В первый день можно посмотреть территорию финки, во второй пройти вдоль долины на велосипеде туда и обратно.",
+    "plan": "Ночуйте на финке, а утром после сборов доезжайте с велосипедами до Ла-Суисы. Отдельно согласуйте парковку и подвоз из Пехибайе, если хотите проехать только 16,3 км.",
+    "conditions": "Велоучасток проходит по дорогам с машинами. Условия доступа на электровелосипеде и прокат уточняйте заранее. На финке разрешение на палатку на крыше отдельно не подтверждено.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Вечер на смотровой",
+        "note": "Приезжайте днём. Перед установкой наземной палатки попросите показать ранчо, душ и решётку. Оставьте время на короткую тропу.",
+        "stops": [
+          "atirro-quijote-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "quijote-lookout-camping"
+        ],
+        "sources": [
+          "quijote-camping-cr",
+          "quijote-camping-guide",
+          "mount-dec12u-soc248"
+        ],
+        "segments": [
+          "dota-u-drive-fincaq"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Старт из Ла-Суисы",
+        "note": "До городского ориентира около 14 км машиной. Поезжайте на велосипедах в сторону Атирро, дальше к Пехибайе. Согласуйте возврат к машине до старта, затем отправляйтесь в Линдору.",
+        "stops": [
+          "la-suiza-atirro-pejibaye-pedelec-16"
+        ],
+        "points": [
+          "quijote-lookout-camping",
+          "la-suiza",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "atirro-bike-corridor-osm",
+          "atirro-place-map",
+          "atirro-bike-countryside",
+          "atirro-camino-stage7",
+          "ebiking-turrialba-day-tour",
+          "cr-law-10651-pedelec"
+        ],
+        "segments": [
+          "dota-u-drive-gravel",
+          "dota-u-drive-finish"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-pochotel-pedal-quijote-3",
+    "kind": "trip",
+    "title": "Ситио-Мата · две ночи на крыше и велодень в долине",
+    "native": "Pochotel · La Suiza · Pejibaye · Finca Quijote",
+    "level": "moderate",
+    "days": 3,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "cycling",
+      "ebike",
+      "gravel",
+      "road-bike",
+      "river",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "pochotel-camp-guide-f",
+      "atirro-bike-corridor-osm",
+      "atirro-place-map",
+      "atirro-bike-countryside",
+      "atirro-camino-stage7",
+      "ebiking-turrialba-day-tour",
+      "cr-law-10651-pedelec",
+      "quijote-camping-cr",
+      "quijote-camping-guide",
+      "mount-dec12u-soc248"
+    ],
+    "summary": "Три дня с одной базой. Пятницу можно оставить на дорогу и установку лагеря, субботу посвятить веломаршруту, воскресенье провести у панорамного ранчо на финке.",
+    "plan": "Забронируйте одну и ту же площадку на две ночи. Если автопалатка едет вместе с машиной, в субботу её придётся сложить и развернуть повторно. Заранее уточните, как сохранить место.",
+    "conditions": "Спросите у хозяев, где хранить велосипеды и можно ли подключить своё зарядное устройство для e-bike. Для детей без опыта на дороге выберите прогулку с одним взрослым вместо выезда в трафик.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Выезд к Ситио-Мата",
+        "note": "Уточните фактический въезд и время прибытия. До темноты разложите автопалатку, пройдитесь по полю и осмотрите костровую площадку.",
+        "stops": [
+          "pochotel-sitio-mata-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "pochotel-sitio-mata"
+        ],
+        "sources": [
+          "pochotel-camp-guide-f"
+        ],
+        "segments": [
+          "dota-u-drive-turr"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Велодень туда и обратно",
+        "note": "Соберите лестницу и палатку. Переезд к Ла-Суисе около 7 км. Оставьте автомобиль в разрешённом месте, пройдите выбранную дистанцию и на машине вернитесь в лагерь.",
+        "stops": [
+          "la-suiza-atirro-pejibaye-pedelec-16",
+          "pochotel-sitio-mata-camp"
+        ],
+        "points": [
+          "pochotel-sitio-mata",
+          "la-suiza"
+        ],
+        "sources": [
+          "atirro-bike-corridor-osm",
+          "pochotel-camp-guide-f",
+          "atirro-place-map",
+          "atirro-bike-countryside",
+          "atirro-camino-stage7",
+          "ebiking-turrialba-day-tour",
+          "cr-law-10651-pedelec"
+        ],
+        "segments": [
+          "dota-u-drive-bici",
+          "dota-u-drive-vuelta"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Финка без второй брони на ночь",
+        "note": "Выезжайте с вещами к Quijote. Там только дневная программа по записи, после обеда прямой путь через Картаго домой.",
+        "stops": [
+          "atirro-quijote-picnic"
+        ],
+        "points": [
+          "pochotel-sitio-mata",
+          "quijote-lookout-camping",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "quijote-camping-cr",
+          "quijote-camping-guide",
+          "mount-dec12u-soc248"
+        ],
+        "segments": [
+          "dota-u-drive-posada",
+          "dota-u-drive-qret"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-barva-tent-crater-2",
+    "kind": "trip",
+    "title": "С палаткой у вулкана Барва · два дня в лесу",
+    "native": "Lindora · Sacramento · Sector Volcán Barva",
+    "level": "moderate",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "forest",
+      "hiking",
+      "volcano",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "mount-dec12u-barway",
+      "mount-dec12u-barcontact",
+      "braulio",
+      "mount-dec12u-barks"
+    ],
+    "summary": "Близкий к Линдоре вариант с наземной палаткой. Приезжайте в субботу задолго до закрытия въезда, а утро воскресенья оставьте под кратерную лагуну.",
+    "plan": "Начните с подтверждения ночи через Cruz Roja и покупки билета. Возьмите снаряжение для холода и дождя. Договоритесь, где оставить машину, во сколько свернуть лагерь и что будет открыто утром.",
+    "conditions": "Линия доходит до поста национального парка. Время в пути без учёта состояния последних километров. При закрытии въезда отложите выезд. Разрешение на автопалатку и открытый огонь не подтверждено.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Приехать до 15:00",
+        "note": "Отправляйтесь утром через Пасо-Льяно и Сакраменто. Зарегистрируйтесь у поста, уточните площадку, поставьте палатку и пройдите короткий открытый участок тропы.",
+        "stops": [
+          "braulio-barva-forest-camp",
+          "braulio-barva"
+        ],
+        "points": [
+          "lindora-public-start",
+          "barva-paso-llano",
+          "sacramento-waypoint",
+          "barva-sinac-station"
+        ],
+        "sources": [
+          "mount-dec12u-barway",
+          "mount-dec12u-barcontact",
+          "braulio",
+          "mount-dec12u-barks"
+        ],
+        "segments": [
+          "dota-u-drive-heredpt"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Тропа к лагуне и домой",
+        "note": "Сверните лагерь в оговорённое время. Уточните, открыт ли Sendero Laguna Barva. Заранее договоритесь о развороте на случай тумана. Возвращайтесь к машине и спускайтесь в светлое время.",
+        "stops": [
+          "braulio-barva",
+          "braulio-barva-forest-camp"
+        ],
+        "points": [
+          "barva-sinac-station",
+          "sacramento-waypoint",
+          "barva-paso-llano",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mount-dec12u-barway",
+          "mount-dec12u-barcontact",
+          "braulio"
+        ],
+        "segments": [
+          "dota-u-drive-barretpt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-barva-crater-bike-2",
+    "kind": "trip",
+    "title": "Барва · пешком у кратера, с палаткой и на e‑MTB ниже",
+    "native": "Lindora · Volcán Barva · Adventure Park Barva",
+    "level": "moderate",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "multi",
+      "camping",
+      "campfire",
+      "hiking",
+      "volcano",
+      "ebike",
+      "cycling",
+      "mtb",
+      "forest"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "mount-dec12u-barway",
+      "barva-ap-camp-official",
+      "braulio",
+      "adventure-bike",
+      "adventure-park",
+      "adventure-directions",
+      "barva-ride-green-emtb",
+      "barva-trailforks-emtb",
+      "barva-emtb-enduro-video",
+      "cr-singletrack-riders",
+      "field-dec12n-ridegreenprice",
+      "field-dec12n-ridegreensite",
+      "barva-ap-mtb-loop-report"
+    ],
+    "summary": "Утром прогулка в национальном парке. К вечеру спуск в отдельный частный лагерь. На следующий день можно покататься с инструктором на трассах Adventure Park.",
+    "plan": "Уточните четыре вещи до выезда из Линдоры. Нужны открытый подъезд к вулкану, билет SINAC, площадка для палатки в Adventure Park и договорённость о велосипеде нужного размера.",
+    "conditions": "От поста национального парка до частного лагеря около 9,4 км по горной дороге. Велосипедная программа только в Adventure Park. Наличие проката уточняйте отдельно у гида.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Утро у кратера и спуск к палаткам",
+        "note": "Приезжайте к открытию и оставьте велосипеды в согласованном месте. После прогулки спуститесь в частный парк через Сакраменто. Закончите установку лагеря до вечера.",
+        "stops": [
+          "braulio-barva",
+          "barva-adventure-4x4-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "barva-paso-llano",
+          "sacramento-waypoint",
+          "barva-sinac-station",
+          "adventure-park-entry"
+        ],
+        "sources": [
+          "mount-dec12u-barway",
+          "barva-ap-camp-official",
+          "braulio"
+        ],
+        "segments": [
+          "dota-u-drive-heredpt",
+          "dota-u-drive-barnpt"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Подобрать трассу по опыту",
+        "note": "После сборов лагеря встретитесь с инструктором. Начните с короткого круга. Проверьте заряд, тормоза, шлем и состояние грунта. При сильном дожде отмените катание.",
+        "stops": [
+          "barva-adventure-emtb-guided",
+          "barva-adventure-mtb-5"
+        ],
+        "points": [
+          "adventure-park-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "barva-ap-camp-official",
+          "adventure-bike",
+          "adventure-park",
+          "adventure-directions",
+          "barva-ride-green-emtb",
+          "barva-trailforks-emtb",
+          "barva-emtb-enduro-video",
+          "cr-singletrack-riders",
+          "field-dec12n-ridegreenprice",
+          "field-dec12n-ridegreensite",
+          "barva-ap-mtb-loop-report"
+        ],
+        "segments": [
+          "dota-u-drive-apret"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-montana-sagrada-zarcero-1",
+    "kind": "trip",
+    "title": "Семейный день · птичьи тропы и зелёные фигуры Сарсеро",
+    "native": "Lindora · Montaña Sagrada · Parque Francisco Alvarado",
+    "level": "easy",
+    "days": 1,
+    "region": "north",
+    "activities": [
+      "hiking",
+      "forest",
+      "cafe",
+      "wildlife",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "montana-sagrada-operator-pin",
+      "zarcero-park-muni",
+      "mount-dec12u-msc4",
+      "mount-dec12u-msc2",
+      "montana-sagrada-coopelesca"
+    ],
+    "summary": "Сначала лесная прогулка у центра Montaña Sagrada, после обеда сад с зелёными арками в Сарсеро. Для малыша оставьте только Universal, со старшими можно добавить тропу Canto de las Aves.",
+    "plan": "Отправляйтесь после рассвета. Перед выходом из машины выберите одну тропу вместе с сотрудником центра. После прогулки и обеда заложите около 50 минут на переезд в Сарсеро.",
+    "conditions": "План подходит со вторника по воскресенье. К лагуне не идём. Дорога туда и обратно с остановкой в Сарсеро занимает примерно четыре часа без пробок. В дождь сократите лесную часть.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Под навес леса, затем к саду",
+        "note": "Проверьте доступность троп на ресепшене, оформите обычные билеты или день с обедом. Возьмите флиски и дождевики. В Сарсеро остановитесь у площади для короткой прогулки и возвращайтесь до сумерек.",
+        "stops": [
+          "montana-sagrada-universal-bosque",
+          "montana-sagrada-canto-aves-26",
+          "zarcero-parque-topiarios"
+        ],
+        "points": [
+          "lindora-public-start",
+          "montana-sagrada-visitor-center",
+          "zarcero-central-park"
+        ],
+        "sources": [
+          "montana-sagrada-operator-pin",
+          "zarcero-park-muni",
+          "mount-dec12u-msc4",
+          "mount-dec12u-msc2",
+          "montana-sagrada-coopelesca"
+        ],
+        "segments": [
+          "dota-u-drive-mont",
+          "dota-u-drive-zed",
+          "dota-u-drive-zcl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boquete-baru-senderismo-dec26",
+    "kind": "event",
+    "region": "chiriqui-highlands",
+    "title": "Коста-Рика и Панама · три дня с восхождением на Бару",
+    "native": "Senderismo Costa Rica · Boquete y Volcán Barú",
+    "level": "hard",
+    "days": 3,
+    "activities": [
+      "border",
+      "volcano",
+      "summit",
+      "hiking",
+      "views",
+      "multi"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "ig-depth-ddclnujea0m",
+      "senderismo-terms-contact",
+      "pa-baru-park-tourism",
+      "pa-baru-camiseta-register",
+      "frontier-pa-tourist-faq"
+    ],
+    "summary": "В афише на 26–28 декабря 2026 года указаны три дня и две ночи с проживанием в Бокете, транспортом и выходом к рассвету с проводником. Точная тропа и время старта не опубликованы.",
+    "plan": "До брони выясните город отправления, переход границы, тип подъёма, место ночёвок и время отдыха после восхождения. Назовите гражданство всех участников и проверьте документы для въезда и возвращения.",
+    "conditions": "Запись, цена и доступ в парк требуют подтверждения. Указатели карты относятся к Бокете и вершине. Самостоятельный ночной трек и подъём на личном 4×4 здесь не предлагаются.",
+    "distance": null,
+    "countries": [
+      "cr",
+      "pa"
+    ],
+    "regions": [
+      "chiriqui-highlands"
+    ]
+  }
+]

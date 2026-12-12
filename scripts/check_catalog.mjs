@@ -312,6 +312,30 @@ assert(!matchesWeekend({ distance: 20.01 }, friday));
 assert(!matchesWeekend({ distance: 18, schedule: { weekdays: [6, 7] } }, friday));
 assert(find({ activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60" })
   .some(row => row.id === "escazu-bebedero-palmichal-guided-20"));
+{
+  const holiday = date => find({ date, scheduled: "1" })
+    .some(row => row.id === "dota-sitios-ticos-holiday-26");
+  for (const [date, expected] of [["2026-12-25", true], ["2026-12-27", false],
+    ["2027-01-01", false], ["2027-01-03", true], ["2027-01-08", false]]) {
+    assert.equal(holiday(date), expected, date);
+  }
+  const forest = "braulio-barva-forest-camp";
+  const overnight = find({ campSleep: "tent", driveMax: "120" }).find(row => row.id === forest);
+  assert(overnight && overnight.campsite.pitches[0].fire === "unknown");
+  assert.equal(overnight.campsite.pitches[0].price.vehicleFee, 2800);
+  assert(!find({ campSleep: "roof" }).some(row => row.id === forest));
+  assert(!find({ campSleep: "roof" }).some(row => row.id === "atirro-quijote-camp"));
+  assert(find({ activity: "hiking", kmMin: "15", kmMax: "20" })
+    .some(row => row.id === "zapaton-las-gemelas-16"));
+  // The reserve's ticket FAQ marks this spur closed. Keep the visitor centre.
+  for (const id of ["montana-sagrada-pozo-verde-65", "lindora-pura-calma-pozo-verde-2", "ciudad-quesada-without-car-4"]) {
+    const row = records.find(place => place.id === id);
+    const points = row.dossier.stops.map(stop => stop.point);
+    assert(points.includes("montana-sagrada-visitor-center"));
+    assert(!points.includes("montana-sagrada-pozo-verde-lake"));
+    assert(!row.activities.includes("lake"));
+  }
+}
 const museumEvent = date => find({ date, q: "Mágica Navidad", kind: "event" })
   .some(row => row.id === "san-jose-museo-ninos-navidad-2026");
 assert(museumEvent("2026-12-02"));
