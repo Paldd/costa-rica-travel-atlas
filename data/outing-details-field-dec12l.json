@@ -1,0 +1,291 @@
+{
+  "santa-ana-targua-natural": {
+    "drive": {
+      "lindora": {
+        "minutes": 38,
+        "point": "targua-reserva-acceso",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 51,
+        "point": "targua-reserva-acceso",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "targua-family-qbl",
+      "notes": "По предварительной записи со вторника по воскресенье с 07:00 до 18:00. Уточните время последнего входа.",
+      "checked": "2026-12-12"
+    }
+  },
+  "copey-tierra-quetzales-4": {
+    "drive": {
+      "lindora": {
+        "minutes": 126,
+        "point": "copey-quetzales-predio",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 109,
+        "point": "copey-quetzales-predio",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "cartago-red-rubies": {
+    "drive": {
+      "lindora": {
+        "minutes": 58,
+        "point": "llano-red-rubies",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 41,
+        "point": "llano-red-rubies",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "rivas-talamanca-reserve": {
+    "drive": {
+      "lindora": {
+        "minutes": 211,
+        "point": "rivas-talamanca-nature",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 194,
+        "point": "rivas-talamanca-nature",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "grecia-bosque-nino-panorama": {
+    "drive": {
+      "lindora": {
+        "minutes": 71,
+        "point": "grecia-bosque-nino-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 74,
+        "point": "grecia-bosque-nino-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "grecia-bosque-sinac-es",
+      "notes": "С 08:00 до 15:30 каждый день, включая праздники. Уточните последний вход.",
+      "checked": "2026-12-12"
+    }
+  },
+  "heredia-rosa-blanca-coffee": {
+    "drive": {
+      "lindora": {
+        "minutes": 25,
+        "point": "santa-barbara-rosa-blanca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 26,
+        "point": "santa-barbara-rosa-blanca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-balsa-raft-canyoning": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "arenal-rafting-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "arenal-rafting-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "quepos-londres-planeta-sano": {
+    "drive": {
+      "lindora": {
+        "minutes": 198,
+        "point": "londres-quepos-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 196,
+        "point": "londres-quepos-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "У деревьев на ферме",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Запросите расстояние до душа и тень в полдень. Для первой ночёвки узнайте состав готового комплекта. Время в дороге рассчитано до посёлка Лондрес. Запросите точный въезд и расположение удобств.",
+          "sources": [
+            "planeta-sano-forest",
+            "planeta-sano-blog",
+            "planeta-sano-yoko"
+          ],
+          "checked": "2026-12-12",
+          "requestName": "Finca Camping"
+        },
+        {
+          "name": "На берегу реки",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Запросите расположение относительно воды и альтернативу на возвышенности. Уточните доступ с детьми в дождливый сезон. Время в дороге рассчитано до посёлка Лондрес. Запросите точный въезд и расположение удобств.",
+          "sources": [
+            "planeta-sano-forest",
+            "planeta-sano-blog",
+            "planeta-sano-yoko"
+          ],
+          "checked": "2026-12-12",
+          "requestName": "Riverside Camping"
+        },
+        {
+          "name": "В глубине дождевого леса",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Спросите, сколько идти с вещами, есть ли соседние палатки и можно ли заказать проводника для наблюдения за птицами. Время в дороге рассчитано до посёлка Лондрес. Запросите точный въезд и расположение удобств.",
+          "sources": [
+            "planeta-sano-forest",
+            "planeta-sano-blog",
+            "planeta-sano-yoko"
+          ],
+          "checked": "2026-12-12",
+          "requestName": "Rainforest Immersion Camping"
+        }
+      ]
+    }
+  },
+  "brasilito-didi-contreras-tent": {
+    "drive": {
+      "lindora": {
+        "minutes": 302,
+        "point": "brasilito-didi-orientacion",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 315,
+        "point": "brasilito-didi-orientacion",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Брасилито · у моря",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Подтвердите охрану и режим ворот до выезда. В карточке приведена жалоба 2023 года. Парковка есть, разрешение спать на машине не заявлено.",
+          "sources": [
+            "didi-campingcr",
+            "didi-yoko"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "Ориентир для местных из YöKö. Уточните вашу категорию."
+          }
+        }
+      ]
+    }
+  },
+  "alajuela-adobe-sjo-family-car": {
+    "drive": {
+      "lindora": {
+        "minutes": 16,
+        "point": "adobe-sjo-alajuela",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 19,
+        "point": "adobe-sjo-alajuela",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  }
+}

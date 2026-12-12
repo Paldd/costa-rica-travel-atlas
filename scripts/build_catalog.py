@@ -188,6 +188,77 @@ def apify_key(url):
     return None
 
 
+# These are hints in source descriptions. Never attribute them to an unread caption.
+SOURCE_TOPICS = {
+    "camping": r"\b(?:кемпинг|гл[еэ]мпинг|палатк|автопалат|camping|glamping|acampar|campamento)",
+    "rooftent": r"автопалат|палатк\w* на крыш|rooftop tent|tienda de techo",
+    "hiking": r"\b(?:троп[ыаеуой]|поход|треккинг|трекинг|пеш[иеа]|sender[oi]|caminata|hiking)",
+    "cycling": r"\b(?:велосипед|велопрогул|веломарш|велотр|mtb|ciclismo|bicicleta|mountain bik)",
+    "ebike": r"электровел|e[- ]?(?:mtb|bike)\b",
+    "trailrun": r"трейлран|трейлов\w+ бег|забег|trail run|ultratrail",
+    "farm": r"\b(?:ферм[аеыу]|финк[еиау]|асьенд|finca|hacienda)",
+    "offroad": r"4[×хx]4|внедорож|бездорож|overland",
+    "falls": r"водопад|catarata|cascada|waterfall",
+    "coffee": r"\b(?:кофе|coffee|caf[eé])",
+    "wildlife": r"\b(?:птиц|кито[вм]|дельфин|ленивц|черепах|фауна|wildlife|avistamiento)",
+    "horse": r"\b(?:конн[аыуо]|лошад|верхом|cabalgata|horseback)",
+    "family": r"\b(?:для детей|с детьми|детск|niñ[oa]s)",
+    "paddle": r"\b(?:рафтинг|каяк|байдарк|пакрафт|сапборд|sup\b|rafting|kayak|paddleboard)",
+    "beach": r"\b(?:пляж|playa|beach)",
+    "boat": r"\b(?:лодк|лодоч|катамаран|катер|яхт|паром|boat|catamar[aá]n|lancha)",
+    "surf": r"\b(?:с[её]рф|surf)",
+    "fishing": r"рыбал|рыболов|ловл[ияюе] рыб|\bpesca\b|fishing",
+    "thermal": r"термальн|горяч\w+ источ|termales|hot springs",
+    "canopy": r"зиплайн|канопи|подвесн\w+ мост|canopy|zipline|puentes colgantes",
+    "scuba": r"дайвинг|buceo|scuba",
+    "snorkel": r"сноркл|сноркел|snorkel",
+    "bio": r"биолюмин|biolumin",
+    "utv": r"\b(?:багги|квадроцикл|utv\b|atv\b|cuadraciclo)",
+    "border": r"погранпереход|переход границ|frontera",
+}
+
+
+def link_direct_posts(social, sources, source_keys, cards):
+    """Merge by network and native ID while preserving the exact Apify sample."""
+    sample = {apify_key(row["url"]): row for row in social["postIndex"]}
+    direct = {}
+    for profile in social["profiles"]:
+        for post in profile.get("postLinks", []):
+            key = apify_key(sources[post["source"]]["url"])
+            if not key or key in direct:
+                raise ValueError(f"Invalid or duplicate permalink in {post['source']}")
+            direct[key] = profile["url"], post
+    extra = []
+    for key in sorted(source_keys):
+        author, post = direct.get(key, (None, {}))
+        ref = post.get("source", source_keys[key])
+        source = sources[ref]
+        if key in sample:
+            item = sample[key]
+            if not author:
+                continue
+            if author not in item["profiles"]:
+                raise ValueError(f"Check author attribution in {ref}")
+            if post.get("published") and post["published"] != item["published"]:
+                item["registryPublished"] = post["published"]
+        else:
+            url = source["url"]
+            video = source["kind"] == "video" or re.search(r"/(videos|reels?)/", urlsplit(url).path)
+            description = source["title"] + " " + source["scope"]
+            item = {
+                "url": url, "source": ref, "published": post.get("published", ""),
+                "profiles": [author] if author else [], "hasText": None,
+                "format": "video" if video else "post", "places": sorted(cards.get(key, [])),
+                "topics": [k for k, pattern in SOURCE_TOPICS.items() if re.search(pattern, description, re.I)],
+            }
+            extra.append(item)
+        if author:
+            item["directChecked"] = post["checked"]
+    social["additionalPosts"] = sorted(extra, key=lambda x: (x["published"], x.get("directChecked", "")), reverse=True)
+    for item in [*social["postIndex"], *extra]:
+        item["platform"] = apify_key(item["url"])[0]
+
+
 def attach_post_index(social, records, sources, formats):
     profiles = {p["url"]: p for p in social["profiles"]}
     source_keys = {key: source_id for source_id, source in sources.items()
@@ -243,6 +314,7 @@ def attach_post_index(social, records, sources, formats):
                 != [sample["count"], sample["texts"], sample["first"], sample["last"]]):
             raise ValueError(f"Published links do not match coverage for {url}")
     social["postIndex"] = sorted(index, key=lambda item: item["published"], reverse=True)
+    link_direct_posts(social, sources, source_keys, cards)
     social["overview"]["apifyWithText"] = sum(item["hasText"] for item in index)
     social["overview"]["apifyProfilesWithText"] = sum(p.get("apify", {}).get("texts", 0) > 0 for p in profiles.values())
 

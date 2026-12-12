@@ -18,6 +18,8 @@ import { addRouteToTrip, editTrip, initialTripPlans, newTrip, resolveTripRoutes,
 import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
 import AccessNotice from "./AccessNotice.jsx";
 import RoutePreview from "./RoutePreview.jsx";
+import { downloadFile } from "./downloads.js";
+import { collections, formatLabels, libraryPosts, postCsv, provenance } from "./postLibrary.js";
 import "./styles.css";
 
 const PitchTable = lazy(() => import("./PitchTable.jsx"));
@@ -823,21 +825,21 @@ function ReadPublisherPages({ pages }) {
   </details>;
 }
 
-const formatLabels = { video: "Видео", photo: "Фото", carousel: "Карусели", post: "Формат не указан" };
-
 function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   const [limit, setLimit] = useState(12);
   const library = useRef(null);
   const returnParams = new URLSearchParams(params);
   returnParams.set("from", "sources");
   returnParams.set("posts", "1");
-  const { postIndex: items, profiles, overview } = atlas.social;
+  const { postIndex, profiles, overview, additionalPosts } = atlas.social;
+  const items = useMemo(() => libraryPosts(atlas.social), [atlas.social]);
+  const collection = Object.hasOwn(collections, params.get("collection")) ? params.get("collection") : "";
   const authors = useMemo(() => new Map(profiles.map(p => [p.url, p])), [profiles]);
   const places = useMemo(() => new Map(atlas.records.map(p => [p.id, p])), [atlas.records]);
   const descriptions = useMemo(() => new Map(items.map(item => {
     const source = atlas.sources[item.source];
     const names = item.places.map(id => places.get(id)).map(p => p.title + " " + p.native);
-    return [item.url, fold([source?.title, source?.scope, ...names].join(" "))];
+    return [item.url, fold([item.url, source?.title, source?.scope, ...names].join(" "))];
   })), [items, places, atlas.sources]);
   const topics = useMemo(() => Object.entries(postTopics).map(([id, title]) =>
     [id, title, items.filter(item => item.topics.includes(id)).length])
@@ -857,19 +859,21 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   const term = fold(search.trim());
   const place = params.get("place") || "";
   const locationTerm = fold(place.trim());
-  const textFilter = ["missing", "available"].find(key => key === params.get("text")) || "";
+  const textFilter = ["missing", "available", "unknown"].find(key => key === params.get("text")) || "";
   const linked = ["0", "1"].includes(params.get("linked")) ? params.get("linked") : "";
   const linkedItems = items.filter(item => item.places.length);
   const linkedCardCount = new Set(linkedItems.flatMap(item => item.places)).size;
   const format = Object.hasOwn(formatLabels, params.get("format")) ? params.get("format") : "";
-  const hasFilters = Boolean(topic || search || network || linked || place || textFilter || format);
+  const hasFilters = Boolean(topic || search || network || linked || place || textFilter || format || collection);
   const filtered = items.filter(item => (!topic || item.topics.includes(topic))
     && (!linked || Boolean(item.places.length) === (linked === "1"))
     && (!format || item.format === format)
-    && (!textFilter || item.hasText === (textFilter === "available"))
+    && (!textFilter || item.hasText === (textFilter === "unknown" ? null : textFilter === "available"))
+    && (!collection || collections[collection][1](item))
+    && (!network || item.platform === network)
     && (!locationTerm || descriptions.get(item.url).includes(locationTerm))
-    && item.profiles.some(url => (!network || authors.get(url).platform === network)
-      && (directProfile ? directProfile === url : !term || fold(authors.get(url).name + " " + url).includes(term))));
+    && (!term || item.profiles.some(url => directProfile ? directProfile === url
+      : fold(authors.get(url).name + " " + url).includes(term))));
   function change(key, value) {
     const next = new URLSearchParams(params);
     next.set("posts", "1");
@@ -880,7 +884,8 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   }
   return <details className="evidence-list post-library" ref={library} open={params.has("posts") || hasFilters || undefined}>
     <summary>Публикации Instagram и Facebook · {items.length}<ChevronDown size={18} /></summary>
-    <p>Текст есть у {overview.apifyWithText} публикаций из {overview.apifyProfilesWithText} профилей. Темы определены по словам в подписях. Публикаций с привязкой к атласу — {linkedItems.length} из {items.length}. Связанных карточек — {linkedCardCount}. В их число входят и маршруты, где автор показал одну из остановок.</p>
+    <p>В подборке Apify {postIndex.length} публикаций, ещё {additionalPosts.length} нашли по прямым ссылкам.
+      {" "}У {linkedItems.length} публикаций есть ссылки на места и маршруты в атласе. Всего связано {linkedCardCount} карточек.</p>
     {linked === "0" && <p className="weekend-hint">Здесь собраны посты без привязки к месту или маршруту, в том числе повторные публикации и анонсы без точного адреса.</p>}
     <div className="profile-filters">
       <label className="search-box"><Search size={18} aria-hidden="true" />
@@ -902,15 +907,24 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
           {label} · {items.filter(item => item.format === id).length}
         </option>)}
       </select></div>
-      <div className="profile-platform caption-filter"><select aria-label="Подпись к публикации" value={textFilter} onChange={e => change("text", e.target.value)}>
-        <option value="">Все публикации</option>
+      <div className="profile-platform"><select aria-label="Подпись к публикации" value={textFilter} onChange={e => change("text", e.target.value)}>
+        <option value="">Любая подпись</option>
         <option value="available">С текстом ({overview.apifyWithText})</option>
-        <option value="missing">Без текста ({items.length - overview.apifyWithText})</option>
+        <option value="missing">Без текста ({postIndex.length - overview.apifyWithText})</option>
+        <option value="unknown">Нет данных Apify ({additionalPosts.length})</option>
       </select></div>
     </div>
-    <p className="weekend-hint">Поиск места учитывает названия связанных карточек и описания источников.
+    <p className="weekend-hint">Ищите по месту, описанию или ссылке. Темы взяты из подписей Apify и описаний других источников.
+      {" "}В двух подборках может быть одна и та же ссылка. В общем списке она показана один раз.
       {textFilter === "missing" && " По ссылке на сайт автора можно проверить его программы. Содержание поста без подписи не подтверждено."}</p>
     <div className="post-scope">
+      <div className="profile-platform">
+        <select aria-label="Источник публикации" value={collection} onChange={e => change("collection", e.target.value)}>
+          <option value="">Все источники</option>
+          {Object.entries(collections).map(([id, [label, matches]]) =>
+            <option key={id} value={id}>{label} ({items.filter(matches).length})</option>)}
+        </select>
+      </div>
       <div className="profile-platform">
         <select aria-label="Привязка к атласу" value={linked} onChange={e => change("linked", e.target.value)}>
           <option value="">Все связи</option>
@@ -919,11 +933,15 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
         </select>
       </div>
       <span role="status">Найдено {filtered.length} из {items.length}</span>
+      {filtered.length > 0 && <button type="button" onClick={() =>
+        downloadFile("costa-rica-posts.csv", "text/csv;charset=utf-8", postCsv(filtered, atlas, window.location.href))}>
+        Скачать выборку CSV</button>}
       {hasFilters && <button type="button" onClick={() => {
         setLimit(12);
         setQuery(new URLSearchParams({ posts: "1" }));
       }}>Сбросить</button>}
     </div>
+    {!filtered.length && <p>Публикаций с таким сочетанием условий нет. Попробуйте убрать один фильтр.</p>}
     {authorCards?.length > 0 && <aside className="author-tours">
       <strong>{libraryAuthor.name}</strong>
       <p>Эти карточки используют <External href={atlas.sources[libraryAuthor.publisher.site].url}>сайт автора</External>. В отдельных постах место может быть не указано.</p>
@@ -935,11 +953,15 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
         const sites = item.hasText && item.places.length ? [] : [...new Set(item.profiles.map(url =>
           atlas.sources[authors.get(url).publisher?.site]?.url).filter(Boolean))];
         return <li key={item.url}>
-          <span>{authors.get(item.profiles[0]).platform} · <time dateTime={item.published}>{checkedOn(item.published)}</time> · {formatLabels[item.format]}</span>
+          <span>{item.platform} · {formatLabels[item.format]} · {provenance(item)}</span>
+          <span>{item.published ? <time dateTime={item.published}>{checkedOn(item.published)}</time> : "Дата не указана"}
+            {item.registryPublished && <> · в реестре {checkedOn(item.registryPublished)}</>}
+            {item.directChecked && <> · ссылка сверена {checkedOn(item.directChecked)}</>}</span>
           <External href={item.url}>{source?.title || item.profiles.map(url => authors.get(url).name).join(" · ")}</External>
           {item.coauthorOnly && <span>Совместная публикация</span>}
           {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
-          {!item.hasText && <span>Без доступной подписи</span>}
+          {item.hasText === false && <span>Без доступной подписи</span>}
+          {item.hasText === null && <span>Вне выборки Apify{item.topics.length ? " · темы по описанию" : ""}</span>}
           {sites.map(url => <External key={url} href={url}>Сайт автора · {new URL(url).hostname.replace(/^www\./, "")}</External>)}
           {source && <p>{source.scope}</p>}
           {item.places.map(id => <a key={id} href={urlFor("place", returnParams, id)}>
@@ -1033,7 +1055,7 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
     </div>
     <p>Через Apify запрошено профилей из рейтинга — {overview.apifyChecked}. Получены публикации из {overview.apifySamples}.
       {" "}Это выборка. Одни и те же материалы могут встречаться у соавторов, в браузере и в выгрузках.</p>
-    <p>По прямым ссылкам проверено {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. Публикации с подтверждённой привязкой видны в {overview.placesWithPostLinks} карточках.</p>
+    <p>По прямым ссылкам проверено {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. В {overview.placesWithPostLinks} карточках есть отдельный блок публикаций. Поиск ниже также учитывает ссылки из описаний и галерей.</p>
     <p><External href="https://github.com/Paldd/costa-rica-travel-atlas/blob/main/docs/API.md">Проверка доступов и методика</External>{" · "}
       <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/refresh.yml">Ежедневное чтение открытых архивов</External></p>
     <PostLibrary atlas={atlas} params={params} setQuery={setQuery} cardsByAuthor={cardsByAuthor} />
@@ -1086,7 +1108,8 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
         {profiles.map(row => <div key={row.url}>
           <div className="profile-identity">
             <External href={row.url}>{row.name}</External>
-            {row.apify?.count > 0 && <a href={urlFor("sources", new URLSearchParams({ posts: "1", author: row.url, network: row.platform }))}>Посты из выборки →</a>}
+            {row.apify?.count > 0 && <a href={urlFor("sources", new URLSearchParams({ posts: "1", author: row.url, network: row.platform, collection: "apify" }))}>Посты из выборки →</a>}
+            {row.postLinks?.length > 0 && <a href={urlFor("sources", new URLSearchParams({ posts: "1", author: row.url }))}>Все найденные публикации →</a>}
             <span>{row.category} · {row.zone}</span>
           </div>
           <div className="profile-count">

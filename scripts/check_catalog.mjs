@@ -1,3 +1,4 @@
+import { collections, libraryPosts, postCsv } from "../src/postLibrary.js";
 import { pitchCsv, pitchRows } from "../src/pitchTable.js";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -848,6 +849,19 @@ assert.equal(atlas.social.overview.publisherLinks, profilesWithSites.length);
 assert.equal(atlas.social.overview.publisherArchiveLinks, profilesWithSites.filter(row => row.publisher.archive).length);
 assert(profilesWithSites.some(row => row.platform === "Instagram" && row.publisher.archive));
 assert(profilesWithSites.some(row => row.platform === "Facebook" && row.publisher.archive));
+// A nearby car park does not prove rooftop access. A network length is not a single hike.
+assert(!byId.get("grecia-bosque-nino-panorama").campsite);
+assert.equal(byId.get("grecia-bosque-nino-panorama").distance, 1.8);
+assert(!byId.get("rivas-talamanca-reserve").distance);
+assert.equal(byId.get("quepos-londres-planeta-sano").campsite.pitches.length, 3);
+assert(byId.get("quepos-londres-planeta-sano").campsite.pitches.every(pitch => !pitch.sleep.includes("roof")));
+assert.equal(byId.get("corcovado-san-pedrillo-boat-hike").distance, 7);
+assert(byId.get("corcovado-san-pedrillo-boat-hike").dossier.stops.some(stop => stop.point === "osa-pedrillo-landing"));
+assert(byId.get("eolicos-santa-ana-campfire").outings.some(entry => entry.id === "santa-ana-targua-natural"));
+assert(byId.get("retos-irazu").outings.some(entry => entry.id === "cartago-red-rubies"));
+assert(byId.get("selva-madre-rooftent-trout").outings.some(entry => entry.id === "copey-tierra-quetzales-4"));
+assert(publications.some(post => post.coauthorOnly && post.places.includes("alajuela-adobe-sjo-family-car")));
+assert(atlas.social.additionalPosts.some(post => post.places.includes("faith-glamp")));
 const publisherReview = atlas.social.publisherReview;
 assert.match(publisherReview.dayUtc, /^\d{4}-\d{2}-\d{2}$/);
 assert(publisherReview.pagesRead >= 0 && publisherReview.pagesReadToDate >= publisherReview.pagesRead);
@@ -866,6 +880,27 @@ const publicationKey = (platform, url) => {
 };
 const confirmedPostKeys = new Set(atlas.social.profiles.flatMap(row =>
   (row.postLinks || []).map(link => publicationKey(row.platform, atlas.sources[link.source].url))));
+const joinedPosts = libraryPosts(atlas.social);
+const allPostKeys = new Set(joinedPosts.map(post => publicationKey(post.platform, post.url)));
+assert.equal(joinedPosts.length, allPostKeys.size);
+assert.deepEqual(new Set(joinedPosts.filter(collections.direct[1]).map(post => publicationKey(post.platform, post.url))), confirmedPostKeys);
+assert.equal(joinedPosts.filter(collections.apify[1]).length, publications.length);
+for (const post of joinedPosts) {
+  assert(post.profiles.every(url => atlas.social.profiles.some(p => p.url === url && p.platform === post.platform)));
+  assert(post.hasText === null || typeof post.hasText === "boolean");
+  assert(!post.registryPublished || post.registryPublished !== post.published && post.directChecked >= post.registryPublished);
+  if (post.hasText !== null) continue;
+  assert.equal(atlas.sources[post.source].url, post.url);
+  assert.equal(Boolean(post.directChecked), Boolean(post.profiles.length));
+  assert(!post.published || post.directChecked >= post.published);
+  assert(post.places.every(id => known.has(id)));
+  assert(post.topics.every(key => Object.hasOwn(postTopics, key)));
+  assert(!("caption" in post || "text" in post || "inputUrl" in post));
+}
+const fullPostCsv = postCsv(joinedPosts, atlas, "https://example.org/atlas/");
+assert.equal(fullPostCsv.trim().split("\r\n").length, joinedPosts.length + 1);
+assert(fullPostCsv.includes("https://example.org/atlas/#place/"));
+assert(fullPostCsv.includes("Нет данных Apify"));
 const pendingPostKeys = publisherReview.nativeCandidates.map(row => publicationKey(row.platform, row.url));
 assert.equal(new Set(pendingPostKeys).size, pendingPostKeys.length);
 assert(pendingPostKeys.every(key => !confirmedPostKeys.has(key)));

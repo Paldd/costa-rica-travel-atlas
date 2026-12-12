@@ -1,0 +1,712 @@
+{
+  "santa-ana-targua-natural": {
+    "stops": [
+      {
+        "point": "targua-reserva-acceso",
+        "role": "Ориентир для встречи",
+        "note": "Сверьте место парковки и согласуйте вход заранее."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Сколько идти",
+        "text": "Семья из Qué Buen Lugar описывает первый километр как лёгкий. На длинной петле около 3 км уже есть ощутимые подъёмы. Авторы потратили на прогулку около часа. Хозяева указывают почти 5 км троп на всей территории. Эти цифры не надо складывать.",
+        "sources": [
+          "targua-family-qbl",
+          "targua-reserva"
+        ]
+      },
+      {
+        "title": "Пикник и тишина",
+        "text": "Ближе к парковке расположены детская площадка и большой газон. У бассейна авторы нашли второй, более укромный навес. Узнайте, можно ли его занять на вашу дату. На финку разрешают принести свои продукты, меню можно запросить заранее. Возьмите полотенца, сменную одежду и лёгкую куртку.",
+        "sources": [
+          "targua-reserva",
+          "targua-family-qbl"
+        ]
+      },
+      {
+        "title": "Сколько заложить",
+        "text": "В отчёте указаны ₡3 500 в будни и ₡5 000 в выходные с человека. Для двух взрослых и двух детей старше трёх лет это ₡14 000 или ₡20 000. Для малышей до трёх лет в отчёте указан свободный вход. Сверьте тариф при записи.",
+        "sources": [
+          "targua-family-qbl"
+        ]
+      },
+      {
+        "title": "Если хотите остаться до утра",
+        "text": "Ночёвку бронируют отдельно. От кемпинга Eólicos расчётный переезд сюда занимает около пяти минут. Там указаны места для своей наземной палатки и возможность огня. Условия заезда с автопалаткой и отдельное кострище требуют подтверждения.",
+        "sources": [
+          "targua-picnic",
+          "drive-osrm-fossgis",
+          "eolicos-camp-host-listing"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Reserva Targuá · запись",
+        "source": "targua-family-qbl",
+        "note": "Число гостей, возраст детей, доступ к воде, стол и меню.",
+        "phone": "+506 8941 9896",
+        "whatsapp": "https://wa.me/50689419896"
+      },
+      {
+        "name": "Reserva Targuá · почта и соцсети",
+        "source": "targua-reserva",
+        "note": "Спросите, какой навес свободен и до какого времени пускают на длинную тропу.",
+        "email": "reservatargua@gmail.com",
+        "url": "https://bio.site/reservatargua"
+      }
+    ],
+    "galleries": [
+      "targua-family-qbl",
+      "targua-picnic"
+    ],
+    "nearby": [
+      "eolicos-santa-ana-campfire",
+      "salitral-eolicas-bebedero-13",
+      "santa-ana-eolicas-corralar-emtb-28"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-83"
+    ]
+  },
+  "copey-tierra-quetzales-4": {
+    "stops": [
+      {
+        "point": "copey-quetzales-predio",
+        "role": "Ориентир для встречи",
+        "note": "Сверьте место парковки и согласуйте вход заранее."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Выбор дистанции",
+        "text": "В отчёте дан диапазон 4–6 км. Около километра вниз к воде сменяет примерно километр крутого подъёма. Основной лесной маршрут занимает около 4 км. В фильтре указана нижняя граница. Вместе с детьми лучше заранее договориться о коротком варианте.",
+        "sources": [
+          "copey-tierra-qbl"
+        ]
+      },
+      {
+        "title": "Что показали на месте",
+        "text": "Авторов сопровождала Анхелика из семьи владельцев. Они свернули к старым обломкам самолёта, до следующего водопада не дошли по времени. При записи спросите, какие ответвления сейчас доступны с сопровождающим и входит ли он в стоимость.",
+        "sources": [
+          "copey-tierra-qbl",
+          "film-dec12l-70"
+        ]
+      },
+      {
+        "title": "Еда и ночёвка рядом",
+        "text": "Qué Buen Lugar приводит часы 07:00–15:00, вход ₡3 500 и обед на дровяной печи ₡5 000. На двоих при тех же ценах выходит ₡17 000 без дороги. Для наземной палатки рядом посмотрите Cerro Vueltas Lodge, для палатки на крыше — Selva Madre. Бронируйте их отдельно.",
+        "sources": [
+          "copey-tierra-qbl",
+          "drive-osrm-fossgis",
+          "selva-madre-roof-camp"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Семья Tierra de Quetzales",
+        "source": "copey-tierra-qbl",
+        "note": "Уточните подъезд за последние несколько сотен метров, доступную петлю, сопровождение и обед.",
+        "phone": "+506 8462 6800"
+      }
+    ],
+    "galleries": [
+      "copey-tierra-qbl"
+    ],
+    "nearby": [
+      "vueltas-lodge-camp-dota",
+      "selva-madre-rooftent-trout",
+      "copey-cumbres-local-loop-10"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-70"
+    ]
+  },
+  "cartago-red-rubies": {
+    "stops": [
+      {
+        "point": "llano-red-rubies",
+        "role": "Ориентир для встречи",
+        "note": "Сверьте место парковки и согласуйте вход заранее."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Для первого выезда с малышами",
+        "text": "Весь путь по ферме около 500 м. В день посещения авторы приехали к девяти, попробовали малиновый напиток, прошли по теплицам с голубикой и малиной, увидели грядки клубники и физалис. Ассортимент зависит от сезона. С коляской уточните ширину и покрытие проходов.",
+        "sources": [
+          "red-rubies-qbl"
+        ]
+      },
+      {
+        "title": "Сколько стоит коробочка",
+        "text": "В отчёте приведены ₡8 000 на человека с коробочкой собранных ягод и бесплатный вход для детей младше четырёх лет. Школьнику с двумя взрослыми такой визит обошёлся бы в ₡24 000. Проверьте минимальный размер группы, включённое угощение и возможность перенести запись.",
+        "sources": [
+          "red-rubies-qbl",
+          "red-rubies-owner"
+        ]
+      },
+      {
+        "title": "Выходные с палаткой",
+        "text": "От Retos Irazú, где справочник указывает возможность ночевать на крыше машины, сюда около 17 минут без пробок. Наземную палатку можно согласовать в Clavelito, оттуда около 19 минут. Если экскурсия отменена, отдельно проверьте билеты в сектор Прусия.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "retos-camp-guide-f",
+          "prusia-clavelito-camp-host"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Red Rubies · запись на сбор",
+        "source": "red-rubies-qbl",
+        "note": "Дата сбора, сезон ягод, возраст детей и проезд до парковки.",
+        "phone": "+506 6103 3907",
+        "url": "https://redrubiescr.com/"
+      }
+    ],
+    "galleries": [
+      "red-rubies-qbl"
+    ],
+    "nearby": [
+      "prusia-clavelito-tent-fire",
+      "retos-irazu",
+      "prusia",
+      "cartago-lankester-botanical-garden"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-80"
+    ]
+  },
+  "rivas-talamanca-reserve": {
+    "stops": [
+      {
+        "point": "rivas-talamanca-nature",
+        "role": "Ориентир для встречи",
+        "note": "Сверьте место парковки и согласуйте вход заранее."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Чем отличаются три выхода",
+        "text": "Семья прошла вдоль реки примерно 2 км до заводи. В другой день подъехала к началу крутого подъёма, затем около километра шла вверх. Путь к Iggy’s занял у них полчаса от места высадки. Подвоз по территории согласовывают отдельно. При старте от входа те же прогулки займут больше времени.",
+        "sources": [
+          "talamanca-rivas-family",
+          "talamanca-rivas-tours"
+        ]
+      },
+      {
+        "title": "Вход и домики",
+        "text": "Ориентиры из отчёта — $10 или ₡5 000 за вход. Для двоих Cabinas del Río стоили $140, Cabinas del Jardín $150 до налога. Уточните, входят ли завтрак и пропуск на тропы. Хозяева просят заранее бронировать. Для сна в своей палатке посмотрите отдельный лагерь Los Gigantes.",
+        "sources": [
+          "talamanca-rivas-family",
+          "talamanca-rivas-owner"
+        ]
+      },
+      {
+        "title": "Как спланировать второй день",
+        "text": "По данным путеводителя тропы открыты с 07:00 до 17:00, ресторан по записи с 07:00 до 19:00. Начните сложный участок с утра. Оставьте на второй день наблюдение за птицами и обед. Отзывы и фото домиков можно сравнить на странице гостей.",
+        "sources": [
+          "talamanca-rivas-owner",
+          "talamanca-rivas-tripadvisor",
+          "talamanca-rivas-family"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Talamanca Nature Reserve · запись",
+        "source": "talamanca-rivas-family",
+        "note": "Попросите схему, цены на день и сопровождение.",
+        "phone": "+506 7217 1643",
+        "whatsapp": "https://wa.me/50672171643"
+      },
+      {
+        "name": "Приёмная и домики",
+        "source": "talamanca-rivas-tours",
+        "note": "Заказ обеда и ночлега.",
+        "phone": "+506 2742 5080",
+        "url": "https://www.talamancareserve.com/index.php"
+      }
+    ],
+    "galleries": [
+      "talamanca-rivas-family",
+      "talamanca-rivas-tours",
+      "talamanca-rivas-tripadvisor"
+    ],
+    "nearby": [
+      "rivas-los-gigantes-family-tent",
+      "san-gerardo-rivas-gevi-thermal",
+      "san-isidro-san-gerardo-rivas-bus-134",
+      "chirripo"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-69"
+    ]
+  },
+  "grecia-bosque-nino-panorama": {
+    "stops": [
+      {
+        "point": "grecia-bosque-nino-road",
+        "role": "Подъезд по Calle Bosque del Niño",
+        "note": "Время поездки рассчитано до конца дороги на карте. Уточните состояние гравия."
+      },
+      {
+        "point": "grecia-bosque-nino",
+        "role": "Сектор для посетителей",
+        "note": "Метка в лесу. Следуйте указателям к парковке и кассе."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Какие тропы открыты для обычного визита",
+        "text": "По данным SINAC, Los Pinos — 800 м, Panorámico — 1,8 км, Carboneras — 600 м. У местного автора другая длина Carboneras. В фильтре выбрана одна тропа Panorámico. Для продолжения к водопаду и в сторону Поаса SINAC указывает частные земли и необходимость разрешения.",
+        "sources": [
+          "grecia-bosque-sinac-es",
+          "grecia-bosque-sinac-en",
+          "grecia-bosque-vat"
+        ]
+      },
+      {
+        "title": "Время, бюджет и экипировка",
+        "text": "SINAC указывает ежедневные часы 08:00–15:30. Вход с налогом для граждан и резидентов ₡678, для детей 2–12 лет ₡565. Нерезиденты платят $5,65, малыши до двух лет проходят бесплатно. Есть туалеты, вода и место для пикника. В лесу выручат лёгкая куртка, дождевик и запасные носки.",
+        "sources": [
+          "grecia-bosque-sinac-es",
+          "grecia-bosque-sinac-en"
+        ]
+      },
+      {
+        "title": "Где переночевать отдельно",
+        "text": "Упоминание тарифа $2 на странице парка не подтверждает доступ к кемпингу. В путеводителе 2024 года описаны ночёвки со своей палаткой, но запрещены костры. Для машины с палаткой на крыше можно отдельно запросить Casa Yayaz в районе Calle Achiote.",
+        "sources": [
+          "grecia-bosque-sinac-es",
+          "grecia-bosque-vat",
+          "pampacruz-rooftop-guide-dec11b"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bosque del Niño · информация",
+        "source": "grecia-bosque-vat",
+        "note": "Уточните состояние дороги и получите актуальное подтверждение доступных троп.",
+        "phone": "+506 2495 0536",
+        "url": "https://www.sinac.go.cr/ES/ac/accvc/rfgrec/Paginas/default.aspx"
+      }
+    ],
+    "galleries": [
+      "grecia-bosque-vat",
+      "grecia-bosque-map"
+    ],
+    "nearby": [
+      "grecia-yayaz-overland",
+      "grecia-trapiches-camp",
+      "sarchi-else-kientzler-garden"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-58"
+    ]
+  },
+  "heredia-rosa-blanca-coffee": {
+    "stops": [
+      {
+        "point": "santa-barbara-rosa-blanca",
+        "role": "Ориентир для встречи",
+        "note": "Сверьте место парковки и согласуйте вход заранее."
+      }
+    ],
+    "sections": [
+      {
+        "title": "На что смотреть и что пробовать",
+        "text": "Хозяева рассказывают о совместном выращивании деревьев и кофейных кустов. Спросите гида, можно ли увидеть на участке цветение или ягоды в ваш сезон. Во время каппинга сравните аромат, кислотность и послевкусие. Если хочется продолжить, спросите про отдельное дегустационное меню в El Tigre Vestido.",
+        "sources": [
+          "rosa-blanca-guided-coffee"
+        ]
+      },
+      {
+        "title": "Что отмечают гости",
+        "text": "В отзыве за март 2025 на Tripadvisor описаны встреча у отеля, прогулка по посадкам и небольшая дегустация в финале. Гости хвалят объяснения того, как обжарка меняет вкус. Проверьте, какой ведущий и какая программа будут именно в день визита.",
+        "sources": [
+          "rosa-blanca-tripadvisor",
+          "rosa-blanca-guided-coffee"
+        ]
+      },
+      {
+        "title": "Если ночуете на крыше машины",
+        "text": "От Caprina Land у Поаса примерно 44 минуты без пробок. Там в справочнике отдельно указана палатка на крыше. От Barva Adventure ближе, около 17 минут. В этом лагере есть сектор для 4×4 и костровая зона, но разрешение разложить палатку на машине нужно подтвердить у хозяев.",
+        "sources": [
+          "barva-ap-camp-official",
+          "poas-caprina-nomad-trip",
+          "drive-osrm-fossgis"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca Rosa Blanca · экскурсия",
+        "source": "rosa-blanca-phone",
+        "note": "Спросите о цене для приезжающих на день и языке гида.",
+        "phone": "+506 8853 8535",
+        "whatsapp": "https://wa.me/50688538535",
+        "email": "info@fincarosablanca.com",
+        "url": "https://fincarosablanca.com/en/coffee-tour/"
+      },
+      {
+        "name": "Приёмная",
+        "source": "rosa-blanca-phone",
+        "note": "Ресторан, места на парковке и проживание.",
+        "phone": "+506 2269 9392"
+      }
+    ],
+    "galleries": [
+      "rosa-blanca-guided-coffee",
+      "rosa-blanca-tripadvisor",
+      "rosa-blanca-gmaps"
+    ],
+    "nearby": [
+      "barva-adventure-4x4-camp",
+      "poas-caprina-roof-camp",
+      "coffee-britt",
+      "coffee-doka"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-14",
+      "film-dec12l-77"
+    ]
+  },
+  "corcovado-san-pedrillo-boat-hike": {
+    "stops": [
+      {
+        "point": "drake-agujitas-landing",
+        "role": "Бухта Дрейк",
+        "note": "Ориентир на пляже. Оператор сообщит точное место посадки."
+      },
+      {
+        "point": "osa-pedrillo-landing",
+        "role": "Берег у станции",
+        "note": "Морская высадка и дальнейший пеший маршрут зависят от условий в день тура."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как меняется дистанция",
+        "text": "SINAC указывает 2,2 км для Río Pargo Arriba, 1,54 км для Río Pargo Abajo, 1,2 км для La Catarata и 800 м для Marco Reyes. У самой Llorona 7 км. В карточке указана длина программы Corcovado Tours, которая может включать разные тропы.",
+        "sources": [
+          "pedrillo-station-sinac",
+          "pedrillo-tour-drake"
+        ]
+      },
+      {
+        "title": "Что входит в цену",
+        "text": "Оператор включает общую лодку туда и обратно, сертифицированного гида и вход в парк. Вода и еда за свой счёт. Отдельный взрослый билет SINAC стоит ₡1 808 для резидента или $16,95 для иностранного посетителя без резидентства. Не добавляйте билет второй раз, если он есть в пакете. Часы сектора 07:00–15:00.",
+        "sources": [
+          "pedrillo-station-sinac",
+          "pedrillo-corcovado-sinac",
+          "pedrillo-tour-drake"
+        ]
+      },
+      {
+        "title": "Другой вариант и что взять",
+        "text": "Гости Punta Marenco описали около 5 км с гидом Карлосом и следы паводка у водопада. Это отдельный формат забора от лоджа. Для обоих вариантов нужны многоразовая бутылка воды, закрытая обувь, сменные носки, кепка, репеллент, защита от солнца и гермомешок.",
+        "sources": [
+          "pedrillo-qbl-experience",
+          "pedrillo-tour-drake"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Corcovado Tours",
+        "source": "pedrillo-tour-drake",
+        "note": "Запросите общую цену, часы и точку встречи на берегу.",
+        "phone": "+506 8432 8686",
+        "email": "info@corcovadotours.com",
+        "url": "https://corcovadotours.com/tour-de-un-dia-parque-nacional-corcovado-estacion-biologica-san-pedrillo-desde-bahia-drake/"
+      },
+      {
+        "name": "Карлос Матаррита · гид из отчёта",
+        "source": "pedrillo-qbl-experience",
+        "note": "Проверьте доступность и маршрут от вашего жилья.",
+        "phone": "+506 6024 6457"
+      },
+      {
+        "name": "Punta Marenco Lodge",
+        "source": "pedrillo-qbl-experience",
+        "note": "Согласуйте приём и выезд из лоджа заранее.",
+        "phone": "+506 8705 8164"
+      }
+    ],
+    "galleries": [
+      "pedrillo-qbl-experience",
+      "pedrillo-tour-drake",
+      "pedrillo-second-guide"
+    ],
+    "nearby": [
+      "drake-san-josecito-coastal",
+      "sierpe-boat",
+      "drake-without-car-3"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-65"
+    ]
+  },
+  "arenal-balsa-raft-canyoning": {
+    "stops": [
+      {
+        "point": "arenal-rafting-office",
+        "role": "Регистрация",
+        "note": "Единственная общедоступная точка. Доставку к спускам и реке организует команда."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как проходит день",
+        "text": "После короткой тропы на ферме инструкторы выдают привязь, шлем и перчатки. В программе четыре спуска примерно от 15 до 40 м. На Бальсе первая часть интенсивнее, ниже есть более спокойный отрезок и остановка на берегу. При изменении уровня воды спросите об альтернативе.",
+        "sources": [
+          "arenal-combo-canyoning"
+        ]
+      },
+      {
+        "title": "Бюджет и дорога из лагеря",
+        "text": "Цена на странице $151 до налога, $171 с налогом на человека. Для двоих ориентир $342. Бесплатный забор привязан к зоне в пяти милях от центрального парка. Из кемпинга Lagos del Río до офиса около пяти минут без пробок. Уточните возможность выехать из ворот до рассвета.",
+        "sources": [
+          "arenal-combo-canyoning",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "title": "Экипировка",
+        "text": "Для воды обязательна закрытая обувь, которая крепко держится на ноге. Шлёпанцы и кроксы оператор не допускает. Пригодятся быстросохнущая одежда, резинка для волос и полностью сухой комплект для обратного пути.",
+        "sources": [
+          "arenal-combo-canyoning",
+          "balsa-operator-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Arenal Rafting · бронирование",
+        "source": "arenal-combo-canyoning",
+        "note": "Запросите итоговую цену и требования к участникам.",
+        "phone": "+506 2479 7215",
+        "whatsapp": "https://wa.me/50624797215",
+        "email": "arenalrafting@gmail.com",
+        "url": "https://arenalrafting.com/combo-rafting-canyoning/"
+      },
+      {
+        "name": "Диспетчер трансфера",
+        "source": "arenal-combo-canyoning",
+        "note": "Подтвердите время и место посадки.",
+        "phone": "+506 8934 2626",
+        "whatsapp": "https://wa.me/50689342626"
+      }
+    ],
+    "galleries": [
+      "arenal-combo-canyoning",
+      "arenal-raft"
+    ],
+    "nearby": [
+      "fortuna-lagos-del-rio-rooftent",
+      "balsa-rafting",
+      "arenal-balsa-raft-atv"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-66"
+    ]
+  },
+  "quepos-londres-planeta-sano": {
+    "stops": [
+      {
+        "point": "londres-quepos-village",
+        "role": "Только ориентир посёлка",
+        "note": "Хозяева указывают посёлок Лондрес. Для проезда на территорию пришлите хозяевам модель машины и запросите точный пин въезда."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как выбрать место",
+        "text": "Если едете впервые, узнайте, откуда ближе к ресторану и душу. Для фото и наблюдения за птицами спросите о палатке в глубине леса и времени подхода. Для берега уточните расположение относительно русла, дренаж и порядок переноса при высокой воде. Возможность остаться без соседей бронируется отдельно, если хозяева её предлагают.",
+        "sources": [
+          "planeta-sano-forest",
+          "planeta-sano-blog"
+        ]
+      },
+      {
+        "title": "Контакты и экипировка",
+        "text": "В блоках на сайте встречаются разные телефоны. Для записи выбран номер с отдельной страницы контактов, он совпадает с Camping.cr и YöKö. Возьмите фонарь, лёгкую куртку, воду, сухую смену и репеллент. С собакой заранее запросите разрешение. Стоимость уточните за всю группу, включая аренду и питание.",
+        "sources": [
+          "planeta-sano-contact",
+          "planeta-sano-cr",
+          "planeta-sano-yoko",
+          "planeta-sano-blog"
+        ]
+      },
+      {
+        "title": "Можно объединить",
+        "text": "Выделите вечер на обустройство, а утром спросите про экскурсию по органической ферме. Отдельным днём можно запланировать поездку к мостам Los Campesinos или в центр спасения животных в Наранхито. Для палатки на крыше у Кепоса посмотрите отдельную площадку Posada del Río.",
+        "sources": [
+          "planeta-sano-contact",
+          "cg-posada-del-rio-j"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca Planeta Sano · Londres",
+        "source": "planeta-sano-contact",
+        "note": "Уточните точный въезд и расстояние от авто, формат палатки и стоимость.",
+        "phone": "+506 7213 9326",
+        "whatsapp": "https://wa.me/50672139326",
+        "email": "finca@planetasanocr.org",
+        "url": "https://www.planetasanocr.org/contact/"
+      }
+    ],
+    "galleries": [
+      "planeta-sano-forest",
+      "planeta-sano-guest",
+      "planeta-sano-cr"
+    ],
+    "nearby": [
+      "quepos-posada-del-rio-roof",
+      "quepos-campesinos-truck-4x4",
+      "naranjito-kstr-rescue-tour"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "brasilito-didi-contreras-tent": {
+    "stops": [
+      {
+        "point": "brasilito-didi-orientacion",
+        "role": "Ориентир из каталога",
+        "note": "Перед выездом подтвердите, какой въезд используется и кто принимает гостей вечером."
+      }
+    ],
+    "sections": [
+      {
+        "title": "На что смотреть до оплаты",
+        "text": "Уточните, закрывается ли въезд, остаётся ли сотрудник ночью, где стоят машины и как связаться с дежурным. Отдельно запросите размер участка, правила шума, костра и установки палатки на машине. При отсутствии ответа лучше выбрать другой лагерь.",
+        "sources": [
+          "didi-campingcr",
+          "didi-motorhome"
+        ]
+      },
+      {
+        "title": "Бюджет и альтернативы",
+        "text": "В Camping.cr указаны ₡3 000 с человека за ночь. В YöKö это тариф для местных. В справочниках приведены два разных телефона. Попросите подтверждение названия площадки и цены до поездки, особенно в праздники.",
+        "sources": [
+          "didi-campingcr",
+          "didi-yoko",
+          "didi-motorhome"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping Didi · Camping.cr",
+        "source": "didi-campingcr",
+        "note": "Открыт ли кемпинг и как организованы ворота и ночное дежурство.",
+        "phone": "+506 8368 1748"
+      },
+      {
+        "name": "Didi · номер из Mapa Furgocasa",
+        "source": "didi-motorhome",
+        "note": "Сверьте название, адрес и актуальность тарифа.",
+        "phone": "+506 8935 8446"
+      }
+    ],
+    "galleries": [
+      "didi-campingcr",
+      "didi-motorhome"
+    ],
+    "nearby": [
+      "camp-camping-don-julian",
+      "camp-camping-la-odisea",
+      "brasilito-conchal-horse"
+    ],
+    "connectStops": false,
+    "videos": []
+  },
+  "alajuela-adobe-sjo-family-car": {
+    "stops": [
+      {
+        "point": "adobe-sjo-alajuela",
+        "role": "Отделение выдачи и возврата",
+        "note": "Время от Линдоры и Сан-Хосе рассчитано до офиса. Для возврата добавьте время осмотра машины и поездки в аэропорт."
+      },
+      {
+        "point": "south-water-sjo-airport",
+        "role": "Терминал аэропорта SJO",
+        "note": "Для прилетающих действует отдельный трансфер в офис. Место встречи уточняйте у компании."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Проверка предложения из Instagram",
+        "text": "В декабрьской публикации упомянуты скидка 10%, второй водитель, кресла, крепления и холодильник. На странице Costa Tica Travel подтверждается обещание 10% через партнёрский переход. Бесплатность всех дополнений для вашей брони не подтверждена. Сравнивайте итог с налогами и одинаковыми условиями защиты, депозитом и местом возврата.",
+        "sources": [
+          "ig-adobe-sjo-discount-dec12l",
+          "adobe-offer-costa-tica",
+          "adobe-terms-public"
+        ]
+      },
+      {
+        "title": "Что посчитать за неделю",
+        "text": "В общих условиях Adobe дополнительный водитель стоит $4 в день, если договор не предусматривает льготу. Для двух видов кресел приведены $3,39 и $1,13 в день. За семь дней второй водитель и одно кресло по $3,39 дают $51,73 сверх аренды до возможных льгот. Сообщите возраст, рост и вес ребёнка до подтверждения комплекта.",
+        "sources": [
+          "adobe-terms-public",
+          "adobe-equipment-surf"
+        ]
+      },
+      {
+        "title": "Если везёте доски",
+        "text": "Страница аксессуаров указывает за крепление $3 в день, общие условия указывают выдачу без доплаты по запросу. На неделю разница составляет $21. Попросите указать в подтверждении отдельные строки за крепления, холодильник и каждого водителя, а также разрешённые дороги.",
+        "sources": [
+          "adobe-terms-public",
+          "adobe-equipment-surf",
+          "adobe-rental-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Adobe · бронирование",
+        "source": "adobe-office-sjo",
+        "note": "Письменный расчёт со всеми доплатами и отдельно условия отмены.",
+        "phone": "+506 2542 4801",
+        "whatsapp": "https://wa.me/50625424801",
+        "email": "reservas@adobecar.com",
+        "url": "https://www.adobecar.com/en/rental-car-alajuela-costa-rica/"
+      },
+      {
+        "name": "Отделение SJO",
+        "source": "adobe-office-sjo",
+        "note": "Трансфер, часы выдачи и место возврата.",
+        "phone": "+506 2442 2422"
+      }
+    ],
+    "galleries": [
+      "adobe-office-sjo",
+      "adobe-equipment-surf"
+    ],
+    "nearby": [
+      "belen-marriott-hacienda",
+      "la-garita-rescate-sanctuary-trails",
+      "garita-pura-van-camp"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-dec12l-34"
+    ]
+  }
+}

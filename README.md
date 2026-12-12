@@ -4,6 +4,12 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Найти поездку по публикации
+
+[Публикации Instagram и Facebook](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1) можно искать по названию, месту, ссылке или автору. Для первой поездки попробуйте [кемпинги с привязкой к карточке](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&topic=camping&linked=1). Кнопка «Скачать выборку CSV» сохраняет все найденные ссылки и связанные с ними маршруты.
+
+На выходные с детьми посмотрите [Таргуа над Санта-Аной](https://paldd.github.io/costa-rica-travel-atlas/#place/santa-ana-targua-natural), [сбор ягод рядом с Картаго](https://paldd.github.io/costa-rica-travel-atlas/#place/cartago-red-rubies) или [короткие тропы в Гресии](https://paldd.github.io/costa-rica-travel-atlas/#place/grecia-bosque-nino-panorama). Если ночуете в [Selva Madre](https://paldd.github.io/costa-rica-travel-atlas/#place/selva-madre-rooftent-trout), до [тропы в Копее](https://paldd.github.io/costa-rica-travel-atlas/#place/copey-tierra-quetzales-4) около 18 минут без пробок.
+
 ## Заправки и магазины в дороге
 
 Откройте [три дня с палаткой на крыше и e‑MTB в долине Сан-Луис](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-indigo-san-luis-emtb-3). Выберите день и включите «На карте и в GPX». Под картой появятся заправки и магазины, ссылки на источники и кнопки приближения. В плане по дням эти же точки можно открыть в разделе «По пути». Доступ к заправке и запас воды в магазине проверьте до выезда.

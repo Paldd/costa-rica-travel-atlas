@@ -3,6 +3,8 @@ import {
   pitchPrice, pitchPrivacy, pitchSleepLabel, roofProofLabels,
 } from "./weekend.js";
 
+import { encodeCsv } from "./csv.js";
+
 // Keep one row per pitch. A place can offer different access and fire rules on different plots.
 export function pitchRows(records, criteria, sources) {
   return records.flatMap(record => {
@@ -26,12 +28,6 @@ export function pitchRows(records, criteria, sources) {
   });
 }
 
-function quoteCell(value) {
-  const raw = String(value ?? "").replace(/[\r\n\t]+/g, " ");
-  const safe = /^\s*[=+\-@]/.test(raw) ? "'" + raw : raw;
-  return '"' + safe.replaceAll('"', '""') + '"';
-}
-
 export function pitchCsv(rows, origin, baseUrl) {
   const header = [
     "Место", "Площадка", "Палатка", "Минут без пробок от " + departurePoints[origin],
@@ -49,5 +45,5 @@ export function pitchCsv(rows, origin, baseUrl) {
     row.refs.map(s => s.url).join(" | "),
     row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked, row.pitch.minGuests,
   ]);
-  return "\uFEFF" + [header, ...values].map(cells => cells.map(quoteCell).join(",")).join("\r\n") + "\r\n";
+    return encodeCsv(header, values);
 }
