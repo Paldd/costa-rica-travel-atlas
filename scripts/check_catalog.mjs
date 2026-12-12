@@ -1,3 +1,4 @@
+import { pitchCsv, pitchRows } from "../src/pitchTable.js";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
@@ -154,6 +155,49 @@ for (const id of ["aserri-dragon-legua-loop-16", "aserri-dragon-camacho-uruca-19
 assert(designated.some(row => row.id === "babsita-roof-estrella" && row.activities.includes("campfire")));
 assert(!designated.some(row => row.id === "junquillal"));
 assert(find({ campSleep: "roof", campFire: "prohibited" }).some(row => row.id === "junquillal"));
+const wantsCampfire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "allowed" }));
+for (const fire of ["permitted", "shared", "designated", "private", "prohibited", "unknown"]) {
+  assert.equal(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire }] } }, wantsCampfire),
+    !["unknown", "prohibited"].includes(fire), fire);
+}
+assert(!matchesWeekend({ campsite: { pitches: [
+  { sleep: ["roof"], fire: "unknown" }, { sleep: ["tent"], fire: "private" },
+] } }, wantsCampfire));
+const permittedCamps = find({ campSleep: "roof", campFire: "allowed", driveMax: "120" });
+assert(permittedCamps.some(row => row.id === "poas-caprina-roof-camp" && row.drive.lindora.point === "poas-caprina-calle-tigre-road"));
+assert(permittedCamps.some(row => row.id === "san-vicente-pura-calma-roof"));
+assert(!permittedCamps.some(row => row.id === "junquillal"));
+assert(!designated.some(row => row.id === "playa-grande-piratas-roof"));
+assert(find({ campSleep: "roof", amenity: "kitchen", campFire: "allowed" }).some(row => row.id === "playa-grande-piratas-roof"));
+assert(!find({ campSleep: "roof", amenity: "toilet" }).some(row => row.id === "osa-chirincoca-boat-camp"));
+assert(find({ campSleep: "roof", campPriceMax: 5000 }).some(row => row.id === "punta-uva-arrecife-roof"));
+assert(!find({ campSleep: "roof", campPriceMax: 5000 }).some(row => row.id === "playa-grande-piratas-roof"));
+const campRows = pitchRows(permittedCamps, wantsCampfire, atlas.sources);
+assert(campRows.every(({ pitch, stop, drive, pin }) => pitch.sleep.includes("roof") && stop.point === drive.point && pin));
+assert(campRows.some(row => row.fire.includes("место уточнить")));
+const csvTable = pitchCsv(campRows, "lindora", "https://example.org/atlas/#catalog?q=hidden");
+assert(csvTable.startsWith("\uFEFF"));
+assert.equal(csvTable.trim().split("\r\n").length, campRows.length + 1);
+assert(!csvTable.includes("hidden"));
+assert(csvTable.includes("https://example.org/atlas/#place/poas-caprina-roof-camp"));
+const mockPitch = { ...campRows[0], contacts: [{ name: '=SUM(1,2) "test"' }] };
+assert(pitchCsv([mockPitch], "lindora", "https://example.org/").includes(`"'=SUM(1,2) ""test"""`));
+for (const [id, days] of [
+  ["lindora-caprina-alsacia-roof-2", 2], ["lindora-pura-calma-pozo-verde-2", 2],
+  ["lindora-manantiales-tinamu-roof-3", 3], ["lindora-posada-savegre-ocean-3", 3],
+  ["lindora-sarapiqui-arrecife-ebike-5", 5],
+]) {
+  const item = records.find(record => record.id === id);
+  const line = atlas.lines[item.dossier.line];
+  assert.equal(item.stages.length, days);
+  assert.deepEqual(item.stages.flatMap(s => s.segments), line.stages);
+  const gpx = createGpx(item.title, [{ title: item.title, stops: item.dossier.stops, line }], atlas);
+  assert.equal((gpx.match(/<trk>/g) || []).length, days, id);
+  assert.equal((gpx.match(/<wpt /g) || []).length, item.dossier.stops.length, id);
+}
+assert(!find({ date: "2026-12-24" }).some(item => item.id === "sabana-villa-dos-pinos-2026"));
+assert(find({ date: "2026-12-25" }).some(item => item.id === "sabana-villa-dos-pinos-2026"));
+assert(!find({ date: "2026-12-25" }).some(item => item.id === "san-jose-museo-jade"));
 const decemberTrip = records.find(row => row.id === "camino-guapinol-villanueva-36");
 assert(find({ date: "2026-12-19" }).includes(decemberTrip));
 assert(!find({ date: "2026-12-20" }).includes(decemberTrip));

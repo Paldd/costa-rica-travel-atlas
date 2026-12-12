@@ -472,6 +472,30 @@
           "orosi-pickers-villa",
           "fb-orosi-villa-dec11f"
         ]
+      },
+      {
+        "title": "Вечерний вход после велосипеда",
+        "text": "Вечерний билет действует с 14:00 до 21:00. Чтобы успеть на кофейную прогулку, начните её до 15:00. На ферму пускают до 16:30. В стоимость включены полотенце, шкафчик и парковка.",
+        "sources": [
+          "ig-orosi-hot-465-dec11j",
+          "hacienda-orosi-pase-de-noche-j"
+        ]
+      },
+      {
+        "title": "Сколько стоит вечер для семьи",
+        "text": "По опубликованным ставкам взрослому ₡30 000, ребёнку 6–11 лет ₡22 000, а в 3–5 лет ₡5 500. Для двух взрослых и детей четырёх и восьми лет это ₡87 500 без доплат. Тариф ровно в два года уточняйте у кассы.",
+        "sources": [
+          "hacienda-orosi-pase-de-noche-j"
+        ]
+      },
+      {
+        "title": "Дневной вариант",
+        "text": "В дневном обзоре асьенды видны долина Ороси и термальная часть. Сравните часы дневного билета с вечерним. При выборе грязевых процедур спросите, какие зоны открыты в день визита.",
+        "sources": [
+          "fb-orosi-hot-349-dec11j",
+          "ig-orosi-hot-359-dec11j",
+          "orosi"
+        ]
       }
     ],
     "contacts": [
@@ -485,6 +509,8 @@
       }
     ],
     "nearby": [
+      "cartago-orosi-ujarras-ebike-52",
+      "orosi-tucurrique-emtb-42",
       "orosi-coffee-pickers-village",
       "orosi-road-loop",
       "cartago-orosi-without-car-4"
@@ -492,6 +518,10 @@
     "track": "publisher-archive-hacienda-orosi",
     "videos": [
       "fb-orosi-baths"
+    ],
+    "galleries": [
+      "fb-orosi-hot-349-dec11j",
+      "ig-orosi-hot-359-dec11j"
     ]
   },
   "la-paz-waterfalls": {
@@ -1177,6 +1207,15 @@
           "fb-ecotermales-buffet-nov23",
           "eco"
         ]
+      },
+      {
+        "title": "Вечер у горячей воды",
+        "text": "В декабрьских публикациях EcoTermales показывает зоны отдыха у бассейнов. Уточните время сеанса, последний вход, возрастные правила и включён ли ужин.",
+        "sources": [
+          "fb-eco-termales-301-dec11j",
+          "fb-eco-termales-401-dec11j",
+          "eco"
+        ]
       }
     ],
     "contacts": [
@@ -1192,7 +1231,11 @@
       "baldi",
       "kalambu"
     ],
-    "track": "ecotermales-pass"
+    "track": "ecotermales-pass",
+    "galleries": [
+      "fb-eco-termales-301-dec11j",
+      "fb-eco-termales-401-dec11j"
+    ]
   },
   "kalambu": {
     "stops": [
@@ -1235,6 +1278,15 @@
           "ig-kalambu-180-dec11i",
           "kalambu"
         ]
+      },
+      {
+        "title": "Школьные каникулы",
+        "text": "Декабрьский анонс Kalambú приглашает на каникулы. Проверьте часы работы горок и требования к росту ребёнка на день визита. Наличие билетов публикация не гарантирует.",
+        "sources": [
+          "fb-kalambu-460-dec11j",
+          "ig-kalambu-466-dec11j",
+          "kalambu"
+        ]
       }
     ],
     "contacts": [
@@ -1252,6 +1304,8 @@
     ],
     "track": "kalambu-water-park",
     "galleries": [
+      "fb-kalambu-460-dec11j",
+      "ig-kalambu-466-dec11j",
       "fb-dec11-kalambu-agua",
       "ig-kalambu-180-dec11i"
     ]
@@ -1733,6 +1787,16 @@
           "ig-ponderosa-193-dec11i",
           "ponderosa"
         ]
+      },
+      {
+        "title": "Сафари и бассейны за один день",
+        "text": "В подборке парка есть зебры и бассейны. При покупке проверьте, включает ли тариф оба занятия, и планируйте переодевание после сафари. Два одинаковых анонса в разных сетях описывают одну программу.",
+        "sources": [
+          "fb-ponderosa-307-dec11j",
+          "ig-ponderosa-320-dec11j",
+          "ig-ponderosa-441-dec11j",
+          "ponderosa"
+        ]
       }
     ],
     "contacts": [
@@ -1750,6 +1814,9 @@
     ],
     "track": "ponderosa-office",
     "galleries": [
+      "fb-ponderosa-307-dec11j",
+      "ig-ponderosa-320-dec11j",
+      "ig-ponderosa-441-dec11j",
       "ig-ponderosa-193-dec11i"
     ]
   },
@@ -1800,6 +1867,14 @@
           "fb-diamante-fauna-nov23",
           "diamante"
         ]
+      },
+      {
+        "title": "Посещение с детьми",
+        "text": "Парк показывает туканов в Animal Sanctuary и указывает WhatsApp +506 8682 2369. Спросите об отдельном билете в центр животных и доступе без зиплайна. Шуточные оценки в публикации принадлежат самому парку.",
+        "sources": [
+          "fb-diamante-302-dec11j",
+          "diamante"
+        ]
       }
     ],
     "contacts": [
@@ -1817,7 +1892,10 @@
       "flamingo",
       "diamante-guanacaste-atv"
     ],
-    "track": "diamante-office"
+    "track": "diamante-office",
+    "galleries": [
+      "fb-diamante-302-dec11j"
+    ]
   },
   "flamingo": {
     "stops": [

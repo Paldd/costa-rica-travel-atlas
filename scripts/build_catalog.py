@@ -98,11 +98,11 @@ def read_outing_details(sources, points, record_ids):
                 for pitch in pitches:
                     if (not pitch["name"].strip() or not evidence(pitch, pitch["sources"])
                             or not pitch["sleep"] or not choices(pitch["sleep"], {"tent", "roof"})
-                            or pitch["fire"] not in {"private", "shared", "designated", "prohibited", "unknown"}
+                            or pitch["fire"] not in {"private", "shared", "designated", "permitted", "prohibited", "unknown"}
                             or pitch["privacy"] not in {"private", "shared", "unknown"}
                             or not choices(pitch["access"], {"car", "high", "4x4"})
                             or not choices(pitch["amenities"], {
-                                "toilet", "shower", "drinking-water", "view", "quiet", "kids",
+                                "toilet", "shower", "kitchen", "electricity", "drinking-water", "view", "quiet", "kids",
                             })):
                         raise ValueError(f"Invalid camping pitch for {key}: {pitch['name']}")
                     if "price" in pitch:
@@ -111,7 +111,7 @@ def read_outing_details(sources, points, record_ids):
                         if (type(amount) not in {int, float} or not math.isfinite(amount) or amount < 0
                                 or price["currency"] not in {"CRC", "USD"}
                                 or price["unit"] not in {"person", "person-night", "adult-night",
-                                    "child-night", "pitch-night", "vehicle-night", "group-night"}):
+                                    "child-night", "pitch-night", "vehicle-night", "group-night", "vehicle"}):
                             raise ValueError(f"Invalid camping price for {key}: {pitch['name']}")
             if drive := entry.get("drive"):
                 if drive.keys() - {"lindora", "sanJose"}:

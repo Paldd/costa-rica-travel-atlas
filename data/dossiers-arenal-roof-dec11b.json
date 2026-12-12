@@ -5,6 +5,11 @@
         "point": "lagos-fortuna-camp-point-dec11b",
         "role": "Въезд и регистрация у дороги на водопад",
         "note": "Попросите прислать точку ворот на дату заезда."
+      },
+      {
+        "point": "lagos-fortuna-highway-ref",
+        "role": "До этой дороги рассчитано время",
+        "note": "До точки лагеря около 180 м по прямой. Запросите подъезд у сотрудников, не пытайтесь пересечь ограждения или русло."
       }
     ],
     "sections": [
@@ -54,7 +59,8 @@
       "arenal-laureles-rooftent-termales",
       "arenal-azucar-view-fire",
       "arenal-lindora-thermal-rooftent-3"
-    ]
+    ],
+    "connectStops": false
   },
   "arenal-lindora-thermal-rooftent-3": {
     "stops": [

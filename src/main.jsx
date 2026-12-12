@@ -19,6 +19,7 @@ import AccessNotice from "./AccessNotice.jsx";
 import RoutePreview from "./RoutePreview.jsx";
 import "./styles.css";
 
+const PitchTable = lazy(() => import("./PitchTable.jsx"));
 const AtlasMap = lazy(() => import("./AtlasMap.jsx"));
 const RouteMap = lazy(() => import("./RouteMap.jsx"));
 const TripPlanner = lazy(() => import("./TripPlanner.jsx"));
@@ -181,6 +182,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
   const quickTrips = [
     ["Наземная палатка", { campSleep: "tent" }],
     ["Палатка на крыше", { campSleep: "roof" }],
+    ["Автопалатка и костёр", { campSleep: "roof", campFire: "allowed", sort: "drive" }],
     ["Крышная палатка + личное кострище", { campSleep: "roof", campFire: "private" }],
     ["В пятницу · пешком 15–20 км · до часа от Линдоры", {
       activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60", date: upcomingFriday(),
@@ -301,7 +303,9 @@ function SearchFilters({ query, setQuery, active, nearby }) {
       <div className="camp-filter-fields">
         <SelectFilter filter={{ key: "campSleep", label: "Вид палатки", options: pitchSleep }} query={query} change={change} />
         <SelectFilter filter={{ key: "campFire", label: "Кострище", options: {
-          private: pitchFire.private, shared: pitchFire.shared, designated: "Разрешённое кострище", prohibited: pitchFire.prohibited,
+          allowed: "Костёр разрешён · любой формат", private: pitchFire.private, shared: pitchFire.shared,
+          designated: "Есть выделенное место", permitted: pitchFire.permitted,
+          prohibited: pitchFire.prohibited, unknown: pitchFire.unknown,
         } }} query={query} change={change} />
         <SelectFilter filter={{ key: "campPrivacy", label: "Приватность", options: {
           private: pitchPrivacy.private, shared: pitchPrivacy.shared,
@@ -1034,9 +1038,11 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
     return visibleRecords(sorted, query, page, saved, nearby);
   }, [atlas, searchKey, saved, page, nearby]);
   const title = page === "expeditions" ? "Экспедиции" : page === "saved" ? "Сохранённое" : "Каталог маршрутов";
+  const compare = weekend.strictCamp && query.get("view") === "table";
   const roofWithFire = weekend.sleep === "roof" && weekend.fire === "private";
   const otherPitches = roofWithFire && !records.length ? [
     ["Палатка на крыше · кострище может быть общим", "campFire", "designated"],
+    ["Палатка на крыше · огонь разрешён, место уточнить", "campFire", "permitted"],
     ["Наземная палатка · личное кострище", "campSleep", "tent"],
     ["Палатка на крыше · без фильтра по костру", "campFire", ""],
   ].map(([label, key, value]) => {
@@ -1047,7 +1053,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   }).filter(option => option.count > 0) : [];
   function switchView(value) {
     const next = new URLSearchParams(query);
-    if (value === "map") next.set("view", value);
+    if (value === "map" || value === "table") next.set("view", value);
     else next.delete("view");
     setQuery(next);
   }
@@ -1060,8 +1066,9 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
         <p aria-live="polite">{records.length} {page === "expeditions" ? "в подборке" : "в каталоге"}</p>
       </div>
       <div className="view-toggle" aria-label="Вид каталога">
-        <button type="button" aria-pressed={!map} onClick={() => switchView("list")}><List size={17} aria-hidden="true" /> Список</button>
+        <button type="button" aria-pressed={!map && !compare} onClick={() => switchView("list")}><List size={17} aria-hidden="true" /> Список</button>
         <button type="button" aria-pressed={map} onClick={() => switchView("map")}><MapIcon size={17} aria-hidden="true" /> Карта</button>
+        {weekend.strictCamp && <button type="button" aria-pressed={compare} onClick={() => switchView("table")}>Таблица</button>}
       </div>
     </div>
     {records.length === 0 ? <div className="empty">
@@ -1080,7 +1087,9 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
           ? <button type="button" className="button primary" onClick={() => setQuery(new URLSearchParams())}>Сбросить фильтры</button>
           : <a href="#catalog" className="button primary">Открыть каталог</a>}
       </div>
-    </div> : <>
+    </div> : compare ? <Suspense fallback={<p role="status">Собираем площадки…</p>}>
+      <PitchTable records={records} sources={atlas.sources} criteria={weekend} linkTo={linkTo} distances={nearby?.km} />
+    </Suspense> : <>
       {map && <Suspense fallback={<p className="loading" role="status">Загружаем карту…</p>}>
         <AtlasMap records={records} lines={atlas.lines} sources={atlas.sources} linkTo={linkTo} nearby={nearby}
           current={query.get("region")} onSelect={region => {

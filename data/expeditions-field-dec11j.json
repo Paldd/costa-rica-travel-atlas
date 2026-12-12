@@ -1,0 +1,604 @@
+[
+  {
+    "id": "lindora-pura-calma-pozo-verde-2",
+    "kind": "trip",
+    "region": "north",
+    "title": "Две высоты Сан-Карлоса · палатка, Посо-Верде и термы",
+    "native": "Lindora · San Vicente · Montaña Sagrada · Termales del Bosque",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "lake",
+      "thermal",
+      "forest",
+      "views",
+      "cafe"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "cg-san-vicente-j",
+      "san-vicente-soda-reference-j",
+      "drive-osrm-fossgis",
+      "montana-sagrada-coopelesca",
+      "montana-sagrada-reserve-map-j",
+      "quesada-termales-bosque-home"
+    ],
+    "summary": "Два дня на северном склоне с одной ночёвкой под облаками. В первый вечер можно посидеть у огня. Утром есть два варианта к лагуне, а после похода можно спуститься в термальные бассейны.",
+    "plan": "Выезжайте в субботу после завтрака, закажите поздний обед в Сан-Висенте и разбейте лагерь до тумана. На воскресенье попросите самый ранний вход в Montaña Sagrada. Если устали после тропы, вернитесь домой без терм.",
+    "conditions": "Костровая зона указана в описании. Действующее разрешение, приватность и дрова подтверждает Габи. По понедельникам заповедник обычно закрыт. Время за рулём не включает подъезд от кафе к участку.",
+    "distance": 213.2,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора и ночь у Pura Calma",
+        "note": "83,6 км, около 1 ч 53 мин по дорожной сети. От кафе до поля следуйте инструкции хозяйки. Выровняйте машину до сумерек, проверьте, куда ставить лестницу в дождь. Когда ветрено или огонь закрыт, запланируйте ужин на общей кухне.",
+        "stops": [
+          "san-vicente-pura-calma-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "san-vicente-dulcelina"
+        ],
+        "sources": [
+          "cg-san-vicente-j",
+          "san-vicente-soda-reference-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-pura-calma-pozo-verde-2-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Облачный лес и тёплая вода",
+        "note": "129,6 км, около 3 ч 19 мин по дорожной сети. Сложите палатку до выезда. От района кафе до посетительского центра около 37 минут по дорогам. Пройдите 4,3 км или все 6,5 км, затем выделите около 42 минут на переезд в термы. На обратную дорогу из La Marina нужно ещё около двух часов.",
+        "stops": [
+          "montana-sagrada-pozo-verde-65",
+          "la-marina-termales-del-bosque-daypass"
+        ],
+        "points": [
+          "san-vicente-dulcelina",
+          "montana-sagrada-visitor-center",
+          "quesada-termales-del-bosque-entrance",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "montana-sagrada-coopelesca",
+          "montana-sagrada-reserve-map-j",
+          "quesada-termales-bosque-home",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-pura-calma-pozo-verde-2-day-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-manantiales-tinamu-roof-3",
+    "kind": "trip",
+    "region": "north",
+    "title": "Две ночи над каньоном Торо и лагуной Уле",
+    "native": "Lindora · Paraíso de Manantiales · Mirador Tinamú · Laguna Hule",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "hiking",
+      "waterfall",
+      "lake",
+      "forest",
+      "views",
+      "kayak"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "cg-rio-cuarto-manantiales-camp-j",
+      "manantiales-lateja-rural",
+      "drive-osrm-fossgis",
+      "manantiales-vamos-waterfalls",
+      "cg-laguna-hule-tinamu-view-camp-j",
+      "hule-tinamu-owner-listing",
+      "hule-ict",
+      "hule-plan",
+      "rio-cuarto-acahn-contact",
+      "manantiales-qbl-visit"
+    ],
+    "summary": "Три дня с небольшим переездом между лагерями. Ужин на ферме у каньона, прогулка к водопадам, вторая ночь с видом на кратер и утренний спуск к воде.",
+    "plan": "Начните в пятницу с достаточным запасом светлого времени. Если есть только суббота и воскресенье, оставайтесь на одной поляне и выберите одну прогулку. Переезд между двумя кемпингами занимает около получаса.",
+    "conditions": "После дождя для подъезда к Tinamú важны привод и состояние грунта. Спросите о закрытых участках и разрешении на спуск своей лодки. Ночёвка над лагуной сама по себе не даёт права выхода на воду.",
+    "distance": 145.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Ферма у каньона Торо",
+        "note": "70,6 км, около 2 ч 0 мин по дорожной сети. Запросите верхнюю площадку у ресторана. Для первой прогулки хватит смотровой. Подтвердите доступ к утренней тропе, время открытия и сухое место для готовки.",
+        "stops": [
+          "rio-cuarto-manantiales-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "manantiales-upper-parking"
+        ],
+        "sources": [
+          "cg-rio-cuarto-manantiales-camp-j",
+          "manantiales-lateja-rural",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manantiales-tinamu-roof-3-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "К водопадам и на вторую поляну",
+        "note": "10,1 км, около 28 мин по дорожной сети. Уточните открытые ответвления и пройдите выбранный вариант. После обеда проедьте к Tinamú с запасом до 17:00. Для всей площадки заранее попросите фото соседних палаток и ровной части перед кафе.",
+        "stops": [
+          "rio-cuarto-manantiales-falls-35",
+          "laguna-hule-tinamu-view-camp"
+        ],
+        "points": [
+          "manantiales-upper-parking",
+          "hule-tinamu-mirador"
+        ],
+        "sources": [
+          "manantiales-vamos-waterfalls",
+          "cg-laguna-hule-tinamu-view-camp-j",
+          "hule-tinamu-owner-listing",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manantiales-tinamu-roof-3-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Спуск к воде и возвращение",
+        "note": "64,9 км, около 1 ч 59 мин по дорожной сети. Подъедьте к публичному входу, оставьте машину в согласованном месте. Пеший вариант составляет около 1,9 км туда и обратно. Каяк добавляйте только по предварительной договорённости, с запасом на обратный подъём.",
+        "stops": [
+          "laguna-hule-trail",
+          "laguna-hule-paddle-visit"
+        ],
+        "points": [
+          "hule-tinamu-mirador",
+          "hule-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "hule-ict",
+          "hule-plan",
+          "rio-cuarto-acahn-contact",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manantiales-tinamu-roof-3-day-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-posada-savegre-ocean-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Кепос за три дня · лесная стоянка, рафт и катамаран",
+    "native": "Lindora · Carara · Posada del Río · Quepos · Savegre · Marina Pez Vela",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "wildlife",
+      "river",
+      "rafting",
+      "catamaran",
+      "boat",
+      "views"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "carara-map",
+      "cg-posada-del-rio-j",
+      "drive-osrm-fossgis",
+      "h2o-savegre-safari-7",
+      "h2o-quepos-meeting-points",
+      "ocean-king",
+      "ocean-king-contact"
+    ],
+    "summary": "Две ночи на одном участке в тени фруктовых деревьев. Утром второго дня гид ведёт рафт по Савегре. На третье утро можно выбрать катамаран у берегов Мануэль-Антонио.",
+    "plan": "Проложите дорогу вдоль побережья через Карару. Уточните сбор из Кепоса и зарезервируйте один водный выход как основной. Если у команды есть утренний сеанс катамарана, его можно добавить на обратном пути.",
+    "conditions": "Любой выезд с палаткой на крыше требует собрать лагерь и закрепить вещи. Уточните у хозяина хранение снаряжения. Река, море, возраст и спасжилеты требуют отдельного согласования с каждой командой.",
+    "distance": 366.0,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Побережье и фруктовый сад",
+        "note": "165,6 км, около 3 ч 20 мин по дорожной сети. Если едете с утра, остановитесь в Караре на короткую тропу по графику парка. До ворот Posada del Río постарайтесь добраться до 18:00. Запишите место встречи на завтра и сохраните его без интернета.",
+        "stops": [
+          "carara",
+          "quepos-posada-del-rio-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "naranjo-posada-guide"
+        ],
+        "sources": [
+          "carara-map",
+          "cg-posada-del-rio-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-posada-savegre-ocean-3-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Речной день на Савегре",
+        "note": "30,8 км, около 1 ч 4 мин по дорожной сети. До района сбора в Кепосе расчётно около 32 минут в одну сторону. H2O описывает трансфер и около 1,5–2 часов на воде. К вечеру вернитесь на ту же стоянку. Адрес ночлега и точка, где начинается сплав, различаются.",
+        "stops": [
+          "savegre-safari-7-family-raft",
+          "quepos-posada-del-rio-roof"
+        ],
+        "points": [
+          "naranjo-posada-guide",
+          "quepos-center"
+        ],
+        "sources": [
+          "h2o-savegre-safari-7",
+          "h2o-quepos-meeting-points",
+          "cg-posada-del-rio-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-posada-savegre-ocean-3-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Марина и возвращение через Карару",
+        "note": "169,6 км, около 3 ч 29 мин по дорожной сети. Узнайте номер причала, время регистрации и окончания рейса. Если есть только позднее отправление, замените море на прогулку по набережной. После марины до Линдоры остаётся около трёх часов чистого хода.",
+        "stops": [
+          "quepos-catamaran",
+          "quepos-malecon-nahomi-walk-16"
+        ],
+        "points": [
+          "naranjo-posada-guide",
+          "quepos-marina",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "ocean-king",
+          "ocean-king-contact",
+          "carara-map",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-posada-savegre-ocean-3-day-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-sarapiqui-arrecife-ebike-5",
+    "kind": "trip",
+    "region": "caribbean",
+    "title": "Пять дней до Пунта-Увы · три стоянки и электровелосипед",
+    "native": "Lindora · Río Frío · Playa Negra · Puerto Viejo · Cocles · Punta Uva · Manzanillo",
+    "level": "moderate",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "beach",
+      "dark-sand",
+      "ebike",
+      "cycling",
+      "forest",
+      "cafe",
+      "coffee",
+      "hiking"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "cg-sementales-j",
+      "rio-frio-sementales-locator",
+      "rio-frio-sementales-listing",
+      "drive-osrm-fossgis",
+      "cg-iguanitas-j",
+      "ict-caribe",
+      "pv-bike-electric",
+      "caribeans-cacao-cocles-direct",
+      "arrecife-host-terms",
+      "cg-arrecife-j",
+      "gandoca",
+      "uva-mirador-ict",
+      "pv-bike-office",
+      "cr-road-cycle-law",
+      "rocking-js-caribe-owner",
+      "cg-rockingjs-j"
+    ],
+    "summary": "Одна ночь на ферме, вторая у чёрного песка и две у Пунта-Увы. Между лагерями оставили утро для первой поездки на e-bike и остановку в Коклесе за какао.",
+    "plan": "До старта подтвердите три разных въезда и прокат. Выбирайте короткий велосипедный вариант для знакомства с дорогой или выделите целый день на велопоездку. Полный маршрут к Кауите и прогулка в Мансанильо конкурируют за одно и то же утро.",
+    "conditions": "Длинный восточный перегон рассчитан с объездом к северу через Сарапики. Перед стартом сверьте открытую дорогу и актуальные ограничения на шоссе 32. Для ребёнка получите согласие проката на конкретный велосипед, возраст и размер.",
+    "distance": 571.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Первая ночь на ферме",
+        "note": "74,9 км, около 1 ч 28 мин по дорожной сети. Подтвердите резерв, ужин и заезд. Не рассчитывайте искать хозяев в темноте. Если выехали рано, спросите про животных и бассейн на территории.",
+        "stops": [
+          "sarapiqui-los-sementales-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sarapiqui-los-sementales-area"
+        ],
+        "sources": [
+          "cg-sementales-j",
+          "rio-frio-sementales-locator",
+          "rio-frio-sementales-listing",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarapiqui-arrecife-ebike-5-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Сарапики и чёрный песок",
+        "note": "235,6 км, около 4 ч 26 мин по дорожной сети. Заправьтесь утром. На дороге предусмотрен длинный объезд. Перед съездом в Пуэрто-Вьехо получите точку ворот IguAnitas. Разместитесь в тени, до пляжа прогуляйтесь без машины.",
+        "stops": [
+          "puerto-viejo-iguanitas-roof",
+          "playa-negra-caribe"
+        ],
+        "points": [
+          "sarapiqui-los-sementales-area",
+          "puertoviejo-negra-shore"
+        ],
+        "sources": [
+          "cg-iguanitas-j",
+          "cg-sementales-j",
+          "ict-caribe",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarapiqui-arrecife-ebike-5-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Пробный e-bike и шоколад",
+        "note": "10,4 км, около 17 мин по дорожной сети. У проката в центре уточните размер рамы и шлема. Сначала попробуйте 2,9 км в районе Плая-Негра. Верните велосипеды, переезжайте в Коклес. От кафе до следующей поляны остаётся один короткий перегон.",
+        "stops": [
+          "puerto-viejo-playa-negra-short-ebike",
+          "caribeans-cacao",
+          "punta-uva-arrecife-roof"
+        ],
+        "points": [
+          "puertoviejo-negra-shore",
+          "puerto-viejo-center",
+          "caribeans-cocles-cafe",
+          "punta-uva-shore-area"
+        ],
+        "sources": [
+          "pv-bike-electric",
+          "caribeans-cacao-cocles-direct",
+          "arrecife-host-terms",
+          "cg-arrecife-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarapiqui-arrecife-ebike-5-day-3"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "День без смены поляны",
+        "note": "12,1 км, около 26 мин по дорожной сети. Можно доехать до входа в сектор Мансанильо и вернуться. Без сборки палатки останьтесь у моря в Пунта-Уве. Для поездки на велосипеде отдельно согласуйте доставку и возврат снаряжения. Автомобильная линия не предназначена для навигации на велосипеде.",
+        "stops": [
+          "gandoca",
+          "punta-uva-mirador-walk",
+          "punta-uva-arrecife-roof"
+        ],
+        "points": [
+          "punta-uva-shore-area",
+          "manzanillo-refugio-entry"
+        ],
+        "sources": [
+          "gandoca",
+          "uva-mirador-ict",
+          "arrecife-host-terms",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarapiqui-arrecife-ebike-5-day-4"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Пунта-Ува и дорога в Линдору",
+        "note": "238,4 км, около 4 ч 55 мин по дорожной сети. Запланируйте ранний выезд с учётом детей, заправки и погоды. До начала горного участка узнайте про открытие шоссе. К расчёту без остановок добавьте запас на обед и задержки.",
+        "stops": [
+          "punta-uva-arrecife-roof"
+        ],
+        "points": [
+          "punta-uva-shore-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arrecife-host-terms",
+          "ict-caribe",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarapiqui-arrecife-ebike-5-day-5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-caprina-alsacia-roof-2",
+    "kind": "trip",
+    "region": "central",
+    "title": "Ночь на склоне Поаса · Caprina Land и кофе на террасе",
+    "native": "Terrazas Lindora · Sabana Redonda · Caprina Land · Hacienda Alsacia",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "coffee",
+      "cafe",
+      "views",
+      "lake",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "poas-caprina-host",
+      "poas-caprina-nomad-trip",
+      "caprina-tigre-family-tripadvisor",
+      "drive-osrm-fossgis",
+      "alsacia-starbucks-coffee-farm-owner",
+      "alsacia-vamos-tour-visitor-90",
+      "koki",
+      "koki-rules-paddle-2026"
+    ],
+    "summary": "Короткий пробный выезд с палаткой на крыше. В субботу приезжайте к двум террасам у небольшого озера, а утром отправляйтесь на кофейную ферму в Сабанилье.",
+    "plan": "От Линдоры до улицы El Tigre без пробок около 52 минут. Выберите террасу по снимку хозяина. На второй день достаточно кофе с видом или заранее заказанной экскурсии. Детям вместо неё можно предложить активный день на Finca Koki.",
+    "conditions": "Проверены автопалатка и общее разрешение на огонь. Оборудование и закрепление очага за семьёй не подтверждены. Дорога до ворот внутри финки не входит в расчёт.",
+    "distance": 66.8,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Вверх к озеру Caprina Land",
+        "note": "32,0 км, около 53 мин по дорожной сети. Уточните, как от Calle El Tigre попасть к нужной террасе. Разложите лестницу засветло, сверьте с хозяином правила костра и тихие часы. Если навеса нет, накройте зону ужина своим тентом.",
+        "stops": [
+          "poas-caprina-roof-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "poas-caprina-calle-tigre-road",
+          "poas-caprina-camp-entry"
+        ],
+        "sources": [
+          "poas-caprina-host",
+          "poas-caprina-nomad-trip",
+          "caprina-tigre-family-tripadvisor",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-caprina-alsacia-roof-2-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Кофе в Hacienda Alsacia",
+        "note": "34,8 км, около 58 мин по дорожной сети. После сборов вернитесь на Calle El Tigre. Отсюда до центра посетителей около 17 минут. В кафе можно сделать короткую остановку. На экскурсию по ферме нужен отдельный запас времени и подтверждённый сеанс.",
+        "stops": [
+          "poas-hacienda-alsacia-coffee-and-view"
+        ],
+        "points": [
+          "poas-caprina-calle-tigre-road",
+          "alsacia-coffee-visitor-center",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "alsacia-starbucks-coffee-farm-owner",
+          "alsacia-vamos-tour-visitor-90",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-caprina-alsacia-roof-2-day-2"
+        ]
+      }
+    ]
+  }
+]

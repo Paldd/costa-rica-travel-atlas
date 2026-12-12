@@ -625,19 +625,22 @@
             "tent"
           ],
           "privacy": "unknown",
-          "fire": "unknown",
+          "fire": "permitted",
           "access": [
             "car"
           ],
           "amenities": [
             "toilet",
             "shower",
-            "drinking-water"
+            "drinking-water",
+            "electricity",
+            "kitchen"
           ],
           "checked": "2026-12-11",
           "sources": [
             "sarapiqui-campos-azules-host-roof",
-            "sarapiqui-campos-community"
+            "sarapiqui-campos-community",
+            "yoko-sarapiqui-campos-azules-rooftent-j"
           ],
           "notes": "В объявлении отдельно перечислены палатки на крышах, питьевая вода и горячий душ. Гамаки, кухня и барбекю общие. Спросите про площадку для своей машины и утреннюю прогулку с биноклем."
         }

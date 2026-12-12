@@ -80,6 +80,7 @@
       "manantiales-rebecca-trail-video"
     ],
     "nearby": [
+      "lindora-manantiales-tinamu-roof-3",
       "rio-cuarto-manantiales-camp",
       "pozo-azul-toro-falls",
       "laguna-hule-trail",
@@ -133,6 +134,14 @@
           "manantiales-lateja-rural",
           "manantiales-qbl-visit"
         ]
+      },
+      {
+        "title": "Место для автопалатки",
+        "text": "Путеводитель указывает формат Rooftent и открытое место у ресторана. В будни там бывает мало людей. Бронь всей поляны и отдельное кострище не обещаны. Спросите о въезде на траву, навесе, еде на плите и месте под лестницу. Состояние тропы и пропуск на водопады проверяют отдельно.",
+        "sources": [
+          "cg-rio-cuarto-manantiales-camp-j",
+          "manantiales-vamos-waterfalls"
+        ]
       }
     ],
     "contacts": [
@@ -142,9 +151,17 @@
         "note": "Часы, открытые каскады, место парковки, цена, ночёвка и точный пин ворот.",
         "url": "https://wa.me/50686513422",
         "phone": "+506 8651 3422"
+      },
+      {
+        "name": "Paraíso de Manantiales · поляна у ресторана",
+        "source": "cg-rio-cuarto-manantiales-camp-j",
+        "note": "WhatsApp совпадает с номером из местной публикации. Уточните разницу между платой за ночь и дневным входом на тропу.",
+        "whatsapp": "https://wa.me/50686513422",
+        "phone": "+50686513422"
       }
     ],
     "galleries": [
+      "cg-rio-cuarto-manantiales-camp-j",
       "manantiales-vamos-waterfalls",
       "manantiales-qbl-visit",
       "manantiales-lateja-rural"
@@ -154,6 +171,7 @@
       "manantiales-rebecca-trail-video"
     ],
     "nearby": [
+      "lindora-manantiales-tinamu-roof-3",
       "rio-cuarto-manantiales-falls-35",
       "rio-cuarto-hule-2",
       "laguna-hule-tinamu-view-camp",
@@ -209,6 +227,14 @@
           "rio-cuarto-acahn-contact",
           "hule-plan"
         ]
+      },
+      {
+        "title": "Место для автопалатки",
+        "text": "Описание автопалатки относится к поляне над озером у кафе. Днём рядом посетители ресторана. После закрытия может стать тихо, исключительное пользование участком не подтверждено. Для северного подъезда со стороны Рио-Куарто путеводитель рекомендует 4×4. Сверьте условия после дождя, въезд до 17:00 и закрытие ворот. Вход к озеру уточняйте у SINAC.",
+        "sources": [
+          "cg-laguna-hule-tinamu-view-camp-j",
+          "hule-tinamu-owner-listing"
+        ]
       }
     ],
     "contacts": [
@@ -227,9 +253,17 @@
         "url": "https://sinac.go.cr/ES/contactenos/Paginas/default.aspx",
         "phone": "+506 2460 0055",
         "email": "acahn.info@sinac.go.cr"
+      },
+      {
+        "name": "Mirador Tinamú · травяная площадка над Уле",
+        "source": "cg-laguna-hule-tinamu-view-camp-j",
+        "note": "WhatsApp в путеводителе отличается от телефона на странице Tinamú. Начните с основного контакта площадки и подтвердите, что отвечают из нужного места.",
+        "whatsapp": "https://wa.me/50687239566",
+        "phone": "+50687239566"
       }
     ],
     "galleries": [
+      "cg-laguna-hule-tinamu-view-camp-j",
       "hule-tinamu-owner-listing",
       "hule-tinamu-local-report"
     ],
@@ -241,6 +275,7 @@
       "hule-congo-field-film"
     ],
     "nearby": [
+      "lindora-manantiales-tinamu-roof-3",
       "laguna-hule-trail",
       "laguna-hule-paddle-visit",
       "rio-cuarto-manantiales-falls-35",

@@ -41,12 +41,13 @@
           "sleep": [
             "tent"
           ],
-          "fire": "unknown",
+          "fire": "permitted",
           "privacy": "unknown",
           "amenities": [
             "shower",
             "view",
-            "kids"
+            "kids",
+            "electricity"
           ],
           "access": [
             "car"
@@ -263,15 +264,18 @@
             "tent",
             "roof"
           ],
-          "fire": "unknown",
+          "fire": "permitted",
           "privacy": "unknown",
           "amenities": [
             "toilet",
-            "shower"
+            "shower",
+            "electricity",
+            "view"
           ],
           "access": [],
           "sources": [
-            "altitud-camp-cr"
+            "altitud-camp-cr",
+            "yoko-monteverde-altitud-roof-j"
           ],
           "checked": "2026-12-11",
           "notes": "Зона для overland, душевые, санузлы, навесы и хозяйственная вода. В карточке разрешены костры, формат очага уточняется. До бронирования спросите, какой клиренс понадобится именно до места ночёвки.",
@@ -357,23 +361,27 @@
             "tent",
             "roof"
           ],
-          "fire": "unknown",
+          "fire": "permitted",
           "privacy": "unknown",
           "amenities": [
-            "view"
+            "view",
+            "shower",
+            "toilet"
           ],
           "access": [],
           "sources": [
             "poas-caprina-host",
-            "poas-caprina-nomad-trip"
+            "poas-caprina-nomad-trip",
+            "yoko-poas-caprina-roof-camp-j",
+            "caprina-tigre-family-tripadvisor"
           ],
           "checked": "2026-12-11",
-          "notes": "Полевой путеводитель показывает крышную палатку. В карточке хозяев разрешён огонь. Узнайте, поручают ли очаг вашему месту и какой нужен привод в дождь.",
+          "notes": "Путеводитель указывает автопалатки. У обеих террас есть вода и санузлы. Костры разрешены по описанию. Спросите, где именно находится очаг, закрепят ли его за вами и какой нужен привод в дождь.",
           "price": {
             "amount": 6000,
-            "currency": "CRC",
-            "unit": "person",
-            "note": "В справочнике указана цена с человека. Стоимость полной ночи проверьте у владельца."
+            "unit": "person-night",
+            "note": "Ставка Camping.cr за ночь. Уточните возрастные скидки, доплату за транспорт и аренду навеса.",
+            "currency": "CRC"
           }
         }
       ]
@@ -468,16 +476,19 @@
           "sleep": [
             "tent"
           ],
-          "fire": "unknown",
+          "fire": "permitted",
           "privacy": "unknown",
           "amenities": [
             "view",
-            "kids"
+            "kids",
+            "toilet",
+            "shower"
           ],
           "access": [],
           "sources": [
             "sanramon-libertad-camp-host",
-            "sanramon-libertad-camp-qbl"
+            "sanramon-libertad-camp-qbl",
+            "yoko-sanramon-libertad-farm-camp-j"
           ],
           "checked": "2026-12-11",
           "notes": "Ферма с прогулками, MTB и занятиями с животными. Местный отчёт показывает территорию. Въезд машины непосредственно к месту ночёвки, дрова и частный очаг уточняются у хозяев."

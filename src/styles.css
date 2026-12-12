@@ -518,3 +518,35 @@ footer > div { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); f
 @media (max-width: 700px) {
   .route-preview { aspect-ratio: 2.25; }
 }
+
+.camp-compare { margin: 12px 0 32px; font-size: .89rem; }
+.camp-compare-tools { display: flex; gap: 12px; justify-content: space-between; flex-wrap: wrap; align-items: center; margin: 16px 0; }
+.camp-compare-tools p { color: var(--muted); }
+.camp-compare-tools strong { color: var(--deep); }
+.camp-compare table { width: 100%; table-layout: fixed; text-align: left; border-spacing: 0; background: var(--white); }
+.camp-compare th, .camp-compare td { padding: 15px; vertical-align: top; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.camp-compare thead th { background: var(--forest); color: white; position: sticky; top: 0; z-index: 1; }
+.camp-compare thead th:first-child { border-radius: 10px 0 0 0; width: 22%; }
+.camp-compare thead th:last-child { border-radius: 0 10px 0 0; }
+.camp-compare thead th:nth-child(4) { width: 17%; }
+.camp-compare tbody tr:nth-child(even) { background: #eff3ec; }
+.camp-compare tbody th { font-size: 1rem; }
+.camp-compare small { display: block; line-height: 1.45; margin-top: 6px; color: var(--muted); font-size: .82rem; font-weight: 400; }
+.camp-compare a { text-decoration: underline; text-underline-offset: 3px; color: var(--forest); }
+.camp-pin { display: flex; gap: 4px; font-size: .79rem; margin-top: 9px; }
+.camp-pin svg { flex-shrink: 0; margin-top: 3px; }
+.camp-compare summary { font-weight: 600; color: var(--warm); cursor: pointer; padding: 9px 0; }
+.camp-compare details > div + div { border-top: 1px solid var(--border); margin-top: 8px; padding-top: 8px; }
+@media (max-width: 870px) {
+  .camp-compare table, .camp-compare tbody { display: block; background: transparent; }
+  .camp-compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .camp-compare tbody tr:nth-child(n) { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 15px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .camp-compare tbody th { grid-column: 1 / -1; background: #e7efe3; }
+  .camp-compare tbody td { min-width: 0; padding: 12px; }
+  .camp-compare td:nth-last-child(-n+2) { border-bottom: 0; }
+  .camp-compare td::before { content: attr(data-label); display: block; margin-bottom: 4px; font-weight: 600; font-size: .78rem; color: var(--muted); }
+  .catalog-heading:has(.view-toggle button:nth-child(3)) { flex-wrap: wrap; }
+}
+@media (max-width: 370px) {
+  .camp-compare tbody tr:nth-child(n) { grid-template-columns: minmax(0,1fr); }
+}

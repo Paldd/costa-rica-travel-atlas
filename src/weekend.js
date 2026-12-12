@@ -12,9 +12,13 @@ export const pitchFire = {
   private: "Личное кострище",
   shared: "Общая костровая зона",
   designated: "Разрешённое кострище · формат уточнить",
+  permitted: "Огонь разрешён · место уточнить",
   prohibited: "Костёр запрещён",
   unknown: "Правила костра уточнить",
 };
+
+const fireChoices = { ...pitchFire, allowed: "Можно развести костёр" };
+const allowsFire = new Set(["private", "shared", "designated", "permitted"]);
 
 export const pitchPrivacy = {
   private: "Отдельная площадка",
@@ -24,6 +28,8 @@ export const pitchPrivacy = {
 
 export const pitchAmenities = {
   toilet: "Туалет",
+  kitchen: "Кухня",
+  electricity: "Электричество",
   shower: "Душ",
   "drinking-water": "Питьевая вода",
   view: "Вид с площадки",
@@ -72,7 +78,7 @@ function option(params, key, labels) {
 
 export function weekendCriteria(params) {
   const sleep = option(params, "campSleep", pitchSleep);
-  const fire = option(params, "campFire", pitchFire);
+  const fire = option(params, "campFire", fireChoices);
   const privacy = option(params, "campPrivacy", pitchPrivacy);
   const access = option(params, "campAccess", pitchAccess);
   const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
@@ -95,7 +101,7 @@ export function matchingPitches(record, criteria) {
   if (record.dossier?.accessNotice?.status === "closed") return [];
   return pitches.filter(pitch => (
     (!criteria.sleep || pitch.sleep?.includes(criteria.sleep))
-    && (!criteria.fire || pitch.fire === criteria.fire)
+    && (!criteria.fire || (criteria.fire === "allowed" ? allowsFire.has(pitch.fire) : pitch.fire === criteria.fire))
     && (!criteria.privacy || pitch.privacy === criteria.privacy)
     && (!criteria.access || pitch.access?.includes(criteria.access))
     && criteria.amenities.every(value => pitch.amenities?.includes(value))

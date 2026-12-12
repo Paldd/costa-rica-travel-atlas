@@ -189,6 +189,11 @@
         "point": "poas-caprina-camp-entry",
         "role": "Въезд на финку",
         "note": "Уточните номер и наклон площадки для автомобиля."
+      },
+      {
+        "point": "poas-caprina-calle-tigre-road",
+        "role": "До этой дороги рассчитано время",
+        "note": "Время рассчитано до улицы, примерно в 390 м по прямой от метки лагеря. Не сворачивайте на случайный частный проезд. Последний отрезок и въезд подскажет хозяин."
       }
     ],
     "sections": [
@@ -207,6 +212,21 @@
           "poas-sinac",
           "ict-adventure"
         ]
+      },
+      {
+        "title": "Костёр и уединение",
+        "text": "В YöKö есть разрешение на огонь. До выезда спросите, действует ли оно в ваши даты, есть ли оборудованный очаг и можно ли закрепить его за одной группой.",
+        "sources": [
+          "yoko-poas-caprina-roof-camp-j"
+        ]
+      },
+      {
+        "title": "О чём расходятся отзывы",
+        "text": "На Tripadvisor семья после поездки в феврале 2024 года упоминает аренду навеса со столом и грилем. На Camping.cr в мае 2025 года другой гость пишет, что не нашёл ни навеса, ни электричества. Обе оценки положительные о чистоте душевых. Спросите, что доступно на вашей террасе, и возьмите тент и запас питания для телефона.",
+        "sources": [
+          "caprina-tigre-family-tripadvisor",
+          "poas-caprina-host"
+        ]
       }
     ],
     "contacts": [
@@ -220,14 +240,17 @@
     ],
     "track": "poas-caprina-host",
     "nearby": [
+      "lindora-caprina-alsacia-roof-2",
       "poas",
       "finca-koki",
       "catarata-del-toro"
     ],
     "galleries": [
-      "poas-caprina-nomad-trip",
-      "poas-caprina-host"
-    ]
+      "poas-caprina-host",
+      "yoko-poas-caprina-roof-camp-j",
+      "poas-caprina-nomad-trip"
+    ],
+    "connectStops": false
   },
   "atenas-prados-private-fire": {
     "stops": [
@@ -435,6 +458,13 @@
           "sanramon-libertad-camp-host",
           "sanramon-libertad-camp-qbl"
         ]
+      },
+      {
+        "title": "Костёр и уединение",
+        "text": "В YöKö есть разрешение на огонь. До выезда спросите, действует ли оно в ваши даты, есть ли оборудованный очаг и можно ли закрепить его за одной группой.",
+        "sources": [
+          "yoko-sanramon-libertad-farm-camp-j"
+        ]
       }
     ],
     "contacts": [
@@ -449,6 +479,7 @@
     "track": "sanramon-libertad-camp-host",
     "nearby": [],
     "galleries": [
+      "yoko-sanramon-libertad-farm-camp-j",
       "sanramon-libertad-camp-host",
       "sanramon-libertad-camp-qbl"
     ],
