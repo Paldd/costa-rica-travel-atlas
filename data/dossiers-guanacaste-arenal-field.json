@@ -52,6 +52,15 @@
           "llanos-municipal-visit",
           "llanos-municipal-contact"
         ]
+      },
+      {
+        "title": "Ночёвка по соседству",
+        "text": "Luna del Llano предлагает кемпинг и номера. У водопада отдельные вход и режим посещения. Проверьте у местного проекта состояние лестницы и купели перед выездом.",
+        "sources": [
+          "gcr-luna",
+          "gcr-lunac",
+          "gcr-t25"
+        ]
       }
     ],
     "contacts": [
@@ -66,6 +75,9 @@
       }
     ],
     "nearby": [
+      "lindora-don-rafa-thermals-4x4-3",
+      "lindora-bagaces-luna-llano-2",
+      "bagaces-luna-del-llano-camp",
       "lindora-bagaces-miravalles-katira-3",
       "miravalles-las-hornillas-camp",
       "miravalles-guayacan-family-camp",
@@ -78,6 +90,7 @@
       "llanos-cortes-commons"
     ],
     "videos": [
+      "gcr-llanosfilm",
       "llanos-waterfall-video"
     ]
   },

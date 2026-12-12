@@ -380,6 +380,13 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .profile-copy-items li + li { margin-top: 4px; }
 .profile-copy-items time { color: var(--muted); }
 .post-library { scroll-margin-top: 76px; }
+.camp-trips, .author-tours { background: #f2f6ed; border-radius: 12px; padding: 16px 20px; margin: 18px 0; overflow-wrap: anywhere; }
+.camp-trips h2, .camp-trips p, .author-tours p { margin: 0 0 8px; }
+.camp-trips ul { display: grid; gap: 12px; list-style: none; padding: 0; margin: 16px 0 0; }
+.camp-trips a { font-weight: 650; color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+.camp-trips span { display: block; margin-top: 4px; font-size: .89rem; color: var(--muted); }
+.author-tours p { font-size: .94rem; margin-top: 5px; }
+.author-tours summary { text-decoration: underline; text-underline-offset: 3px; }
 .post-library .profile-platform select { min-width: 0; max-width: 100%; min-height: 44px; }
 .post-library .profile-platform { min-width: 0; }
 .post-library .profile-filters { max-width: 930px; }

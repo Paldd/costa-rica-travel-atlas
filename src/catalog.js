@@ -1,4 +1,4 @@
-import { matchingOutings, matchingPitches, matchesWeekend, weekendCriteria } from "./weekend.js";
+import { matchingCampTrips, matchingOutings, matchingPitches, matchesWeekend, weekendCriteria } from "./weekend.js";
 
 export const countries = { cr: "Коста-Рика", pa: "Панама", ni: "Никарагуа" };
 
@@ -219,7 +219,7 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
   const shape = filters.get("shape");
   const km = distanceLimits[filters.get("km")];
   const weekend = weekendCriteria(filters);
-  const outingIndex = weekend.outing.active ? new Map(records.map(row => [row.id, row])) : null;
+  const outingIndex = weekend.outing.active || weekend.campTrip ? new Map(records.map(row => [row.id, row])) : null;
   const results = records.filter(record => {
     if (nearby && !(nearby.km.get(record.id) <= nearby.radius)) return false;
     if (scope === "expeditions" && record.kind !== "trip") return false;
@@ -243,7 +243,8 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
     if (!hasMaterial(record, material)) return false;
     if (km && (record.distance === null || record.distance < km[0] || record.distance >= km[1])) return false;
     if (shape && record.dossier?.profile?.shape !== shape) return false;
-    if (outingIndex && !matchingOutings(record, outingIndex, weekend.outing).length) return false;
+    if (weekend.campTrip && !matchingCampTrips(record, outingIndex, weekend).length) return false;
+    if (weekend.outing.active && !matchingOutings(record, outingIndex, weekend.outing).length) return false;
     if (!matchesWeekend(record, weekend)) return false;
     if (!tokens.length) return true;
     const searchable = searchText(record);

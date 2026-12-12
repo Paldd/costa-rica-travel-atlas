@@ -606,6 +606,20 @@ def attach_stop_media(records, dossiers):
                 dossier["stageCover"] = {**photo, "caption": f"Остановка · {photo['caption']}"}
 
 
+def attach_camp_trips(records):
+    """Index named stops in staged itineraries separately from nearby road estimates."""
+    camps = {row["id"]: row for row in records if row.get("campsite")}
+    for trip in records:
+        if (trip["kind"] != "trip" or trip["days"] < 2 or "camping" not in trip["activities"]
+                or trip.get("stageUnit") == "stage" or trip["dossier"].get("accessNotice")):
+            continue
+        stops = dict.fromkeys(key for day in trip.get("stages", []) for key in day["stops"])
+        for key in stops:
+            camp = camps.get(key)
+            if camp and not camp["dossier"].get("accessNotice"):
+                camp.setdefault("campTrips", []).append(trip["id"])
+
+
 def attach_camp_outings(records, sources):
     """Attach one-way road estimates between known stops, never a straight-line fallback."""
     ids = {record["id"]: record for record in records}
@@ -819,6 +833,7 @@ def main():
                     ordered.append(segment)
             if ordered != route["stages"]:
                 raise ValueError(f"Daily route segments out of order in {record['id']}")
+    attach_camp_trips(records)
     attach_camp_outings(records, sources_by_id)
     attach_stop_media(records, dossiers)
     attach_post_index(social, records, sources_by_id, formats)

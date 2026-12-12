@@ -1,0 +1,417 @@
+[
+  {
+    "id": "lindora-colasa-barva-mtb-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Из Линдоры на ночь · закат на Ла-Коласа и круг MTB в Барве",
+    "native": "Finca La Colasa · Adventure Park Heredia · Barva",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "views",
+      "forest",
+      "mtb",
+      "cycling"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "finca-la-colasa-camp-listing",
+      "finca-la-colasa-visit-report",
+      "drive-osrm-fossgis",
+      "barva-ap-mtb-loop-report",
+      "barva-ap-faq",
+      "barva-colasa-owner",
+      "barva-ap-mtb"
+    ],
+    "summary": "Короткий выезд со своей палаткой, ужином у огня и тренировкой на следующий день. Для компании друзей или семьи с подростками, которые уже катаются по грунту.",
+    "plan": "Первый день оставьте финке и закату. Утром переставьте машину к регистрации велопарка. После тренировки вернитесь домой.",
+    "conditions": "Спросите, можно ли держать велосипеды у палатки и оставить машину рядом. Доступ на e-MTB или прокат согласуйте отдельно. Захватите шлем, перчатки, насос и запасную камеру.",
+    "distance": 58.2,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Пятница у смотровой площадки",
+        "note": "Дорога 29,6 км, около 0 ч 41 мин без пробок и остановок. Выезжайте из Линдоры засветло. Время дороги не учитывает пятничные пробки. Оставьте запас на постановку лагеря и осмотр входа к тропам. Попросите участок с видом и вечерний доступ к костровой зоне.",
+        "stops": [
+          "finca-colasa-view-campfire"
+        ],
+        "points": [
+          "lindora-public-start",
+          "finca-colasa-camp-entry"
+        ],
+        "sources": [
+          "finca-la-colasa-camp-listing",
+          "finca-la-colasa-visit-report",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-colasa-barva-mtb-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утреннее кольцо в Барве",
+        "note": "Дорога 28,5 км, около 0 ч 42 мин без пробок и остановок. Сложите палатку, погрузите велосипеды и проверьте допуск на текущую трассу. После разминки пройдите или проедьте ознакомительный участок по правилам парка. Выберите один круг на MTB по записи 4,93 км или более короткую тренировку на памп-треке. Домой через Линдору.",
+        "stops": [
+          "finca-colasa-view-campfire",
+          "barva-adventure-mtb-5"
+        ],
+        "points": [
+          "finca-colasa-camp-entry",
+          "adventure-park-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "barva-ap-mtb-loop-report",
+          "barva-ap-faq",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-colasa-barva-mtb-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-bagaces-luna-llano-2",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "Луна-дель-Льяно · семейный кемпинг и водопад за два дня",
+    "native": "Lindora · Luna del Llano · Catarata Llanos del Cortés",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "river",
+      "waterfall",
+      "hiking",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "gcr-luna",
+      "gcr-lunac",
+      "drive-osrm-fossgis",
+      "llanos-municipal-visit",
+      "gcr-lunaday",
+      "gcr-lunawaze",
+      "llanos-municipal-contact"
+    ],
+    "summary": "Одна ночь у Багасеса с местом для костра. Выезды к реке и водопаду короткие, самые длинные переезды приходятся на начало и конец поездки.",
+    "plan": "До поездки закажите ужин и уточните цену ночёвки для детей. Сначала лагерь, утром водопад. При закрытом спуске можно согласовать дневной пакет отеля.",
+    "conditions": "Сверьте состояние спуска и часы посещения. Временный обход из-за работ публиковали в сентябре. Детям возьмите обувь с цепкой подошвой и сухой комплект для машины.",
+    "distance": 358.6,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Лагерь, река и вечер у огня",
+        "note": "Дорога 179,1 км, около 3 ч 29 мин без пробок и остановок. Выехать после завтрака, сделать остановку в пути и приехать в лагерь днём по согласованию. Отметьтесь у хозяев, пройдите по тропе к реке и уточните, где можно рыбачить. Вечером займитесь ужином в отведённом месте.",
+        "stops": [
+          "bagaces-luna-del-llano-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "luna-llano-entrance"
+        ],
+        "sources": [
+          "gcr-luna",
+          "gcr-lunac",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-bagaces-luna-llano-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "К муниципальному водопаду",
+        "note": "Дорога 179,5 км, около 3 ч 21 мин без пробок и остановок. Утром проверьте открытие входа и состояние тропы. Соберите вещи и доезжайте до парковки проекта. Дальше идите пешком к разрешённому месту обзора. Оставьте время на переодевание, обед и дорогу домой до темноты.",
+        "stops": [
+          "bagaces-luna-del-llano-camp",
+          "bagaces-llanos-cortes-waterfall"
+        ],
+        "points": [
+          "luna-llano-entrance",
+          "llanos-project-parking",
+          "lindora-public-start",
+          "llanos-falls-view"
+        ],
+        "sources": [
+          "llanos-municipal-visit",
+          "gcr-luna",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-bagaces-luna-llano-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-papagayo-sail-sup-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "Две ночи у Папагайо · парусник, маски и SUP в Эрмосе",
+    "native": "Eco Camping Papagayo · Kuna Vela · Playa Hermosa",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "boat",
+      "beach",
+      "snorkel",
+      "sup",
+      "relax"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "local-eco-camping-papagayo-cr",
+      "drive-osrm-fossgis",
+      "gcr-ku1",
+      "gcr-ku2",
+      "gcr-cococg",
+      "pura-paddle-hermosa-papagayo",
+      "gcr-nt6",
+      "gcr-nt13"
+    ],
+    "summary": "Весь отдых с одной базой. На второй день семья выходит под парусом, а в день отъезда остаётся время на занятие с доской у берега.",
+    "plan": "Две ночи на одной площадке. Выберите один из двух рейсов Kuna Vela. Утро третьего дня оставьте для Эрмосы.",
+    "conditions": "Перед поездкой запросите детские жилеты, правила выхода на SUP и сохранность лагеря. Трек охватывает автомобильные переезды. Капитан выбирает морской путь по условиям.",
+    "distance": 483.0,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Поставить лагерь у залива",
+        "note": "Дорога 226,4 км, около 4 ч 24 мин без пробок и остановок. Езжайте с запасом времени на остановки и покупку воды. На регистрации попросите затенённый участок на две ночи. Уточните, как рано открываются ворота и можно ли оставить палатку с вещами на время выхода под парусом.",
+        "stops": [
+          "camp-eco-camping-papagayo"
+        ],
+        "points": [
+          "lindora-public-start",
+          "d-camp-eco-camping-papagayo"
+        ],
+        "sources": [
+          "local-eco-camping-papagayo-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-papagayo-sail-sup-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Четыре часа под парусом",
+        "note": "Дорога 23,8 км, около 0 ч 31 мин без пробок и остановок. К 08:15 подойдите к ресторану Claudio y Gloria со стороны пляжа. Отправление в 08:30, ориентировочное возвращение к 12:30. После обеда вернитесь в тот же лагерь. Если выберете закатный выход, сбор в 13:30, заранее согласуйте поздний въезд.",
+        "stops": [
+          "camp-eco-camping-papagayo",
+          "coco-kuna-vela-morning",
+          "coco-kuna-vela-sunset"
+        ],
+        "points": [
+          "d-camp-eco-camping-papagayo",
+          "coco-claudio-gloria"
+        ],
+        "sources": [
+          "gcr-ku1",
+          "gcr-ku2",
+          "gcr-cococg",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-papagayo-sail-sup-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "SUP в Эрмосе и длинный переезд домой",
+        "note": "Дорога 232,7 км, около 4 ч 16 мин без пробок и остановок. Погрузите вещи и доезжайте до пляжа Эрмоса. Утром оставьте время на занятие с инструктором. Если ветер изменил планы школы, ограничьтесь прогулкой по берегу. Начните обратный путь после раннего обеда.",
+        "stops": [
+          "camp-eco-camping-papagayo",
+          "hermosa-pura-paddle"
+        ],
+        "points": [
+          "d-camp-eco-camping-papagayo",
+          "hermosa-guanacaste-beach-approach",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "pura-paddle-hermosa-papagayo",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-papagayo-sail-sup-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-don-rafa-thermals-4x4-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "На 4×4 с палаткой на крыше · Дон-Рафа, термы и водопад",
+    "native": "Curubandé · Finca Don Rafa · Rincón Thermals · Llanos del Cortés",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "river",
+      "thermal",
+      "waterfall",
+      "forest",
+      "canopy",
+      "horseback",
+      "offroad"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "confirm"
+    ],
+    "sources": [
+      "donrafa-stay-coast-b",
+      "donrafa-camp-guide-coast-b",
+      "drive-osrm-fossgis",
+      "gcr-vann",
+      "gcr-van",
+      "gcr-vancon",
+      "llanos-municipal-visit",
+      "gcr-vanq"
+    ],
+    "summary": "Две ночи на финке у реки Колорадо. Между ними целый день для термальных бассейнов или канопи над Тисате. На обратной дороге — остановка у водопада.",
+    "plan": "Попросите фото площадки для автомобильной палатки. На второй день закрепите бронь участка за машиной и согласуйте время возвращения. В третий день выезжайте утром.",
+    "conditions": "Путеводитель указывает палатки на крыше и обустроенные кострища. Свободный участок, личный очаг и разрешение на огонь в день приезда проверяйте у финки. Нужна оценка подъёма после дождя.",
+    "distance": 457.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Спуск к финке Don Rafa",
+        "note": "Дорога 213,4 км, около 4 ч 16 мин без пробок и остановок. Выехать утром и подтвердить состояние спуска ещё в Курубанде. Если есть сомнения по грунту, остановитесь до спуска и свяжитесь с финкой. Выберите ровное место выше кромки воды с запасом под лестницу и тент.",
+        "stops": [
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "donrafa-stay-coast-b",
+          "donrafa-camp-guide-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-don-rafa-thermals-4x4-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Один день в Rincón Thermals",
+        "note": "Дорога 26,3 км, около 1 ч 06 мин без пробок и остановок. Сложите палатку до выезда из лагеря и предупредите хозяев о возвращении. На весь день выберите один пакет. В Nature входят термы, мост и обед, в Explore добавлены тросы, горка и конная прогулка. Уезжайте из парка с запасом светлого времени на возвращение к реке.",
+        "stops": [
+          "curubande-don-rafa-rooftent",
+          "rincon-thermals-nature",
+          "rincon-thermals-explore"
+        ],
+        "points": [
+          "curubande-don-rafa-property-orientation",
+          "rincon-thermals-waze"
+        ],
+        "sources": [
+          "gcr-vann",
+          "gcr-van",
+          "gcr-vancon",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-don-rafa-thermals-4x4-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Остановка в Багасесе",
+        "note": "Дорога 217,8 км, около 4 ч 13 мин без пробок и остановок. Утром проверьте выезд после ночных осадков. У муниципальной кассы спросите о тропе к водопаду и уровне воды. Если выход задержался, пропустите спуск и вернитесь в Линдору напрямую.",
+        "stops": [
+          "curubande-don-rafa-rooftent",
+          "bagaces-llanos-cortes-waterfall"
+        ],
+        "points": [
+          "curubande-don-rafa-property-orientation",
+          "llanos-project-parking",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "llanos-municipal-visit",
+          "donrafa-stay-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-don-rafa-thermals-4x4-3-drive-3"
+        ]
+      }
+    ]
+  }
+]

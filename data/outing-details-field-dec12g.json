@@ -1,0 +1,1375 @@
+{
+  "finca-colasa-view-campfire": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "На траве у смотровой площадки",
+          "fire": "permitted",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "view"
+          ],
+          "notes": "На финке есть душ, розетки, ранчо и грили. Из отзывов видно, что сюда приезжают ради заката. Попросите место с видом в стороне от дневных компаний и уточните, где разрешат развести костёр для вашей семьи.",
+          "sources": [
+            "finca-la-colasa-camp-listing",
+            "finca-la-colasa-visit-report",
+            "barva-colasa-qbl-sunset"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 8000,
+            "unit": "adult-night",
+            "note": "Детский тариф ₡3 000. Дневной вход ₡3 500, детский ₡1 000. Уточните доплату за парковку и питомца."
+          }
+        }
+      ]
+    }
+  },
+  "la-marta": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Своя палатка и ранчо",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "notes": "Вода, стол и решётка в зоне кемпинга. Заезд с 13:00, выезд до полудня. Душ холодный, электричества в лагере нет. Захватите фонарь и заряженный аккумулятор.",
+          "sources": [
+            "lamarta"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 7750,
+            "unit": "person",
+            "note": "Для местных. Международный тариф $20. Уточните расчёт за детей и дополнительные ночи."
+          }
+        },
+        {
+          "name": "Палатка и матрас в аренду",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "notes": "Для первой поездки с детьми можно взять на месте палатку нужного размера и матрас. Заранее согласуйте число спальных мест, спальники и порядок возврата снаряжения.",
+          "sources": [
+            "lamarta"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 11000,
+            "unit": "person",
+            "note": "Международный тариф $25. У оператора есть отдельная категория с кроватями."
+          }
+        }
+      ]
+    }
+  },
+  "bijagual-rooftent-visit": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Поляна у тропы Бихагуаль",
+          "fire": "unknown",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "Costa Rica Camping Guide прямо указывает Rooftent и наземные палатки. В других описаниях акцент на дневных походах. До выезда попросите Александера подтвердить ночёвку, прислать точку заезда 4×4 и фото места с открытой крышей.",
+          "sources": [
+            "bijagual-camping-roof-directory",
+            "bijagual-waterfall-call",
+            "bijagual-field-qbl"
+          ],
+          "checked": "2026-12-12",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "bijagual-camping-roof-directory",
+            "checked": "2026-12-12"
+          },
+          "price": {
+            "currency": "CRC",
+            "amount": 7500,
+            "unit": "person",
+            "note": "Справочник также приводит $15 с человека. Уточните цену прохода к водопаду для своей группы."
+          }
+        }
+      ]
+    }
+  },
+  "vueltas-lodge-camp-dota": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Горная поляна у пруда с форелью",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "notes": "Авторы Qué Buen Lugar видели у пруда площадку со столами и санузлом. На подъезд рекомендуют высокий клиренс. Уточните ночной тариф, разрешение на рыбалку и путь с вещами от стоянки.",
+          "sources": [
+            "vueltas-lodge-qbl"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "la-cruz-casa-soley-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Лагерь Casa Soley",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "В описании есть кухня, ранчо, грили и электричество. До бронирования уточните, где оставить машину, есть ли тень у палатки и сколько идти до точки выхода на воду.",
+          "sources": [
+            "soley-casa-camping-contact",
+            "soley-casa-yoko"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "adult-night",
+            "note": "В справочнике за ребёнка до 15 лет указано ₡3 000 за ночь. Сверьте тариф с владельцем."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 273,
+        "point": "soley-casa-entry-ref",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 280,
+        "point": "soley-casa-entry-ref",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "vara-blanca-donde-lalo-tipis": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Со своей палаткой в Вара-Бланке",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "У хозяев есть отдельный вариант Acampando. Упоминание костра относится к типи Maleku. Для своей палатки запросите место, где можно готовить, и уточните, есть ли навес в дождь.",
+          "sources": [
+            "vara-lalo-site"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "garza-el-tiguacal-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Эль-Тигуакаль у Плая-Гарса",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "На территории есть парковка, душ, санитарный блок и электричество. Спросите про затенённую площадку и длинный удлинитель. Ворота кемпинга ищите со стороны посёлка.",
+          "sources": [
+            "tiguacal-camp-pin",
+            "tiguacal-host"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3500,
+            "unit": "person-night",
+            "note": "Ориентир Camping.cr. Сверьте стоимость для детей и время заезда."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 314,
+        "point": "garza-tiguacal-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 327,
+        "point": "garza-tiguacal-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pila-altamira-camp-weekend": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Наземная палатка в секторе Альтамира",
+          "fire": "prohibited",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "notes": "Место и оплату согласуйте с SINAC до поездки. Уточните расстояние от станции до разрешённой площадки и доступ к воде на выбранном участке. Открытый костёр в парке запрещён.",
+          "sources": [
+            "pila-sinac-sectors",
+            "pila-ict-guide"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "USD",
+            "amount": 6,
+            "unit": "person-night",
+            "note": "Ночёвка по тарифу SINAC до налога. Дневное посещение парка оплачивается отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "pila-pittier-camp-and-falls": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Базовый лагерь у станции Питтьер",
+          "fire": "prohibited",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "notes": "Просите подтвердить место у станции. На саму вершину Cerro Pittier выходят с возвращением в тот же день. На горе ночёвка запрещена. Заезд, наличие воды и дорогу от посёлка согласуйте заранее.",
+          "sources": [
+            "pila-sinac-sectors",
+            "pila-pittier-current"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "USD",
+            "amount": 6,
+            "unit": "person-night",
+            "note": "Тариф SINAC до налога. Дополнительно оплачивают вход в парк."
+          }
+        }
+      ]
+    }
+  },
+  "bandera-casa-playa-rancho": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Участок у ранчо Casa Playa",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "shower",
+            "drinking-water",
+            "electricity"
+          ],
+          "notes": "На территории выделена зона для палаток. У ранчо есть освещение, питьевая вода, душ и раковина. Уточните, входит ли использование ранчо в цену и где оставить автомобиль на ночь.",
+          "sources": [
+            "bandera-casa-playa-owner-grounds",
+            "bandera-casa-playa-cabina-directions"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "esterillos-playa-super-sol-camping": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Под навесом в Эстерильос-Оэсте",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "В справочнике указаны ранчо, душ, электричество, решётки и места под крышей. Для тарифа позвоните +506 8392 4288. Если берёте большую семейную палатку, запросите ширину навеса и размер свободной площадки.",
+          "sources": [
+            "esterillos-playa-site-directory",
+            "esterillos-playa-camper-field"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "atirro-quijote-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Панорамная площадка над Атирро",
+          "fire": "permitted",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "view"
+          ],
+          "notes": "Вид на 360°, тропы и доступ к реке. В описании есть костёр с решёткой, предусмотрены места под навесом. При бронировании уточните, дадут ли отдельный очаг и где оставить машину в дождь.",
+          "sources": [
+            "quijote-camping-cr",
+            "quijote-camping-guide"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Дети 4–12 лет ₡2 500, младше четырёх бесплатно. Для групп запрашивают отдельную цену."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 113,
+        "point": "quijote-lookout-camping",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 96,
+        "point": "quijote-lookout-camping",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "bejuco-garrobos-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Под навесом у пляжа Бехуко",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "У ранчо стол, стулья, свет и розетка. Уточните часы тишины и вечерний вход до внесения указанной в справочнике предоплаты 25%. Подъезд заканчивается на стоянке кемпинга.",
+          "sources": [
+            "bejuco-garrobos-camping-cr",
+            "bejuco-garrobos-camper-report"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Дети от 6 до 12 лет ₡2 500, младше шести бесплатно. Уточните, за какой срок рассчитана цена."
+          }
+        }
+      ]
+    }
+  },
+  "bandera-tortuga-feliz-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Газон со своей палаткой",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "notes": "Берите своё снаряжение. На участке есть душ и туалет с питьевой водой. Владелец указывает бесплатную парковку на территории. Расстояние от автомобиля до газона уточните заранее.",
+          "sources": [
+            "bandera-villa-tortuga-camp"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "USD",
+            "amount": 5,
+            "unit": "person-night",
+            "note": "За место на траве со своей палаткой."
+          }
+        },
+        {
+          "name": "Готовая палатка с матрасом",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "notes": "Палатка с надувным матрасом у океана. Уточните вместимость, бельё и детское спальное место. Санузел и душ в зоне кемпинга.",
+          "sources": [
+            "bandera-villa-tortuga-camp"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "USD",
+            "amount": 40,
+            "unit": "pair-night",
+            "note": "Цена владельца за двоих за ночь."
+          }
+        }
+      ]
+    }
+  },
+  "prusia-clavelito-tent-fire": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Клавелито рядом с лесом Прусия",
+          "fire": "permitted",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "view",
+            "kitchen"
+          ],
+          "notes": "С 15:00 до 12:00 следующего дня. Есть места под навесом и прокат палаток. Для костра уточните точное место, дрова и правила на случай ветра. Вход на тропы Прусии оформляют отдельно.",
+          "sources": [
+            "prusia-clavelito-camp-host",
+            "prusia-clavelito-camp-reviews"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "По прайсу Camping.cr за ночёвку. Уточните стоимость аренды снаряжения."
+          }
+        }
+      ]
+    }
+  },
+  "uvita-el-chaman-colonia-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Частный лагерь Эль-Чаман",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "Можно запросить навес. Есть общая кухня, душ, электричество и Wi-Fi. Для похода на пляж Колония отдельно проверьте часы и тариф доступа в нацпарк Марино-Бальена.",
+          "sources": [
+            "uvita-el-chaman-camp-host",
+            "marino"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Цена кемпинга по справочнику. Вход в парк считается отдельно."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "point": "uvita-el-chaman-camp-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 241,
+        "point": "uvita-el-chaman-camp-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "suerre-pozas-guacimo-camp-4x4": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Поляна на финке над Суэрре",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "Готовьте полноприводную машину. От школы в Суэрре остаётся около 9 км подъёма. Точка в посёлке нужна для встречи. Для ночёвки запросите состояние последнего участка, время въезда и условия у самой палатки.",
+          "sources": [
+            "suerre-finca-pozas-2026-feed-copy",
+            "actocaribe-guacimo-pococi-management",
+            "osm-guacimo-pozas-reception",
+            "suerre-pozas-visitor-film-2024"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "ochomogo-rancho-camuri-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Ранчо Камури со своей палаткой",
+          "fire": "permitted",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "view",
+            "toilet",
+            "kitchen"
+          ],
+          "notes": "На склоне есть смотровая, кухня и тропы. Местный путеводитель упоминает костры среди занятий. Уточните, в какие дни можно пользоваться очагом и требуется ли запись на общую программу.",
+          "sources": [
+            "camuri-ochomogo-campingcr",
+            "camuri-ochomogo-ict",
+            "camuri-ochomogo-vamos-local"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Базовая цена Camping.cr. Пакеты с завтраком и глэмпинг стоят отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "figues-farm-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Семейная поляна у пруда",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "notes": "На сайте финки показаны газон, пруд, туалеты и душ. Если едете с малышами, попросите место подальше от кромки воды. Цену ночёвки спросите отдельно от входа на тропы.",
+          "sources": [
+            "figues-main",
+            "figues-ict"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 111,
+        "point": "figues-farm-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 93,
+        "point": "figues-farm-entry",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "vistas-del-cielo-higuito": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Размеченные площадки в Игито",
+          "fire": "designated",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "view"
+          ],
+          "notes": "Хозяева указывают отдельные места для костров, душ и туалет. Уточните, закрепляют ли очаг за одной группой, можно ли взять палатку напрокат и где оставить машину на ночь.",
+          "sources": [
+            "vistas-higuito-main",
+            "vistas-higuito-camp"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "pozo-azul-toro-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Поляна рядом с тропами к каскадам",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "Туристический институт подтверждает кемпинг на территории. Заранее спросите о воде, душе и закрытии ворот на ночь. Оставьте сухой комплект одежды в лагере до выхода к водопадам.",
+          "sources": [
+            "pozo-toro-ict",
+            "pozo-toro-local"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "coyote-alouatta-camp-safari": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Место в саду со своим снаряжением",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "kitchen",
+            "toilet",
+            "shower"
+          ],
+          "notes": "В стоимость у хозяев входят кухня, туалет и душ. Для раскрытия палатки на крыше нужна договорённость. Перед поездкой проверьте сезонное объявление и свободные места в саду.",
+          "sources": [
+            "coyote-alouatta-stay",
+            "coyote-alouatta-owner"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Указаны также $11 за человека. Оборудованные сафари-тенты идут по другому тарифу."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 292,
+        "point": "coyote-alouatta-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 305,
+        "point": "coyote-alouatta-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "millar-aves-la-luchita-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Миллар-де-Авес на 11-м этапе El Camino",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "На сайте маршрута указано, что здесь принимают с палатками по предварительной записи. Спросите про ужин, доступ к душу и встречу с вещами от дороги в Ла-Лучите.",
+          "sources": [
+            "camino-stage-11",
+            "guarco-millar-owner"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "monte-sky-camping-orosi": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Горный лагерь Монте-Скай",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [],
+          "notes": "По описанию Qué Buen Lugar, есть парковка и места под палатки. Рекомендована высокая машина. Запросите схему от стоянки к лагерю и уточните, сколько идти с рюкзаками. Кухня в домике относится к аренде дома.",
+          "sources": [
+            "monte-sky-qbl-visit",
+            "monte-sky-dutch-field-2026"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "mosqueritos-dota-lake-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "У озёр Москеритос",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "notes": "Здесь есть ранчо, санитарные помещения и грили. Заранее согласуйте место вдали от дневной парковки, тёплый ночлег и часы работы кухни. Дорога на карте доводит до поворота с трассы.",
+          "sources": [
+            "mosqueritos-camp-list",
+            "mosqueritos-camp-review"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Тариф из справочника. Цену лодки или прогулки верхом спросите отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "miramar-vista-golfo-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Под горой у отеля Виста-Гольфо",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "notes": "Доступны зона гриля, питьевая вода, туалеты и душ. Спросите, входят ли другие удобства отеля и где можно готовить при дожде. Разрешение на открытый огонь заранее уточните у администратора.",
+          "sources": [
+            "vista-golfo-camping",
+            "vista-golfo-uphill-approach"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "rivas-los-gigantes-family-tent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Лос-Гигантес с видом на Валье-дель-Хенераль",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "view",
+            "electricity"
+          ],
+          "notes": "Можно поставить палатку под навесом. С собой нужны палатка, спальник, фонарь и репеллент. В ранчо есть свет, вода, маленький холодильник и гриль. Заезд с 15:00, лагерь нужно снять к 11:00.",
+          "sources": [
+            "rural-los-gigantes-caturcochi-camp",
+            "rural-los-gigantes-sendero-guide"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "rincon-el-chontal-camping": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Эль-Чонталь у Гольфо-Дульсе",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "notes": "На газоне есть место под палатку, отдельно предусмотрена парковка. В цену входят душ, туалет и общее ранчо с гамаками и холодильником. Уточните стоимость общей кухни и возможность оставить авто на время каякинга.",
+          "sources": [
+            "south-water-el-chontal-owner"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "finca-palo-hueco-coto-brus": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Финка Пало-Уэко у Лас-Мельясас",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "notes": "Доезжать на полном приводе. Есть ранчо, вода, санитарный блок и душ. Ориентир на карте относится к району. Попросите финку прислать координаты ворот и подтвердить проезд после дождей.",
+          "sources": [
+            "south-coto-camping-palo-hueco",
+            "south-coto-muni-palo-hueco"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "Справочный тариф за ночёвку. Сверьте при записи."
+          }
+        }
+      ]
+    }
+  },
+  "orosi-tapanti-ranch-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Участок у ранчо Тапанти",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "notes": "О месте под палатки пишут авторы El Camino. На ферме можно заказать еду и стирку. Запросите крытое место, время ужина и условия обратного трансфера к тропе.",
+          "sources": [
+            "tapanti-ranch-camino-stage",
+            "tapanti-ranch-camino-gallery"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "finca-san-antonio-copey": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Сельская стоянка в Копее",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "view"
+          ],
+          "notes": "Справочник указывает приём с 08:00 до 20:00, душ и электричество. Попросите хозяев прислать точный въезд от центра Копея. Возьмите утеплённый коврик и сухую одежду для прохладной ночи.",
+          "sources": [
+            "finca-san-antonio-copey-camping",
+            "finca-san-antonio-ticofam-field-notes"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Цена за человека по Camping Guide. Спросите, сколько ночей входит."
+          }
+        }
+      ]
+    }
+  },
+  "rio-del-valle-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Приподнятая площадка над рекой",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "view",
+            "kitchen"
+          ],
+          "notes": "Хозяева показывают две платформы с видом на воду. До бронирования узнайте размеры настила и как закрепить растяжки без колышков. В справочнике указаны ₡5 000 для группы до четырёх, ₡4 000 от пяти и ₡2 500 для детей 4–10 лет. Уточните расчёт на человека.",
+          "sources": [
+            "rividal-desc",
+            "rividal-camp"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "laguna-don-manuel-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка в лесу у лагуны",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car",
+            "high"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "notes": "В официальной кассе пропуск в зону кемпинга указан за день. Спросите, сколько таких билетов нужно на ночёвку с субботы на воскресенье. Возьмите тёплые вещи на рассвет и уточните, есть ли укрытие от дождя.",
+          "sources": [
+            "laguna-don-manuel-camping-tickets",
+            "don-manuel-owner",
+            "don-manuel-report"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person",
+            "note": "За день для взрослого. Для детей и пожилых людей ₡3 000 за день."
+          }
+        }
+      ]
+    }
+  },
+  "oikoumene": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Ойкумене со своей палаткой",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Спрашивайте тариф sin tienda. В описании есть душ, розетки и завтрак. Уточните включённые услуги для своего снаряжения и минимальное число гостей.",
+          "sources": [
+            "oikoumene-sleep",
+            "oikoumene"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 10000,
+            "unit": "person",
+            "note": "Указана цена за человека и упомянуто размещение вдвоём. Согласуйте сумму за весь состав."
+          }
+        },
+        {
+          "name": "Палатка парка Ойкумене",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "В тарифе перечислены палатка, завтрак и доступ к душу. Спросите, что взять из постельного белья и когда сдать снаряжение после прогулки.",
+          "sources": [
+            "oikoumene-sleep",
+            "oikoumene"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 15000,
+            "unit": "person",
+            "note": "На сайте указано ₡5 000 за детей 6–12 лет и бесплатно до пяти. В пять лет цену нужно уточнить."
+          }
+        }
+      ]
+    }
+  },
+  "bagaces-luna-del-llano-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 209,
+        "point": "luna-llano-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 222,
+        "point": "luna-llano-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Ранчо с очагом и зона кемпинга",
+          "fire": "designated",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Очаг и гриль у ранчо. Владелец указывает три душа, розетки и места для рыбалки. До оплаты уточните, с кем придётся делить очаг и можно ли оставить машину у палатки.",
+          "sources": [
+            "gcr-luna",
+            "gcr-lunac"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person",
+            "note": "Вход за человека. Дети 5–10 лет ₡4 000, 3–4 лет ₡2 000, до трёх лет бесплатно. Количество ночей подтвердите."
+          }
+        }
+      ]
+    }
+  },
+  "rincon-thermals-nature": {
+    "drive": {
+      "lindora": {
+        "minutes": 262,
+        "point": "rincon-thermals-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 275,
+        "point": "rincon-thermals-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "rincon-thermals-explore": {
+    "drive": {
+      "lindora": {
+        "minutes": 262,
+        "point": "rincon-thermals-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 275,
+        "point": "rincon-thermals-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "coco-kuna-vela-morning": {
+    "drive": {
+      "lindora": {
+        "minutes": 267,
+        "point": "coco-claudio-gloria",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 280,
+        "point": "coco-claudio-gloria",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "coco-kuna-vela-sunset": {
+    "drive": {
+      "lindora": {
+        "minutes": 267,
+        "point": "coco-claudio-gloria",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 280,
+        "point": "coco-claudio-gloria",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "coco-north-pacific-sportfishing": {
+    "drive": {
+      "lindora": {
+        "minutes": 267,
+        "point": "playas-coco-harbor-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "point": "playas-coco-harbor-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "coco-north-pacific-surf-boat": {
+    "drive": {
+      "lindora": {
+        "minutes": 267,
+        "point": "playas-coco-harbor-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "point": "playas-coco-harbor-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "coco-north-pacific-snorkel": {
+    "drive": {
+      "lindora": {
+        "minutes": 267,
+        "point": "playas-coco-harbor-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 279,
+        "point": "playas-coco-harbor-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  }
+}

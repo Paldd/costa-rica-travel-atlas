@@ -3273,5 +3273,83 @@
     "language": "en",
     "focus": "Дата смены тарифов, тропы, водопады и время последнего шаттла.",
     "exactPaths": ["/la_paz_waterfall_gardens/"]
+  },
+  {
+    "name": "Guanacaste Traveler",
+    "url": "https://guanatraveler.wordpress.com/",
+    "language": "en",
+    "focus": "Частные поездки с гидом по Гуанакасте.",
+    "paths": [
+      "/20"
+    ]
+  },
+  {
+    "name": "Luna del Llano",
+    "url": "https://www.llanosdelcortes.com/camping",
+    "language": "es",
+    "focus": "Кемпинг, очаг и пакеты для детей в Багасесе.",
+    "review": "gcr-luna",
+    "exactPaths": [
+      "/camping",
+      "/pases-del-dia",
+      "/habitaciones",
+      "/en/contactus"
+    ]
+  },
+  {
+    "name": "Rincón Thermals · Vandará",
+    "url": "https://vandaracostarica.com/nature-pass/",
+    "language": "en",
+    "focus": "Возраст, трансфер и тарифы двух пакетов в термальный парк.",
+    "review": "gcr-vann",
+    "exactPaths": [
+      "/explorer-pass/",
+      "/nature-pass/",
+      "/contact/"
+    ],
+    "paths": [
+      "/blog/"
+    ]
+  },
+  {
+    "name": "Kuna Vela",
+    "url": "https://kunavela.com/tours/half-day-morning-snorkel-sailing/",
+    "language": "en",
+    "focus": "Расписание, частные туры и место посадки в Плайяс-дель-Коко.",
+    "review": "gcr-ku1",
+    "exactPaths": [
+      "/tours/half-day-morning-snorkel-sailing/",
+      "/contact/"
+    ],
+    "paths": [
+      "/tours/"
+    ]
+  },
+  {
+    "name": "North Pacific Tours",
+    "url": "https://www.northpacifictours.com/sport-fishing/",
+    "language": "en",
+    "focus": "Цены на рыбалку, снорклинг и лодку к сёрф-спотам.",
+    "review": "gcr-nt6",
+    "exactPaths": [
+      "/sport-fishing/",
+      "/charter-rates/",
+      "/surf-witches-rock-ollies-point/",
+      "/papagayo-snorkel-tours/",
+      "/faqs/"
+    ]
+  },
+  {
+    "name": "Laguna Don Manuel",
+    "url": "https://lagunadonmanuel.com/categoria/boletos/camping/",
+    "language": "es",
+    "focus": "Тарифы на посещение лагеря и возраст детей.",
+    "review": "laguna-don-manuel-camping-tickets",
+    "exactPaths": [
+      "/categoria/boletos/camping/"
+    ],
+    "paths": [
+      "/producto/"
+    ]
   }
 ]

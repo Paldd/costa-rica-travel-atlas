@@ -18,6 +18,10 @@
 
 ## Подобрать кемпинг
 
+В разделе «Условия кемпинга» выберите «Поездки через кемпинг» и число дней. В [подборке на три дня с автопалаткой и костром](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campTrip=three&campSleep=roof&campFire=allowed&sort=drive) откройте площадку и посмотрите варианты поездок под картой. В плане по дням нажмите «Взять за основу поездки», чтобы изменить остановки. До бронирования сверьте условия каждой ночёвки.
+
+Для [Ла-Коласа и короткого круга на MTB](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-colasa-barva-mtb-2) подойдёт одна ночь. Для [Луна-дель-Льяно с водопадом](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-bagaces-luna-llano-2) заложите два дня с дорогой. На [парусник и SUP](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-papagayo-sail-sup-3) или [Дон-Рафа, термы и водопад](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-don-rafa-thermals-4x4-3) удобно отвести три дня.
+
 В [таблице для выезда из Линдоры с автопалаткой и костром](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&campFire=allowed&driveMax=120&sort=drive&view=table) у каждой площадки указано, кто описал палатку на крыше. Для проверки формата ночёвки есть отдельная ссылка с датой. Её можно выгрузить вместе с картой, тарифами и контактами в CSV.
 
 * [По данным хозяев](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&roofProof=host) — страница владельца или его объявление.

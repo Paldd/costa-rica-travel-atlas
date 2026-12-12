@@ -9,7 +9,7 @@ import {
   lodging, mapsLink, nearbySearch, postTopics, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
-  checkedOn, departurePoints, driveDuration, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  campTripDays, checkedOn, departurePoints, driveDuration, matchingCampTrips, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   bikeAccessLabels, upcomingFriday, weekendCriteria,
 } from "./weekend.js";
 import { CampOutings, OutingFilters } from "./CampOutings.jsx";
@@ -366,6 +366,10 @@ function SearchFilters({ query, setQuery, active, nearby }) {
             onChange={event => change("campPriceMax", event.target.value)} />
         </label>
       </div>
+      <div className="camp-filter-fields">
+        <SelectFilter filter={{ key: "campTrip", label: "Поездки через кемпинг", options: campTripDays }} query={query} change={change} />
+      </div>
+      {weekend.campTrip && <p className="weekend-hint">Кемпинг входит в план поездки. Условия площадки относятся к этой остановке. Если выбираете занятия поблизости, их можно добавить отдельно.</p>}
       <OutingFilters query={query} change={change} />
       <fieldset className="camp-amenities">
         <legend>На одной площадке</legend>
@@ -428,7 +432,8 @@ function SaveButton({ row, saved, toggle, large = false }) {
 }
 
 function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outingIndex }) {
-  const dayChoices = outingIndex && matchingOutings(row, outingIndex, weekend.outing);
+  const dayChoices = weekend.outing.active && matchingOutings(row, outingIndex, weekend.outing);
+  const tripChoices = weekend.campTrip && matchingCampTrips(row, outingIndex, weekend);
   const photo = photoFor(row);
   const [failedPhoto, setFailedPhoto] = useState(null);
   const activity = mainActivity(row);
@@ -462,6 +467,11 @@ function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outing
         </span>}
       </div>
       <p>{row.summary}</p>
+      {tripChoices?.length > 0 && <div className="outing-preview camp-trip-preview">
+        <strong>Поездки через кемпинг · {tripChoices.length}</strong>
+        <a href={urlFor("place", context, tripChoices[0].id)}>{tripChoices[0].title}</a>
+        {tripChoices.length > 1 && <a href={urlFor("place", context, row.id)}>Открыть все варианты</a>}
+      </div>}
       {dayChoices?.length > 0 && <div className="outing-preview">
         <strong>Из лагеря · {driveDuration(dayChoices[0].minutes)}</strong>
         <a href={urlFor("place", context, row.id)}>{outingIndex.get(dayChoices[0].id).title}</a>
@@ -668,6 +678,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
   const inTrip = activePlan?.days.some(day => day.entries.some(entry => entry.recordId === row.id));
   const byId = new Map(atlas.records.map(r => [r.id, r]));
   const dossier = row.dossier;
+  const campTrips = matchingCampTrips(row, byId, weekendCriteria(query));
   const line = atlas.lines?.[dossier?.line];
   const stats = [
     [Clock3, "Длительность", durationLabel(row.days) + (row.distance ? ` · ${String(row.distance).replace(".", ",")} км` : "")],
@@ -721,6 +732,14 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         lines={atlas.lines} sources={atlas.sources} connectStops={dossier.connectStops}
         renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />} />
     </Suspense>}
+    {campTrips.length > 0 && <section className="camp-trips">
+      <h2>Поездки через этот кемпинг</h2>
+      <p>Посмотрите план по дням и выберите «Взять за основу поездки», чтобы адаптировать его для семьи.</p>
+      <ul>{campTrips.map(trip => <li key={trip.id}>
+        <a href={urlFor("place", route.filters, trip.id)}>{trip.title}</a>
+        <span>{durationLabel(trip.days)} · {trip.sleep.map(code => lodging[code]).join(" · ")}</span>
+      </li>)}</ul>
+    </section>}
     {row.outings?.length > 0 && <CampOutings key={row.id + query.toString()} camp={row} byId={byId} query={query}
       sources={atlas.sources} linkTo={id => urlFor("place", route.filters, id)} create={useTemplate} />}
     {dossier?.stops.length > 0 && <NearbyControls key={row.id} row={row} />}
@@ -791,7 +810,7 @@ function ReadPublisherPages({ pages }) {
 
 const formatLabels = { video: "Видео", photo: "Фото", carousel: "Карусели", post: "Формат не указан" };
 
-function PostLibrary({ atlas, params, setQuery }) {
+function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   const [limit, setLimit] = useState(12);
   const library = useRef(null);
   const returnParams = new URLSearchParams(params);
@@ -812,6 +831,8 @@ function PostLibrary({ atlas, params, setQuery }) {
   const network = ["Instagram", "Facebook"].find(key => params.get("network") === key) || "";
   const search = params.get("author") || "";
   const directProfile = authors.has(search) ? search : "";
+  const libraryAuthor = authors.get(directProfile);
+  const authorCards = cardsByAuthor.get(directProfile);
   const isLibrary = params.has("posts");
   useEffect(() => {
     if (!isLibrary || document.activeElement?.tagName === "INPUT") return;
@@ -888,6 +909,11 @@ function PostLibrary({ atlas, params, setQuery }) {
         setQuery(new URLSearchParams({ posts: "1" }));
       }}>Сбросить</button>}
     </div>
+    {authorCards?.length > 0 && <aside className="author-tours">
+      <strong>{libraryAuthor.name}</strong>
+      <p>Эти карточки используют <External href={atlas.sources[libraryAuthor.publisher.site].url}>сайт автора</External>. В отдельных постах место может быть не указано.</p>
+      <PublisherCardLinks key={directProfile} cards={authorCards} context={returnParams} />
+    </aside>}
     <ul className="post-results">
       {filtered.slice(0, limit).map(item => {
         const source = atlas.sources[item.source];
@@ -925,10 +951,10 @@ function publisherCards(atlas) {
     [row.url, sites.get(hosts.get(row.publisher.site))]));
 }
 
-function PublisherCardLinks({ cards, coverage }) {
+function PublisherCardLinks({ cards, coverage, context }) {
   const [opened, setOpened] = useState(false);
   if (!cards?.length) return null;
-  const back = new URLSearchParams({ from: "sources" });
+  const back = new URLSearchParams(context || { from: "sources" });
   if (coverage) back.set("coverage", coverage);
   return <details className="profile-copy-items publisher-cards" onToggle={e => setOpened(e.currentTarget.open)}>
     <summary>Карточки со ссылками на сайт · {cards.length}</summary>
@@ -994,7 +1020,7 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
     <p>По прямым ссылкам проверено {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. Публикации с подтверждённой привязкой видны в {overview.placesWithPostLinks} карточках.</p>
     <p><External href="https://github.com/Paldd/costa-rica-travel-atlas/blob/main/docs/API.md">Проверка доступов и методика</External>{" · "}
       <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/refresh.yml">Ежедневное чтение открытых архивов</External></p>
-    <PostLibrary atlas={atlas} params={params} setQuery={setQuery} />
+    <PostLibrary atlas={atlas} params={params} setQuery={setQuery} cardsByAuthor={cardsByAuthor} />
     <details className="evidence-list" open={Boolean(initialCoverage) || undefined}>
       <summary>Рейтинг Instagram и Facebook <ChevronDown size={18} /></summary>
       <p>По {overview.instagramProfiles} профилей на каждой платформе с аудиторией свыше 1 000 подписчиков. Замер от <time dateTime={measurementDate}>{measurementDate?.split("-").reverse().join(".")}</time>.</p>
@@ -1142,7 +1168,8 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   displayQuery.delete("view");
   const active = displayQuery.size > 0;
   const weekend = weekendCriteria(query);
-  const outingIndex = useMemo(() => weekend.outing.active ? new Map(atlas.records.map(row => [row.id, row])) : null, [atlas, weekend.outing.active]);
+  const needIndex = weekend.outing.active || Boolean(weekend.campTrip);
+  const outingIndex = useMemo(() => needIndex ? new Map(atlas.records.map(row => [row.id, row])) : null, [atlas, needIndex]);
   const context = new URLSearchParams(query);
   if (page !== "catalog") context.set("from", page);
   const detailContext = context.toString();

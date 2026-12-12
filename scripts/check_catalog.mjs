@@ -7,7 +7,7 @@ import {
 import { createGpx } from "../src/gpx.js";
 import { distanceKm, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
-import { followingDay, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
+import { followingDay, matchingCampTrips, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -461,6 +461,31 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+const donRafaCamp = byId.get("curubande-don-rafa-rooftent");
+const threeDayRoof = { campTrip: "three", campSleep: "roof", campFire: "allowed" };
+assert(find(threeDayRoof).includes(donRafaCamp));
+assert(!find({ ...threeDayRoof, campFire: "private" }).includes(donRafaCamp));
+const selectedTrips = matchingCampTrips(donRafaCamp, byId, weekendCriteria(new URLSearchParams(threeDayRoof)));
+assert(selectedTrips.some(trip => trip.id === "lindora-don-rafa-thermals-4x4-3"));
+assert(selectedTrips.every(trip => trip.days === 3 && trip.sleep.includes("roof")));
+assert(!matchingCampTrips(donRafaCamp, new Map(), weekendCriteria(new URLSearchParams(threeDayRoof))).length);
+const lunaCamp = byId.get("bagaces-luna-del-llano-camp");
+assert(find({ campTrip: "two", campSleep: "tent", campFire: "designated" }).includes(lunaCamp));
+assert(!find({ campTrip: "two", campSleep: "roof" }).includes(lunaCamp));
+assert(find({ campTrip: "two", outing: "waterfall" }).includes(lunaCamp));
+assert.equal(find({ campTrip: "bad-value" }).length, records.length);
+for (const camp of records.filter(row => row.campTrips)) {
+  assert(camp.campsite && !camp.dossier.accessNotice);
+  assert.equal(camp.campTrips.length, new Set(camp.campTrips).size);
+  for (const id of camp.campTrips) {
+    const trip = byId.get(id);
+    assert(trip.days >= 2 && !trip.dossier.accessNotice && trip.activities.includes("camping"));
+    assert(trip.stages.some(stage => stage.stops.includes(camp.id)));
+  }
+}
+assert.equal(byId.get("bandera-tortuga-feliz-camp").campsite.pitches[1].price.unit, "pair-night");
+assert.equal(byId.get("pila-altamira-camp-weekend").campsite.pitches[0].fire, "prohibited");
+assert(byId.get("coco-kuna-vela-morning").drive.lindora.point === "coco-claudio-gloria");
 for (const [sourceId, counts] of [
   ["lindora-irazu-turrialba-roof-3", [1, 1, 1]],
   ["lindora-arenal-three-farms-4", [1, 1, 2, 2]],

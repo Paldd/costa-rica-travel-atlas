@@ -160,8 +160,24 @@ export function matchingOutings(camp, byId, criteria) {
   });
 }
 
+export const campTripDays = {
+  any: "Есть поездка по дням", two: "Поездка на 2 дня", three: "Поездка на 3 дня",
+  four: "Поездка на 4 дня", five: "Поездка на 5 дней", long: "Поездка на 6+ дней",
+};
+
+export function matchingCampTrips(camp, byId, criteria) {
+  const days = { two: 2, three: 3, four: 4, five: 5 }[criteria.campTrip];
+  if (!camp.campTrips || camp.dossier?.accessNotice) return [];
+  return camp.campTrips.map(id => byId.get(id)).filter(trip => trip && !trip.dossier?.accessNotice
+    && (!days || trip.days === days) && (criteria.campTrip !== "long" || trip.days >= 6)
+    && (!criteria.sleep || trip.sleep.includes(criteria.sleep))
+    && (!criteria.outing.audience || trip.audience.includes(criteria.outing.audience)))
+    .sort((a, b) => a.days - b.days || a.title.localeCompare(b.title, "ru"));
+}
+
 export function weekendCriteria(params) {
   const outing = outingCriteria(params);
+  const campTrip = option(params, "campTrip", campTripDays);
   const selected = option(params, "campSleep", pitchSleep);
   const roofProof = selected === "tent" ? "" : option(params, "roofProof", roofProofLabels);
   const sleep = roofProof ? "roof" : selected;
@@ -176,8 +192,8 @@ export function weekendCriteria(params) {
   const date = calendarDay(params.get("date"));
   return {
     sleep, roofProof, fire, privacy, access, amenities, price, guests,
-    outing,
-    strictCamp: Boolean(outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
+    outing, campTrip,
+    strictCamp: Boolean(campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     bikeAccess: option(params, "bikeAccess", bikeAccessLabels),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
