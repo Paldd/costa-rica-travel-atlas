@@ -874,25 +874,75 @@
     "campsite": {
       "pitches": [
         {
-          "name": "Finca Koki · Сан-Педро-де-Поас",
+          "name": "Верхняя площадка над рекой Поас",
           "sources": [
-            "yoko-finca-koki-j",
-            "koki"
+            "koki",
+            "koki-rules-camping-2026",
+            "koki-costarider-camp-report",
+            "campervan-camping-at-finca-koki-d",
+            "yoko-finca-koki-j"
           ],
-          "access": [],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
           "amenities": [
             "toilet",
             "shower",
             "electricity",
+            "drinking-water",
             "view"
           ],
-          "notes": "Правила ночлега и действующую цену сверяйте у финки. Дневной билет и разрешение на ночь считаются отдельно. Для телефона и велосипеда спросите подходящие розетки. Уточните расположение очага у хозяев.",
-          "fire": "permitted",
+          "notes": "Высокий участок над рекой. Запросите путь с парковки, защиту от ветра и вид с места. Костёр только в отведённой зоне. Проезд на машине подтверждён до парковки.",
+          "fire": "designated",
           "privacy": "unknown",
           "sleep": [
             "tent"
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 10500,
+            "unit": "adult-night",
+            "note": "Тариф финки с дневным посещением. Дети и гости от 65 лет ₡7 000. Сверьте цену именно этого сектора."
+          },
+          "requestName": "la zona alta sobre el río Poás"
+        },
+        {
+          "name": "Нижняя площадка у реки Поас",
+          "sources": [
+            "koki",
+            "koki-rules-camping-2026",
+            "koki-costarider-camp-report",
+            "campervan-camping-at-finca-koki-d",
+            "yoko-finca-koki-j"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "drinking-water"
+          ],
+          "notes": "У берега есть небольшой пляж. Уточните уровень воды, открыта ли площадка в дождь и сколько идти до туалета. Разрешение на костёр у самой палатки не подтверждено. Парковка общая.",
+          "fire": "designated",
+          "privacy": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 10500,
+            "unit": "adult-night",
+            "note": "Тариф финки с дневным посещением. Дети и гости от 65 лет ₡7 000. Сверьте цену именно этого сектора."
+          },
+          "requestName": "la zona baja a la orilla del río Poás"
         }
       ]
     }

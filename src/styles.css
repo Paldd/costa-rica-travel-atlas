@@ -312,6 +312,14 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .pitch-details dd { margin: 0; font-size: .91rem; }
 .host-questions { margin-top: 12px; border-top: 1px solid var(--border); }
 .host-questions summary { cursor: pointer; padding: 12px 0 4px; color: var(--forest); font-weight: 600; }
+.host-controls { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(158px,100%), 1fr)); margin: 15px 0 8px; }
+.host-controls label { display: grid; align-content: end; gap: 6px; min-width: 0; font-size: .88rem; font-weight: 600; }
+.host-controls input:not([type=checkbox]), .host-controls select { font: inherit; font-size: 1rem; font-weight: 400; min-width: 0; width: 100%; height: 44px; padding: 0 8px; border: 1px solid var(--border); color: var(--forest); background: white; border-radius: 8px; }
+.host-controls .host-family { display: flex; align-items: center; min-height: 44px; cursor: pointer; }
+.host-family input { width: 18px; height: 18px; accent-color: var(--forest); }
+.host-hint { font-size: .88rem; line-height: 1.45; margin: 8px 0; }
+.host-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.host-actions .button { max-width: 100%; white-space: normal; text-align: center; font-size: .97rem; }
 .host-questions p { white-space: pre-line; user-select: text; }
 .host-questions [role=status] { display: block; margin-top: 5px; color: var(--forest); }
 .empty-actions .button, .host-questions button { max-width: 100%; white-space: normal; height: auto; }

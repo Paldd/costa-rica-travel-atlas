@@ -1,0 +1,844 @@
+{
+  "camp-camping-mono-titi": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "d-camp-camping-mono-titi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 176,
+        "point": "d-camp-camping-mono-titi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-mono-titi-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Заявлен проезд на легковой машине. Проверьте, можно ли выгрузиться у палатки и где проходит граница стоянки у воды.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Дети ₡3 500, до трёх лет бесплатно. Уточните, за какой период берут плату."
+          }
+        }
+      ]
+    }
+  },
+  "camp-camping-la-potrilla": {
+    "drive": {
+      "lindora": {
+        "minutes": 159,
+        "point": "d-camp-camping-la-potrilla-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 161,
+        "point": "d-camp-camping-la-potrilla-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-la-potrilla-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Есть парковка для обычных машин, Wi-Fi и общая кухня. Костры допускаются, личный очаг у машины и место под лестницу нужно согласовать.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Заезд и выезд в 13:00. Спросите, как считают детский тариф по росту."
+          }
+        }
+      ]
+    }
+  },
+  "camp-potrero-glamp": {
+    "drive": {
+      "lindora": {
+        "minutes": 284,
+        "point": "d-camp-potrero-glamp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 297,
+        "point": "d-camp-potrero-glamp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "camp-jardin-secreto-mezdil": {
+    "drive": {
+      "lindora": {
+        "minutes": 215,
+        "point": "d-camp-jardin-secreto-mezdil",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 197,
+        "point": "d-camp-jardin-secreto-mezdil",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-jardin-secreto-mezdil-cr",
+            "campervan-jardin-secreto-medzil-d"
+          ],
+          "checked": "2026-12-12",
+          "notes": "К парковке ведёт гравийная дорога. Обычные машины принимают, но расстояние от багажника до палатки и въезд кемпера требуют уточнения.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "adult-night",
+            "note": "Детям ₡3 500. Стоимость домика запросите отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-camping-cacao-beach": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity"
+          ],
+          "access": [],
+          "sources": [
+            "local-camping-cacao-beach-cr",
+            "campervan-camping-cacao-beach-d",
+            "brunca-cacao-access"
+          ],
+          "checked": "2026-12-12",
+          "notes": "В справочнике есть проезд обычных машин, Costa Rider предупреждает о грязи после дождей. Прежде чем брать палатку на крыше, получите подтверждение сквозного проезда на нужную дату.",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person-night",
+            "note": "До 12 лет включительно полцены, младше трёх бесплатно. Спросите про багаж на лодке."
+          }
+        }
+      ]
+    }
+  },
+  "camp-camping-la-odisea": {
+    "drive": {
+      "lindora": {
+        "minutes": 301,
+        "point": "d-camp-camping-la-odisea",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 314,
+        "point": "d-camp-camping-la-odisea",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-la-odisea-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Электросковороды запрещены. Спросите, какие приборы можно подключать, где проходит парковка и сколько стоит выход до полудня следующего дня.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person",
+            "note": "За человека в день. Дети от 0 до 12 лет ₡2 000 за день. Согласуйте количество оплачиваемых дней."
+          }
+        }
+      ]
+    }
+  },
+  "camp-eco-camping-papagayo": {
+    "drive": {
+      "lindora": {
+        "minutes": 264,
+        "point": "d-camp-eco-camping-papagayo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 276,
+        "point": "d-camp-eco-camping-papagayo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-eco-camping-papagayo-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Можно приехать с питомцем. Уточните наличие тени, правила у ресторана и где оставить собаку, если вся семья уходит на воду.",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person-night",
+            "note": "Питание и прогулка по заливу оплачиваются отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-finca-ecocentro-la-esmeralda": {
+    "drive": {
+      "lindora": {
+        "minutes": 218,
+        "point": "d-camp-finca-ecocentro-la-esmeralda-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 231,
+        "point": "d-camp-finca-ecocentro-la-esmeralda-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-ecocentro-la-esmeralda-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Расчёт заканчивается на дороге почти в 300 м от метки. Запросите последние повороты, состояние подъёма и условия въезда на велосипеде.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "Завтрак, обед и прокат палатки согласуются отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-finca-paraiso-organico": {
+    "drive": {
+      "lindora": {
+        "minutes": 164,
+        "point": "d-camp-finca-paraiso-organico-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 171,
+        "point": "d-camp-finca-paraiso-organico-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-paraiso-organico-cr",
+            "yoko-finca-paraiso-organico-d"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Есть место для костра и навесы с грилями. Уточните расстояние от машины до площадки, возможность личного очага и режим доступа к воде.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "За ловлю не берут плату, рыбу считают по весу. Узнайте цену за килограмм."
+          }
+        }
+      ]
+    }
+  },
+  "camp-adventure-camping-la-bijagua": {
+    "drive": {
+      "lindora": {
+        "minutes": 383,
+        "point": "d-camp-adventure-camping-la-bijagua-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 382,
+        "point": "d-camp-adventure-camping-la-bijagua-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "local-adventure-camping-la-bijagua-cr",
+            "bijagua-conflict-dec11e",
+            "yoko-adventure-camping-la-bijagua-d"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Costa Rider указывает только 4×4, хотя местные справочники допускают все машины. Для фильтра выбран 4×4. Последние сотни метров и возможность разворота подтвердите у хозяина.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "tent",
+            "note": "За одну палатку. Уточните период расчёта и число гостей."
+          }
+        }
+      ]
+    }
+  },
+  "camp-finca-agroecologica-vivencias-campesinas": {
+    "drive": {
+      "lindora": {
+        "minutes": 157,
+        "point": "d-camp-finca-agroecologica-vivencias-campesinas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 164,
+        "point": "d-camp-finca-agroecologica-vivencias-campesinas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-agroecologica-vivencias-campesinas-cr",
+            "ict-vivencias-campesinas-sonafluca",
+            "yoko-finca-agroecologica-vivencias-campesinas-d"
+          ],
+          "checked": "2026-12-12",
+          "notes": "В справочнике указаны парковка и проезд обычных машин. Отдельно подтвердите даты, место палатки и возможность дневного визита без ночёвки."
+        }
+      ]
+    }
+  },
+  "camp-montana-y-mar-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "d-camp-montana-y-mar-camping",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "d-camp-montana-y-mar-camping",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-montana-y-mar-camping-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Гостям разрешают приехать с питомцами. Уточните условия у бассейна, расположение очага и допускается ли парковка у спального места.",
+          "price": {
+            "currency": "CRC",
+            "amount": 8500,
+            "unit": "person",
+            "note": "Взрослый в кемпинге. Ребёнок 3–12 лет ₡5 500. Дневной пропуск $8. Уточните срок действия."
+          }
+        }
+      ]
+    }
+  },
+  "camp-cabinas-florencia-camping-rooms-shalton": {
+    "drive": {
+      "lindora": {
+        "minutes": 202,
+        "point": "d-camp-cabinas-florencia-camping-rooms-shalton",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "point": "d-camp-cabinas-florencia-camping-rooms-shalton",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-cabinas-florencia-camping-rooms-shalton-cr",
+            "campervan-camping-shalton-d",
+            "yoko-cabinas-florencia-camping-rooms-shalton-d"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Есть парковка и асфальтированный подъезд. Попросите показать на фото границу парковки и крытых площадок. Если гостей больше двух, запросите общий расчёт.",
+          "price": {
+            "amount": 22,
+            "currency": "USD",
+            "unit": "pair-night",
+            "note": "Палаточное место на двоих. Домик на двоих $30 за ночь. Детей и прокат считают отдельно, уточните сумму."
+          }
+        }
+      ]
+    }
+  },
+  "camp-camping-herradura-sol-y-luna": {
+    "drive": {
+      "lindora": {
+        "minutes": 91,
+        "point": "d-camp-camping-herradura-sol-y-luna",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 103,
+        "point": "d-camp-camping-herradura-sol-y-luna",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Сад и зона для автокемперов",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "drinking-water"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-herradura-sol-y-luna-cr",
+            "pitchup-herradura-sol-y-luna"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Есть свидетельство ночёвки в машине. Раскрытие палатки на крыше, свободное место сбоку для лестницы, очаг и эксклюзивность участка хозяева должны подтвердить.",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person-night",
+            "note": "Цена опубликована с февраля 2023, до трёх лет бесплатно. Запросите новый тариф и плату за машину."
+          },
+          "roofEvidence": {
+            "kind": "vehicle",
+            "source": "local-camping-herradura-sol-y-luna-cr",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    }
+  },
+  "camp-sunset-inn-arenal": {
+    "drive": {
+      "lindora": {
+        "minutes": 190,
+        "point": "d-camp-sunset-inn-arenal",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 197,
+        "point": "d-camp-sunset-inn-arenal",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-sunset-inn-arenal-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "После дождя подъём может быть трудным для легковушки. Уточните, где оставить автомобиль. Доступ машины к самой палатке и очаг на каждой площадке не подтверждены.",
+          "price": {
+            "currency": "CRC",
+            "amount": 4000,
+            "unit": "person-night",
+            "note": "Цена из объявления за ночь. Палатку можно запросить в аренду."
+          }
+        }
+      ]
+    }
+  },
+  "camp-paradero-turistico-san-buenaventura": {
+    "drive": {
+      "lindora": {
+        "minutes": 109,
+        "point": "d-camp-paradero-turistico-san-buenaventura",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 92,
+        "point": "d-camp-paradero-turistico-san-buenaventura",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-paradero-turistico-san-buenaventura-cr",
+            "angostura-explore-local-map"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Самостоятельный спуск доски с берега лагеря не подтверждён. Спросите про часы дежурства у бассейна, правила с питомцами и парковку на ночь.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "До пяти лет бесплатно. Цены на бассейн и водные занятия уточните отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-camping-al-final-del-camino-en-playa-frijolar-marbella": {
+    "drive": {
+      "lindora": {
+        "minutes": 326,
+        "point": "d-camp-camping-al-final-del-camino-en-playa-frijolar-marbella",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 338,
+        "point": "d-camp-camping-al-final-del-camino-en-playa-frijolar-marbella",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-al-final-del-camino-en-playa-frijolar-marbella-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Площадка указывает только WhatsApp. Перед выездом спросите о приливе, проезде после дождя и правилах рыбалки. Для первого урока лучше подобрать отдельную школу.",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person-night",
+            "note": "С человека за ночь. Уточните оплату машины и дров."
+          }
+        }
+      ]
+    }
+  },
+  "coyote-rancho-victoria-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Rancho Victoria · крытая зона",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "yoko-rancho-victoria-coyote-guanacaste-d",
+            "coyote-rancho-campervan",
+            "coyote-rancho-camping-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Подъезд по грунту. В справочниках есть парковка и место под навесом. Отдельно спросите про расстояние до машины и размещение с палаткой на крыше.",
+          "price": {
+            "currency": "CRC",
+            "amount": 8500,
+            "unit": "person-night",
+            "note": "У YöKö цена для категории nacional, младше 12 лет ₡3 000. У Costa Rider указано ₡8 000. Запросите тариф на ваши даты."
+          }
+        }
+      ]
+    }
+  }
+}

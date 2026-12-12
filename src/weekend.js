@@ -204,6 +204,8 @@ export function driveDuration(minutes) {
 const priceUnits = {
   person: "за человека",
   pitch: "за площадку",
+  tent: "за палатку",
+  "pair-night": "за двоих за ночь",
   night: "за ночь",
   "person-night": "за человека за ночь",
   "adult-night": "за взрослого за ночь",

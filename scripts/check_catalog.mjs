@@ -494,6 +494,10 @@ assert(find({ activity: "scuba", sleep: "liveaboard", duration: "long" }, "exped
 assert(find({ country: "pa", region: "chiriqui-coast", activity: "boat" })
   .some(row => row.id === "paso-canoas-boca-chica-family-4"));
 for (const [id, dayCount, waterCount] of [
+  ["lindora-poas-koki-caprina-2", 2, 0], ["lindora-herradura-sup-tortuga-3", 3, 0],
+  ["lindora-parrita-potrilla-estero-2", 2, 0], ["lindora-fortuna-sonafluca-bike-3", 3, 0],
+  ["lindora-cahuita-shalton-fishing-3", 3, 0], ["lindora-potrero-catalinas-azul-3", 3, 0],
+  ["lindora-cachi-angostura-paddle-2", 2, 0],
   ["lindora-acosta-la-troja-camp-2", 2, 0], ["lindora-katira-tent-2", 2, 0],
   ["lindora-bagaces-miravalles-katira-3", 3, 0], ["lindora-pavona-boat-canoe-3", 3, 3],
 ]) {
@@ -505,6 +509,29 @@ for (const [id, dayCount, waterCount] of [
   const gpx = createGpx(trip.title, [{ title: trip.title, line, stops: trip.dossier.stops }], atlas);
   assert.equal((gpx.match(/<trkseg>/g) || []).length, line.stages.length - waterCount);
   assert.equal((gpx.match(/<wpt /g) || []).length, trip.dossier.stops.length);
+}
+const herraduraCamp = byId.get("camp-camping-herradura-sol-y-luna");
+assert(!roofOptions.includes(herraduraCamp));
+assert(find({ campSleep: "roof", roofProof: "vehicle" }).includes(herraduraCamp));
+assert(!herraduraCamp.dossier.contacts.some(c => c.whatsapp));
+assert(!byId.get("camp-rvincr-la-paz-rio-celeste").dossier.contacts.some(c => c.whatsapp));
+const kokiPitches = byId.get("finca-koki").campsite.pitches;
+assert.equal(kokiPitches.length, 2);
+assert(kokiPitches.every(pitch => pitch.requestName && pitch.fire === "designated"));
+assert(new Set(kokiPitches.map(pitch => pitch.requestName)).size === 2);
+assert(!byId.get("camp-camping-cacao-beach").drive);
+assert(!byId.get("lindora-potrero-catalinas-azul-3").activities.includes("camping"));
+assert.deepEqual(byId.get("camp-adventure-camping-la-bijagua").access, ["4x4"]);
+assert.equal(byId.get("camp-adventure-camping-la-bijagua").campsite.pitches[0].price.unit, "tent");
+assert.equal(byId.get("camp-cabinas-florencia-camping-rooms-shalton").campsite.pitches[0].price.unit, "pair-night");
+assert(!byId.get("fortuna-royal-corin-thermal-16").audience.includes("family-small"));
+assert.deepEqual(byId.get("uvita-art-villas-coco-4x4").access, ["4x4"]);
+for (const id of ["uvita-art-villas-coco-4x4", "cocles-le-cameleon-family-stay",
+    "fortuna-royal-corin-thermal-16", "puerto-viejo-umami-garden-spa"]) {
+  const hotel = byId.get(id);
+  assert(hotel.dossier.videos.length && hotel.dossier.contacts.length && hotel.dossier.stops.length);
+  const mentions = atlas.social.postIndex.filter(item => item.places.includes(id));
+  assert(mentions.length >= 3 && mentions.every(post => post.hasText && hotel.reportSources.includes(post.source)));
 }
 const troja = find({ activity: "hiking", kmMin: 15, kmMax: 20, driveMax: 120, q: "La Troja" });
 assert.deepEqual(troja.map(row => row.id), ["acosta-troja-crestones-15"]);

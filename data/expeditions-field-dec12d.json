@@ -1,0 +1,709 @@
+[
+  {
+    "id": "lindora-poas-koki-caprina-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Поас · день на финке и ночь на крыше",
+    "native": "Lindora · Finca Koki · Caprina Land · San Pedro de Poás · Lindora",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "hiking",
+      "views",
+      "lake",
+      "campfire"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof"
+    ],
+    "sources": [
+      "koki",
+      "poas-caprina-host",
+      "poas-caprina-nomad-trip",
+      "drive-osrm-fossgis"
+    ],
+    "summary": "Близкий выезд на одну ночь. На Finca Koki можно выбрать тропу или прогулку по озеру, а в Caprina Land есть упоминание именно палаток на крыше и выделенных мест для огня.",
+    "plan": "Первый день посвятите тропам Koki и обустройству машины на террасе. На обратной дороге остановитесь у финки только при желании вернуться на воду или в ресторан.",
+    "conditions": "Подтверждение крыши в путеводителе относится к Caprina Land. Спросите о ширине площадки, очаге и расстоянии до соседей. Повторный вход на Koki уточните отдельно.",
+    "distance": 68.4,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Тропы Koki и терраса Caprina",
+        "note": "Дорога 34,5 км, около 1 ч 01 мин без пробок и остановок. Получите на входе карту доступных троп и рассчитайте, чтобы доехать до Calle El Tigre при свете. Последний отрезок до террасы запросите у Caprina Land. До установки машины разметьте место для лестницы.",
+        "stops": [
+          "finca-koki",
+          "poas-caprina-roof-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "finca-koki",
+          "poas-caprina-calle-tigre-road",
+          "poas-caprina-camp-entry"
+        ],
+        "sources": [
+          "koki",
+          "poas-caprina-host",
+          "poas-caprina-nomad-trip",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-poas-koki-caprina-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на склоне и Сан-Педро",
+        "note": "Дорога 33,9 км, около 0 ч 58 мин без пробок и остановок. Сверните палатку после завтрака и проверьте место костра с хозяином. На пути через район Koki можно вернуться на озеро, если открыт прокат. При закрытии проката следуйте домой без второго входа.",
+        "stops": [
+          "poas-caprina-roof-camp",
+          "finca-koki"
+        ],
+        "points": [
+          "poas-caprina-calle-tigre-road",
+          "finca-koki",
+          "lindora-public-start",
+          "poas-caprina-camp-entry"
+        ],
+        "sources": [
+          "poas-caprina-host",
+          "koki",
+          "poas-caprina-nomad-trip",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-poas-koki-caprina-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-herradura-sup-tortuga-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "regions": [],
+    "title": "Эррадура · SUP, сад и катамаран на Тортугу",
+    "native": "Lindora · Herradura · Sol y Luna · Marina Los Sueños · Lindora",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "sup",
+      "boat",
+      "beach",
+      "catamaran"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "supherr-operator-water-herradura",
+      "local-camping-herradura-sol-y-luna-cr",
+      "drive-osrm-fossgis",
+      "costa-cat-herradura-tortuga"
+    ],
+    "summary": "Две ночи на одном месте и два разных дня на воде. Начните с короткой прогулки на доске в бухте, затем отправляйтесь с экипажем на остров Тортуга.",
+    "plan": "Оставьте лагерь в Эррадуре. В первый день совместите встречу с SUPHERR и установку палатки, второй отведите острову, третий оставьте без обязательного бронирования.",
+    "conditions": "В автотрек входит подъезд к марине. Морскую часть определяет капитан. Для Sol y Luna есть отзыв об отдельной зоне для машин, возможность раскрыть палатку на крыше нужно уточнить.",
+    "distance": 175.7,
+    "stages": [
+      {
+        "day": 1,
+        "title": "SUPHERR и сад Sol y Luna",
+        "note": "Дорога 87,1 км, около 1 ч 43 мин без пробок и остановок. До выезда подтвердите ветер, время и место встречи. Если выход отменён, сначала заселитесь в сад. При наличии инструктора начните с короткой петли в бухте. Верните доски и заезжайте в лагерь.",
+        "stops": [
+          "herradura-supherr-bay-paddle",
+          "camp-camping-herradura-sol-y-luna"
+        ],
+        "points": [
+          "lindora-public-start",
+          "supherr-herradura-base",
+          "d-camp-camping-herradura-sol-y-luna"
+        ],
+        "sources": [
+          "supherr-operator-water-herradura",
+          "local-camping-herradura-sol-y-luna-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-herradura-sup-tortuga-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Из Лос-Суэньос на Тортугу",
+        "note": "Дорога 6,2 км, около 0 ч 17 мин без пробок и остановок. Выехать из лагеря нужно с запасом на парковку и регистрацию. Ищите коммерческий причал у Maverick, сверяясь с билетом Costa Cat. После возвращения в марину заберите машину и вернитесь на ту же площадку.",
+        "stops": [
+          "camp-camping-herradura-sol-y-luna",
+          "herradura-tortuga-costa-cat"
+        ],
+        "points": [
+          "d-camp-camping-herradura-sol-y-luna",
+          "los-suenos-marina-point"
+        ],
+        "sources": [
+          "local-camping-herradura-sol-y-luna-cr",
+          "costa-cat-herradura-tortuga",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-herradura-sup-tortuga-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Завтрак в саду и обратная дорога",
+        "note": "Дорога 82,4 км, около 1 ч 31 мин без пробок и остановок. Если первый выход на SUP отменили, обсудите утреннее окно и поздний выезд из сада. Дайте снаряжению высохнуть, соберите лагерь и оставьте запас времени на дорогу в долину.",
+        "stops": [
+          "camp-camping-herradura-sol-y-luna"
+        ],
+        "points": [
+          "d-camp-camping-herradura-sol-y-luna",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "local-camping-herradura-sol-y-luna-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-herradura-sup-tortuga-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-parrita-potrilla-estero-2",
+    "kind": "trip",
+    "region": "centralpac",
+    "regions": [],
+    "title": "Паррита · ночёвка на финке и мангры Пало-Секо",
+    "native": "Lindora · Barbudal · La Potrilla · Parrita · Palo Seco · Lindora",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "swim",
+      "kayak",
+      "fishing",
+      "campfire"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "local-camping-la-potrilla-cr",
+      "drive-osrm-fossgis",
+      "tortugas-cr-palo-seco-manglar"
+    ],
+    "summary": "Вместо длинной дороги перед рассветом можно заночевать на финке с бассейном и встретиться с гидом утром. Выбирайте прогулку по каналам или рыбалку по предварительной договорённости.",
+    "plan": "До оплаты лагеря получите окно по приливу. Первый день проведите в Барбудале, на второй оставьте сбор вещей, переезд в Парриту и выход на воду.",
+    "conditions": "Метки рынка Парриты и дороги Пало-Секо нужны для ориентира. Точную точку посадки сообщает гид. Водный маршрут по устью в автомобильный файл не входит.",
+    "distance": 285.3,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Барбудаль и La Potrilla",
+        "note": "Дорога 134,7 км, около 2 ч 39 мин без пробок и остановок. К 13 часам согласуйте заселение. У ворот сверяйтесь с инструкцией хозяев. Разберите тент и вещи, оставьте время для бассейна. Вечером подтвердите прилив и место встречи на завтра.",
+        "stops": [
+          "camp-camping-la-potrilla"
+        ],
+        "points": [
+          "lindora-public-start",
+          "d-camp-camping-la-potrilla-road",
+          "d-camp-camping-la-potrilla"
+        ],
+        "sources": [
+          "local-camping-la-potrilla-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-parrita-potrilla-estero-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Через Парриту к каналам",
+        "note": "Дорога 150,6 км, около 3 ч 16 мин без пробок и остановок. Если выход затянется за 13 часов, освободите площадку заранее. Езжайте через Парриту к согласованному месту. Для рыбалки уточните снасти и разрешения. После тура возвращайтесь в Линдору с запасом света.",
+        "stops": [
+          "camp-camping-la-potrilla",
+          "palo-seco-estuary-kayak-fishing"
+        ],
+        "points": [
+          "d-camp-camping-la-potrilla-road",
+          "parrita-market-centre",
+          "palo-seco-isla-shore-road",
+          "lindora-public-start",
+          "d-camp-camping-la-potrilla"
+        ],
+        "sources": [
+          "local-camping-la-potrilla-cr",
+          "tortugas-cr-palo-seco-manglar",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-parrita-potrilla-estero-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-fortuna-sonafluca-bike-3",
+    "kind": "trip",
+    "region": "north",
+    "regions": [],
+    "title": "Сонафлука · фермы, тилапия и 22 км на велосипеде",
+    "native": "Lindora · Vivencias Campesinas · Paraíso Orgánico · Bike Arenal · Lindora",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "cycling",
+      "ebike",
+      "fishing",
+      "campfire",
+      "lake"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "local-finca-agroecologica-vivencias-campesinas-cr",
+      "local-finca-paraiso-organico-cr",
+      "drive-osrm-fossgis",
+      "ebike-bikearenal-sonafluca-ride"
+    ],
+    "summary": "На две ночи остаёмся в Paraíso Orgánico. Днём прокатимся по сельским дорогам Сонафлуки мимо посадок папайи, а вечером попробуем поймать тилапию на ферме.",
+    "plan": "Первый день оставьте на дорогу и знакомство с Vivencias Campesinas. На второй закажите семейный велотур. Перед возвращением домой оставьте время на пруд.",
+    "conditions": "У Bike Arenal заявлены возраст от 10 лет и группа от двух человек. E-bike для взрослого запрашивают отдельно. В трек машины входит подъезд к прокату, 22 км велосипедной части указаны отдельно.",
+    "distance": 275.6,
+    "stages": [
+      {
+        "day": 1,
+        "title": "По пути на финку",
+        "note": "Дорога 134,9 км, около 2 ч 56 мин без пробок и остановок. Согласуйте короткий визит в Vivencias Campesinas, затем поезжайте на Paraíso Orgánico. Получите указания от дороги до палаточной площадки. Вечером уточните рамы и прогноз для велопрогулки.",
+        "stops": [
+          "camp-finca-agroecologica-vivencias-campesinas",
+          "camp-finca-paraiso-organico"
+        ],
+        "points": [
+          "lindora-public-start",
+          "d-camp-finca-agroecologica-vivencias-campesinas",
+          "d-camp-finca-paraiso-organico-road",
+          "d-camp-finca-paraiso-organico"
+        ],
+        "sources": [
+          "local-finca-agroecologica-vivencias-campesinas-cr",
+          "local-finca-paraiso-organico-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-fortuna-sonafluca-bike-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Круг с Bike Arenal",
+        "note": "Дорога 8,5 км, около 0 ч 17 мин без пробок и остановок. Заезжайте в центр Ла-Фортуны к месту получения велосипедов. Подберите шлемы и проверьте размер рам. На сельском маршруте есть пересечения воды, возможен объезд с гидом. После финиша верните велосипеды и возвращайтесь на финку.",
+        "stops": [
+          "camp-finca-paraiso-organico",
+          "fortuna-sonafluca-family-ebike-22"
+        ],
+        "points": [
+          "d-camp-finca-paraiso-organico-road",
+          "ebike-la-fortuna-center",
+          "d-camp-finca-paraiso-organico"
+        ],
+        "sources": [
+          "local-finca-paraiso-organico-cr",
+          "ebike-bikearenal-sonafluca-ride",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-fortuna-sonafluca-bike-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Утро у пруда",
+        "note": "Дорога 132,1 км, около 2 ч 38 мин без пробок и остановок. Перед рыбалкой спросите про снасти и цену за килограмм. Если семья предпочитает прогулку, выберите короткую тропу. Уложите мокрые вещи отдельно и выезжайте до согласованного часа.",
+        "stops": [
+          "camp-finca-paraiso-organico"
+        ],
+        "points": [
+          "d-camp-finca-paraiso-organico-road",
+          "lindora-public-start",
+          "d-camp-finca-paraiso-organico"
+        ],
+        "sources": [
+          "local-finca-paraiso-organico-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-fortuna-sonafluca-bike-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-cahuita-shalton-fishing-3",
+    "kind": "trip",
+    "region": "caribbean",
+    "regions": [],
+    "title": "Кауита · чёрный песок, первый сёрф и рыбалка",
+    "native": "Lindora · Camping Shalton · Playa Negra · Cahuita · Lindora",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "surf",
+      "school",
+      "fishing",
+      "beach",
+      "dark-sand",
+      "boat"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "local-cabinas-florencia-camping-rooms-shalton-cr",
+      "drive-osrm-fossgis",
+      "cahuita-experience-surf-dec11e",
+      "cahuita-experience-fishing-dec11e"
+    ],
+    "summary": "Две ночи возле Плайя-Негра дают отдельное утро для первого урока сёрфинга и ещё одно для выхода с рыбаком. Можно сравнить палатку и домик на том же участке.",
+    "plan": "В первый день доберитесь до Кауиты. Урок начните утром второго дня, а накануне поездки домой ещё раз проверьте выход в море и доступ к вещам до рассвета.",
+    "conditions": "Прогноз может изменить оба занятия. Рыбалку организуйте за пределами охраняемой акватории с проверкой разрешений. На карте отмечены ориентиры на суше. Точку посадки выдаст капитан.",
+    "distance": 431.0,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Берег у Sobre las Olas",
+        "note": "Дорога 214,9 км, около 3 ч 22 мин без пробок и остановок. По прибытии найдите Shalton к северу от ресторана. Решите, ставите ли вы палатку под навес или берёте домик. Уточните утром место встречи с инструктором и правила раннего выхода из лагеря.",
+        "stops": [
+          "camp-cabinas-florencia-camping-rooms-shalton"
+        ],
+        "points": [
+          "lindora-public-start",
+          "d-camp-cabinas-florencia-camping-rooms-shalton"
+        ],
+        "sources": [
+          "local-cabinas-florencia-camping-rooms-shalton-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-shalton-fishing-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Урок на Плайя-Негра",
+        "note": "Дорога 2,7 км, около 0 ч 08 мин без пробок и остановок. У Cahuita Experience указаны начала в 08:30 и 15:30. Выберите время с инструктором с учётом волны. Начните занятие на берегу. Вечером высушите вещи и подготовьте завтрак с собой.",
+        "stops": [
+          "camp-cabinas-florencia-camping-rooms-shalton",
+          "cahuita-playa-negra-surf-lesson"
+        ],
+        "points": [
+          "d-camp-cabinas-florencia-camping-rooms-shalton",
+          "playa-negra-cahuita-area"
+        ],
+        "sources": [
+          "local-cabinas-florencia-camping-rooms-shalton-cr",
+          "cahuita-experience-surf-dec11e",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-shalton-fishing-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Утренняя рыбалка и обратный путь",
+        "note": "Дорога 213,4 км, около 4 ч 21 мин без пробок и остановок. Green Cahuita указывает старт в 05:00. Точка на карте соответствует району офиса Cahuita Experience. Следуйте сообщению выбранного оператора. На воду оставьте 3–4 часа и согласуйте, где забрать багаж до дальней дороги.",
+        "stops": [
+          "camp-cabinas-florencia-camping-rooms-shalton",
+          "cahuita-fishing-sunrise"
+        ],
+        "points": [
+          "d-camp-cabinas-florencia-camping-rooms-shalton",
+          "cahuita-experience-meet",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "local-cabinas-florencia-camping-rooms-shalton-cr",
+          "cahuita-experience-fishing-dec11e",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cahuita-shalton-fishing-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-potrero-catalinas-azul-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "Потреро · купол, e-MTB и бухты Папагайо",
+    "native": "Lindora · Potrero Glamp · Las Catalinas · Playa Panamá · Lindora",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "glamping",
+      "mtb",
+      "ebike",
+      "boat",
+      "snorkel",
+      "beach"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "glamping"
+    ],
+    "sources": [
+      "local-potrero-glamp-cr",
+      "drive-osrm-fossgis",
+      "catalinas-ride",
+      "mangroove-azul-experience"
+    ],
+    "summary": "Глэмпинг для тех, кто хочет покататься по склонам у Плайя-Данта и выйти на лодке, оставив палатку дома. Между выездами можно вернуться в купол с кухней и джакузи.",
+    "plan": "Заранее запросите велосипеды и первый утренний слот лодки. В день приезда отдыхайте в Потреро, затем посвятите утро тропам. На обратной дороге остановитесь у Плайя-Панама.",
+    "conditions": "В заключительный день к четырём часам на воде добавляется почти пять часов дороги без остановок. Если старт поздний, перенесите возвращение на следующий день и отдельно забронируйте ночлег.",
+    "distance": 506.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Потреро и купола",
+        "note": "Дорога 240,9 км, около 4 ч 44 мин без пробок и остановок. Согласуйте поздний заезд на случай задержки. Сначала получите ключи и осмотрите хранение вещей. Накануне проката проверьте встречу в Лас-Каталинас, размер велосипеда и работу троп.",
+        "stops": [
+          "camp-potrero-glamp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "d-camp-potrero-glamp"
+        ],
+        "sources": [
+          "local-potrero-glamp-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-potrero-catalinas-azul-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Склоны над Плайя-Данта",
+        "note": "Дорога 13,2 км, около 0 ч 30 мин без пробок и остановок. Оставьте машину на разрешённой парковке и дойдите до Pura Vida Ride. Подберите петлю на 12 км по уровню группы или сократите её с гидом. Верните прокат, пообедайте и вернитесь в купол.",
+        "stops": [
+          "camp-potrero-glamp",
+          "catalinas-emtb-12"
+        ],
+        "points": [
+          "d-camp-potrero-glamp",
+          "pura-vida-ride"
+        ],
+        "sources": [
+          "local-potrero-glamp-cr",
+          "catalinas-ride",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-potrero-catalinas-azul-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Плайя-Панама и частная лодка",
+        "note": "Дорога 252,4 км, около 4 ч 44 мин без пробок и остановок. После раннего выезда встретьтесь с Azul Ocean Adventures в районе El Mangroove. Выберите короткую программу, проверьте подъём из воды на борт. При отмене вернитесь в долину или останьтесь на пляже.",
+        "stops": [
+          "camp-potrero-glamp",
+          "panama-azul-ocean-boat"
+        ],
+        "points": [
+          "d-camp-potrero-glamp",
+          "el-mangroove-panama-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "local-potrero-glamp-cr",
+          "mangroove-azul-experience",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-potrero-catalinas-azul-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-cachi-angostura-paddle-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Качи и Ангостура · кофе, палатка и SUP",
+    "native": "Lindora · La Casona del Cafetal · San Buenaventura · Casa Turire · Lindora",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "cafe",
+      "lake",
+      "sup",
+      "swim"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "cachi-casona",
+      "local-paradero-turistico-san-buenaventura-cr",
+      "drive-osrm-fossgis",
+      "angostura-poc-sup-lake"
+    ],
+    "summary": "Два водохранилища за выходные. Сначала остановка у Качи за кофе, затем ночь под палаткой в Турриальбе и занятие на доске на Ангостуре.",
+    "plan": "В день приезда совместите обед на террасе и бассейн кемпинга. На утро договоритесь с прокатом о коротком выходе у Casa Turire либо отдельно о доставке доски.",
+    "conditions": "Спуск на воду с территории кемпинга не подтверждён. Для собственной доски нужны согласованные точка старта и возврата. Маршрут автомобиля заканчивается у ориентира на берегу.",
+    "distance": 191.8,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Терраса у Качи и лагерь",
+        "note": "Дорога 96,8 км, около 2 ч 06 мин без пробок и остановок. Уточните часы La Casona del Cafetal и место на террасе. После обеда двигайтесь к San Buenaventura по указанию принимающей стороны. Поставьте палатку и осмотрите тропу до бассейна.",
+        "stops": [
+          "casona-cafetal",
+          "camp-paradero-turistico-san-buenaventura"
+        ],
+        "points": [
+          "lindora-public-start",
+          "casona",
+          "d-camp-paradero-turistico-san-buenaventura"
+        ],
+        "sources": [
+          "cachi-casona",
+          "local-paradero-turistico-san-buenaventura-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cachi-angostura-paddle-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Доска на Ангостуре",
+        "note": "Дорога 94,9 км, около 2 ч 08 мин без пробок и остановок. Соберите лагерь до выезда. Уточните, есть ли доступ без проживания в отеле. Встретьтесь с инструктором у подтверждённого входа, подберите жилеты и согласуйте короткий маршрут с возвратом. После сдачи досок выезжайте домой.",
+        "stops": [
+          "camp-paradero-turistico-san-buenaventura",
+          "angostura-atirro-flatwater-sup"
+        ],
+        "points": [
+          "d-camp-paradero-turistico-san-buenaventura",
+          "angostura-casa-turire",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "local-paradero-turistico-san-buenaventura-cr",
+          "angostura-poc-sup-lake",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-cachi-angostura-paddle-2-drive-2"
+        ]
+      }
+    ]
+  }
+]

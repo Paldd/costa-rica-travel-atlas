@@ -171,6 +171,30 @@ async function checkViewport(browser, width) {
     await page.getByText("Вопросы хозяину на испанском", { exact: true }).click();
     assert.match(await question.innerText(), /no se permiten fogatas/);
     assert.doesNotMatch(await question.innerText(), /uso exclusivo/);
+    await open("place/camp-camping-la-potrilla?campGuests=4");
+    await heading(records.get("camp-camping-la-potrilla"));
+    const hostDraft = page.locator(".host-questions");
+    await hostDraft.locator("summary").click();
+    await hostDraft.getByLabel("Дата заезда").fill("2026-12-20");
+    await hostDraft.getByLabel("Ночей").fill("2");
+    await hostDraft.getByLabel("Спросить про палатку").selectOption("roof");
+    await hostDraft.getByLabel("Едем с детьми").check();
+    const draftText = await question.innerText();
+    assert.match(draftText, /20\/12\/2026 por 2 noches para 4 personas/);
+    assert.match(draftText, /tienda de techo/);
+    assert.match(draftText, /niños/);
+    const draftUrl = new URL(await hostDraft.locator("a").getAttribute("href"));
+    assert.equal(draftUrl.origin + draftUrl.pathname, "https://wa.me/50660314465");
+    assert.equal(draftUrl.searchParams.get("text"), draftText);
+    await checkWidth();
+    await capture("draft", hostDraft);
+    await open("place/camp-camping-herradura-sol-y-luna");
+    await heading(records.get("camp-camping-herradura-sol-y-luna"));
+    assert.equal(await hostDraft.locator("a").count(), 0);
+    await open("place/finca-koki");
+    await heading(records.get("finca-koki"));
+    await hostDraft.last().locator("summary").click();
+    assert.match(await question.last().innerText(), /a la orilla del río Poás/);
 
     for (const origin of ["lindora", "sanJose"]) {
       await open(`catalog?campSleep=roof&sort=drive&origin=${origin}`);

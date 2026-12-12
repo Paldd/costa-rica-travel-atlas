@@ -61,23 +61,34 @@ export function DepartureEstimates({ record, sources, date }) {
   </section>;
 }
 
-function HostQuestions({ pitch, query }) {
+function HostQuestions({ pitch, query, contacts }) {
   const [status, setStatus] = useState("");
-  const date = checkedOn(query.get("date"));
-  const family = ["family-small", "family-mid", "family-teen"].includes(query.get("audience"));
-  const roof = query.get("campSleep") === "roof" || (!query.get("campSleep") && pitch.sleep.includes("roof"));
+  const [arrival, setArrival] = useState(query.get("date") || "");
+  const [guests, setGuests] = useState(query.get("campGuests") || "");
+  const [nights, setNights] = useState("");
+  const [family, setFamily] = useState(["family-small", "family-mid", "family-teen"].includes(query.get("audience")));
+  const [roof, setRoof] = useState(query.get("campSleep") === "roof" || (!query.get("campSleep") && pitch.sleep.includes("roof")));
+  const date = checkedOn(arrival);
+  const quantity = (value, one, many) => {
+    const n = Number(value);
+    return Number.isSafeInteger(n) && n > 0 ? `${n} ${n === 1 ? one : many}` : "";
+  };
+  const party = quantity(guests, "persona", "personas");
+  const stay = quantity(nights, "noche", "noches");
+  const host = contacts.find(row => pitch.sources.includes(row.source) && /^https:\/\/wa\.me\/506[0-9]{8}$/.test(row.whatsapp));
   const message = [
-    `¡Hola! ¿Tienen disponibilidad para acampar${date ? " el " + date.replaceAll(".", "/") : ""}?`,
+    `¡Hola! ¿Tienen disponibilidad para acampar${pitch.requestName ? " en " + pitch.requestName : ""}${date ? " el " + date.replaceAll(".", "/") : ""}${stay ? " por " + stay : ""}${party ? " para " + party : ""}?`,
     roof
       ? "¿Podemos abrir una tienda de techo sobre el carro en una parcela plana con espacio para la escalera?"
       : "¿Hay un lugar plano para armar una tienda de campaña en el suelo? ¿Se puede estacionar al lado?",
     "¿Hay una parcela privada y tranquila con buena vista? ¿Qué tan lejos quedan los baños y las duchas?",
     pitch.fire === "prohibited" ? "Entiendo que no se permiten fogatas. ¿Dónde se puede cocinar?"
+      : pitch.fire === "group" ? "¿Podemos reservar el fogón para uso exclusivo de nuestro grupo? ¿Qué mínimo de personas piden y cuánto cuesta la leña?"
       : pitch.fire === "shared" ? "¿En qué horario se puede usar la zona común de fogatas?"
       : "¿Se permite hacer fogata en esas fechas? ¿El fogón está en la misma parcela y es de uso exclusivo? ¿Ofrecen leña?",
     "¿Hace falta un 4x4 después de la lluvia? ¿Me pueden enviar una foto de la parcela y la ubicación exacta de la entrada?",
     family ? "¿Admiten niños y cuánto pagan según la edad?" : "",
-    "¿Cuál es el precio total por noche, qué incluye y a qué hora se puede entrar y salir? ¡Gracias!",
+    "¿Cuánto cuesta la estancia completa, incluido el parqueo? ¿Qué incluye y a qué hora se puede entrar y salir? ¡Gracias!",
   ].filter(Boolean).join("\n");
   async function copyMessage() {
     try {
@@ -89,8 +100,27 @@ function HostQuestions({ pitch, query }) {
   }
   return <details className="host-questions">
     <summary>Вопросы хозяину на испанском</summary>
+    <div className="host-controls" onChange={() => setStatus("")}>
+      <label>Дата заезда<input type="date" value={arrival} onChange={event => setArrival(event.target.value)} /></label>
+      <label>Ночей<input type="number" min="1" inputMode="numeric" value={nights} onChange={event => setNights(event.target.value)} /></label>
+      <label>Всего гостей<input type="number" min="1" inputMode="numeric" value={guests} onChange={event => setGuests(event.target.value)} /></label>
+      <label>Спросить про палатку<select value={roof ? "roof" : "tent"} onChange={event => setRoof(event.target.value === "roof")}>
+        <option value="tent">На земле</option>
+        <option value="roof">На крыше</option>
+      </select></label>
+      <label className="host-family"><input type="checkbox" checked={family} onChange={event => setFamily(event.target.checked)} /> Едем с детьми</label>
+    </div>
+    {roof && !["guide", "host"].includes(pitch.roofEvidence?.kind) &&
+      <div className="host-hint">Разрешение на палатку на крыше нужно уточнить у хозяина.</div>}
+    {pitch.minGuests && Number(guests) > 0 && Number(guests) < pitch.minGuests &&
+      <div className="host-hint">Для этой площадки указан минимум {pitch.minGuests} чел.</div>}
     <p lang="es">{message}</p>
-    <button className="button secondary" type="button" onClick={copyMessage}>Скопировать вопросы</button>
+    <div className="host-actions">
+      <button className="button secondary" type="button" onClick={copyMessage}>Скопировать вопросы</button>
+      {host && <a className="button primary" href={`${host.whatsapp}?text=${encodeURIComponent(message)}`}
+        target="_blank" rel="noopener noreferrer">Открыть черновик в WhatsApp</a>}
+    </div>
+    {host && <div className="host-hint">Текст откроется в WhatsApp для проверки. Отправка вручную.</div>}
     <span role="status">{status}</span>
   </details>;
 }
@@ -119,7 +149,7 @@ export function CampPitches({ record, sources, query }) {
         {pitch.notes && <p>{pitch.notes}</p>}
         {pitch.checked && <p className="check-date">Сверено {checkedOn(pitch.checked)}</p>}
         <SourceLinks ids={pitch.sources || []} sources={sources} />
-        <HostQuestions pitch={pitch} query={query} key={query.toString()} />
+        <HostQuestions pitch={pitch} contacts={record.dossier.contacts || []} query={query} key={record.id + query.toString()} />
       </li>)}
     </ul>
   </section>;
