@@ -1,0 +1,139 @@
+{
+  "fortuna-lagos-del-rio-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Полянки у прудов и под деревьями",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water",
+            "view"
+          ],
+          "sources": [
+            "lagos-fortuna-camping-cr-dec11b",
+            "lagos-fortuna-field-dec11b",
+            "lagos-fortuna-costarider-dec11b",
+            "lagos-fortuna-tvn-dec11b"
+          ],
+          "notes": "Отдельные навесы с кранами и грилем. В каталоге указана питьевая вода и солнечный свет, розетку проверьте до приезда. Источники по-разному описывают ночной въезд и цену.",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 4000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "У Camping.cr и Costa Rider указано ₡4 000. В другом полевом путеводителе ₡6 000. Цена на дату поездки требует подтверждения."
+          }
+        }
+      ]
+    }
+  },
+  "arenal-azucar-view-fire": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Крытое ранчо для наземной палатки",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "sources": [
+            "arenal-azucar-camp-host",
+            "arenal-azucar-camp-reviews"
+          ],
+          "notes": "В ранчо есть стол, розетка, вода, очаг и гравийный пол. Хозяева предлагают навес без доплаты по наличию. Бронь ранчо и принадлежность очага одной группе уточните.",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 7000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Опубликованный тариф для местных гостей. Для иностранцев ₡8 500, детские ставки ₡4 000 или ₡5 000."
+          }
+        },
+        {
+          "name": "Открытый участок для автомобиля",
+          "sleep": [
+            "roof"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "sources": [
+            "arenal-azucar-camp-host",
+            "pampacruz-rooftop-guide-dec11b",
+            "arenal-azucar-tvn-nov17-report"
+          ],
+          "notes": "Полевой справочник подтверждает крышные палатки. По какому из открытых мест можно подъехать после дождя и какое кострище доступно с выбранной стоянки, уточняют хозяева.",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 7000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Базовый тариф кемпинга для местных гостей. Подтвердите цену именно под машину и ставку для иностранцев."
+          }
+        }
+      ]
+    }
+  },
+  "sanramon-roca-vista-fire-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палаточная территория финки",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "access": [],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "sources": [
+            "sanramon-roca-vista-camp-field",
+            "roca-vista-tvn-family-camp-film"
+          ],
+          "notes": "Полевой справочник указывает оборудованные места для костров, бронь зоны по WhatsApp, санузлы, душ и навес. Заезд под крышную палатку и принадлежность очага конкретному месту уточняются.",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "В путеводителе ₡5 000 или $10 с человека. Период тарифа, часы заезда и стоимость брони костровой зоны уточняйте."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -11,6 +11,7 @@ export const pitchSleep = {
 export const pitchFire = {
   private: "Личное кострище",
   shared: "Общая костровая зона",
+  designated: "Разрешённое кострище · формат уточнить",
   prohibited: "Костёр запрещён",
   unknown: "Правила костра уточнить",
 };
@@ -107,8 +108,11 @@ export function scheduleStatus(record, date) {
   const day = typeof date === "string" ? calendarDay(date) : date;
   if (record.dossier?.accessNotice?.status === "closed") return "closed";
   if (!day || !record.schedule?.weekdays) return "unknown";
+  const isoDay = day.toISOString().slice(0, 10);
+  const { starts, ends, excludedDates, weekdays: visitDays } = record.schedule;
+  if ((starts && isoDay < starts) || (ends && isoDay > ends) || excludedDates?.includes(isoDay)) return "closed";
   const weekday = day.getUTCDay() || 7;
-  return record.schedule.weekdays.includes(weekday) ? "scheduled" : "closed";
+  return visitDays.includes(weekday) ? "scheduled" : "closed";
 }
 
 export function scheduleLabel(record, date) {

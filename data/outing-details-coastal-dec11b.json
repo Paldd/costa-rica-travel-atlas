@@ -1,0 +1,197 @@
+{
+  "curubande-don-rafa-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Место у реки",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "donrafa-stay-coast-b",
+            "donrafa-camp-guide-coast-b",
+            "coastal-camper-field-coast-b"
+          ],
+          "notes": "Кострища и дрова описаны в путеводителе. Уточните время закрытия ворот и разрешено ли пользоваться очагом у своей стоянки. На обратный подъём рекомендуется полный привод.",
+          "price": {
+            "amount": 3500,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "По прайсу финки. Полевой справочник публикует ₡6 000. Запросите цену и условия."
+          }
+        }
+      ]
+    }
+  },
+  "san-miguel-surf-school-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палатка у школы",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "sanmiguel-school-camp-coast-b",
+            "sanmiguel-school-services-coast-b",
+            "coastal-camper-field-coast-b"
+          ],
+          "notes": "Туалет и душ в главном здании. Подъезд после дождя, размер площадки, ночной тариф и костёр уточняются у школы."
+        }
+      ]
+    }
+  },
+  "paquera-eddy-coastal-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Береговая стоянка у точки посадки",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "eddy-camp-owner-coast-b",
+            "eddy-stay-guide-coast-b",
+            "coastal-camper-field-coast-b"
+          ],
+          "notes": "Полевой обзор показывает наземную и крышную палатку. Учтите габариты автомобиля и запросите правила огня и бытовые услуги в сообщении владельцу.",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "Ориентир из путеводителя. Цена за текущую ночь и условия акции подтверждаются владельцем."
+          }
+        }
+      ]
+    }
+  },
+  "junquillal-malinches-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Ровная стоянка на возвышенности",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "junquillal-malinches-roof-field",
+            "junquillal-malinches-directory",
+            "coastal-camper-field-coast-b"
+          ],
+          "notes": "Над океаном есть места для машины и оборудованные очаги. Привязка личного кострища к площадке не опубликована. На последних километрах грунт, ориентир — указатели от Hotel Iguana Azul."
+        }
+      ]
+    }
+  },
+  "malpais-mar-azul-beach-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка у бухты",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "malpais-mar-azul-camp-guide",
+            "malpais-mar-azul-reviews",
+            "coastal-camper-field-coast-b"
+          ],
+          "notes": "Автопутешественники описывают ночёвку с крышной палаткой. Попросите пин ворот и подтвердите возможность поставить машину на выбранном участке."
+        }
+      ]
+    }
+  },
+  "samara-cocos-beach-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка под пальмами",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "cocos-samara-camping-contact",
+            "cocos-samara-yoko",
+            "coastal-camper-field-coast-b"
+          ],
+          "notes": "По полевому отчёту возможна крышная палатка. Под крупный автомобиль запас между пальмами ограничен. Сверьте размер места и стоимость ночёвки с хозяином."
+        }
+      ]
+    }
+  }
+}

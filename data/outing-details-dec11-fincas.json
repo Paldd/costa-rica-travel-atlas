@@ -4,15 +4,27 @@
       "pitches": [
         {
           "name": "Крытое ранчо",
-          "sleep": ["tent"],
+          "sleep": [
+            "tent"
+          ],
           "privacy": "unknown",
           "fire": "unknown",
           "access": [],
-          "amenities": ["toilet", "kids"],
-          "price": {"amount": 5000, "currency": "CRC", "unit": "person"},
+          "amenities": [
+            "toilet",
+            "kids"
+          ],
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person"
+          },
           "checked": "2026-12-11",
-          "sources": ["poas-eco-finca-dated-posts-dec11", "poas-eco-finca-directory-dec11"],
-          "note": "₡5 000 со взрослого, ₡3 500 с ребёнка. Указаны вода, электричество, Wi-Fi и туалеты. Питьевую воду, заезд машины к ранчо и закрепление очага уточняют хозяева."
+          "sources": [
+            "poas-eco-finca-dated-posts-dec11",
+            "poas-eco-finca-directory-dec11"
+          ],
+          "notes": "₡5 000 со взрослого, ₡3 500 с ребёнка. Указаны вода, электричество, Wi-Fi и туалеты. Питьевую воду, заезд машины к ранчо и закрепление очага уточняют хозяева."
         }
       ]
     }
@@ -22,15 +34,27 @@
       "pitches": [
         {
           "name": "Наземные палатки у общего очага",
-          "sleep": ["tent"],
+          "sleep": [
+            "tent"
+          ],
           "privacy": "unknown",
           "fire": "shared",
           "access": [],
-          "amenities": ["toilet", "drinking-water"],
-          "price": {"amount": 3500, "currency": "CRC", "unit": "person"},
+          "amenities": [
+            "toilet",
+            "drinking-water"
+          ],
+          "price": {
+            "amount": 3500,
+            "currency": "CRC",
+            "unit": "person"
+          },
           "checked": "2026-12-11",
-          "sources": ["atenas-oculto-luna-host-dec11", "atenas-oculto-luna-map-dec11"],
-          "note": "₡3 500 со взрослого. Парковка для обычной машины, доступ к участку с палаткой уточняют. Первая закладка дров для общего очага входит в стоимость."
+          "sources": [
+            "atenas-oculto-luna-host-dec11",
+            "atenas-oculto-luna-map-dec11"
+          ],
+          "notes": "₡3 500 со взрослого. Парковка для обычной машины, доступ к участку с палаткой уточняют. Первая закладка дров для общего очага входит в стоимость."
         }
       ]
     }
@@ -40,14 +64,21 @@
       "pitches": [
         {
           "name": "Горная палаточная зона",
-          "sleep": ["tent"],
+          "sleep": [
+            "tent"
+          ],
           "privacy": "unknown",
           "fire": "unknown",
           "access": [],
-          "amenities": ["view"],
+          "amenities": [
+            "view"
+          ],
           "checked": "2026-12-11",
-          "sources": ["paramo-la-fila-directory-dec11", "paramo-la-fila-field-dec11"],
-          "note": "На территории указаны кухня и зона огня. Подъезд машины к месту, состояние покрытия, тариф лагеря и закрепление очага уточняются у хозяев."
+          "sources": [
+            "paramo-la-fila-directory-dec11",
+            "paramo-la-fila-field-dec11"
+          ],
+          "notes": "На территории указаны кухня и зона огня. Подъезд машины к месту, состояние покрытия, тариф лагеря и закрепление очага уточняются у хозяев."
         }
       ]
     }

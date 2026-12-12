@@ -77,6 +77,12 @@ def read_outing_details(sources, points, record_ids):
     def choices(values, allowed):
         return isinstance(values, list) and set(values) <= allowed and len(values) == len(set(values))
 
+    def calendar_date(value):
+        try:
+            return date.fromisoformat(value).isoformat() == value
+        except (TypeError, ValueError):
+            return False
+
     for path in sorted(DATA.glob("outing-details*.json")):
         for key, entry in json.loads(path.read_text(encoding="utf-8")).items():
             if key not in record_ids or details.get(key, {}).keys() & entry.keys():
@@ -90,7 +96,7 @@ def read_outing_details(sources, points, record_ids):
                 for pitch in pitches:
                     if (not pitch["name"].strip() or not evidence(pitch, pitch["sources"])
                             or not pitch["sleep"] or not choices(pitch["sleep"], {"tent", "roof"})
-                            or pitch["fire"] not in {"private", "shared", "prohibited", "unknown"}
+                            or pitch["fire"] not in {"private", "shared", "designated", "prohibited", "unknown"}
                             or pitch["privacy"] not in {"private", "shared", "unknown"}
                             or not choices(pitch["access"], {"car", "high", "4x4"})
                             or not choices(pitch["amenities"], {
@@ -117,6 +123,15 @@ def read_outing_details(sources, points, record_ids):
                         or any(type(day) is not int for day in schedule["weekdays"])
                         or not evidence(schedule, [schedule["source"]])):
                     raise ValueError(f"Invalid weekly schedule for {key}")
+                if any(field in schedule and not calendar_date(schedule[field]) for field in ("starts", "ends")):
+                    raise ValueError(f"Invalid schedule bounds for {key}")
+                starts = schedule.get("starts", "0001-01-01")
+                ends = schedule.get("ends", "9999-12-31")
+                excluded_dates = schedule.get("excludedDates", [])
+                if (starts > ends or not isinstance(excluded_dates, list)
+                        or any(not calendar_date(day) or not starts <= day <= ends for day in excluded_dates)
+                        or len(excluded_dates) != len(set(excluded_dates))):
+                    raise ValueError(f"Invalid schedule range or excluded dates for {key}")
             details.setdefault(key, {}).update(entry)
     return details
 

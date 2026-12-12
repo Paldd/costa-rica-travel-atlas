@@ -1,0 +1,110 @@
+{
+  "arenal-laureles-rooftent-termales": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Размеченный сектор у терм",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view",
+            "kids"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "arenal-laureles-host-dec11b",
+            "pampacruz-rooftop-guide-dec11b",
+            "arenal-laureles-overland-report-dec11b"
+          ],
+          "price": {
+            "amount": 3000,
+            "currency": "CRC",
+            "unit": "person"
+          },
+          "notes": "Оператор разрешает костёр на территории. Согласуйте очаг, разметку стоянки и грунт после дождя. Вход в термы отдельный."
+        }
+      ]
+    }
+  },
+  "parrita-rosa-del-mar-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Стоянки финки у канала",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "parrita-rosa-host-dec11b",
+            "pampacruz-rooftop-guide-dec11b",
+            "parrita-rosa-host-map-dec11b"
+          ],
+          "price": {
+            "amount": 6000,
+            "currency": "CRC",
+            "unit": "person-night"
+          },
+          "notes": "Решётки под готовку есть по данным хозяев. Условия открытого огня и приватность спрашивайте отдельно. В опубликованном тарифе ₡6 000 взрослый, ₡3 000 ребёнок 3–10 лет."
+        }
+      ]
+    }
+  },
+  "tenorio-la-aurora-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Открытые участки с общими навесами",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "quiet"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "tenorio-aurora-camping-guide-dec11b",
+            "pampacruz-rooftop-guide-dec11b",
+            "tenorio-aurora-field-2024-dec11b"
+          ],
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person"
+          },
+          "notes": "Выделены места для костра. Уточните закрепление очага, тариф, питьевую воду и покрытие места."
+        }
+      ]
+    }
+  }
+}

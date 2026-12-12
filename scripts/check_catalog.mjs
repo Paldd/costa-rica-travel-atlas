@@ -111,7 +111,7 @@ const find = (query, view = "catalog", saves = new Set()) => visibleRecords(reco
 const roofAndFire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "private" }));
 const separatePitches = [
   { sleep: ["tent"], fire: "private" },
-  { sleep: ["roof"], fire: "unknown" },
+  { sleep: ["roof"], fire: "designated" },
 ];
 assert(!matchesWeekend({ activities: ["campfire", "rooftent"] }, roofAndFire));
 assert(!matchesWeekend({ campsite: { pitches: separatePitches } }, roofAndFire));
@@ -126,6 +126,14 @@ assert(!matchesWeekend({ distance: 20.01 }, friday));
 assert(!matchesWeekend({ distance: 18, schedule: { weekdays: [6, 7] } }, friday));
 assert(find({ activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60" })
   .some(row => row.id === "escazu-bebedero-palmichal-guided-20"));
+const museumEvent = date => find({ date, q: "Mágica Navidad", kind: "event" })
+  .some(row => row.id === "san-jose-museo-ninos-navidad-2026");
+assert(museumEvent("2026-12-02"));
+assert(museumEvent("2027-01-03"));
+assert(!museumEvent("2026-12-01"));
+assert(!museumEvent("2027-01-05"));
+assert(!museumEvent("2026-12-25"));
+assert(!museumEvent("2027-01-01"));
 const combined = find([["activity", "rooftent"], ["activity", "kayak"]]);
 assert(combined.some(row => row.id === "miramar-punta-morales-roof-2"));
 assert(combined.length < find({ activity: "rooftent" }).length);

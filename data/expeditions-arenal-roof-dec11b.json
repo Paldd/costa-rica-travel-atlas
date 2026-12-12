@@ -1,0 +1,110 @@
+[
+  {
+    "id": "arenal-lindora-thermal-rooftent-3",
+    "kind": "trip",
+    "region": "north",
+    "title": "Ареналь из Линдоры за три дня · крыша, термы и смотровая",
+    "native": "Lindora · Termales Los Laureles · Parque Ecológico Volcán Arenal · Montaña de Azúcar · Lago Arenal",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "thermal",
+      "hiking",
+      "sup",
+      "kayak",
+      "lake",
+      "views"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "distance": null,
+    "summary": "Две разные стоянки для крышной палатки на востоке озера. В программе термы, размеченная тропа у частного парка и видовая ночь над водой.",
+    "plan": "Первая ночь в Los Laureles, вторая на Montaña de Azúcar. После двух ночёвок остаётся время на утренний берег и возвращение в Линдору.",
+    "conditions": "Согласуйте оба места для машины, питание, отдельные билеты и условия огня. Вода и темп финального дня зависят от ветра, времени и состава группы. В дни дождя попросите у лагеря точку въезда и описание покрытия.",
+    "sources": [
+      "lindora-origin-osm",
+      "arenal-laureles-host-dec11b",
+      "pampacruz-rooftop-guide-dec11b",
+      "arenal-eco-trails-map",
+      "arenal-azucar-camp-host",
+      "arenal-boat-rental-association-pin",
+      "arenal-water-sports-east-branch"
+    ],
+    "stages": [
+      {
+        "day": 1,
+        "title": "Первая ночёвка и термы",
+        "note": "После подъезда по Ruta 142 оформите обычное место для машины. Для терм нужен отдельный билет. Участок под крышу и часы заселения подтвердите заранее.",
+        "stops": [
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-laureles-camping-access"
+        ],
+        "sources": [
+          "lindora-origin-osm",
+          "arenal-laureles-host-dec11b",
+          "pampacruz-rooftop-guide-dec11b"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Тропы у вулкана и ночь на горе",
+        "note": "Утром заезд в частный Parque Ecológico. Выберите короткую прогулку к лагуне или открытую ветку к лаве. После обеда заезжайте засветло на Montaña de Azúcar.",
+        "stops": [
+          "arenal-laureles-rooftent-termales",
+          "arenal-eco-camp",
+          "arenal-azucar-view-fire"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "arenal-eco-entry",
+          "arenal-azucar-camp-entry"
+        ],
+        "sources": [
+          "arenal-eco-trails-map",
+          "arenal-azucar-camp-host",
+          "pampacruz-rooftop-guide-dec11b"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Озеро и обратная дорога",
+        "note": "По погоде выберите короткий SUP или каяк у восточного берега, либо прогулку со смотровыми. Точку выдачи и время выхода определяет выбранный оператор. После этого возвращайтесь в Линдору.",
+        "stops": [
+          "arenal-azucar-view-fire",
+          "arenal-east-association-sup"
+        ],
+        "points": [
+          "arenal-azucar-camp-entry",
+          "arenal-east-boat-rental-assoc",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arenal-boat-rental-association-pin",
+          "arenal-water-sports-east-branch",
+          "lindora-origin-osm"
+        ]
+      }
+    ]
+  }
+]

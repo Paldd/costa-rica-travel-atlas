@@ -1006,5 +1006,85 @@
         "point": "escazu-bebedero-locality"
       }
     }
+  },
+  "arenal-laureles-rooftent-termales": {
+    "drive": {
+      "lindora": {
+        "minutes": 166,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "arenal-laureles-camping-access"
+      },
+      "sanJose": {
+        "minutes": 173,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "arenal-laureles-camping-access"
+      }
+    }
+  },
+  "arenal-azucar-view-fire": {
+    "drive": {
+      "lindora": {
+        "minutes": 187,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "arenal-azucar-camp-entry"
+      },
+      "sanJose": {
+        "minutes": 194,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "arenal-azucar-camp-entry"
+      }
+    }
+  },
+  "arenal-eco-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 169,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "arenal-eco-entry"
+      },
+      "sanJose": {
+        "minutes": 176,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "arenal-eco-entry"
+      }
+    }
+  },
+  "parrita-rosa-del-mar-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "parrita-rosa-camp-access-dec11b"
+      },
+      "sanJose": {
+        "minutes": 168,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "parrita-rosa-camp-access-dec11b"
+      }
+    }
+  },
+  "paquera-eddy-coastal-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 319,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "paquera-eddy-waze-camp"
+      },
+      "sanJose": {
+        "minutes": 332,
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11",
+        "point": "paquera-eddy-waze-camp"
+      }
+    }
   }
 }

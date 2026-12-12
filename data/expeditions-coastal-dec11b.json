@@ -1,0 +1,111 @@
+[
+  {
+    "id": "nicoya-san-miguel-paquera-roof-loop-3",
+    "kind": "trip",
+    "region": "nicoya",
+    "title": "Никоя за три дня · Сан-Мигель, ночной каяк и автомобильный паром",
+    "native": "Puntarenas · Puente La Amistad · Playa San Miguel · Jicaral · Punta Cuchillos · Paquera",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "surf",
+      "beach",
+      "kayak",
+      "boat",
+      "wildlife",
+      "hiking"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "boat"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "distance": null,
+    "summary": "Петля из Пунтаренаса через мост Ла-Амистад. Две ночёвки с крышной палаткой: открытый берег Сан-Мигеля и бухта у Пакеры. Возвращение через залив на автомобильном пароме.",
+    "plan": "День 1 — по суше к Сан-Мигелю и ночёвка у школы. День 2 — через Хикараль в Пакеру, вечерний выход на воду. День 3 — короткая прогулка в Куру по времени и паром в Пунтаренас.",
+    "conditions": "Держитесь открытых общественных дорог и переправ. Грунтовые подъезды и состояние Ruta 21/160 уточняйте после дождей. У перевозчика проверяйте место под габариты автомобиля с палаткой. При переносе рейса уточните дорожный выезд по Ruta 21 через мост Ла-Амистад и заложите отдельный день.",
+    "sources": [
+      "mopt-puente-la-amistad-nicoya",
+      "mopt-nicoya-routes-coast-b",
+      "sanmiguel-school-camp-coast-b",
+      "coastal-camper-field-coast-b",
+      "eddy-camp-owner-coast-b",
+      "eddy-stay-guide-coast-b",
+      "curu-refuge-official",
+      "paquera-ferry-live"
+    ],
+    "stages": [
+      {
+        "day": 1,
+        "title": "По суше к Сан-Мигелю",
+        "note": "От Пунтаренаса по Ruta 1 и Ruta 18 через мост Ла-Амистад. Остановитесь до последнего подъезда для закупки воды. Встаньте в кемпинге школы засветло и уточните время урока по волне и приливу.",
+        "stops": [
+          "oasis-roof",
+          "san-miguel-surf-school-rooftent"
+        ],
+        "points": [
+          "puntarenas-terminal-point",
+          "oasis-camp-pin",
+          "san-miguel-nandayure-avenida"
+        ],
+        "sources": [
+          "mopt-puente-la-amistad-nicoya",
+          "sanmiguel-school-contact-coast-b",
+          "sanmiguel-school-camp-coast-b",
+          "coastal-camper-field-coast-b"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Пакера и закат на воде",
+        "note": "Утром прогулка по берегу. Уточните разрешённый выезд к Хикаралю и продолжайте по Ruta 21 до Пакеры. После установки палатки у Пунта-Кучильос можно отправиться с гидом на каяке или лодке. Ветер и свет луны определяют программу.",
+        "stops": [
+          "san-miguel-surf-school-rooftent",
+          "paquera-eddy-coastal-rooftent"
+        ],
+        "points": [
+          "san-miguel-nandayure-avenida",
+          "nicoya-jicaral-area",
+          "paquera-eddy-waze-camp"
+        ],
+        "sources": [
+          "mopt-nicoya-routes-coast-b",
+          "eddy-stay-waze-coast-b",
+          "eddy-camp-owner-coast-b"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Тропы Куру и переправа домой",
+        "note": "Если между открытием заповедника и регистрацией на паром есть запас, выберите короткую тропу у берега Куру. С парома Пакера — Пунтаренас возвращайтесь по зарезервированному слоту. Проверьте категорию машины и когда нужно прибыть в очередь.",
+        "stops": [
+          "curu-forest-coves"
+        ],
+        "points": [
+          "paquera-eddy-waze-camp",
+          "curu-refuge-base",
+          "paquera-port-point",
+          "puntarenas-terminal-point"
+        ],
+        "sources": [
+          "curu-refuge-official",
+          "paquera-ferry-live"
+        ]
+      }
+    ]
+  }
+]

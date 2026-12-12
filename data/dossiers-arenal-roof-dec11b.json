@@ -1,0 +1,139 @@
+{
+  "fortuna-lagos-del-rio-rooftent": {
+    "stops": [
+      {
+        "point": "lagos-fortuna-camp-point-dec11b",
+        "role": "Въезд и регистрация у дороги на водопад",
+        "note": "Попросите прислать точку ворот на дату заезда."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что есть на месте",
+        "text": "Участки у прудов, вдоль реки и под деревьями. Навесы с кранами и столами помогают переждать дождь. Есть туалеты и душ. По электричеству и позднему входу источники расходятся, уточняйте у администрации.",
+        "sources": [
+          "lagos-fortuna-camping-cr-dec11b",
+          "lagos-fortuna-field-dec11b",
+          "lagos-fortuna-costarider-dec11b"
+        ]
+      },
+      {
+        "title": "Ночёвка и цены",
+        "text": "Опубликованный тариф Camping.cr составляет ₡4 000 с человека за свой комплект. Там же указаны готовая палатка с двуспальной кроватью за ₡7 500 с человека и дневной визит за ₡2 500. Другой отчёт даёт ₡6 000 за кемпинг. Просите подтверждение до выезда.",
+        "sources": [
+          "lagos-fortuna-camping-cr-dec11b",
+          "lagos-fortuna-field-dec11b",
+          "lagos-fortuna-costarider-dec11b"
+        ]
+      },
+      {
+        "title": "Костёр и отзывы",
+        "text": "В полевом отчёте упомянут огонь только в специально отведённых местах. Наличие личного кострища не указано. В отзывах 2025 года есть разные описания ночного контроля. Перед ночёвкой спросите, как закрывают ворота и кто дежурит.",
+        "sources": [
+          "lagos-fortuna-camping-cr-dec11b",
+          "lagos-fortuna-field-dec11b",
+          "lagos-fortuna-tvn-dec11b"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Lagos del Río · запись по номеру из репортажа",
+        "source": "lagos-fortuna-tvn-dec11b",
+        "phone": "+506 6469 4092",
+        "url": "https://wa.me/50664694092",
+        "note": "Участок, время заселения, навес и действующая цена."
+      }
+    ],
+    "galleries": [
+      "lagos-fortuna-field-dec11b",
+      "lagos-fortuna-costarider-dec11b",
+      "lagos-fortuna-camping-cr-dec11b"
+    ],
+    "nearby": [
+      "arenal-laureles-rooftent-termales",
+      "arenal-azucar-view-fire",
+      "arenal-lindora-thermal-rooftent-3"
+    ]
+  },
+  "arenal-lindora-thermal-rooftent-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Точка отправления и возвращения",
+        "note": ""
+      },
+      {
+        "point": "arenal-laureles-camping-access",
+        "role": "Первая ночёвка и термы",
+        "note": ""
+      },
+      {
+        "point": "arenal-eco-entry",
+        "role": "Частный вход к тропам",
+        "note": ""
+      },
+      {
+        "point": "arenal-azucar-camp-entry",
+        "role": "Вторая ночёвка со смотровой",
+        "note": ""
+      },
+      {
+        "point": "arenal-east-boat-rental-assoc",
+        "role": "Береговой ориентир проката",
+        "note": "Точная точка выдачи зависит от поставщика."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Два места и два тарифа",
+        "text": "Los Laureles публикует кемпинг ₡3 000 с человека и отдельно продаёт вход в бассейны. У Montaña de Azúcar опубликовано ₡7 000 за ночь с местного гостя и ₡8 500 с иностранного. Перед выездом сверьте цену и размер площадки на обеих стоянках.",
+        "sources": [
+          "arenal-laureles-host-dec11b",
+          "arenal-azucar-camp-host",
+          "pampacruz-rooftop-guide-dec11b"
+        ]
+      },
+      {
+        "title": "План на дождь или ветер",
+        "text": "На частной тропе спросите открытую короткую ветку у кассы. Во второй ночёвке уточните доступный навес. На озере место аренды и время выхода определяйте по сегодняшним условиям с оператором, а при сильном ветре проведите утро на берегу.",
+        "sources": [
+          "arenal-eco-trails-map",
+          "arenal-azucar-camp-host",
+          "arenal-water-sports-east-branch"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Los Laureles · сайт оператора",
+        "source": "arenal-laureles-host-dec11b",
+        "url": "https://www.termaleslaureles.com/",
+        "note": "Заселение, место с навесом и билеты в термы."
+      },
+      {
+        "name": "Montaña de Azúcar · бронирование",
+        "source": "arenal-azucar-camp-host",
+        "phone": "+506 8326 2701",
+        "url": "https://wa.me/50683262701",
+        "note": "Ровное место для крыши, огонь и подъезд."
+      }
+    ],
+    "galleries": [
+      "arenal-laureles-host-gallery-dec11b",
+      "arenal-azucar-camp-host"
+    ],
+    "videos": [
+      "arenal-azucar-tvn-field-video"
+    ],
+    "nearby": [
+      "arenal-laureles-rooftent-termales",
+      "arenal-azucar-view-fire",
+      "fortuna-lagos-del-rio-rooftent",
+      "arenal-eco-camp",
+      "arenal-east-association-sup"
+    ],
+    "connectStops": false,
+    "line": "arenal-lindora-thermal-rooftent-3-road-lines"
+  }
+}

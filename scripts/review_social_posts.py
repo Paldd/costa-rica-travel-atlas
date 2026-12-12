@@ -138,8 +138,15 @@ def main():
 
     profiles = read_json(DATA / "social-coverage.json")["profiles"]
     profile_index = {(p["platform"], profile_key(p["url"], p["platform"])): p["url"] for p in profiles}
+    platform_by_profile = {profile["url"]: profile["platform"] for profile in profiles}
+    known_sources = {row["id"]: row["url"] for row in read_sources()}
+    registered = {}
+    for receipt in read_table(DATA / "public-posts.tsv", POST_FIELDS):
+        platform = platform_by_profile[receipt["profile"]]
+        if resolved := publication(known_sources[receipt["source"]], platform):
+            registered[platform, resolved[1]] = receipt["profile"]
     per_profile = {
-        p["url"]: {"platform": p["platform"], "posts": set(), "textPosts": set(), "dates": set(), "errors": 0}
+        p["url"]: {"platform": p["platform"], "posts": set(), "textPosts": set(), "newPosts": set(), "dates": set(), "errors": 0}
         for p in profiles
     }
     posts = {}
@@ -166,12 +173,14 @@ def main():
         caption = caption.strip() if isinstance(caption, str) else ""
         stats = per_profile[profile]
         stats["posts"].add(key)
+        if (platform, url) not in registered:
+            stats["newPosts"].add(key)
         if caption:
             stats["textPosts"].add(key)
         if published := publication_date(timestamp):
             stats["dates"].add(published)
         if key not in posts or len(caption) > len(posts[key]["caption"]):
-            posts[key] = {"url": url, "caption": caption, "profile": profile}
+            posts[key] = {"url": url, "caption": caption, "profile": profile, "indexed": (platform, url) in registered}
 
     if args.sample:
         for row in read_json(args.sample):
@@ -183,21 +192,13 @@ def main():
             add(platform, *row)
 
     if args.embeds:
-        registered = {}
-        known_sources = {row["id"]: row["url"] for row in read_sources()}
-        platform_by_profile = {profile["url"]: profile["platform"] for profile in profiles}
-        for receipt in read_table(DATA / "public-posts.tsv", POST_FIELDS):
-            platform = platform_by_profile[receipt["profile"]]
-            if resolved := publication(known_sources[receipt["source"]], platform):
-                registered[platform, resolved[0]] = receipt["profile"]
-
         for item in read_json(args.embeds)["items"]:
             if item["status"] != "read":
                 continue
             platform = item["platform"]
             profile = profile_index.get((platform, item.get("owner")))
             if profile is None and (resolved := publication(item["url"], platform)):
-                profile = registered.get((platform, resolved[0]))
+                profile = registered.get((platform, resolved[1]))
             if profile is None:
                 collaborators = [profile_index[platform, key] for key in item.get("collaborators", [])
                                  if (platform, key) in profile_index]
@@ -227,7 +228,7 @@ def main():
         record_ids = set().union(*(by_name[phrase] for phrase in patterns.findall(text)))
         posts_by_topic.update(topic for topic, pattern in topics.items() if pattern.search(text))
         if record_ids:
-            matches.append({"url": post["url"], "profile": post["profile"], "cards": sorted(record_ids)})
+            matches.append({"url": post["url"], "profile": post["profile"], "alreadyIndexed": post["indexed"], "cards": sorted(record_ids)})
         for name in {m.group() for m in PLACE_NAME.finditer(caption)}:
             words = name.split()
             while words and normalized(words[-1]) in NAME_BOUNDARIES:
@@ -245,12 +246,14 @@ def main():
 
     result = {
         "uniquePosts": len(posts),
+        "unindexedPosts": sum(not post["indexed"] for post in posts.values()),
         "withText": sum(bool(post["caption"]) for post in posts.values()),
         "distinctTexts": len(distinct_texts),
         "postsByTopic": dict(sorted(posts_by_topic.items())),
         "skippedRows": dict(skipped),
         "profiles": {
             url: {"platform": stats["platform"], "posts": len(stats["posts"]), "textPosts": len(stats["textPosts"]),
+                  "unindexedPosts": len(stats["newPosts"]),
                   "errorRows": stats["errors"],
                   "earliest": min(stats["dates"], default=None), "latest": max(stats["dates"], default=None)}
             for url, stats in per_profile.items()
@@ -264,7 +267,8 @@ def main():
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
-        "uniquePosts": result["uniquePosts"], "withText": result["withText"], "distinctTexts": result["distinctTexts"],
+        "uniquePosts": result["uniquePosts"], "unindexedPosts": result["unindexedPosts"],
+        "withText": result["withText"], "distinctTexts": result["distinctTexts"],
         "profilesWithPosts": sum(bool(p["posts"]) for p in result["profiles"].values()),
         "cardMatches": len(matches), "placeCandidates": len(candidates), "skippedRows": dict(skipped),
     }, ensure_ascii=False))

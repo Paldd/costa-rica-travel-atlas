@@ -246,7 +246,7 @@ function SearchFilters({ query, setQuery, active }) {
       <div className="camp-filter-fields">
         <SelectFilter filter={{ key: "campSleep", label: "Вид палатки", options: pitchSleep }} query={query} change={change} />
         <SelectFilter filter={{ key: "campFire", label: "Кострище", options: {
-          private: pitchFire.private, shared: pitchFire.shared, prohibited: pitchFire.prohibited,
+          private: pitchFire.private, shared: pitchFire.shared, designated: "Разрешённое кострище", prohibited: pitchFire.prohibited,
         } }} query={query} change={change} />
         <SelectFilter filter={{ key: "campPrivacy", label: "Приватность", options: {
           private: pitchPrivacy.private, shared: pitchPrivacy.shared,
