@@ -766,6 +766,50 @@ assert(parkRides.some(row => row.id === "pinilla-arrugados"));
 assert(parkRides.some(row => row.id === "la-angelina-roja-11-mtb"));
 assert(parkRides.every(row => row.bikeAccess.kind === "park"));
 assert(!parkRides.some(row => row.id === "pinilla-las-melinas"));
+// A new leg on a later day can follow the same road. The GPX still needs both traversals.
+{
+  const alma = byId.get("turrucares-alma-camp");
+  const options = { campSleep: "tent", campFamily: "1", campGuests: "4", campNights: "1", campAges: "5, 11", driveMax: "30" };
+  const pitches = pitchRows(find(options), weekendCriteria(new URLSearchParams(options)), atlas.sources);
+  const family = pitches.find(item => item.record === alma || item.record.id === alma.id);
+  assert(family && family.ageSource);
+  assert.match(family.estimate, /17\s*000 ₡/);
+  assert.equal(family.pitch.fire, "permitted");
+  assert(!find({ ...options, campSleep: "roof" }).some(row => row.id === alma.id));
+  assert(!find({ ...options, campFire: "private" }).some(row => row.id === alma.id));
+  assert(alma.outings.some(link => link.id === "la-garita-rescate-sanctuary-trails" && link.minutes === 17));
+  assert(alma.campTrips.includes("lindora-alma-rescate-2"));
+  assert(find({ scheduled: "1", date: "2026-12-18" }).some(row => row.id === "miramar-mirador-viernes"));
+  assert(!find({ scheduled: "1", date: "2026-12-25" }).some(row => row.id === "miramar-mirador-viernes"));
+  const coastal = byId.get("lindora-nicoya-san-juanillo-cabuya-10");
+  const detour = byId.get("junquillal-garza-via-nicoya");
+  const camps = new Set(coastal.stages.flatMap(day => day.stops).filter(id => byId.get(id).campsite));
+  assert.equal(camps.size, 6);
+  for (const id of camps) assert(byId.get(id).campsite.pitches.some(p => p.sleep.includes("roof") && p.roofEvidence), id);
+  const pointsFor = stage => stage.segments.flatMap(id => atlas.lines[id].points);
+  const day3 = pointsFor(coastal.stages[2]);
+  const bypass = pointsFor(detour.stages[0]);
+  assert.deepEqual([bypass[0], bypass.at(-1)], [day3[0], day3.at(-1)]);
+  assert(day3.includes("ostional-village-road") && !bypass.includes("ostional-village-road"));
+  const original = atlas.social.additionalPosts.find(post => post.url.includes("/DfU7OQwq5NI/"));
+  assert(original.places.includes(coastal.id) && original.places.includes("coco-san-juanillo-cabuya-loop-9"));
+  for (const [id, count] of Object.entries({
+    "lindora-rescate-alma-1": 3, "lindora-alma-rescate-2": 3,
+    "lindora-alma-prados-2": 3, "lindora-guapiles-alemana-1": 2,
+    "lindora-miramar-pura-vista-2": 3, "lindora-nicoya-san-juanillo-cabuya-10": 23,
+    "coco-san-juanillo-cabuya-loop-9": 17, "junquillal-garza-via-nicoya": 2,
+  })) {
+    const row = byId.get(id);
+    const line = atlas.lines[row.dossier.line];
+    assert.deepEqual(row.stages.flatMap(day => day.segments), line.stages, id);
+    const pieces = line.stages.map(key => atlas.lines[key]);
+    for (let i = 1; i < pieces.length; i++) assert.equal(pieces[i - 1].points.at(-1), pieces[i].points[0], id);
+    assert.equal(pieces.filter(piece => piece.water).length, row === coastal ? 1 : 0, id);
+    const xml = createGpx(row.title, [{ title: row.title, stops: row.dossier.stops, line }], atlas);
+    assert.equal((xml.match(/<trk>/g) || []).length, count, id);
+    assert.equal((xml.match(/<wpt /g) || []).length, row.dossier.stops.length, id);
+  }
+}
 assert.equal(byId.get("pinilla-las-melinas").distance, 1.2);
 assert.equal(byId.get("pinilla-afternoon-delight").dossier.profile.gain, 224);
 assert.equal(byId.get("catalinas-emtb-12").bikeAccess.kind, "restricted");

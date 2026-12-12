@@ -4,6 +4,13 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Выходные из Линдоры и полное кольцо по Никое
+
+- [Ночь на финке Alma con Calma и Rescate Wildlife](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-alma-rescate-2) с наземной палаткой. Двое взрослых и дети 5 и 11 лет платят ₡17 000 за ночь. При [выезде без ночёвки](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-rescate-alma-1) вход на финку для той же семьи стоит ₡10 000. Билет в центр спасения, прокат и навес оплачиваются отдельно.
+- [Отдельное кострище в Атенасе](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-alma-prados-2) подтверждено для наземной палатки. Для [машины с палаткой на крыше в Тахо-Альто](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-miramar-pura-vista-2) указана оборудованная зона огня. Уточните у хозяев, можно ли пользоваться ею только вашей группе.
+- По [поездке Costa Tica Travel](https://www.instagram.com/reel/DfU7OQwq5NI/) подготовлены [10 дней из Линдоры с паромом](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-nicoya-san-juanillo-cabuya-10) и [9 дней из Коко по суше](https://paldd.github.io/costa-rica-travel-atlas/#place/coco-san-juanillo-cabuya-loop-9). Для обоих вариантов есть отдельный [объезд по дорогам через Никою](https://paldd.github.io/costa-rica-travel-atlas/#place/junquillal-garza-via-nicoya). Решение принимают до выезда из Хункильяля. При объезде выпадают Сан-Хуанильо и Остиональ.
+- [Финка Ла-Алемана](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-guapiles-alemana-1) с прогулкой к водопаду. В отчёте посетителей суббота отмечена выходным. GPX описывает подъезд, а маршрут по частной территории согласуют с сопровождающим.
+
 ## Маршрут из ролика и поездка с автопалаткой
 
 В [ролике Samy](https://www.instagram.com/reel/Dg2FkCoMGdm/) перечислены 14 ночей. В [полном плане на 15 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15) сохранены семь районов, на 12-й день приходится почти 500 км. В [семейной версии из Линдоры на 14 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14) есть промежуточная ночь в Сан-Хосе. Обе программы можно сохранить, выгрузить в GPX или взять за основу собственной поездки. Места проживания и конкретные переезды предложила редакция.

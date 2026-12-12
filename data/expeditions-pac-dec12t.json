@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "lindora-rescate-alma-1",
+    "kind": "trip",
+    "title": "Ла-Гарита и Турукарес · животные, пикник и озёра",
+    "native": "Lindora, Rescate Wildlife y Alma con Calma",
+    "level": "easy",
+    "days": 1,
+    "region": "central",
+    "activities": [
+      "car",
+      "wildlife",
+      "lake",
+      "relax",
+      "hiking",
+      "views"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "la-garita-rescate-tickets-public-trails",
+      "pac-dec12t-almi2",
+      "pac-dec12t-a04i2",
+      "la-garita-rescate-operator-directions"
+    ],
+    "summary": "Две короткие поездки к западу от Сан-Хосе за один день. Утром прогулка у центра спасения животных, после обеда отдых на финке с видом на озёра.",
+    "plan": "Выехать из Линдоры к открытию Rescate, пообедать на привезённом с собой пикнике и до 17:00 вернуться к машине. Чистого вождения около 1 ч 11 мин.",
+    "conditions": "Сверьте общий рабочий день двух площадок. Время с пробками по 27 и у Ла-Гариты может сильно отличаться. За прокат и навес на финке платят отдельно.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Утром Rescate, после обеда La Torre",
+        "note": "Заложите 27 минут до района Rescate, 16 минут на смену локации и 28 минут обратно без пробок. На финке выберите подъём к La Torre или короткую прогулку вдоль воды. Для коляски выясните уклон.",
+        "stops": [
+          "la-garita-rescate-sanctuary-trails",
+          "turrucares-alma-picnic",
+          "turrucares-alma-kayak"
+        ],
+        "points": [
+          "lindora-public-start",
+          "la-garita-rescate-sanctuary-point",
+          "cebadilla-alma-blue-gate"
+        ],
+        "sources": [
+          "la-garita-rescate-tickets-public-trails",
+          "pac-dec12t-almi2",
+          "pac-dec12t-a04i2",
+          "la-garita-rescate-operator-directions"
+        ],
+        "segments": [
+          "pacific-t-drive-zoo",
+          "pacific-t-drive-zoofarm",
+          "pacific-t-drive-shortback"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-alma-rescate-2",
+    "kind": "trip",
+    "title": "Ночь у озёр и утро в Rescate · из Линдоры на два дня",
+    "native": "Lindora, camping Alma con Calma, Rescate Wildlife Rescue Center",
+    "level": "easy",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "lake",
+      "wildlife",
+      "hiking",
+      "kayak"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "pac-dec12t-almi2",
+      "pac-dec12t-a04i2",
+      "pac-dec12t-ac3",
+      "la-garita-rescate-tickets-public-trails",
+      "la-garita-rescate-operator-directions"
+    ],
+    "summary": "Выезд с короткой дорогой для первой ночи с детьми в своей палатке. Сначала спокойный день на финке, затем знакомство с животными в Ла-Гарите.",
+    "plan": "В первый день выезжайте после обеда. После ночёвки позавтракайте на месте, высушите тент и отправляйтесь в центр до полудня. К ужину можно вернуться домой.",
+    "conditions": "₡17 000 за ночлег двух взрослых с детьми 5 и 11 лет. Вход в центр спасения, прокат и навес отдельно. Огонь на финке оговаривается с владельцем. Крышная палатка не подтверждена.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "После обеда к синим воротам",
+        "note": "Заселитесь с 14:00. Сначала поставьте палатку, затем спросите о жилетах и прокате или пройдите к La Torre. Вечером уточните место для огня. С 22:00 начинается время тишины.",
+        "stops": [
+          "turrucares-alma-camp",
+          "turrucares-alma-picnic",
+          "turrucares-alma-kayak"
+        ],
+        "points": [
+          "lindora-public-start",
+          "cebadilla-alma-blue-gate"
+        ],
+        "sources": [
+          "pac-dec12t-almi2",
+          "pac-dec12t-a04i2",
+          "pac-dec12t-ac3"
+        ],
+        "segments": [
+          "pacific-t-drive-lake"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Собрать лагерь и заехать в Ла-Гариту",
+        "note": "Выехать лучше около 10:00. До центра около 17 минут по дороге. Посмотрите карту дорожек при входе, выберите короткий круг. После визита вернитесь в Линдору через трассы 1 и 147.",
+        "stops": [
+          "turrucares-alma-camp",
+          "la-garita-rescate-sanctuary-trails"
+        ],
+        "points": [
+          "cebadilla-alma-blue-gate",
+          "la-garita-rescate-sanctuary-point",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "la-garita-rescate-tickets-public-trails",
+          "pac-dec12t-a04i2",
+          "la-garita-rescate-operator-directions"
+        ],
+        "segments": [
+          "pacific-t-drive-animal",
+          "pacific-t-drive-zooback"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-alma-prados-2",
+    "kind": "trip",
+    "title": "Пикник у озёр и свой очаг в Атенасе · одна ночь",
+    "native": "Alma con Calma, Prados Park Atenas desde Lindora",
+    "level": "easy",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "lake",
+      "relax",
+      "views"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "pac-dec12t-almi2",
+      "atenas-prados-camping-host",
+      "pac-dec12t-a04i2",
+      "atenas-prados-camp-road-map"
+    ],
+    "summary": "Вариант для семьи, которой важен свой очаг. День проводите у двух озёр, а палатку ставите на размеченной поляне в Prados Park у Атенаса.",
+    "plan": "Забронируйте наземное место и согласуйте часы заезда. На озёра возьмите продукты, на ночь палатку с тентом, фонари и коврики. Между двумя хозяйствами около 13 км.",
+    "conditions": "Дневной вход на финку и ночлег в Атенасе оплачиваются отдельно. Заезд машины прямо на участок и лестница крышной палатки требуют ответа хозяев.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Турукарес днём, Атенас до темноты",
+        "note": "Утром возьмите дневной билет на финку. После обеда заложите 20 минут чистого вождения до Prados Park. Сначала осмотрите выделенную площадку и уточните, можно ли разводить огонь в этот день.",
+        "stops": [
+          "turrucares-alma-picnic",
+          "turrucares-alma-kayak",
+          "atenas-prados-private-fire"
+        ],
+        "points": [
+          "lindora-public-start",
+          "cebadilla-alma-blue-gate",
+          "atenas-prados-camp-entry"
+        ],
+        "sources": [
+          "pac-dec12t-almi2",
+          "atenas-prados-camping-host",
+          "pac-dec12t-a04i2",
+          "atenas-prados-camp-road-map"
+        ],
+        "segments": [
+          "pacific-t-drive-lake",
+          "pacific-t-drive-prados"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Завтрак и короткая дорога домой",
+        "note": "Сверьте время освобождения участка. Если бассейн доступен, отведите время на него до сборов. На возвращение в Линдору по Ruta 27 заложите от получаса плюс пробки.",
+        "stops": [
+          "atenas-prados-private-fire"
+        ],
+        "points": [
+          "atenas-prados-camp-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "atenas-prados-camping-host",
+          "atenas-prados-camp-road-map"
+        ],
+        "segments": [
+          "pacific-t-drive-pradosback"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-guapiles-alemana-1",
+    "kind": "trip",
+    "title": "Из Линдоры на Ла-Алеману · один день на 4×4",
+    "native": "Ruta 32, Finca La Alemana, Guápiles",
+    "level": "moderate",
+    "days": 1,
+    "region": "caribbean",
+    "activities": [
+      "car",
+      "offroad",
+      "waterfall",
+      "forest",
+      "hiking",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "high"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "pac-dec12t-pickhai2",
+      "pac-dec12t-ale1i3"
+    ],
+    "summary": "Выезд по Ruta 32 с грунтовым подъёмом к частной финке. Лесная часть проходит пешком с местным сопровождающим, затем возвращение через горы.",
+    "plan": "Стартуйте рано после проверки проезда. На каждое плечо потребуется примерно 1 ч 40 мин без задержек. Заранее договоритесь встретиться у ворот и назначьте крайнее время возвращения с тропы.",
+    "conditions": "В отчёте суббота указана выходным. После ливня заранее уточните доступность грунтовки и состояние Ruta 32. Дорожный GPX заканчивается у подъезда к хозяйству, на тропе следуйте указаниям местного гида.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Сады, лес и смотровая над каскадом",
+        "note": "Подъезд со стороны Гуапилеса. У старого дома уточните у гида состояние ступеней. После осмотра каскада вернитесь тем же разрешённым проходом, переоденьтесь у машины и выезжайте на шоссе до темноты.",
+        "stops": [
+          "guapiles-alemana-catarata"
+        ],
+        "points": [
+          "lindora-public-start",
+          "guapiles-alemana-waze"
+        ],
+        "sources": [
+          "pac-dec12t-pickhai2",
+          "pac-dec12t-ale1i3"
+        ],
+        "segments": [
+          "pacific-t-drive-aleman",
+          "pacific-t-drive-alemanback"
+        ]
+      }
+    ],
+    "regions": [
+      "caribbean",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-miramar-pura-vista-2",
+    "kind": "trip",
+    "title": "Тахо-Альто · ночь над заливом с палаткой на крыше",
+    "native": "Miramar, Centro Mirador, Camping Pura Vista, Calle Pavones",
+    "level": "moderate",
+    "days": 2,
+    "region": "centralpac",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "views",
+      "relax"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "high"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "pac-dec12t-center",
+      "pura-vista-campsites",
+      "pac-dec12t-lodg",
+      "pura-vista-visitor-report"
+    ],
+    "summary": "Через Мирамар на горную поляну Pura Vista. В справочнике указаны палатки на машинах, а у соседнего Centro Mirador есть крытые варианты размещения для тех, кто едет без снаряжения.",
+    "plan": "Выехать достаточно рано, чтобы осмотреть подъезд и поставить лагерь засветло. В ясный вечер оставайтесь на склоне. На следующее утро можно собрать лагерь без длинного переезда.",
+    "conditions": "Около двух часов чистой дороги в каждую сторону. Оба адреса имеют отдельные брони. Схема заканчивается на дороге у Pura Vista. Разводите огонь только по правилам лагеря.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Через Мирамар к Calle Pavones",
+        "note": "В Мирамаре купите воду и ужин. У развилки Mirador проверьте сведения от кемпинга. Между дорожными ориентирами около 500 м, к самой поляне следуйте инструкции хозяина. Вечернее мероприятие возможно только с подтверждённым обратным трансфером.",
+        "stops": [
+          "miramar-mirador-lodge",
+          "pura-vista-tajo-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "domos-tajo-pin",
+          "pura-vista-calle-pavones-road"
+        ],
+        "sources": [
+          "pac-dec12t-center",
+          "pura-vista-campsites",
+          "pac-dec12t-lodg",
+          "pura-vista-visitor-report"
+        ],
+        "segments": [
+          "pacific-t-drive-domo",
+          "pacific-t-drive-pavones"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Завтрак с видом и спуск к шоссе",
+        "note": "Утро оставьте для прогулки по разрешённой части территории и небольшого бассейна, если открыт. Высушите и сложите палатку. Возвращайтесь через Мирамар, Кальдеру и трассу 27.",
+        "stops": [
+          "pura-vista-tajo-rooftent"
+        ],
+        "points": [
+          "pura-vista-calle-pavones-road",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "pura-vista-campsites",
+          "pura-vista-visitor-report"
+        ],
+        "segments": [
+          "pacific-t-drive-vista"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-nicoya-san-juanillo-cabuya-10",
+    "kind": "trip",
+    "title": "Вся Никоя с палаткой на крыше · 10 дней от Линдоры",
+    "native": "Lindora, Playas del Coco, San Juanillo, Garza, Islita, Corozalito, Cabuya, Paquera",
+    "level": "expedition",
+    "days": 10,
+    "region": "nicoya",
+    "activities": [
+      "multi",
+      "car",
+      "offroad",
+      "camping",
+      "rooftent",
+      "beach",
+      "surf",
+      "wildlife",
+      "hiking",
+      "boat",
+      "ebike",
+      "kayak",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "ig-toptravel-collab-dfu7oqwq5ni",
+      "cg-piratas-j",
+      "nicoya-coastal-crossing-field-2025",
+      "pac-dec12t-rn1",
+      "gcr-ku2",
+      "junquillal-malinches-directory",
+      "pac-dec12t-npbi5",
+      "pac-dec12t-nii12",
+      "pac-dec12t-nic3i0",
+      "pac-dec12t-p4",
+      "ostional-sinac-adio",
+      "garza-mirella-campcr",
+      "gilded-surf-guiones-club",
+      "nosara-mtb-local-trail-guide",
+      "nosara-mtb-electric-guided",
+      "ict-nicoya",
+      "islita-museum-cultura",
+      "pac-dec12t-corri5",
+      "sanmiguel-school-camp-coast-b",
+      "islita-mrn-tours",
+      "pac-dec12t-ct3",
+      "corozalito-turtle-lodge-local-guide",
+      "san-miguel-ict-beach",
+      "eddy-camp-owner-coast-b",
+      "bahia-rica-night-kayak",
+      "ict-puntarenas",
+      "cabuya-fernando-morales-listing",
+      "pac-dec12t-rnas",
+      "cabo-sueco-ict",
+      "cabo-blanco-qbl-10",
+      "paquera-bike-ticket",
+      "naviera-tambor-paquera-booking",
+      "naviera-tambor-paquera-phone"
+    ],
+    "summary": "Шесть баз и девять ночей вдоль Тихого океана. Сначала Коко и песчаные бухты, затем Носара, деревни к югу от Самары, лес Кабо-Бланко и паром из Пакеры.",
+    "plan": "Для девятого дня у Кабо-Бланко удобен старт в пятницу. Перед выездом получите ответы от шести лагерей и проверьте паром. В Гионесе и Сан-Мигеле можно провести по дню без переноса вещей на другую базу.",
+    "conditions": "На северном отрезке через Остиональ нужно заранее проверить проезд. В дождь используйте отдельный маршрут через Никою. Нужна подтверждённая проходимость и согласие прокатчика на выбранные дороги. Линия на карте не подтверждает проезд через реку. Пешие маршруты по парку смотрите отдельно.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к Коко и первой стоянке",
+        "note": "Ранний выезд через Кальдеру и Либерию. В Коко короткий обед у Claudio y Gloria. Морской тур оставьте на отдельный день. К Piratas Place выезжайте через 21 и Уакас с запасом светового времени.",
+        "stops": [
+          "coco-kuna-vela-sunset",
+          "playa-grande-piratas-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "caldera-23-27-turn",
+          "coco-claudio-gloria",
+          "sardinal-ruta21-151-turn",
+          "gravel-huacas-playa-area",
+          "grande-piratas-camping-pin"
+        ],
+        "sources": [
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "cg-piratas-j",
+          "nicoya-coastal-crossing-field-2025",
+          "pac-dec12t-rn1",
+          "gcr-ku2"
+        ],
+        "segments": [
+          "pacific-t-drive-cococal",
+          "pacific-t-drive-viahuacas"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "От Плайя-Гранде к Хункильялю",
+        "note": "До отъезда уточните у Los Malinches въезд и условия для своей палатки. Переезд около 44 км. Вечером проверьте дорогу у Остионаля у обеих сторон следующего участка. При сомнениях загрузите вариант через Никою.",
+        "stops": [
+          "playa-grande-piratas-roof",
+          "junquillal-malinches-rooftent"
+        ],
+        "points": [
+          "grande-piratas-camping-pin",
+          "junquillal-malinches-arrival"
+        ],
+        "sources": [
+          "junquillal-malinches-directory",
+          "cg-piratas-j",
+          "nicoya-coastal-crossing-field-2025",
+          "pac-dec12t-npbi5"
+        ],
+        "segments": [
+          "pacific-t-drive-malinche"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Сан-Хуанильо, Остиональ и ночлег в Гарсе",
+        "note": "Сначала подтвердите проезд. В Сан-Хуанильо выберите пляж либо двухчасовую пангу. Для входа в Остиональ нужен согласованный визит с местным гидом. После остановки в районе Носары приезжайте в Mirella засветло. Объезд при высокой воде начинается ещё в Хункильяле и пропускает обе северные остановки.",
+        "stops": [
+          "junquillal-malinches-rooftent",
+          "san-juanillo-pleito-playa",
+          "san-juanillo-panga-snorkel-2",
+          "ostional-turtle-guides",
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "junquillal-malinches-arrival",
+          "san-juanillo-boat-town",
+          "ostional-village-road",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "pac-dec12t-nii12",
+          "pac-dec12t-nic3i0",
+          "nicoya-coastal-crossing-field-2025",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "pac-dec12t-p4",
+          "ostional-sinac-adio",
+          "garza-mirella-campcr",
+          "pac-dec12t-npbi5"
+        ],
+        "segments": [
+          "pacific-t-drive-juan",
+          "pacific-t-drive-osti",
+          "pacific-t-drive-garza"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Гионес на доске или велосипеде",
+        "note": "Оставьте одну базу в Гарсе. На утро выберите одно занятие с подтверждённым размером велосипеда или уровнем урока сёрфинга. Для e-MTB указано ограничение от 16 лет. Перед выездом из лагеря сложите палатку. Возвращайтесь в Mirella до вечернего трафика.",
+        "stops": [
+          "garza-mirella-rooftent",
+          "guiones-gilded-surf-club-lessons",
+          "nosara-mtb-family-trails-6",
+          "nosara-emtb-hills-halfday"
+        ],
+        "points": [
+          "garza-mirella-property",
+          "guiones-north-area"
+        ],
+        "sources": [
+          "gilded-surf-guiones-club",
+          "garza-mirella-campcr",
+          "nosara-mtb-local-trail-guide",
+          "nosara-mtb-electric-guided"
+        ],
+        "segments": [
+          "pacific-t-drive-surf",
+          "pacific-t-drive-returng"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Через Самару и Каррильо к Сан-Мигелю",
+        "note": "Из Гарсы следуйте через 934 и 150, в Самаре сделайте остановку без ночлега. После Каррильо выберите одну прогулку в Ислите. Заранее договоритесь о времени в музее или у ара. В Коросалито уточните программу на завтра, к школе Сан-Мигеля приезжайте до темноты.",
+        "stops": [
+          "garza-mirella-rooftent",
+          "samara",
+          "carrillo",
+          "punta-islita-art-walk",
+          "punta-islita-macaw-reserve-tour",
+          "corozalito-turtle-lodge",
+          "san-miguel-surf-school-rooftent"
+        ],
+        "points": [
+          "garza-mirella-property",
+          "nicoya-barco-quebrado-area",
+          "ruta-150-934-turn",
+          "samara-cocos-camp-pin",
+          "carrillo-shore-area",
+          "islita-museo-reception",
+          "corozalito-village-road",
+          "san-miguel-nandayure-avenida"
+        ],
+        "sources": [
+          "nicoya-coastal-crossing-field-2025",
+          "ict-nicoya",
+          "islita-museum-cultura",
+          "pac-dec12t-corri5",
+          "sanmiguel-school-camp-coast-b",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "islita-mrn-tours",
+          "pac-dec12t-ct3",
+          "garza-mirella-campcr"
+        ],
+        "segments": [
+          "pacific-t-drive-via150",
+          "pacific-t-drive-carr",
+          "pacific-t-drive-isli",
+          "pacific-t-drive-hotel",
+          "pacific-t-drive-miguel"
+        ]
+      },
+      {
+        "day": 6,
+        "title": "День без смены лагеря в Сан-Мигеле",
+        "note": "После подтверждения у гида можно съездить в Коросалито на дневную прогулку к Игерону, до поворота около 12 км в одну сторону. Альтернатива без переезда — урок у школы или отдых на берегу. Вечер черепах планируйте с отдельной ночёвкой в деревне.",
+        "stops": [
+          "san-miguel-surf-school-rooftent",
+          "playa-san-miguel-nandayure",
+          "corozalito-higueron",
+          "corozalito-turtle-lodge"
+        ],
+        "points": [
+          "san-miguel-nandayure-avenida",
+          "corozalito-village-road"
+        ],
+        "sources": [
+          "pac-dec12t-corri5",
+          "corozalito-turtle-lodge-local-guide",
+          "san-miguel-ict-beach"
+        ],
+        "segments": [
+          "pacific-t-drive-sanback",
+          "pacific-t-drive-toreturn"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Смена побережья через Хикараль",
+        "note": "Около 93 км через дорогу 163 к восточной стороне полуострова. На береговом направлении к Бонго не ищите брод. Остановитесь за водой в Хикарале, затем к Eddy у Пакеры. Вечерний каяк возможен по договорённости с оператором на месте.",
+        "stops": [
+          "san-miguel-surf-school-rooftent",
+          "paquera-eddy-coastal-rooftent",
+          "paquera-bioluminescence-kayak"
+        ],
+        "points": [
+          "san-miguel-nandayure-avenida",
+          "nicoya-jicaral-area",
+          "paquera-eddy-waze-camp"
+        ],
+        "sources": [
+          "nicoya-coastal-crossing-field-2025",
+          "eddy-camp-owner-coast-b",
+          "sanmiguel-school-camp-coast-b",
+          "bahia-rica-night-kayak"
+        ],
+        "segments": [
+          "pacific-t-drive-jicar",
+          "pacific-t-drive-eddys"
+        ]
+      },
+      {
+        "day": 8,
+        "title": "Через Кобано в Монтесуму и Кабую",
+        "note": "С утра пополните запасы в Кобано. В Монтесуме выберите кафе или короткую береговую прогулку. Не закладывайте водопад без проверки открытой тропы. Закончите в лагере у Río Lajas и уточните время доступа в резерват.",
+        "stops": [
+          "paquera-eddy-coastal-rooftent",
+          "montezuma",
+          "cabuya-fernando-morales-camp"
+        ],
+        "points": [
+          "paquera-eddy-waze-camp",
+          "nicoya-cobano-area",
+          "montezuma-center",
+          "cabuya-fernando-morales-pin"
+        ],
+        "sources": [
+          "ict-puntarenas",
+          "cabuya-fernando-morales-listing",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "eddy-camp-owner-coast-b",
+          "pac-dec12t-rnas"
+        ],
+        "segments": [
+          "pacific-t-drive-monte",
+          "pacific-t-drive-cabu"
+        ]
+      },
+      {
+        "day": 9,
+        "title": "Кабо-Бланко пешком и вторая ночь в Кабуе",
+        "note": "Перед выездом из кемпинга проверьте, что сектор работает. Приезжайте к открытию, выберите Sueco с запасом времени или короткую тропу Danés. Возвращение тем же подъездом к Fernando Morales. В понедельник или вторник останьтесь в Кабуе и перенесите парк на открытый день.",
+        "stops": [
+          "cabuya-fernando-morales-camp",
+          "cabo-blanco-sueco"
+        ],
+        "points": [
+          "cabuya-fernando-morales-pin",
+          "cabo-cabuya-entry"
+        ],
+        "sources": [
+          "cabo-sueco-ict",
+          "cabuya-fernando-morales-listing",
+          "pac-dec12t-rnas",
+          "cabo-blanco-qbl-10"
+        ],
+        "segments": [
+          "pacific-t-drive-reserva",
+          "pacific-t-drive-regreso"
+        ]
+      },
+      {
+        "day": 10,
+        "title": "Пакера, автомобильный паром и возвращение",
+        "note": "Для полуденного парома заложите от 1 ч 15 мин на дорогу из Кабуи плюс запас до регистрации. Уточните время явки по билету. После выгрузки в Пунтаренасе до Линдоры около 87 км по автодороге.",
+        "stops": [
+          "cabuya-fernando-morales-camp"
+        ],
+        "points": [
+          "cabuya-fernando-morales-pin",
+          "nicoya-cobano-area",
+          "paquera-port-point",
+          "puntarenas-terminal-point",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "paquera-bike-ticket",
+          "cabuya-fernando-morales-listing",
+          "naviera-tambor-paquera-booking",
+          "naviera-tambor-paquera-phone"
+        ],
+        "segments": [
+          "pacific-t-drive-port",
+          "nicoya-5-paquera-ferry",
+          "pacific-t-drive-puerto"
+        ]
+      }
+    ],
+    "regions": [
+      "nicoya",
+      "guanacaste",
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "coco-san-juanillo-cabuya-loop-9",
+    "kind": "trip",
+    "title": "Из Коко в Кабую и обратно · сухопутное кольцо за 9 дней",
+    "native": "Playas del Coco, San Juanillo, Sámara, Cabuya, Nicoya sin ferry",
+    "level": "expedition",
+    "days": 9,
+    "region": "nicoya",
+    "activities": [
+      "multi",
+      "car",
+      "offroad",
+      "camping",
+      "beach",
+      "wildlife",
+      "hiking",
+      "boat",
+      "sup"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "cg-piratas-j",
+      "ig-toptravel-collab-dfu7oqwq5ni",
+      "nicoya-coastal-crossing-field-2025",
+      "gcr-ku1",
+      "junquillal-malinches-directory",
+      "pac-dec12t-npbi5",
+      "pac-dec12t-nii12",
+      "pac-dec12t-nic3i0",
+      "pac-dec12t-p4",
+      "ostional-sinac-adio",
+      "garza-mirella-campcr",
+      "cocos-samara-camping-contact",
+      "garza-experience-paddle",
+      "ict-nicoya",
+      "islita-museum-cultura",
+      "pac-dec12t-corri5",
+      "sanmiguel-school-camp-coast-b",
+      "islita-mrn-tours",
+      "pac-dec12t-ct3",
+      "eddy-camp-owner-coast-b",
+      "bahia-rica-night-kayak",
+      "ict-puntarenas",
+      "cabuya-fernando-morales-listing",
+      "pac-dec12t-rnas",
+      "cabo-sueco-ict",
+      "cabo-blanco-qbl-10"
+    ],
+    "summary": "Кольцо для компании со своей наземной палаткой. От первого утра в Коко до южной станции Кабо-Бланко. Возвращение по востоку полуострова через Никою к месту аренды машины.",
+    "plan": "Удобен выезд в субботу, тогда парк приходится на следующую субботу. Забронируйте восемь ночей, включая Los Cocos в Самаре и две ночи в Кабуе. Гионес можно добавить, продлив поездку на день.",
+    "conditions": "Для сна только на крыше замените Самару ночёвкой в Гарсе и воспользуйтесь схемой переезда на Сан-Мигель из десятидневного маршрута. Лодки и визиты с гидом бронируются отдельно.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Старт в Коко, ночёвка в Плайя-Гранде",
+        "note": "Заберите машину, проверьте запаску и комплект лагеря. До Плайя-Гранде около 71 км через Сардиналь и Уакас. Если выходите под парусом, выбирайте только утро и проверьте время возврата.",
+        "stops": [
+          "coco-kuna-vela-morning",
+          "playa-grande-piratas-roof"
+        ],
+        "points": [
+          "coco-claudio-gloria",
+          "sardinal-ruta21-151-turn",
+          "gravel-huacas-playa-area",
+          "grande-piratas-camping-pin"
+        ],
+        "sources": [
+          "cg-piratas-j",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "nicoya-coastal-crossing-field-2025",
+          "gcr-ku1"
+        ],
+        "segments": [
+          "pacific-t-drive-viahuacas"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "От Плайя-Гранде к Хункильялю",
+        "note": "До отъезда уточните у Los Malinches въезд и условия для своей палатки. Переезд около 44 км. Вечером проверьте дорогу у Остионаля у обеих сторон следующего участка. При сомнениях загрузите вариант через Никою.",
+        "stops": [
+          "playa-grande-piratas-roof",
+          "junquillal-malinches-rooftent"
+        ],
+        "points": [
+          "grande-piratas-camping-pin",
+          "junquillal-malinches-arrival"
+        ],
+        "sources": [
+          "junquillal-malinches-directory",
+          "cg-piratas-j",
+          "nicoya-coastal-crossing-field-2025",
+          "pac-dec12t-npbi5"
+        ],
+        "segments": [
+          "pacific-t-drive-malinche"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Сан-Хуанильо, Остиональ и ночлег в Гарсе",
+        "note": "Сначала подтвердите проезд. В Сан-Хуанильо выберите пляж либо двухчасовую пангу. Для входа в Остиональ нужен согласованный визит с местным гидом. После остановки в районе Носары приезжайте в Mirella засветло. Объезд при высокой воде начинается ещё в Хункильяле и пропускает обе северные остановки.",
+        "stops": [
+          "junquillal-malinches-rooftent",
+          "san-juanillo-pleito-playa",
+          "san-juanillo-panga-snorkel-2",
+          "ostional-turtle-guides",
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "junquillal-malinches-arrival",
+          "san-juanillo-boat-town",
+          "ostional-village-road",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "pac-dec12t-nii12",
+          "pac-dec12t-nic3i0",
+          "nicoya-coastal-crossing-field-2025",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "pac-dec12t-p4",
+          "ostional-sinac-adio",
+          "garza-mirella-campcr",
+          "pac-dec12t-npbi5"
+        ],
+        "segments": [
+          "pacific-t-drive-juan",
+          "pacific-t-drive-osti",
+          "pacific-t-drive-garza"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Из рыбацкой бухты в Самару",
+        "note": "Утро в Гарсе можно провести на SUP с местным оператором. После обеда через 934 и 150 переезжайте к Los Cocos. Здесь программа рассчитана на наземную палатку. Уточните стоимость, шум и расположение места.",
+        "stops": [
+          "garza-mirella-rooftent",
+          "garza-bay-sup-kayak",
+          "samara-cocos-beach-camp",
+          "samara"
+        ],
+        "points": [
+          "garza-mirella-property",
+          "nicoya-barco-quebrado-area",
+          "ruta-150-934-turn",
+          "samara-cocos-camp-pin"
+        ],
+        "sources": [
+          "nicoya-coastal-crossing-field-2025",
+          "cocos-samara-camping-contact",
+          "garza-mirella-campcr",
+          "garza-experience-paddle"
+        ],
+        "segments": [
+          "pacific-t-drive-via150"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Каррильо, Пунта-Ислита и Сан-Мигель",
+        "note": "С утра соберите палатку в Самаре. После Каррильо выберите одну прогулку в Ислите. Заранее договоритесь о времени в музее или у ара. В Коросалито уточните программу на завтра, к школе Сан-Мигеля приезжайте до темноты.",
+        "stops": [
+          "samara-cocos-beach-camp",
+          "samara",
+          "carrillo",
+          "punta-islita-art-walk",
+          "punta-islita-macaw-reserve-tour",
+          "corozalito-turtle-lodge",
+          "san-miguel-surf-school-rooftent"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "carrillo-shore-area",
+          "islita-museo-reception",
+          "corozalito-village-road",
+          "san-miguel-nandayure-avenida"
+        ],
+        "sources": [
+          "ict-nicoya",
+          "islita-museum-cultura",
+          "pac-dec12t-corri5",
+          "sanmiguel-school-camp-coast-b",
+          "nicoya-coastal-crossing-field-2025",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "islita-mrn-tours",
+          "pac-dec12t-ct3",
+          "cocos-samara-camping-contact"
+        ],
+        "segments": [
+          "pacific-t-drive-carr",
+          "pacific-t-drive-isli",
+          "pacific-t-drive-hotel",
+          "pacific-t-drive-miguel"
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Смена побережья через Хикараль",
+        "note": "Около 93 км через дорогу 163 к восточной стороне полуострова. На береговом направлении к Бонго не ищите брод. Остановитесь за водой в Хикарале, затем к Eddy у Пакеры. Вечерний каяк возможен по договорённости с оператором на месте.",
+        "stops": [
+          "san-miguel-surf-school-rooftent",
+          "paquera-eddy-coastal-rooftent",
+          "paquera-bioluminescence-kayak"
+        ],
+        "points": [
+          "san-miguel-nandayure-avenida",
+          "nicoya-jicaral-area",
+          "paquera-eddy-waze-camp"
+        ],
+        "sources": [
+          "nicoya-coastal-crossing-field-2025",
+          "eddy-camp-owner-coast-b",
+          "sanmiguel-school-camp-coast-b",
+          "bahia-rica-night-kayak"
+        ],
+        "segments": [
+          "pacific-t-drive-jicar",
+          "pacific-t-drive-eddys"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Через Кобано в Монтесуму и Кабую",
+        "note": "С утра пополните запасы в Кобано. В Монтесуме выберите кафе или короткую береговую прогулку. Не закладывайте водопад без проверки открытой тропы. Закончите в лагере у Río Lajas и уточните время доступа в резерват.",
+        "stops": [
+          "paquera-eddy-coastal-rooftent",
+          "montezuma",
+          "cabuya-fernando-morales-camp"
+        ],
+        "points": [
+          "paquera-eddy-waze-camp",
+          "nicoya-cobano-area",
+          "montezuma-center",
+          "cabuya-fernando-morales-pin"
+        ],
+        "sources": [
+          "ict-puntarenas",
+          "cabuya-fernando-morales-listing",
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "eddy-camp-owner-coast-b",
+          "pac-dec12t-rnas"
+        ],
+        "segments": [
+          "pacific-t-drive-monte",
+          "pacific-t-drive-cabu"
+        ]
+      },
+      {
+        "day": 8,
+        "title": "Кабо-Бланко пешком и вторая ночь в Кабуе",
+        "note": "Перед выездом из кемпинга проверьте, что сектор работает. Приезжайте к открытию, выберите Sueco с запасом времени или короткую тропу Danés. Возвращение тем же подъездом к Fernando Morales. В понедельник или вторник останьтесь в Кабуе и перенесите парк на открытый день.",
+        "stops": [
+          "cabuya-fernando-morales-camp",
+          "cabo-blanco-sueco"
+        ],
+        "points": [
+          "cabuya-fernando-morales-pin",
+          "cabo-cabuya-entry"
+        ],
+        "sources": [
+          "cabo-sueco-ict",
+          "cabuya-fernando-morales-listing",
+          "pac-dec12t-rnas",
+          "cabo-blanco-qbl-10"
+        ],
+        "segments": [
+          "pacific-t-drive-reserva",
+          "pacific-t-drive-regreso"
+        ]
+      },
+      {
+        "day": 9,
+        "title": "Назад в Гуанакасте без парома",
+        "note": "Из Кабуи идите через Кобано и район Пакеры к Хикаралю. Дальше через Никою и Санта-Крус на север. На последний день около 217 км и 4½ часа чистого хода. Заложите запас на остановки и возврат автомобиля.",
+        "stops": [
+          "cabuya-fernando-morales-camp",
+          "coco-kuna-vela-morning"
+        ],
+        "points": [
+          "cabuya-fernando-morales-pin",
+          "nicoya-cobano-area",
+          "paquera-port-point",
+          "nicoya-jicaral-area",
+          "nicoya-town-area",
+          "nicoya-santa-cruz-area",
+          "coco-claudio-gloria"
+        ],
+        "sources": [
+          "ig-toptravel-collab-dfu7oqwq5ni",
+          "nicoya-coastal-crossing-field-2025",
+          "cabuya-fernando-morales-listing"
+        ],
+        "segments": [
+          "pacific-t-drive-cold"
+        ]
+      }
+    ],
+    "regions": [
+      "nicoya",
+      "guanacaste"
+    ]
+  },
+  {
+    "id": "junquillal-garza-via-nicoya",
+    "kind": "trip",
+    "title": "Объезд Остионаля · Хункильяль — Никоя — Гарса",
+    "native": "Junquillal, Santa Cruz, Nicoya, Ruta 150 y 934, Playa Garza",
+    "level": "moderate",
+    "days": 1,
+    "region": "nicoya",
+    "activities": [
+      "car",
+      "offroad",
+      "camping",
+      "rooftent",
+      "views"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "nicoya-coastal-crossing-field-2025",
+      "garza-mirella-campcr",
+      "junquillal-malinches-directory",
+      "pac-dec12t-nic3i0",
+      "pac-dec12t-npbi5"
+    ],
+    "summary": "Запасной переезд между Los Malinches и Mirella. Около 103 км через Санта-Крус и Никою вместо участка Ruta 160 у Остионаля. Используйте для замены третьего дня в обоих длинных маршрутах.",
+    "plan": "Выберите вариант ещё в Хункильяле. До Никои около 57 км, затем 46 км по 150, 934 и южной части 160 к Гарсе. Общее время без остановок около 2 ч 35 мин.",
+    "conditions": "На этом варианте нет визита в Сан-Хуанильо и Остиональ. При закрытии 934 или местного подъезда перенесите переезд. Перед выездом сверяйте погоду и состояние обеих сторон маршрута.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "По восточной стороне в обход участка у реки",
+        "note": "Сообщите в лагерь Mirella о новом времени приезда. В Никое проверьте дорожную обстановку и запас топлива. До Самары поворачивайте по 934, затем к Гарсе. Если дорога перекрыта, не пытайтесь искать береговой проезд.",
+        "stops": [
+          "junquillal-malinches-rooftent",
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "junquillal-malinches-arrival",
+          "nicoya-santa-cruz-area",
+          "nicoya-town-area",
+          "ruta-150-934-turn",
+          "nicoya-barco-quebrado-area",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "nicoya-coastal-crossing-field-2025",
+          "garza-mirella-campcr",
+          "junquillal-malinches-directory",
+          "pac-dec12t-nic3i0",
+          "pac-dec12t-npbi5"
+        ],
+        "segments": [
+          "pacific-t-drive-north",
+          "pacific-t-drive-southg"
+        ]
+      }
+    ],
+    "regions": [
+      "nicoya",
+      "guanacaste"
+    ]
+  }
+]

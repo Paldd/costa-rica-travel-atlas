@@ -1,0 +1,383 @@
+{
+  "la-garita-rescate-sanctuary-trails": {
+    "drive": {
+      "lindora": {
+        "minutes": 27,
+        "point": "la-garita-rescate-sanctuary-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 34,
+        "point": "la-garita-rescate-sanctuary-point",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "turrucares-alma-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 27,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 39,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Лужайка для собственной палатки",
+          "requestName": "Camping con tienda de campaña",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kids"
+          ],
+          "access": [],
+          "sources": [
+            "pac-dec12t-a04i2",
+            "pac-dec12t-almi0",
+            "pac-dec12t-almi2"
+          ],
+          "checked": "2026-12-12",
+          "notes": "На участке действуют правила пользования огнём и часы отдыха с 22:00 до 08:00. Отдельное кострище, стоянка на поляне и место под лестницу требуют согласования. Гриль относится к одному из навесов.",
+          "price": {
+            "amount": 5000,
+            "currency": "CRC",
+            "unit": "person-night",
+            "note": "Заезд с 14:00, выезд до 12:00. За дополнительный день и навес платят отдельно.",
+            "family": {
+              "adult": 5000,
+              "category": "standard",
+              "fullFrom": 13,
+              "bands": [
+                [
+                  0,
+                  12,
+                  3500
+                ]
+              ],
+              "source": "pac-dec12t-a04i2",
+              "checked": "2026-12-12"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "turrucares-alma-picnic": {
+    "drive": {
+      "lindora": {
+        "minutes": 27,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 39,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "turrucares-alma-kayak": {
+    "drive": {
+      "lindora": {
+        "minutes": 27,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 39,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "turrucares-alma-navidad-2026": {
+    "drive": {
+      "lindora": {
+        "minutes": 27,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 39,
+        "point": "cebadilla-alma-blue-gate",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        6
+      ],
+      "starts": "2026-12-12",
+      "ends": "2026-12-12",
+      "source": "pac-dec12t-ac1",
+      "checked": "2026-12-12",
+      "notes": "Разовая встреча 12 декабря 2026, 17:00–21:00. Проверьте объявление владельца перед выездом."
+    }
+  },
+  "san-juanillo-pleito-playa": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-pollo-pesca-4": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-paskis-inshore-offshore": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-pollo-sunset-2": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-panga-snorkel-2": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-paski-wildlife-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-paskis-scuba": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-juanillo-paskis-combo-4": {
+    "drive": {
+      "lindora": {
+        "minutes": 331,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 343,
+        "point": "san-juanillo-boat-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "corozalito-turtle-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 298,
+        "point": "corozalito-village-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 310,
+        "point": "corozalito-village-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "corozalito-turtle-guide": {
+    "drive": {
+      "lindora": {
+        "minutes": 298,
+        "point": "corozalito-village-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 310,
+        "point": "corozalito-village-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "corozalito-higueron": {
+    "drive": {
+      "lindora": {
+        "minutes": 298,
+        "point": "corozalito-village-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 310,
+        "point": "corozalito-village-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "guapiles-alemana-catarata": {
+    "drive": {
+      "lindora": {
+        "minutes": 98,
+        "point": "guapiles-alemana-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 80,
+        "point": "guapiles-alemana-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "miramar-mirador-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 115,
+        "point": "domos-tajo-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 127,
+        "point": "domos-tajo-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "miramar-mirador-viernes": {
+    "drive": {
+      "lindora": {
+        "minutes": 115,
+        "point": "domos-tajo-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 127,
+        "point": "domos-tajo-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        5
+      ],
+      "starts": "2026-12-18",
+      "ends": "2026-12-18",
+      "source": "pac-dec12t-cine",
+      "checked": "2026-12-12",
+      "notes": "Афиша конкретного пятничного вечера. Перед подъёмом проверить сеанс и цену у Centro Mirador."
+    }
+  },
+  "lindora-nicoya-san-juanillo-cabuya-10": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "На четвёртый день у Nosara MTB можно выбрать e-MTB с гидом и шлемом с 16 лет. Проверьте рост, возраст и допуск на тропы у команды. Для младших смотрите обычный семейный веломаршрут.",
+      "sources": [
+        "nosara-mtb-electric-guided"
+      ],
+      "checked": "2026-12-12"
+    }
+  }
+}
