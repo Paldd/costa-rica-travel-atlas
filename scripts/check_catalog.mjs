@@ -480,6 +480,39 @@ for (const [id, days] of [["lindora-playon-carara-2", 2], ["lindora-trapiches-al
   assert.equal(atlas.lines[route.dossier.line].stages.length, days);
   assert(route.stages.every(stage => stage.stops.length && stage.segments.length === 1));
 }
+for (const [id, shape, gain, minutes] of [
+  ["escazu-torrotillo-quesera-164", "loop", 1087, 389],
+  ["escazu-rompepechos-quesera-154", "loop", 1263, 593],
+  ["escazu-bebedero-torrotillo-1796", "oneway", 1531, undefined],
+]) {
+  const hike = byId.get(id);
+  assert(find({ ...picoShape, shape }).includes(hike), id);
+  assert.equal(hike.dossier.profile.gain, gain);
+  assert.equal(hike.dossier.profile.minutes, minutes);
+  assert.equal(atlas.sources[hike.dossier.track].kind, "track");
+  assert.equal(hike.dossier.connectStops, false);
+}
+const shortHike = byId.get("escazu-torrotillo-londres-148");
+assert.equal(shortHike.distance, 14.81);
+assert(!find(picoShape).includes(shortHike));
+assert.equal(byId.get("san-jose-barrio-chino-walk").dossier.stops.length, 5);
+for (const [camp, trip, mode] of [
+  ["san-vicente-pura-calma-roof", "lindora-zarcero-calma-2", "roof"],
+  ["curubande-don-rafa-rooftent", "lindora-don-rafa-morocochas-2", "roof"],
+  ["grecia-trapiches-camp", "lindora-guacima-trapiches-sarchi-2", "tent"],
+]) {
+  const place = byId.get(camp);
+  const conditions = { campTrip: "two", campSleep: mode };
+  assert(find(conditions).includes(place), camp);
+  assert(matchingCampTrips(place, byId, weekendCriteria(new URLSearchParams(conditions))).some(t => t.id === trip), trip);
+  assert(!find({ ...conditions, campFire: "private" }).includes(place));
+  const route = byId.get(trip);
+  assert.equal(atlas.lines[route.dossier.line].stages.length, 2);
+  assert.equal(route.stages.length, 2);
+}
+assert(!find({ campSleep: "roof" }).includes(byId.get("grecia-trapiches-camp")));
+const parksDay = byId.get("lindora-zarcero-ramon-1");
+assert(!parksDay.activities.includes("camping") && atlas.lines[parksDay.dossier.line].coords.length > 1);
 const donRafaCamp = byId.get("curubande-don-rafa-rooftent");
 const threeDayRoof = { campTrip: "three", campSleep: "roof", campFire: "allowed" };
 assert(find(threeDayRoof).includes(donRafaCamp));

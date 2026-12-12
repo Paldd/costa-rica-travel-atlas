@@ -1,0 +1,354 @@
+[
+  {
+    "id": "lindora-zarcero-calma-2",
+    "kind": "trip",
+    "region": "north",
+    "regions": [
+      "central"
+    ],
+    "title": "С палаткой на крыше из Линдоры · арки Сарсеро и ночь в Сан-Висенте",
+    "native": "Lindora · Zarcero · Camping Pura Calma San Vicente · San Ramón",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "views",
+      "history",
+      "relax"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "zarcero-park-muni",
+      "cg-san-vicente-j",
+      "san-vicente-soda-reference-j",
+      "drive-osrm-fossgis",
+      "san-ramon-culture-visit",
+      "ig-place-496-dec12j",
+      "ig-place-541-dec12j"
+    ],
+    "summary": "На одну ночь в прохладные горы над Сьюдад-Кесадой. В субботу остановка у зелёных арок, вечером лагерь с душем и местом для огня. На обратном пути короткая прогулка в Сан-Рамоне.",
+    "plan": "Сначала получите подтверждение от Pura Calma, пришлите размеры машины с раскрытой лестницей. Продумайте ужин, который получится приготовить и без огня.",
+    "conditions": "Отдельный очаг у машины не гарантирован. При тумане после поворота с трассы 141 не откладывайте поиск ворот до темноты. Автотрек ведёт до кафе для встречи.",
+    "distance": 181.7,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Через Сарсеро к месту встречи",
+        "note": "Дорога 83,8 км, около 1 ч 54 мин без пробок и остановок. Пройдите под арками к церкви. После обеда поднимайтесь к Soda Dulcelina в Сан-Висенте. Сверьте проезд к лагерю с Габи, раскройте лестницу и проверьте расстояние до кострища.",
+        "stops": [
+          "zarcero-parque-topiarios",
+          "san-vicente-pura-calma-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "zarcero-plaza-topiario",
+          "san-vicente-dulcelina"
+        ],
+        "sources": [
+          "zarcero-park-muni",
+          "cg-san-vicente-j",
+          "san-vicente-soda-reference-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-zarcero-calma-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Спуск к Сан-Рамону",
+        "note": "Дорога 97,8 км, около 2 ч 16 мин без пробок и остановок. Подсушите тент и соберите мокрые вещи отдельно. Вернитесь к ориентиру на дороге. По пути домой выйдите в центре Сан-Рамона, чтобы пройтись по парку и перекусить.",
+        "stops": [
+          "san-vicente-pura-calma-roof",
+          "san-ramon-park-break"
+        ],
+        "points": [
+          "san-vicente-dulcelina",
+          "san-ramon-central-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "cg-san-vicente-j",
+          "san-ramon-culture-visit",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-zarcero-calma-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-guacima-trapiches-sarchi-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Семейный круг · обед в Ла-Гуасиме, палатка в Гресии и Сарчи",
+    "native": "Lindora · Un Gallito · Los Trapiches · Zarcero · Sarchí",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "lake",
+      "mtb",
+      "cafe",
+      "history",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "gallito-places",
+      "gallito-contact",
+      "camp-trp-dec12i",
+      "drive-osrm-fossgis",
+      "zarcero-park-muni",
+      "sarchi-carreta-owner",
+      "camp-i-tr20-dec12i",
+      "ig-place-489-dec12j"
+    ],
+    "summary": "День у прудов с собственной палаткой и утро на площади с живыми скульптурами. На обратном пути дети могут поискать расписную повозку в Сарчи.",
+    "plan": "Утром запросите у Los Trapiches отдельный сектор, время въезда и работу бассейнов. К полудню закажите обед в La Guácima. Вещи для ночёвки уложите в переносные сумки.",
+    "conditions": "Только для палатки на земле. Участок отделён от парковки. Гриль упоминается в условиях ранчо, разрешение на личный костёр не подтверждено.",
+    "distance": 119.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Обед и лагерь у прудов",
+        "note": "Дорога 31,3 км, около 0 ч 58 мин без пробок и остановок. В полдень остановитесь в Un Gallito. Купите еду на вечер. На финке уточните расстояние от машины и где можно разгружаться. Ставьте палатку до прогулки вокруг прудов. Спросите хозяев про дорожки для горного велосипеда.",
+        "stops": [
+          "guacima-entre-santos",
+          "grecia-trapiches-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "gallito-entre-santos",
+          "grecia-trapiches-camp-locator"
+        ],
+        "sources": [
+          "gallito-places",
+          "gallito-contact",
+          "camp-trp-dec12i",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-guacima-trapiches-sarchi-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Два парка по дороге домой",
+        "note": "Дорога 88,2 км, около 2 ч 24 мин без пробок и остановок. С утра сверните лагерь. Начните с зелёной аллеи перед храмом Сан-Рафаэль в Сарсеро. На обратной дороге сделайте вторую остановку у гигантской карреты в центре Сарчи.",
+        "stops": [
+          "grecia-trapiches-camp",
+          "zarcero-parque-topiarios",
+          "sarchi-carreta-central-park"
+        ],
+        "points": [
+          "grecia-trapiches-camp-locator",
+          "zarcero-plaza-topiario",
+          "sarchi-central-park",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "camp-trp-dec12i",
+          "zarcero-park-muni",
+          "sarchi-carreta-owner",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-guacima-trapiches-sarchi-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-don-rafa-morocochas-2",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "Из Линдоры на 4×4 · ночь у реки и каньон Лас-Морокочас",
+    "native": "Lindora · Finca Don Rafa · Curubandé · Mirador Cañón de Liberia",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "offroad",
+      "campfire",
+      "views",
+      "river"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "donrafa-stay-coast-b",
+      "donrafa-camp-guide-coast-b",
+      "drive-osrm-fossgis",
+      "morocochas-guide",
+      "morocochas-scenery"
+    ],
+    "summary": "Два длинных дорожных дня с ночёвкой на финке и утренним видом на белые склоны. Для компании, которая готова рано встать и предпочитает одну остановку по пути домой.",
+    "plan": "Накануне попросите координаты въезда, проверьте уклон и мокрый грунт на выезде с финки. На второй день выезжайте рано, чтобы побывать на смотровой до жары.",
+    "conditions": "Для крутого участка рекомендуют полный привод. Автомобильный GPX заканчивается у ориентира на территории. Разрешение на отдельный костёр, состояние подъезда и точку под колёса нужно подтвердить.",
+    "distance": 443.1,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Ночёвка у Don Rafa",
+        "note": "Дорога 213,4 км, около 4 ч 16 мин без пробок и остановок. Сделайте длинный перерыв по дороге к Либерии. На финке пройдите последний спуск с хозяином. До вечерних сумерек выберите ровную площадку с запасом под лестницу и убедитесь, что утром получится выехать.",
+        "stops": [
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "donrafa-stay-coast-b",
+          "donrafa-camp-guide-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-don-rafa-morocochas-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Сухой каньон и возвращение",
+        "note": "Дорога 229,8 км, около 4 ч 43 мин без пробок и остановок. После завтрака соберите лагерь и проверьте у местных дорогу к Las Morocochas. Держитесь вдали от осыпающегося края. Запланируйте 45 минут на фотографии и остановки для отдыха на обратном пути. В сильный ветер возвращайтесь без заезда к каньону.",
+        "stops": [
+          "curubande-don-rafa-rooftent",
+          "liberia-morocochas-mirador"
+        ],
+        "points": [
+          "curubande-don-rafa-property-orientation",
+          "canon-liberia-viewpoint",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "morocochas-guide",
+          "morocochas-scenery",
+          "donrafa-stay-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-don-rafa-morocochas-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-zarcero-ramon-1",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Воскресенье из Линдоры · два парка в Сарсеро и Сан-Рамоне",
+    "native": "Lindora · Parque de Zarcero · Parque Central de San Ramón · Lindora",
+    "level": "easy",
+    "days": 1,
+    "activities": [
+      "car",
+      "history",
+      "views",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "zarcero-park-muni",
+      "zarcero-park-advice",
+      "san-ramon-culture-visit",
+      "drive-osrm-fossgis",
+      "ig-place-496-dec12j",
+      "ig-place-541-dec12j"
+    ],
+    "summary": "Один день без ночёвки. Две короткие прогулки среди зелёных фигур и по парку в центре Сан-Рамона. Можно уехать домой после первой остановки, если дети устали.",
+    "plan": "Выехать после завтрака, пройти под зелёными арками до церкви, оставить на обед час. По дороге домой ненадолго выйти в центре Сан-Рамона.",
+    "conditions": "Праздничная подсветка на видео сезонная. Не планируйте две вечерние программы подряд. На карте показана дорога к центру каждого города, парковку выбирайте по знакам.",
+    "distance": 126.0,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Арки, храм и вторая прогулка",
+        "note": "Дорога 126,0 км, около 2 ч 48 мин без пробок и остановок. Оставьте 30–45 минут для Сарсеро и столько же для Сан-Рамона. Для семейного фото под арками лучше подойти к саду с противоположного от храма конца. В Сан-Рамоне выбирайте точку встречи в парке до прогулки.",
+        "stops": [
+          "zarcero-parque-topiarios",
+          "san-ramon-park-break"
+        ],
+        "points": [
+          "lindora-public-start",
+          "zarcero-plaza-topiario",
+          "san-ramon-central-area"
+        ],
+        "sources": [
+          "zarcero-park-muni",
+          "zarcero-park-advice",
+          "san-ramon-culture-visit",
+          "drive-osrm-fossgis"
+        ]
+      }
+    ]
+  }
+]

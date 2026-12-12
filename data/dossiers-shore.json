@@ -2908,6 +2908,14 @@
           "vls-jaco-day-dec11e",
           "vls-park-restrictions-dec11e"
         ]
+      },
+      {
+        "title": "Выбор программы на час или два",
+        "text": "За два часа на канопи предлагают 10 тросов и 12 платформ, от $75 за человека. На странице указаны ориентиры от четырёх лет или роста один метр. Сообщите возраст и рост ребёнка парку до оплаты. Для отдельных качелей Tarzan Swing минимальный возраст выше — 10 лет.",
+        "sources": [
+          "vista-herradura-zipline-price",
+          "vista-herradura-swing"
+        ]
       }
     ],
     "contacts": [
@@ -2916,7 +2924,8 @@
         "source": "los-suenos",
         "note": "Точка встречи, возраст, выбор программы и актуальная дорога.",
         "phone": "+506 2637 6020",
-        "url": "https://wa.me/50683423683"
+        "url": "https://vistalossuenosadventurepark.com/adventure-tours/zipline-canopy-tour/",
+        "whatsapp": "https://wa.me/50683423683"
       },
       {
         "name": "Vista Los Sueños · The Jungle Restaurant",
@@ -2925,6 +2934,7 @@
       }
     ],
     "nearby": [
+      "herradura-vista-tarzan-swing",
       "carara",
       "jaco-surf",
       "maverick",
@@ -2934,7 +2944,10 @@
       "herradura-vista-canyoning",
       "san-jose-vista-suenos-two-activities"
     ],
-    "track": "herradura-adventure-faq"
+    "track": "herradura-adventure-faq",
+    "galleries": [
+      "vista-herradura-zipline-price"
+    ]
   },
   "jaco-surf": {
     "stops": [
