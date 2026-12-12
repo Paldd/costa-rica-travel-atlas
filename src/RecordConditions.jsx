@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import {
   checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
   pitchPrice, pitchPrivacy, pitchSleep, scheduleLabel,
@@ -22,6 +22,7 @@ export function RoutePlanningNotes({ record, origin, date, pitch }) {
       <strong>{pitch.name}</strong>
       {pitch.sleep?.length > 0 && <> · {pitch.sleep.map(id => pitchSleep[id]).join(" / ")}</>}
       {pitchFire[pitch.fire] && <> · {pitchFire[pitch.fire]}</>}
+      {pitch.price && <> · {pitchPrice(pitch.price)}</>}
     </li>}
   </ul>;
 }
@@ -59,7 +60,41 @@ export function DepartureEstimates({ record, sources, date }) {
   </section>;
 }
 
-export function CampPitches({ record, sources }) {
+function HostQuestions({ pitch, query }) {
+  const [status, setStatus] = useState("");
+  const date = checkedOn(query.get("date"));
+  const family = ["family-small", "family-mid", "family-teen"].includes(query.get("audience"));
+  const roof = query.get("campSleep") === "roof" || (!query.get("campSleep") && pitch.sleep.includes("roof"));
+  const message = [
+    `¡Hola! ¿Tienen disponibilidad para acampar${date ? " el " + date.replaceAll(".", "/") : ""}?`,
+    roof
+      ? "¿Podemos abrir una tienda de techo sobre el carro en una parcela plana con espacio para la escalera?"
+      : "¿Hay un lugar plano para armar una tienda de campaña en el suelo? ¿Se puede estacionar al lado?",
+    "¿Hay una parcela privada y tranquila con buena vista? ¿Qué tan lejos quedan los baños y las duchas?",
+    pitch.fire === "prohibited" ? "Entiendo que no se permiten fogatas. ¿Dónde se puede cocinar?"
+      : pitch.fire === "shared" ? "¿En qué horario se puede usar la zona común de fogatas?"
+      : "¿Se permite hacer fogata en esas fechas? ¿El fogón está en la misma parcela y es de uso exclusivo? ¿Ofrecen leña?",
+    "¿Hace falta un 4x4 después de la lluvia? ¿Me pueden enviar una foto de la parcela y la ubicación exacta de la entrada?",
+    family ? "¿Admiten niños y cuánto pagan según la edad?" : "",
+    "¿Cuál es el precio total por noche, qué incluye y a qué hora se puede entrar y salir? ¡Gracias!",
+  ].filter(Boolean).join("\n");
+  async function copyMessage() {
+    try {
+      await navigator.clipboard.writeText(message);
+      setStatus("Скопировано");
+    } catch {
+      setStatus("Выделите и скопируйте текст вручную");
+    }
+  }
+  return <details className="host-questions">
+    <summary>Вопросы хозяину на испанском</summary>
+    <p lang="es">{message}</p>
+    <button className="button secondary" type="button" onClick={copyMessage}>Скопировать вопросы</button>
+    <span role="status">{status}</span>
+  </details>;
+}
+
+export function CampPitches({ record, sources, query }) {
   const pitches = record.campsite?.pitches || [];
   if (!pitches.length) return null;
   return <section className="dossier-section record-conditions">
@@ -79,6 +114,7 @@ export function CampPitches({ record, sources }) {
         {pitch.notes && <p>{pitch.notes}</p>}
         {pitch.checked && <p className="check-date">Сверено {checkedOn(pitch.checked)}</p>}
         <SourceLinks ids={pitch.sources || []} sources={sources} />
+        <HostQuestions pitch={pitch} query={query} key={query.toString()} />
       </li>)}
     </ul>
   </section>;

@@ -4,7 +4,7 @@ import argparse
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import date, datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlsplit
 
@@ -14,10 +14,10 @@ from import_social import normalized, recurring_names
 
 INSTAGRAM_LINK = re.compile(r"/(?:[A-Za-z0-9_.]+/)?(?:p|reel|reels|tv)/([A-Za-z0-9_-]{7,16})(?:/embed)?/?$")
 PLACE_NAME = re.compile(
-    r"\b(?i:cataratas?|finca|cerro|playa|sendero|mirador|laguna|pozas?|río|bahía|reserva|camping|parque nacional)"
-    r"\s+(?:(?:de\s+(?:la\s+|los\s+|las\s+)?|del\s+|[Ll]a\s+|[Ll]os\s+|[Ll]as\s+|[Ee]l\s+))?"
+    r"\b(?i:cataratas?|finca|cerro|playa|sendero|mirador|laguna|pozas?|río|bahía|reserva|camping|parque nacional|sabanas?|cañón|volcán)"
+    r"[ \t]+(?:(?:de[ \t]+(?:la[ \t]+|los[ \t]+|las[ \t]+)?|del[ \t]+|[Ll]a[ \t]+|[Ll]os[ \t]+|[Ll]as[ \t]+|[Ee]l[ \t]+))?"
     r"[A-ZÁÉÍÓÚÜÑ][\w'’-]+"
-    r"(?:\s+(?:(?:de|del)\s+)?[A-ZÁÉÍÓÚÜÑ][\w'’-]+){0,3}"
+    r"(?:[ \t]+(?:(?:de|del|al)[ \t]+)?[A-ZÁÉÍÓÚÜÑ][\w'’-]+){0,3}"
 )
 COMMON_NAMES = {"rio celeste", "playa hermosa", "playa negra", "playa blanca", "cerro cruz"}
 NAME_BOUNDARIES = {"el", "la", "los", "las", "un", "una", "al", "de", "del", "para", "the", "fechas"}
@@ -98,15 +98,31 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+CR_TIME = timezone(timedelta(hours=-6))
+
+
 def publication_date(value):
     try:
         if isinstance(value, str):
-            return date.fromisoformat(value[:10]).isoformat()
+            stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            if stamp.tzinfo is not None:
+                stamp = stamp.astimezone(CR_TIME)
+            return stamp.date().isoformat()
         if isinstance(value, (int, float)) and not isinstance(value, bool):
-            return datetime.fromtimestamp(value, tz=timezone.utc).date().isoformat()
+            return datetime.fromtimestamp(value, tz=CR_TIME).date().isoformat()
     except (ValueError, OverflowError, OSError):
         return None
     return None
+
+
+def instagram_authors(item):
+    """Respect the credited author. A requested feed or a mention is not a byline."""
+    owner = item.get("ownerUsername")
+    collaborators = item.get("coauthorProducers")
+    return ([f"https://www.instagram.com/{owner}/"] if isinstance(owner, str) and owner else [],
+            [f"https://www.instagram.com/{p['username']}/"
+             for p in (collaborators if isinstance(collaborators, list) else [])
+             if isinstance(p, dict) and isinstance(p.get("username"), str) and p["username"]])
 
 
 def input_rows(paths, platform):
@@ -118,11 +134,15 @@ def input_rows(paths, platform):
             if not isinstance(item, dict):
                 raise ValueError(f"Expected dataset objects in {path}")
             origins = [item.get("inputUrl"), item.get("pageUrl"), item.get("facebookUrl")]
-            if platform == "Instagram" and isinstance(item.get("ownerUsername"), str):
-                origins.append("https://www.instagram.com/" + item["ownerUsername"])
+            collaborators = []
+            if platform == "Instagram":
+                authors, collaborators = instagram_authors(item)
+                if authors or collaborators:
+                    origins = authors
             link = item.get("url") or item.get("postUrl")
             text = item.get("caption") if platform == "Instagram" else item.get("text")
-            yield origins, link, text, item.get("time") or item.get("timestamp"), item.get("postId"), bool(item.get("error"))
+            yield (origins, link, text, item.get("time") or item.get("timestamp"),
+                   item.get("postId"), bool(item.get("error")), collaborators)
 
 
 def main():
@@ -130,6 +150,8 @@ def main():
     parser.add_argument("--sample", type=Path, help="Local public profile sample used by import_social.py")
     parser.add_argument("--instagram", type=Path, action="append", default=[], help="JSON export from Instagram Post Scraper")
     parser.add_argument("--facebook", type=Path, action="append", default=[], help="JSON export from Facebook Posts Scraper")
+    for network in ("instagram", "facebook"):
+        parser.add_argument(f"--expect-{network}", type=int, help="Final totalItemCount over the supplied exports")
     parser.add_argument("--embeds", type=Path, help="Local caption report from read_native_embeds.py")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
@@ -146,13 +168,14 @@ def main():
         if resolved := publication(known_sources[receipt["source"]], platform):
             registered[platform, resolved[1]] = receipt["profile"]
     per_profile = {
-        p["url"]: {"platform": p["platform"], "posts": set(), "textPosts": set(), "newPosts": set(), "dates": set(), "errors": 0}
+        p["url"]: {"platform": p["platform"], "posts": set(), "textPosts": set(), "newPosts": set(), "dates": set(),
+                   "coauthored": set(), "errors": 0}
         for p in profiles
     }
     posts = {}
     skipped = Counter()
 
-    def add(platform, origins, link, caption, timestamp=None, post_id=None, error=False):
+    def add(platform, origins, link, caption, timestamp=None, post_id=None, error=False, collaborators=()):
         possible_keys = ((platform, profile_key(origin, platform)) for origin in origins)
         profile = next((profile_index[key] for key in possible_keys if key in profile_index), None)
         if error:
@@ -164,32 +187,53 @@ def main():
         if not resolved:
             skipped["withoutDirectPublication"] += 1
             return
-        if not profile:
+        coauthors = {profile_index[key] for origin in collaborators
+                     if (key := (platform, profile_key(origin, platform))) in profile_index}
+        coauthors.discard(profile)
+        if not profile and not coauthors:
             skipped["withoutRankedProfile"] += 1
             return
 
         identifier, url = resolved
         key = platform, identifier
         caption = caption.strip() if isinstance(caption, str) else ""
-        stats = per_profile[profile]
-        stats["posts"].add(key)
-        if (platform, url) not in registered:
-            stats["newPosts"].add(key)
-        if caption:
-            stats["textPosts"].add(key)
-        if published := publication_date(timestamp):
-            stats["dates"].add(published)
-        if key not in posts or len(caption) > len(posts[key]["caption"]):
-            posts[key] = {"url": url, "caption": caption, "profile": profile, "indexed": (platform, url) in registered}
+        post = posts.setdefault(key, {"url": url, "caption": "", "profile": None,
+                                     "coauthors": set(), "indexed": False})
+        post["indexed"] |= (platform, url) in registered
+        post["coauthors"].update(coauthors)
+        if profile:
+            post["profile"] = profile
+        post["coauthors"].discard(post["profile"])
+        if len(caption) > len(post["caption"]):
+            post["caption"] = caption
+        for contributor in coauthors | ({profile} if profile else set()):
+            stats = per_profile[contributor]
+            stats["posts"].add(key)
+            if contributor in coauthors:
+                stats["coauthored"].add(key)
+            if not post["indexed"]:
+                stats["newPosts"].add(key)
+            if caption:
+                stats["textPosts"].add(key)
+            if published := publication_date(timestamp):
+                stats["dates"].add(published)
 
     if args.sample:
         for row in read_json(args.sample):
             if row["platform"] == "ig":
                 for item in row["posts"]:
                     add("Instagram", [row["profile"]], f'https://www.instagram.com/p/{item["code"]}/', item["text"])
+    rows_read = {}
     for platform, paths in (("Instagram", args.instagram), ("Facebook", args.facebook)):
+        count = 0
         for row in input_rows(paths, platform):
+            count += 1
             add(platform, *row)
+        expected = getattr(args, "expect_" + platform.lower())
+        if expected is not None and count != expected:
+            parser.error(f"{platform}: read {count} rows, expected {expected}. Check dataset pagination.")
+        if paths:
+            rows_read[platform] = count
 
     if args.embeds:
         for item in read_json(args.embeds)["items"]:
@@ -197,14 +241,11 @@ def main():
                 continue
             platform = item["platform"]
             profile = profile_index.get((platform, item.get("owner")))
-            if profile is None and (resolved := publication(item["url"], platform)):
+            if not item.get("owner") and not item.get("collaborators") and (resolved := publication(item["url"], platform)):
                 profile = registered.get((platform, resolved[1]))
-            if profile is None:
-                collaborators = [profile_index[platform, key] for key in item.get("collaborators", [])
-                                 if (platform, key) in profile_index]
-                if len(collaborators) == 1:
-                    profile = collaborators[0]
-            add(platform, [profile], item["url"], item["caption"], item.get("published"))
+            collaborators = [profile_index[platform, key] for key in item.get("collaborators", [])
+                             if (platform, key) in profile_index]
+            add(platform, [profile], item["url"], item["caption"], item.get("published"), collaborators=collaborators)
 
     records = list(read_records())
     by_name = defaultdict(set)
@@ -228,7 +269,8 @@ def main():
         record_ids = set().union(*(by_name[phrase] for phrase in patterns.findall(text)))
         posts_by_topic.update(topic for topic, pattern in topics.items() if pattern.search(text))
         if record_ids:
-            matches.append({"url": post["url"], "profile": post["profile"], "alreadyIndexed": post["indexed"], "cards": sorted(record_ids)})
+            matches.append({"url": post["url"], "profile": post["profile"], "coauthors": sorted(post["coauthors"]),
+                            "alreadyIndexed": post["indexed"], "cards": sorted(record_ids)})
         for name in {m.group() for m in PLACE_NAME.finditer(caption)}:
             words = name.split()
             while words and normalized(words[-1]) in NAME_BOUNDARIES:
@@ -245,7 +287,9 @@ def main():
                 item["publicationUrls"].add(post["url"])
 
     result = {
+        "datasetRows": rows_read,
         "uniquePosts": len(posts),
+        "coauthorOnly": sum(not post["profile"] for post in posts.values()),
         "unindexedPosts": sum(not post["indexed"] for post in posts.values()),
         "withText": sum(bool(post["caption"]) for post in posts.values()),
         "distinctTexts": len(distinct_texts),
@@ -253,6 +297,7 @@ def main():
         "skippedRows": dict(skipped),
         "profiles": {
             url: {"platform": stats["platform"], "posts": len(stats["posts"]), "textPosts": len(stats["textPosts"]),
+                  "coauthoredPosts": len(stats["coauthored"]),
                   "unindexedPosts": len(stats["newPosts"]),
                   "errorRows": stats["errors"],
                   "earliest": min(stats["dates"], default=None), "latest": max(stats["dates"], default=None)}
@@ -267,6 +312,7 @@ def main():
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
+        "datasetRows": rows_read, "coauthorOnly": result["coauthorOnly"],
         "uniquePosts": result["uniquePosts"], "unindexedPosts": result["unindexedPosts"],
         "withText": result["withText"], "distinctTexts": result["distinctTexts"],
         "profilesWithPosts": sum(bool(p["posts"]) for p in result["profiles"].values()),

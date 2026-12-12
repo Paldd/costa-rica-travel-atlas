@@ -1,0 +1,188 @@
+[
+  {
+    "id": "lindora-aquarius-monteverde-emtb-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Из Линдоры на 4×4 · две ночи на Aquarius и e‑MTB к Эль-Тигре",
+    "native": "Lindora · Santa Elena · Finca Aquarius · El Tigre Waterfalls · Curi-Cancha",
+    "level": "hard",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "ebike",
+      "mtb",
+      "hiking",
+      "horseback",
+      "waterfall",
+      "views",
+      "forest",
+      "wildlife"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof",
+      "lodge"
+    ],
+    "distance": null,
+    "summary": "Трёхдневный маршрут с одной базой на две ночи. В середине поездки горный электровелосипед, спуск по тропе мимо четырёх водопадов и возвращение верхом. Утро последнего дня оставлено для наблюдения за птицами.",
+    "plan": "Заблаговременно согласуйте с MonteTours велосипеды и место старта, с фермой обе ночёвки и ранний выезд, с Curi-Cancha утренний вход. Каждый раз перед поездкой полностью складывайте крышную палатку.",
+    "conditions": "Велопрограмма рассчитана на подготовленных участников от 12 лет, обычно 1–3 человека с гидом. Для большей семьи согласуйте отдельную группу. На карте только автомобильные отрезки. Велотрек и лесная тропа в GPX не входят.",
+    "sources": [
+      "lindora-origin-osm",
+      "aquarius-camp-host",
+      "aquarius-tripadvisor-road",
+      "montetours-ebike-tigre",
+      "eltigre-ebike-park",
+      "curi",
+      "drive-osrm-fossgis"
+    ],
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → Санта-Элена → Finca Aquarius",
+        "note": "Около 130 км до Санта-Элены и ещё около 6 км по расчётному подъезду к ферме. Купите еду до съезда и заселитесь до темноты. Подтвердите ранний выезд и сохранение места за машиной.",
+        "stops": [
+          "monteverde-aquarius-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "st-elena",
+          "aquarius-monteverde-farm"
+        ],
+        "sources": [
+          "aquarius-camp-host",
+          "aquarius-tripadvisor-road",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Электровелосипед, водопады и вторая ночь",
+        "note": "Около 5 км на машине от финки до центра Санта-Элены. Сверьте место встречи с гидом и парковку. Программа с 07:30 занимает около пяти часов. После возвращения в посёлок заедьте за продуктами и вернитесь на ту же площадку.",
+        "stops": [
+          "monteverde-ebike-tigre",
+          "monteverde-aquarius-rooftent"
+        ],
+        "points": [
+          "aquarius-monteverde-farm",
+          "st-elena",
+          "el-tigre-waterfalls-reception"
+        ],
+        "sources": [
+          "montetours-ebike-tigre",
+          "eltigre-ebike-park",
+          "aquarius-camp-host"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Птицы в Curi-Cancha и возвращение в Линдору",
+        "note": "Соберите лагерь до отъезда. К входу в резерват около 8,5 км по расчёту. Выберите короткий круг из сети троп и оставьте время на 134 км обратного пути с запасом на туман и трафик.",
+        "stops": [
+          "curi-cancha"
+        ],
+        "points": [
+          "aquarius-monteverde-farm",
+          "curi-cancha-gate",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "curi",
+          "curi-monteverde-chamber",
+          "drive-osrm-fossgis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "camino-guapinol-villanueva-36",
+    "kind": "trip",
+    "region": "mountains",
+    "regions": [
+      "centralpac"
+    ],
+    "title": "36 км с ночёвкой в Гуапиноле · 19–20 декабря 2026",
+    "native": "Ticos A Pata · Nápoles de Tarrazú · Guapinol · Esquipulas · Villanueva de Quepos",
+    "level": "hard",
+    "days": 2,
+    "activities": [
+      "multi",
+      "hiking",
+      "camping",
+      "views",
+      "coffee"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "distance": 36,
+    "summary": "Два перехода примерно по 18 км от кофейных склонов Лос-Сантос к равнине Кепоса. На ночь группа останавливается у сельских семей в Гуапиноле. Оборудование для сна подготовлено организаторами.",
+    "plan": "Микроавтобус из Центральной долины до въезда в Наполес. Через кофейные хозяйства спуск к лагерю. На второй день подъём от Гуапиноля, переход через Эскипулас и автобус от Вилья-Нуэвы.",
+    "conditions": "По 5–6 часов ходьбы в день, местами крутой спуск. Требуется устойчивый темп два дня подряд. В программе стоит средняя сложность, в каталоге учтена нагрузка на спусках. Уточните запись, вес дневного рюкзака и воду у координатора.",
+    "sources": [
+      "ticos-guapinol-program-dec11d",
+      "fb-ticos-guapinol-dec11d",
+      "planea-guapinol-dec11d",
+      "camino-stage-14",
+      "camino-stage-15",
+      "camino-stage-16"
+    ],
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Наполеса к семьям Гуапиноля · около 18 км",
+        "note": "После завтрака на Серро-де-ла-Муэрте группа стартует у въезда в Наполес. Первые 2 км идут по асфальту, затем гравий и кофейные склоны. В лагере обед, знакомство с жителями и ночёвка. Пин лагеря запрашивайте у команды отдельно.",
+        "stops": [
+          "el-camino-etapa-14"
+        ],
+        "points": [
+          "camino-gpx-stop-napoles"
+        ],
+        "sources": [
+          "ticos-guapinol-program-dec11d",
+          "fb-ticos-guapinol-dec11d"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "От Гуапиноля через Эскипулас в Вилья-Нуэву · около 18 км",
+        "note": "После завтрака около двух километров вверх, далее выход к более жарким низинам и сбор у автобуса в Вилья-Нуэве. На обед в последний день нужны отдельные деньги.",
+        "stops": [
+          "el-camino-etapa-15",
+          "el-camino-etapa-16"
+        ],
+        "points": [
+          "camino-gpx-stop-esquipulas",
+          "transtica-villa-nueva-locality"
+        ],
+        "sources": [
+          "ticos-guapinol-program-dec11d",
+          "planea-guapinol-dec11d"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,391 @@
+{
+  "monteverde-aquarius-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Травянистая площадка на финке",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "quiet",
+            "view"
+          ],
+          "notes": "Попросите у Яна фото ровного места с запасом под лестницу и точный пин ворот. Отдельный очаг и право на огонь в описании кемпинга не заявлены.",
+          "sources": [
+            "aquarius-camp-host",
+            "aquarius-booking-guest",
+            "aquarius-tripadvisor-road"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "checked": "2026-12-11",
+          "price": {
+            "amount": 7500,
+            "currency": "CRC",
+            "unit": "person",
+            "note": "У хозяев также указаны $15 за человека. Сверьте цену за две ночи и детский тариф."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 191,
+        "source": "drive-osrm-fossgis",
+        "point": "aquarius-monteverde-farm",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 203,
+        "source": "drive-osrm-fossgis",
+        "point": "aquarius-monteverde-farm",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "camino-atirro-victoria-12": {
+    "schedule": {
+      "weekdays": [
+        6
+      ],
+      "starts": "2026-12-12",
+      "ends": "2026-12-12",
+      "source": "ticos-atirro-program-dec11d",
+      "notes": "Разовый выезд 12 декабря 2026 года. Согласуйте следующий выход и наличие мест у организатора.",
+      "checked": "2026-12-11"
+    }
+  },
+  "camino-guapinol-villanueva-36": {
+    "schedule": {
+      "weekdays": [
+        6
+      ],
+      "starts": "2026-12-19",
+      "ends": "2026-12-19",
+      "source": "ticos-guapinol-program-dec11d",
+      "notes": "Дата старта 19 декабря 2026 года. Возвращение 20 декабря. Другие даты уточните у организатора.",
+      "checked": "2026-12-11"
+    }
+  },
+  "arenal-eco-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Свой комплект на траве",
+          "sleep": [
+            "tent"
+          ],
+          "access": [],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "notes": "Для своего снаряжения оператор описывает зелёную площадку с кухнями. Оснащённую палатку под крышей предоставляют за доплату. Заезд машины непосредственно на ночёвку нужно согласовать.",
+          "sources": [
+            "arenal-eco-camp-details",
+            "arenal-eco-arrival",
+            "fb-duo-arenal-lagoon-dec11d"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "checked": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "arenal-monterrey-volcano-views": {
+    "drive": {
+      "lindora": {
+        "minutes": 165,
+        "source": "drive-osrm-fossgis",
+        "point": "monterrey-volcanoviews-approach",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 172,
+        "source": "drive-osrm-fossgis",
+        "point": "monterrey-volcanoviews-approach",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "oasis-roof": {
+    "drive": {
+      "lindora": {
+        "minutes": 221,
+        "source": "drive-osrm-fossgis",
+        "point": "oasis-camp-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 233,
+        "source": "drive-osrm-fossgis",
+        "point": "oasis-camp-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "avellanas-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 319,
+        "source": "drive-osrm-fossgis",
+        "point": "camp-nieves-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 332,
+        "source": "drive-osrm-fossgis",
+        "point": "camp-nieves-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "tronadora-roof": {
+    "drive": {
+      "lindora": {
+        "minutes": 227,
+        "source": "drive-osrm-fossgis",
+        "point": "tronadora-camp",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 242,
+        "source": "drive-osrm-fossgis",
+        "point": "tronadora-camp",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "uvita-casa-viva-forest-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 242,
+        "source": "drive-osrm-fossgis",
+        "point": "uvita-casa-viva-camp-entry",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 241,
+        "source": "drive-osrm-fossgis",
+        "point": "uvita-casa-viva-camp-entry",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pavones-pineapple-creek-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 392,
+        "source": "drive-osrm-fossgis",
+        "point": "pavones-pineapple-camp-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 390,
+        "source": "drive-osrm-fossgis",
+        "point": "pavones-pineapple-camp-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "cola-ballena-rooftop": {
+    "drive": {
+      "lindora": {
+        "minutes": 243,
+        "source": "drive-osrm-fossgis",
+        "point": "cola-ballena-camping-site",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 242,
+        "source": "drive-osrm-fossgis",
+        "point": "cola-ballena-camping-site",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "osa-luna-lodge-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 426,
+        "source": "drive-osrm-fossgis",
+        "point": "osa-luna-lodge-landmark",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 425,
+        "source": "drive-osrm-fossgis",
+        "point": "osa-luna-lodge-landmark",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "pochote-don-trino-beach-camp": {
+    "drive": {
+      "lindora": {
+        "minutes": 326,
+        "source": "drive-osrm-fossgis",
+        "point": "pochote-don-trino-boat-base",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 339,
+        "source": "drive-osrm-fossgis",
+        "point": "pochote-don-trino-boat-base",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "osa-zompopas-rooftent-playa-blanca": {
+    "drive": {
+      "lindora": {
+        "minutes": 354,
+        "source": "drive-osrm-fossgis",
+        "point": "osa-zompopas-camp-pin",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 353,
+        "source": "drive-osrm-fossgis",
+        "point": "osa-zompopas-camp-pin",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "garza-mirella-rooftent": {
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "source": "drive-osrm-fossgis",
+        "point": "garza-mirella-property",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 327,
+        "source": "drive-osrm-fossgis",
+        "point": "garza-mirella-property",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "babsita-roof-estrella": {
+    "drive": {
+      "lindora": {
+        "minutes": 189,
+        "source": "drive-osrm-fossgis",
+        "point": "babsita-playa-estrella-camp",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 171,
+        "source": "drive-osrm-fossgis",
+        "point": "babsita-playa-estrella-camp",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "maria-cahuita-roof": {
+    "drive": {
+      "lindora": {
+        "minutes": 202,
+        "source": "drive-osrm-fossgis",
+        "point": "camping-maria-cahuita-pitch",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 184,
+        "source": "drive-osrm-fossgis",
+        "point": "camping-maria-cahuita-pitch",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "alouatta-cahuita-roof": {
+    "drive": {
+      "lindora": {
+        "minutes": 204,
+        "source": "drive-osrm-fossgis",
+        "point": "alouatta-cahuita-lodge",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 187,
+        "source": "drive-osrm-fossgis",
+        "point": "alouatta-cahuita-lodge",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "kaniki-gandoca-roof": {
+    "drive": {
+      "lindora": {
+        "minutes": 270,
+        "source": "drive-osrm-fossgis",
+        "point": "kaniki-soda-local-map",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 253,
+        "source": "drive-osrm-fossgis",
+        "point": "kaniki-soda-local-map",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "selva-madre-rooftent-trout": {
+    "drive": {
+      "lindora": {
+        "minutes": 116,
+        "source": "drive-osrm-fossgis",
+        "point": "truchas-selva-madre-local",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 98,
+        "source": "drive-osrm-fossgis",
+        "point": "truchas-selva-madre-local",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "lucha-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 96,
+        "source": "drive-osrm-fossgis",
+        "point": "lucha-area",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 79,
+        "source": "drive-osrm-fossgis",
+        "point": "lucha-area",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "curi-cancha": {
+    "drive": {
+      "lindora": {
+        "minutes": 193,
+        "source": "drive-osrm-fossgis",
+        "point": "curi-cancha-gate",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 205,
+        "source": "drive-osrm-fossgis",
+        "point": "curi-cancha-gate",
+        "checked": "2026-12-11"
+      }
+    }
+  }
+}

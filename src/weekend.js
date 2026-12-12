@@ -115,8 +115,15 @@ export function scheduleStatus(record, date) {
   return visitDays.includes(weekday) ? "scheduled" : "closed";
 }
 
-export function scheduleLabel(record, date) {
+export function scheduleLabel(record, date, now = new Date()) {
   const day = typeof date === "string" ? calendarDay(date) : date;
+  const { starts, ends } = record.schedule || {};
+  if (starts && starts === ends && calendarDay(starts) && record.dossier?.accessNotice?.status !== "closed") {
+    const when = checkedOn(starts);
+    if (starts < localCalendar.format(now)) return `Прошедший выезд · ${when}. Новую дату уточните у организатора`;
+    if (day && scheduleStatus(record, day) === "closed") return `На выбранную дату выезд не объявлен. Старт · ${when}`;
+    return `Старт · ${when} · наличие мест уточните у организатора`;
+  }
   if (!day) return "";
   const label = `${weekdays[day.getUTCDay()]} · ${friendlyDate.format(day)}`;
   switch (scheduleStatus(record, day)) {

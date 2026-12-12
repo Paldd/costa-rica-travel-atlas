@@ -9,7 +9,7 @@ import {
   lodging, mapsLink, regions, resolveRecordId, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
-  departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  checkedOn, departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   upcomingFriday, weekendCriteria,
 } from "./weekend.js";
 import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
@@ -144,6 +144,7 @@ function SearchFilters({ query, setQuery, active }) {
   const driveLimits = { 60: "До 1 часа", 120: "До 2 часов", 180: "До 3 часов" };
   const quickTrips = [
     ["Наземная палатка", { campSleep: "tent" }],
+    ["Палатка на крыше", { campSleep: "roof" }],
     ["Крышная палатка + личное кострище", { campSleep: "roof", campFire: "private" }],
     ["В пятницу · пешком 15–20 км · до часа от Линдоры", {
       activity: "hiking", kmMin: "15", kmMax: "20", driveMax: "60", date: upcomingFriday(),
@@ -574,7 +575,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         </li>)}</ol>}
         <h3>Ночёвка</h3>
         <p>{row.sleep.map(id => lodging[id]).join(" · ")}</p>
-        <CampPitches record={row} sources={atlas.sources} />
+        <CampPitches record={row} sources={atlas.sources} query={query} />
         <DepartureEstimates record={row} sources={atlas.sources} date={query.get("date")} />
         <h3>Активности</h3>
         <div className="activity-links">{row.activities.map(id => <a key={id} href={urlFor("catalog", new URLSearchParams({ activity: id }))}><ActivityIcon activity={id} size={14} />{activities[id]}</a>)}</div>
@@ -624,10 +625,10 @@ function ReadPublisherPages({ pages }) {
   </details>;
 }
 
-function SourcesPage({ atlas }) {
+function SourcesPage({ atlas, initialCoverage }) {
   const [query, setQuery] = useState("");
   const [platform, setPlatform] = useState("");
-  const [coverage, setCoverage] = useState("");
+  const [coverage, setCoverage] = useState(initialCoverage);
   const { overview, publisherReview } = atlas.social;
   const measurementDate = atlas.social.profiles[0]?.countChecked;
   const needle = fold(query.trim());
@@ -650,6 +651,9 @@ function SourcesPage({ atlas }) {
     (coverage !== "live" || row.liveCheck) &&
     (coverage !== "text-unconfirmed" || row.liveCheck && row.liveCheck.status !== "feed-visible") &&
     (coverage !== "live-pending" || !row.liveCheck) &&
+    (coverage !== "apify" || row.apify?.status === "sample") &&
+    (coverage !== "apify-blocked" || row.apify && row.apify.status !== "sample") &&
+    (coverage !== "apify-pending" || !row.apify) &&
     fold([row.name, row.url, row.category, row.zone, row.platform, atlas.sources[row.publisher?.site]?.url].join(" ")).includes(needle)
   );
   const withPhotos = atlas.records.filter(row => row.dossier?.photos?.length || row.dossier?.stageCover).length;
@@ -670,11 +674,12 @@ function SourcesPage({ atlas }) {
       <article><strong>{overview.facebookPosts}</strong><span>постов Facebook открыто</span></article>
       <article><strong>{Object.keys(atlas.sources).length}</strong><span>источников каталога</span></article>
     </div>
-    <p>Подключённый коннектор Meta читает управляемые аккаунты. В рейтинге указаны образцы подписей, оригиналы, открытые копии и результат проверки браузером.</p>
+    <p>Через Apify запрошено профилей из рейтинга — {overview.apifyChecked}. Получены публикации из {overview.apifySamples}.
+      {" "}Это выборка. Одни и те же материалы могут встречаться у соавторов, в браузере и в выгрузках.</p>
     <p>По прямым ссылкам проверено {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. Публикации с подтверждённой привязкой видны в {overview.placesWithPostLinks} карточках.</p>
     <p><External href="https://github.com/Paldd/costa-rica-travel-atlas/blob/main/docs/API.md">Проверка доступов и методика</External>{" · "}
       <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/refresh.yml">Ежедневное чтение открытых архивов</External></p>
-    <details className="evidence-list">
+    <details className="evidence-list" open={Boolean(initialCoverage) || undefined}>
       <summary>Рейтинг Instagram и Facebook <ChevronDown size={18} /></summary>
       <p>По {overview.instagramProfiles} профилей на каждой платформе с аудиторией свыше 1 000 подписчиков. Замер от <time dateTime={measurementDate}>{measurementDate?.split("-").reverse().join(".")}</time>.</p>
       {overview.browserChecks > 0 && <p>Результат открытия профиля в браузере отмечен у {overview.browserChecks} страниц. Текст авторских публикаций был виден у {overview.visibleBrowserFeeds} из них.</p>}
@@ -701,6 +706,9 @@ function SourcesPage({ atlas }) {
         <div className="profile-platform">
           <select aria-label="Материалы профиля" value={coverage} onChange={event => setCoverage(event.target.value)}>
             <option value="">Любое покрытие</option>
+            <option value="apify">Apify · есть публикации ({overview.apifySamples})</option>
+            <option value="apify-blocked">Apify · без результата ({overview.apifyChecked - overview.apifySamples})</option>
+            <option value="apify-pending">Apify · ещё не запрашивали ({overview.profiles - overview.apifyChecked})</option>
             <option value="posts">Есть выборка постов</option>
             <option value="originals">Открыты прямые публикации</option>
             <option value="multiple-originals">Прочитано несколько оригиналов</option>
@@ -726,6 +734,9 @@ function SourcesPage({ atlas }) {
             <External href={row.countSource}>{row.precision === "round" ? "≈ " : ""}{followerFormat.format(row.followers)} подписчиков</External>
           </div>
           <div className="profile-coverage">
+            {row.apify && <span className="apify-sample">Apify · {checkedOn(row.apify.checked)} · {row.apify.status === "sample"
+              ? <>в выборке {row.apify.count}, из них с текстом {row.apify.texts}. Период {checkedOn(row.apify.first)} — {checkedOn(row.apify.last)}</>
+              : row.apify.status === "restricted" ? "доступ ограничен" : "нет публикаций в ответе"}</span>}
             <span>{row.posts > 0
               ? row.platform === "Instagram" ? `Подписей в выборке: ${row.posts}` : `Публикаций открыто: ${row.posts}`
               : row.about ? "Прочитано описание" : "Подтверждена карточка"}</span>
@@ -826,6 +837,16 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   }, [atlas, searchKey, saved, page]);
   const title = page === "expeditions" ? "Экспедиции" : page === "saved" ? "Сохранённое" : "Каталог маршрутов";
   const roofWithFire = weekend.sleep === "roof" && weekend.fire === "private";
+  const otherPitches = roofWithFire && !records.length ? [
+    ["Палатка на крыше · кострище может быть общим", "campFire", "designated"],
+    ["Наземная палатка · личное кострище", "campSleep", "tent"],
+    ["Палатка на крыше · без фильтра по костру", "campFire", ""],
+  ].map(([label, key, value]) => {
+    const next = new URLSearchParams(query);
+    if (value) next.set(key, value);
+    else next.delete(key);
+    return { label, next, count: visibleRecords(atlas.records, next, page, saved).length };
+  }).filter(option => option.count > 0) : [];
   function switchView(value) {
     const next = new URLSearchParams(query);
     if (value === "map") next.set("view", value);
@@ -850,11 +871,8 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
       <h3>{page === "saved" && saved.size === 0 ? "Добавьте маршрут в сохранённое" : "Маршруты не найдены"}</h3>
       {roofWithFire && <p className="weekend-hint">С такими фильтрами пока нет площадок, где подтверждены и крышная палатка, и личное кострище.</p>}
       <div className="empty-actions">
-        {roofWithFire && <button type="button" className="button secondary" onClick={() => {
-          const next = new URLSearchParams(query);
-          next.delete("campFire");
-          setQuery(next);
-        }}>Другие площадки для крышных палаток</button>}
+        {otherPitches.map(({ label, next, count }) => <button key={label} type="button"
+          className="button secondary" onClick={() => setQuery(next)}>{label} ({count})</button>)}
         {weekend.driveMax && weekend.driveMax < 180 && <button type="button" className="button secondary" onClick={() => {
           const next = new URLSearchParams(query);
           next.set("driveMax", weekend.driveMax + 60);
@@ -945,7 +963,8 @@ function App() {
         : route.page === "place" ? record ? <Detail key={record.id} row={record} atlas={atlas} route={route} saved={saved} toggle={toggle}
           activePlan={activePlan} addRoute={id => updatePlans(state => addRouteToTrip(state, id))} useTemplate={createTrip} />
           : <div className="empty"><h1>Карточка не найдена</h1><a className="button primary" href="#catalog">К каталогу</a></div>
-        : route.page === "sources" ? <SourcesPage atlas={atlas} />
+        : route.page === "sources" ? <SourcesPage key={route.filters.toString()} atlas={atlas}
+          initialCoverage={["apify", "apify-blocked", "apify-pending"].find(id => id === route.filters.get("coverage")) || ""} />
         : route.page === "trips" ? <Suspense fallback={<p className="loading" role="status">Загружаем поездки…</p>}>
           <TripPlanner atlas={atlas} plans={tripPlans} storageError={storageError} linkTo={placeInPlanner}
             create={createTrip} select={id => updatePlans(state => ({ ...state, activeId: id }))}

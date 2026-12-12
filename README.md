@@ -12,6 +12,10 @@
 
 Готовые программы по дням можно открыть и сохранить в «Мои поездки». [Семейный Атенас за два дня](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-atenas-family-fire-2) · [Три дня до Монтеверде с палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-rualdo-turin-overland-3)
 
+Сразу открыть [площадки под палатку на крыше](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof), [варианты до трёх часов от Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&driveMax=180) или [выезд в Монтеверде на три дня](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-aquarius-monteverde-emtb-3). Если точного совпадения по костру и палатке нет, каталог покажет, сколько мест останется при изменении одного условия. В карточке площадки можно скопировать вопросы на испанском с выбранной датой. Атлас ничего не отправляет хозяину.
+
+В [рейтинге источников](https://paldd.github.io/costa-rica-travel-atlas/#sources?coverage=apify) можно посмотреть результаты выборочного чтения через Apify, периоды и число подписей. Для двух разовых декабрьских походов в каталоге указана дата старта. После неё карточка остаётся как пример программы.
+
 ## Запуск
 
 Требуются Node.js 22 или новее и Python 3.10 или новее.

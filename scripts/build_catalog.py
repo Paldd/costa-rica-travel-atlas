@@ -19,6 +19,7 @@ POST_COPY_FIELDS = ("profile", "source", "count", "first", "last", "checked")
 POST_COPY_ITEM_FIELDS = ("profile", "published", "summary", "record")
 PUBLISHER_FIELDS = ("profile", "site", "archive", "checked")
 PROFILE_CHECK_FIELDS = ("profile", "checked", "status", "detail")
+APIFY_FIELDS = ("profile", "checked", "status", "count", "texts", "first", "last")
 PROFILE_CHECK_STATUSES = {"feed-visible", "grid-visible", "profile-only", "login-required"}
 RANK_FIELDS = ("platform", "profile", "rank", "followers", "precision", "checked", "countSource", "category", "zone")
 SOCIAL_DOMAINS = {
@@ -169,6 +170,23 @@ def build_social(sources_by_id, record_ids, aliases, *,
     if any(values != set(range(1, 101)) for values in ranks.values()) or any("rank" not in row for row in profiles.values()):
         raise ValueError("Incomplete scope of the social rankings")
     social["profiles"].sort(key=lambda row: (row["platform"] != "Instagram", row["rank"]))
+    for item in read_table(DATA / "apify-coverage.tsv", APIFY_FIELDS):
+        url = item.pop("profile")
+        profile = profiles.get(url)
+        if not profile or "apify" in profile or item["status"] not in {"sample", "restricted", "empty"}:
+            raise ValueError(f"Invalid or repeated Apify check for {url}")
+        checked = date.fromisoformat(item["checked"])
+        count, texts = int(item["count"]), int(item["texts"])
+        if not 0 <= texts <= count or (item["status"] == "sample") != (count > 0):
+            raise ValueError(f"Invalid Apify count for {url}")
+        if count:
+            if not date.fromisoformat(item["first"]) <= date.fromisoformat(item["last"]) <= checked:
+                raise ValueError(f"Invalid Apify date range for {url}")
+        elif (item.pop("first"), item.pop("last")) != ("-", "-"):
+            raise ValueError(f"Unexpected dates for empty Apify result for {url}")
+        profile["apify"] = {**item, "count": count, "texts": texts}
+    social["overview"]["apifyChecked"] = sum("apify" in p for p in profiles.values())
+    social["overview"]["apifySamples"] = sum(p.get("apify", {}).get("status") == "sample" for p in profiles.values())
     for receipt in read_table(DATA / "profile-browser-checks.tsv", PROFILE_CHECK_FIELDS):
         profile_url = receipt.pop("profile")
         profile = profiles.get(profile_url)

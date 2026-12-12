@@ -31,6 +31,9 @@ async function checkViewport(browser, width) {
   page.setDefaultTimeout(20000);
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
+  page.on("console", message => {
+    if (message.type() === "error" && !message.text().includes("net::ERR_FAILED")) errors.push(message.text());
+  });
   page.on("response", response => {
     if (new URL(response.url()).origin === base.origin && response.status() >= 400) {
       errors.push(response.status() + " " + response.url());
@@ -51,6 +54,11 @@ async function checkViewport(browser, width) {
   const checkWidth = async () => {
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), page.url());
   };
+  const capture = async (name, target) => {
+    if (process.env.ATLAS_SNAPSHOT_DIR) {
+      await target.screenshot({ path: `${process.env.ATLAS_SNAPSHOT_DIR}/${name}-${width}.png` });
+    }
+  };
 
   try {
     await open("catalog?q=Cloudbridge&material=photo");
@@ -68,6 +76,30 @@ async function checkViewport(browser, width) {
     await page.getByText("Личное кострище", { exact: true }).waitFor();
     await page.getByRole("link", { name: "Исправить карту", exact: true }).waitFor();
     await checkWidth();
+
+    await open("catalog?q=Babsita&campSleep=roof&campFire=private&date=2026-12-19");
+    const fallback = page.getByRole("button", { name: "Палатка на крыше · кострище может быть общим (1)" });
+    await fallback.waitFor();
+    await checkWidth();
+    await capture("campsites", page.locator(".empty"));
+    await fallback.click();
+    const camp = page.locator('.route-card h3 a[href*="place/babsita-roof-estrella"]');
+    await camp.waitFor();
+    assert.match(page.url(), /q=Babsita/);
+    assert.match(page.url(), /campFire=designated/);
+    await camp.click();
+    await page.getByText("Вопросы хозяину на испанском", { exact: true }).click();
+    const question = page.locator(".host-questions p");
+    assert.match(await question.innerText(), /19\/12\/2026/);
+    assert.match(await question.innerText(), /tienda de techo/);
+    assert.match(await question.innerText(), /uso exclusivo/);
+    await checkWidth();
+    await capture("questions", page.locator(".pitch-list"));
+    await open("place/junquillal?campSleep=roof");
+    await heading(records.get("junquillal"));
+    await page.getByText("Вопросы хозяину на испанском", { exact: true }).click();
+    assert.match(await question.innerText(), /no se permiten fogatas/);
+    assert.doesNotMatch(await question.innerText(), /uso exclusivo/);
 
     await open("catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&date=2026-12-11");
     await page.locator('.route-card h3 a[href*="place/coronado-el-iral-cajon-15"]').waitFor();
@@ -152,6 +184,15 @@ async function checkViewport(browser, width) {
     const stage = page.locator(".stage-media");
     await stage.locator("summary").click();
     await stage.locator('a[href*="place/' + trip.dossier.stageCover.record + '"]').first().waitFor();
+    await checkWidth();
+    await open("sources?coverage=apify");
+    await page.locator(".apify-sample").first().waitFor();
+    assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifySamples);
+    const profileFilter = page.getByRole("combobox", { name: "Материалы профиля" });
+    await profileFilter.selectOption("apify-blocked");
+    assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifyChecked - atlas.social.overview.apifySamples);
+    await profileFilter.selectOption("apify-pending");
+    assert.equal(await page.locator(".profiles-list > div").count(), atlas.social.overview.profiles - atlas.social.overview.apifyChecked);
     await checkWidth();
     await open("sources");
     await page.getByText("Рейтинг Instagram и Facebook", { exact: true }).click();

@@ -1,0 +1,928 @@
+{
+  "tronadora-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Берег озера у Тронадоры · сектор кемперов",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "camp-tronadora",
+            "tronadora-voz-guanacaste-camping",
+            "tronadora-bahia-peninsula-listing"
+          ],
+          "notes": "Попросите место с видом на озеро и уточните ветер, розетку и время закрытия въезда. В разных публикациях цены расходятся. Условия льготного тарифа Nomad сверяйте отдельно. Решётка для еды не даёт разрешения на костёр.",
+          "price": {
+            "amount": 7000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "oasis-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Белая щебёночная площадка у Ruta 18",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "camp-oasis",
+            "oasis-bikepacking-report"
+          ],
+          "notes": "На территории общей кухни можно готовить. Согласуйте встречу заранее, особенно при заезде вечером. Проверьте место под лестницу на камнях и доступ к воде.",
+          "price": {
+            "amount": 12000,
+            "currency": "CRC",
+            "unit": "vehicle-night",
+            "note": "Путеводитель также указывает $25 за автомобиль. Уточните, сколько гостей входит в тариф."
+          }
+        }
+      ]
+    }
+  },
+  "ganadito-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Ганадито · семейный лагерь у бухты Дрейк",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "camp-ganadito",
+            "ganadito-cr",
+            "mytanfeet-drake-rincon-road-field"
+          ],
+          "notes": "Спросите, где под деревьями ставят машину, как проехать от El Progreso после ливней и когда заказывать ужин. В полевом описании отмечены отбойные течения. Для детей выбирайте отдых на суше.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "avellanas-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Nieves · площадка у школы сёрфинга",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "nieves-avellanas-camping-contact",
+            "camp-avellanas",
+            "nieves-avellanas-rooftent-field-trip"
+          ],
+          "notes": "Зона отдыха под навесом, деревья, общие душ и туалет. Попросите хозяев подобрать место под лестницу в стороне от прохода к школе. Точную цену урока и хранения досок узнайте отдельно.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "san-lorenzo-wildcamp-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Wildcamp · автомобиль на лесной финке",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "drinking-water"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "wildcamp-camp-host-listing",
+            "wildcamp-yoko",
+            "wildcamp-social-copy"
+          ],
+          "notes": "Хозяева принимают палатки на автомобилях. Уточните отдельный кран для питья и конечный подъезд к стоянке. Скачайте карту до съезда и договоритесь о встрече, в лесу слабая связь."
+        }
+      ]
+    }
+  },
+  "uvita-casa-viva-forest-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Casa Viva · лагерь под деревьями",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "uvita-casa-viva-camp-field",
+            "uvita-casa-viva-nav"
+          ],
+          "notes": "Выясните высоту веток над крышей, возможность подъехать после дождя и наличие освещения на пути в санузел. Для дня в парке Marino Ballena нужен отдельный план входа.",
+          "price": {
+            "amount": 6000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "pavones-pineapple-creek-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Pineapple Creek · под деревьями у ручья",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "pavones-pineapple-roof-directory",
+            "pavones-pineapple-hub",
+            "pavones-pineapple-camper-photos"
+          ],
+          "notes": "Место для ночёвки и вход с основной дороги подтвердите перед выездом. Спросите об уровне ручья после ливней и расстоянии от машины до розетки и туалета.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "cola-ballena-rooftop": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Плайя-Колония · автомобильная стоянка лагеря",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "cola-ballena-camp-listing",
+            "cola-ballena-roof-types",
+            "cola-ballena-camper-report"
+          ],
+          "notes": "Попросите участок на твёрдом грунте вне низины. Справочник описывает укрытия от дождя, электричество и воду. Вход в национальный парк оплачивается по его правилам.",
+          "price": {
+            "amount": 7000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "junquillal": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Bahía Junquillal · Área de Campers",
+          "sleep": [
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "prohibited",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "junquillal-trails",
+            "junquillal-booking",
+            "junquillal-roof-local"
+          ],
+          "notes": "Администрация ACG запрещает любой костёр на всей территории, включая пляж и зону кемпинга. Для готовки допустимы только газ или уголь. У размеченных мест есть столы, решётки и мойка."
+        }
+      ]
+    }
+  },
+  "osa-rio-verde-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Río Verde · у реки Тигре",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "osa-rio-verde-camping-field",
+            "osa-tigre-community-guide"
+          ],
+          "notes": "Полевой автор упоминает маленький костёр у реки. Условия для конкретной машины и согласие хозяина на дату остаются открытыми. Используйте только показанное хозяином место выше уровня воды.",
+          "price": {
+            "amount": 4000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "osa-luna-lodge-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Luna Lodge · стоянка у лоджа",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "osa-luna-rooftop-field",
+            "osa-luna-how-to-road"
+          ],
+          "notes": "Спросите о допуске именно на ночную стоянку и пользовании душем, рестораном, бассейном и тропами. Получите актуальную схему заезда в Карате и согласуйте вариант трансфера."
+        }
+      ]
+    }
+  },
+  "cano-negro-poponjoche-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Poponjoche · лужайка у лоджа",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "cano-poponjoche-roof-field",
+            "cano-poponjoche-sinac-directory",
+            "cano-poponjoche-guest-field"
+          ],
+          "notes": "Общая кухня и навесы рядом с лагерем. Уточните, какая часть лужайки выдержит вес автомобиля после дождя. Для утреннего выхода на лодке заранее согласуйте пристань и время встречи.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "bajos-tesoro-rooftent-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Tesoro Escondido · открытое поле на финке",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "tesoro-reservas-owner",
+            "tesoro-rooftent-camp-guide",
+            "tesoro-sensorial-late2026"
+          ],
+          "notes": "Оператор указывает доплату 3 000 ₡ за человека за ночь к выбранному пакету посещения. В кемпинговом справочнике указан иной ориентир 10 000 ₡. Запросите общую сумму, уклон стоянки и время входа на тропу."
+        }
+      ]
+    }
+  },
+  "pochote-don-trino-beach-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Don Trino · площадка у переправы",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "pochote-don-trino-directory",
+            "pochote-don-trino-field",
+            "pochote-los-vivos-boarding"
+          ],
+          "notes": "До поездки согласуйте высоту навеса, место под лестницу и розетку. На время переправы в Los Vivos узнайте, разрешено ли оставить машину и до которого часа действует парковка.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "san-pablo-las-mercedes-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Las Mercedes · открытая площадка среди кофе",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "las-mercedes-roof-guide",
+            "las-mercedes-farm-owner",
+            "las-mercedes-cabin"
+          ],
+          "notes": "Попросите место для машины на склоне с ровным съездом. Согласуйте доступ к душу и кухне, завтрак и время экскурсии. Ночью в Таррасу пригодится тёплый спальник.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "osa-zompopas-rooftent-playa-blanca": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Zompopas · опушка в районе Плайя-Бланка",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "osa-zompopas-camp-guide",
+            "osa-zompopas-owner",
+            "osa-zompopas-camp-owner"
+          ],
+          "notes": "Есть выбор между открытым пространством и тенью, навесы и столы. В объявлении о готовом размещении упомянут очаг. Условия пользования им с машиной и собственной палаткой уточняйте отдельно.",
+          "price": {
+            "amount": 4500,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "garza-mirella-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Мирелья · лагерь у рыбацкой бухты Гарса",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "garza-mirella-campcr",
+            "garza-mirella-nomad",
+            "garza-mirella-field"
+          ],
+          "notes": "Полевой отчёт упоминает огонь у берега. Текущего разрешения для участка автомобиля нет. Попробуйте заранее согласовать место в тени с нужной высотой веток и подъезд к финке.",
+          "price": {
+            "amount": 6000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "el-jobo-casa-del-arbol-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "La Casa del Árbol · сектор для своих палаток",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "el-jobo-arbol-roof-guide",
+            "el-jobo-arbol-operator-listing",
+            "el-jobo-arbol-host-description"
+          ],
+          "notes": "Попросите фото въезда для машины и замерьте высоту палатки. Готовые тенты на деревьях бронируют отдельно. На карте отмечен посёлок Эль-Хобо, точку ворот запросите у хозяев.",
+          "price": {
+            "amount": 6000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "sarapiqui-campos-azules-rooftent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Campos Azules · место в саду у леса",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "sarapiqui-campos-azules-host-roof",
+            "sarapiqui-campos-community"
+          ],
+          "notes": "В объявлении отдельно перечислены палатки на крышах, питьевая вода и горячий душ. Гамаки, кухня и барбекю общие. Спросите про площадку для своей машины и утреннюю прогулку с биноклем."
+        }
+      ]
+    }
+  },
+  "las-trillizas-roofcamp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Las Trillizas · лужайка у ранчо",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "quiet",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "trillizas-camp-field",
+            "trillizas-explore-local",
+            "trillizas-municipal-catalog"
+          ],
+          "notes": "Душ и питание у входа, полевая публикация отмечает тишину и птиц. Согласуйте цену ночи, последний подъём, открытие тропы к каскадам и возможность ночного выхода в санузел.",
+          "price": {
+            "amount": 3000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "babsita-roof-estrella": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Babsita · места для машин у моря",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "designated",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view",
+            "kids"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "babsita-camping-direct",
+            "babsita-roof-camp-review",
+            "babsita-park4night-visit"
+          ],
+          "notes": "По данным путеводителя в лагере есть место для огня. Согласуйте, где именно находится очаг, кому он доступен и выдают ли дрова. Кухня и Wi-Fi включены. Прокат SUP спросите отдельно.",
+          "price": {
+            "amount": 10,
+            "currency": "USD",
+            "unit": "person-night",
+            "note": "На сайте лагеря для палаток и автодомов одинаковый тариф. Дети младше 7 лет бесплатно."
+          }
+        }
+      ]
+    }
+  },
+  "maria-cahuita-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "María · малая площадка около Плайя-Негра",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "quiet",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "maria-cahuita-roof-capacity",
+            "maria-cahuita-camper-local",
+            "maria-cahuita-camp-listing"
+          ],
+          "notes": "По оценке путеводителя поместятся примерно три машины с крышными палатками и пара обычных палаток. Для крупного прицепа тесно. Обсудите сторону лестницы и длину авто заранее.",
+          "price": {
+            "amount": 7000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "alouatta-cahuita-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Alouatta · лесная площадка у лоджа",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "alouatta-cahuita-roof-listed",
+            "alouatta-cahuita-car-camper",
+            "alouatta-cahuita-contact-map"
+          ],
+          "notes": "У хозяев стоянка для кемперов выделена отдельно. Уточните состояние съезда с Ruta 36, доступ к общей кухне, время работы душа и возможность совместить ночёвку с подвесными мостами.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "kaniki-gandoca-roof": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Kaniki · лужайка у семейной соды",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "high",
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "quiet"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "kaniki-gandoca-vehicle-camp",
+            "kaniki-gandoca-local-map"
+          ],
+          "notes": "Спросите, куда свернуть к лужайке и до какого часа можно заказать ужин. В описании отмечены тишина и короткая прогулка до берега. Правила освещения и посещения пляжа уточните на месте.",
+          "price": {
+            "amount": 5000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "selva-madre-rooftent-trout": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Selva Madre · площадка на вершине холма",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "selva-madre-roof-camp",
+            "selva-madre-local-contact",
+            "selva-madre-point-and-reviews"
+          ],
+          "notes": "Утром можно пройти вдоль ручья к каскадам. Спросите, открыт ли путь и входит ли посещение в ночной тариф. Для ночи в горах возьмите сухой тёплый слой и ветроустойчивый тент.",
+          "price": {
+            "amount": 6000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "palo-seco-roof-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Isla Palo Seco · лагерь у мангров",
+          "sleep": [
+            "roof",
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car",
+            "high"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-11",
+          "sources": [
+            "palo-seco-private-roof-camp",
+            "palo-seco-road-and-beach-report"
+          ],
+          "notes": "Один подъезд вдоль мангров и вид на закат. Согласуйте въезд и габариты, попросите участок в стороне от кокосовых пальм. На карте ориентир береговой дороги, запросите точку ворот.",
+          "price": {
+            "amount": 6000,
+            "unit": "person",
+            "currency": "CRC",
+            "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          }
+        }
+      ]
+    }
+  },
+  "lucha-camping": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "La Lucha · наземная палатка у озера",
+          "sleep": [
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [],
+          "amenities": [],
+          "checked": "2026-12-11",
+          "sources": [
+            "lucha-camp",
+            "lucha",
+            "lucha-lago-map-park"
+          ],
+          "notes": "Оператор публикует заезд с 09:00 до 17:00, выезд к 09:00 следующего дня. Для внутренней дороги нужен 4×4. Прежде чем планировать ночёвку на машине, получите подтверждение допуска на участок."
+        }
+      ]
+    }
+  }
+}

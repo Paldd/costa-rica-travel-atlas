@@ -5,7 +5,7 @@ import {
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
 import { resolveTripRoutes } from "../src/tripPlans.js";
-import { matchesWeekend, upcomingFriday, weekendCriteria } from "../src/weekend.js";
+import { matchesWeekend, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -118,6 +118,25 @@ assert(!matchesWeekend({ campsite: { pitches: separatePitches } }, roofAndFire))
 assert(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private" }] } }, roofAndFire));
 assert(find({ campSleep: "tent", campFire: "private", driveMax: "60" }).some(row => row.id === "atenas-prados-private-fire"));
 assert(!find({ campSleep: "roof", campFire: "private" }).some(row => row.id === "atenas-prados-private-fire"));
+const roofOptions = find({ campSleep: "roof" });
+assert(roofOptions.some(row => row.id === "monteverde-aquarius-rooftent"));
+assert(!roofOptions.some(row => row.id === "lucha-camping"));
+const designated = find({ campSleep: "roof", campFire: "designated" });
+assert(designated.some(row => row.id === "babsita-roof-estrella" && row.activities.includes("campfire")));
+assert(!designated.some(row => row.id === "junquillal"));
+assert(find({ campSleep: "roof", campFire: "prohibited" }).some(row => row.id === "junquillal"));
+const decemberTrip = records.find(row => row.id === "camino-guapinol-villanueva-36");
+assert(find({ date: "2026-12-19" }).includes(decemberTrip));
+assert(!find({ date: "2026-12-20" }).includes(decemberTrip));
+assert(find({ date: "2026-12-12" }).some(row => row.id === "camino-atirro-victoria-12"));
+assert.match(scheduleLabel(decemberTrip, null, new Date("2026-12-20T01:00:00Z")), /Старт · 19.12.2026/);
+assert.match(scheduleLabel(decemberTrip, null, new Date("2026-12-20T06:00:00Z")), /Прошедший выезд/);
+for (const [id, stops, tracks] of [["lindora-aquarius-monteverde-emtb-3", 5, 4], [decemberTrip.id, 3, 0]]) {
+  const row = records.find(item => item.id === id);
+  const file = createGpx(row.title, [{ title: row.title, line: atlas.lines[row.dossier.line], stops: row.dossier.stops }], atlas);
+  assert.equal((file.match(/<wpt /g) || []).length, stops, id);
+  assert.equal((file.match(/<trk>/g) || []).length, tracks, id);
+}
 const friday = weekendCriteria(new URLSearchParams({ kmMin: "15", kmMax: "20", date: "2026-12-11" }));
 assert.equal(upcomingFriday(new Date("2026-12-12T03:00:00Z")), "2026-12-11");
 assert(matchesWeekend({ distance: 15, schedule: { weekdays: [5] } }, friday));
