@@ -396,7 +396,11 @@
     "galleries": [
       "ebike-tronadora-field"
     ],
-    "line": "rio-chiquito-tronadora-ebike-section"
+    "line": "rio-chiquito-tronadora-ebike-section",
+    "profile": {
+      "gain": 1069,
+      "source": "ebike-tronadora-field"
+    }
   },
   "palmital-santa-elena-ebike-51": {
     "stops": [
@@ -450,7 +454,11 @@
     "track": "ebike-palmital-field",
     "galleries": [
       "ebike-palmital-field"
-    ]
+    ],
+    "profile": {
+      "gain": 1927,
+      "source": "ebike-palmital-field"
+    }
   },
   "dota-cedral-san-marcos-ebike-39": {
     "stops": [
@@ -527,7 +535,12 @@
     ],
     "galleries": [
       "dota-cedral-ebike-field"
-    ]
+    ],
+    "profile": {
+      "gain": 1672,
+      "source": "dota-cedral-ebike-field",
+      "shape": "loop"
+    }
   },
   "san-ramon-piedades-sur-ebike-49": {
     "stops": [

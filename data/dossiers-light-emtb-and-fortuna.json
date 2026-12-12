@@ -124,6 +124,9 @@
       "light-outlet-kenevo"
     ],
     "nearby": [
+      "brasil-mora-eolicas-bebedero-emtb-31",
+      "santa-ana-eolicas-corralar-emtb-28",
+      "escazu-ventolera-salitral-emtb-15",
       "puro-mtb-sabana-ebike-rental",
       "ciudad-colon-rodeo-ebike",
       "la-angelina-azul-ebike-7",
@@ -249,7 +252,12 @@
       "santa-ana-light-emtb",
       "piedras-negras-orotina-gravel-50"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 1719,
+      "source": "mora-puriscal-rider-61",
+      "shape": "loop"
+    }
   },
   "el-silencio-del-campo": {
     "stops": [

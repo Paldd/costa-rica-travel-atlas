@@ -80,6 +80,16 @@
           "dantas-owner",
           "dantas-ict"
         ]
+      },
+      {
+        "title": "Длина подхода и полных выходов",
+        "text": "Схема в этой карточке показывает только размеченную часть дороги в обе стороны. Приют считает 5,8 км от парка в одну сторону. Варианты с заходом на дополнительные тропы от парка дают 15,57 и 17,46 км. Для пробежки от клуба есть отдельная запись 16,25 км.",
+        "sources": [
+          "dantas-owner",
+          "dantas-2026",
+          "dantas-october-walk",
+          "dantas-run-from-uvita"
+        ]
       }
     ],
     "contacts": [
@@ -97,6 +107,8 @@
       }
     ],
     "nearby": [
+      "heredia-dantas-monte-17",
+      "heredia-castillo-dantas-trailrun-16",
       "monte-de-la-cruz",
       "bosque-hoja",
       "dantica-2026",
@@ -145,9 +157,23 @@
           "monte-muni",
           "dantas-ict"
         ]
+      },
+      {
+        "title": "Если машина остаётся у входа",
+        "text": "Муниципалитет указывает ежедневный режим 08:00–16:00, включая праздники. Для полного похода к Дантасу заранее уточните разрешение оставить машину и время выезда. Доступ в приют проверяется отдельно.",
+        "sources": [
+          "monte-cruz-municipio-precios",
+          "dantas-owner"
+        ]
       }
     ],
     "contacts": [
+      {
+        "name": "Paradero Turístico Monte de la Cruz",
+        "source": "monte-cruz-municipio-precios",
+        "note": "Спросите о стоянке на время похода и о часе закрытия ворот.",
+        "phone": "+506 2267 6401"
+      },
       {
         "name": "Муниципалитет Сан-Рафаэля",
         "source": "monte-muni",
@@ -155,6 +181,8 @@
       }
     ],
     "nearby": [
+      "heredia-dantas-monte-17",
+      "heredia-castillo-dantas-trailrun-16",
       "cerro-dantas-10",
       "bosque-hoja",
       "parque-este-forest-loop-25"

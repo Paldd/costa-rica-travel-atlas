@@ -6,10 +6,10 @@ import {
 } from "lucide-react";
 import {
   accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
-  lodging, mapsLink, nearbySearch, postTopics, regions, resolveRecordId, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
+  lodging, mapsLink, nearbySearch, postTopics, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
-  checkedOn, departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  checkedOn, departurePoints, driveDuration, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   upcomingFriday, weekendCriteria,
 } from "./weekend.js";
 import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
@@ -170,7 +170,12 @@ function NearbyControls({ row, query, setQuery, nearby }) {
 
 function SearchFilters({ query, setQuery, active, nearby }) {
   const [activityOpen, setActivityOpen] = useState(false);
-  const [detailsOpen, setDetailsOpen] = useState(() => secondaryFilters.some(filter => query.has(filter.key)));
+  const hasDetails = secondaryFilters.some(filter => query.has(filter.key))
+    || ["kmMin", "kmMax", "gainMin", "gainMax"].some(key => query.has(key));
+  const [detailsOpen, setDetailsOpen] = useState(hasDetails);
+  useEffect(() => {
+    if (hasDetails) setDetailsOpen(true);
+  }, [hasDetails]);
   const activityButton = useRef(null);
   const search = query.get("q") || "";
   const picked = chosenActivities(query);
@@ -207,7 +212,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     if (nearby && !values.driveMax) {
       for (const name of ["near", "point", "radius"]) if (query.has(name)) next.set(name, query.get(name));
     }
-    setDetailsOpen(false);
+    setDetailsOpen(next.has("kmMin"));
     setQuery(next);
   }
   function toggleAmenity(id) {
@@ -242,6 +247,8 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     {weekend.sleep === "roof" && !weekend.fire && <p className="weekend-hint">
       <a href="#expeditions?activity=rooftent">Поездки с палаткой на крыше</a>
       {" · "}<a href="#place/lindora-irazu-turrialba-roof-3">3 дня у Ирасу и Турриальбы</a>
+      {" · "}<a href="#place/lindora-castillo-rio-chiquito-3">3 дня от Ареналя до Монтеверде</a>
+      {" · "}<a href="#place/lindora-dominical-nauyaca-3">3 дня на южном побережье</a>
       {" · "}<a href="#place/lindora-arenal-three-farms-4">4 дня у Ареналя</a>
       {" · "}<a href="#place/lindora-grecia-miramar-monteverde-roof-5">5 дней через Гресию и Монтеверде</a>
       {" · "}<a href="#place/lindora-overland-two-coasts-21">21 день между двумя побережьями</a>
@@ -329,7 +336,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     </details>
     <div className="filter-subrow">
       <details className="extra-filters" open={detailsOpen} onToggle={event => setDetailsOpen(event.currentTarget.open)}>
-        <summary>{distanceLabel} · Ночёвка, карта и материалы <ChevronDown size={14} aria-hidden="true" /></summary>
+        <summary>{distanceLabel} · Набор высоты, ночёвка и карта <ChevronDown size={14} aria-hidden="true" /></summary>
         <div className="distance-filters">
           <label className="weekend-number">Длина от, км
             <input type="number" min="0" step="any" inputMode="decimal" value={query.get("kmMin") || ""}
@@ -339,12 +346,23 @@ function SearchFilters({ query, setQuery, active, nearby }) {
             <input type="number" min="0" step="any" inputMode="decimal" value={query.get("kmMax") || ""}
               onChange={event => change("kmMax", event.target.value)} />
           </label>
+          <label className="weekend-number">Набор от, м
+            <input type="number" min="0" step="1" inputMode="numeric" value={query.get("gainMin") || ""}
+              onChange={event => change("gainMin", event.target.value)} />
+          </label>
+          <label className="weekend-number">Набор до, м
+            <input type="number" min="0" step="1" inputMode="numeric" value={query.get("gainMax") || ""}
+              onChange={event => change("gainMax", event.target.value)} />
+          </label>
+          {weekend.gainMin !== null && weekend.gainMax !== null && weekend.gainMin > weekend.gainMax &&
+            <p className="weekend-hint" role="status">Минимальный набор больше максимального.</p>}
           {weekend.kmMin !== null && weekend.kmMax !== null && weekend.kmMin > weekend.kmMax &&
             <p className="weekend-hint" role="status">Минимальная длина больше максимальной.</p>}
         </div>
         <div>
           {secondaryFilters.map(filter => <SelectFilter key={filter.key} filter={filter} query={query} change={change} />)}
         </div>
+        <p className="weekend-hint">При выборе набора высоты или формы маршрута остаются только треки с этими данными.</p>
       </details>
       {active && <button className="quiet-button" type="button" onClick={() => setQuery(new URLSearchParams())}><X size={15} aria-hidden="true" /> Сбросить фильтры</button>}
     </div>
@@ -389,6 +407,10 @@ function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway }) {
         <span><Clock3 size={15} aria-hidden="true" />{durationLabel(row.days)}
           {Number.isFinite(row.distance) && <> · {String(row.distance).replace(".", ",")} км</>}
         </span>
+        {row.dossier?.profile && <span className="profile-badge">
+          ↑ {row.dossier.profile.gain.toLocaleString("ru-RU")} м
+          {row.dossier.profile.shape && <> · {routeShapes[row.dossier.profile.shape]}</>}
+        </span>}
       </div>
       <p>{row.summary}</p>
       <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} pitch={matchingPitches(row, weekend)[0]} />
@@ -567,6 +589,21 @@ function RouteReports({ row, sources }) {
   </section>;
 }
 
+function TrailProfile({ profile, source }) {
+  const items = [
+    ["Набор высоты", profile.gain.toLocaleString("ru-RU") + " м"],
+    ["Спуск", Number.isFinite(profile.drop) && profile.drop.toLocaleString("ru-RU") + " м"],
+    ["Маршрут", routeShapes[profile.shape]],
+    ["Время автора с паузами", profile.minutes && driveDuration(profile.minutes)],
+  ];
+  return <section className="trail-profile" aria-label="Характеристики трека">
+    <dl>{items.filter(([, value]) => value).map(([label, value]) =>
+      <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    {profile.terrain && <p>{profile.terrain}</p>}
+    <External href={source.url}>{source.title}</External>
+  </section>;
+}
+
 function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTemplate }) {
   const [failedPhoto, setFailedPhoto] = useState(null);
   const query = new URLSearchParams(route.filters);
@@ -616,6 +653,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         <div><dt>{label}</dt><dd>{value}</dd></div>
       </div>)}
     </dl>
+    {dossier?.profile && <TrailProfile profile={dossier.profile} source={atlas.sources[dossier.profile.source]} />}
     {Boolean(dossier?.stops.length) && <Suspense fallback={<p role="status">Загружаем карту…</p>}>
       <RouteMap key={row.id} record={row} stops={dossier.stops} track={atlas.sources[dossier.track]} line={line}
         lines={atlas.lines} sources={atlas.sources} connectStops={dossier.connectStops}

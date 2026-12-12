@@ -110,6 +110,33 @@ for (const row of records) {
 }
 
 const find = (query, view = "catalog", saves = new Set()) => visibleRecords(records, new URLSearchParams(query), view, saves);
+const picoLoopId = "bebedero-ventolera-pico-blanco-16";
+const picoShape = { activity: "hiking", driveMax: 60, kmMin: 15, kmMax: 20, shape: "loop" };
+assert(find({ ...picoShape, gainMin: 782, gainMax: 782 }).some(row => row.id === picoLoopId));
+assert(!find({ ...picoShape, gainMax: 781 }).some(row => row.id === picoLoopId));
+assert(!find({ ...picoShape, shape: "oneway" }).some(row => row.id === picoLoopId));
+assert(find({ gainMin: 0 }).every(row => Number.isFinite(row.dossier.profile?.gain)));
+assert(find({ gainMax: 900 }).every(row => row.dossier.profile?.gain <= 900));
+assert.equal(find({ gainMin: 1000, gainMax: 900 }).length, 0);
+assert.equal(find({ gainMin: "bad", gainMax: -1 }).length, records.length);
+assert(find({ ...picoShape, shape: "return", gainMax: 648 }).some(row => row.id === "heredia-dantas-monte-17"));
+assert(find({ activity: "ebike", shape: "loop", kmMin: 30, kmMax: 32, driveMax: 60 })
+  .some(row => row.id === "brasil-mora-eolicas-bebedero-emtb-31"));
+assert(find({ activity: "ebike", gainMin: 1800 }).some(row => row.id === "santa-ana-eolicas-corralar-emtb-28"));
+assert(find({ country: "ni", region: "leon", activity: "sandboarding", transport: "noCar" })
+  .some(row => row.id === "liberia-leon-cerro-negro-4"));
+const escazuTracks = atlas.lines["escazu-network-municipal"];
+assert(escazuTracks.network && escazuTracks.stages.length === 18);
+assert(escazuTracks.stages.every(id => atlas.lines[id].points.length === 2));
+const arenalChoices = atlas.lines["arenal-monteverde-road-options"];
+assert(arenalChoices.alternatives && arenalChoices.stages.length === 2);
+for (const id of arenalChoices.stages) {
+  assert.equal(atlas.lines[id].points[0], "fortuna-park");
+  assert.equal(atlas.lines[id].points.at(-1), "st-elena");
+}
+const arenalToForest = records.find(row => row.id === "lindora-castillo-rio-chiquito-3");
+assert.deepEqual(arenalToForest.stages.map(item => item.segments.length), [2, 2, 1]);
+assert.equal(arenalToForest.distance, 356.9);
 const alpineLoop = "lindora-grecia-miramar-monteverde-roof-5";
 const baseQuery = { near: alpineLoop, point: "santamaria-night-park", radius: "5" };
 const nearMonteverde = nearbySearch(records, new URLSearchParams(baseQuery));

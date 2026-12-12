@@ -735,7 +735,12 @@
       "vueltas-lodge-camp-dota"
     ],
     "track": "copey-cumbres-walk-aug-2026",
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 528,
+      "source": "copey-cumbres-walk-aug-2026",
+      "shape": "loop"
+    }
   },
   "copey-geminids-2026-night": {
     "stops": [

@@ -155,7 +155,13 @@
       "coronado-finca-el-iral"
     ],
     "track": "iral-run-circuit-15",
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 923,
+      "source": "iral-run-circuit-15",
+      "shape": "loop",
+      "minutes": 218
+    }
   },
   "palmichal-nacientes-ecolodge": {
     "stops": [
@@ -365,11 +371,21 @@
       "escazu-palmichal-gps-2023"
     ],
     "nearby": [
+      "escazu-network-municipal",
+      "bebedero-ventolera-pico-blanco-16",
+      "bebedero-bandera-san-antonio-16",
       "palmichal-nacientes-ecolodge",
       "palmichal-nacientes-guided-18"
     ],
     "track": "escazu-palmichal-gps-2023",
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 1358,
+      "source": "escazu-palmichal-gps-2023",
+      "shape": "oneway",
+      "minutes": 502,
+      "drop": 1770
+    }
   },
   "palmichal-finca-paraje-bendicion": {
     "stops": [

@@ -11,6 +11,7 @@ export const regions = {
   mountains: "Южные горы",
   south: "Южный Тихий океан",
   caribbean: "Карибское побережье",
+  leon: "Леон и вулкан Серро-Негро",
   ometepe: "Ометепе и озеро Кокиболька",
   "rivas-coast": "Ривас и побережье Сан-Хуан-дель-Сур",
   "rio-san-juan": "Рио-Сан-Хуан и Солентинаме",
@@ -20,6 +21,7 @@ export const regions = {
 };
 
 export const activities = {
+  sandboarding: "Сэндбординг",
   hiking: "Пешие тропы", "hanging-bridges": "Подвесные мосты", summit: "Восхождения", trailrun: "Трейлраннинг",
   mtb: "MTB", cycling: "Велопрогулки", "road-bike": "Шоссейный велосипед",
   gravel: "Гравийный велосипед", ebike: "Электровелосипед", camping: "Палаточный кемпинг",
@@ -80,7 +82,7 @@ export const lodging = {
 };
 
 export const kinds = {
-  trail: "Маршрут", place: "Место", trip: "Экспедиция", event: "Спортивное событие",
+  trail: "Маршрут", place: "Место", trip: "Экспедиция", event: "Событие",
 };
 
 export const durations = {
@@ -108,7 +110,12 @@ export const filters = [
   { key: "level", label: "Сложность", options: difficulty },
 ];
 
+export const routeShapes = {
+  loop: "Кольцевой", return: "Туда и обратно", oneway: "В одну сторону",
+};
+
 export const secondaryFilters = [
+  { key: "shape", label: "Форма маршрута", options: routeShapes },
   { key: "km", label: "Расстояние", options: distances },
   { key: "sleep", label: "Ночёвка", options: lodging },
   { key: "kind", label: "Вид записи", options: kinds },
@@ -209,6 +216,7 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
   const kind = filters.get("kind");
   const detail = filters.get("detail");
   const material = filters.get("material");
+  const shape = filters.get("shape");
   const km = distanceLimits[filters.get("km")];
   const weekend = weekendCriteria(filters);
   const results = records.filter(record => {
@@ -231,6 +239,7 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
     if (detail === "route-map" && record.dossier?.trackKind !== "map") return false;
     if (!hasMaterial(record, material)) return false;
     if (km && (record.distance === null || record.distance < km[0] || record.distance >= km[1])) return false;
+    if (shape && record.dossier?.profile?.shape !== shape) return false;
     if (!matchesWeekend(record, weekend)) return false;
     if (!tokens.length) return true;
     const searchable = searchText(record);

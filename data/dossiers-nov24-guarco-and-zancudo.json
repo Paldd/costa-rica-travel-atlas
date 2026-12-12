@@ -128,7 +128,13 @@
       "guarco-millar-camino-2",
       "palo-verde-cerro-alto"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 1623,
+      "source": "guarco-estrella-hike-2428",
+      "shape": "loop",
+      "minutes": 441
+    }
   },
   "guarco-piedra-luchita-mtb-59": {
     "stops": [
@@ -206,7 +212,12 @@
       "guarco-la-estrella-luchita-hike-24",
       "guarco-roof-emtb-trout-2"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 2245,
+      "source": "guarco-piedra-mtb-5912",
+      "shape": "loop"
+    }
   },
   "zancudo-coto-sabalo-mangrove-kayak": {
     "stops": [

@@ -526,21 +526,36 @@
     ],
     "sections": [
       {
-        "title": "Пешком 2,7 км в одну сторону",
-        "text": "Основной отрезок идёт вниз от кассы к каскадам. Запас на подъём обратно больше, чем на спуск. Доехать по территории можно с трансфером оператора. Подтвердите режим последнего билета, покрытие и подъём для детей. Линия на карте покрывает 1,9 км восточного подхода. Порядок выхода от офиса и состояние троп уточняйте у сотрудников.",
+        "title": "Два варианта в Nature Park",
+        "text": "В пакете Enjoy the Walk за $33 на человека посетитель идёт 2,7 км вниз, около 45 минут, а от ранчо поднимается на транспорте парка. Enjoy the Ride за $38 включает обе поездки. От ранчо до водопада остаётся примерно 10 минут пешком. Гражданам и резидентам парк предлагает проверить местный тариф через WhatsApp.",
         "sources": [
           "nauyaca-nature-visitor",
-          "nauyaca-independent",
+          "nauyaca",
+          "nature-park-local-wa"
+        ]
+      },
+      {
+        "title": "Через Тинамастес без крутого подъезда",
+        "text": "Из Доминикаля держитесь трассы 243 до указателей Nature Park в Тинамастесе. Затем около 12 минут по грунту через Сан-Сальвадор. Из Увиты дорога через Доминикаль указана парком как вариант без обязательного 4×4. Срезки через Escaleras и San Josecito требуют подходящего внедорожника.",
+        "sources": [
+          "nauyaca-nature-visitor"
+        ]
+      },
+      {
+        "title": "Окно посещения",
+        "text": "Подробная инструкция парка указывает продажу последнего билета в 14:30 и обратный транспорт от ранчо до 16:00. Офис открыт с 07:30 до 16:30. Уточните последний рейс в день поездки. Линия на карте показывает часть пешего подхода, около 1,9 км.",
+        "sources": [
+          "nauyaca-nature-visitor",
           "nauyaca-nature-east-osm-nov23"
         ]
       },
       {
-        "title": "Подъезд через San Salvador",
-        "text": "Оператор даёт два подхода по дороге из Доминикаля и Увиты. Ориентиры при подъезде из Увиты — поворот на San Josecito и Café Don Emilio. Для покупки входа выбирайте кассу Nature Park; у Don Lulo свой отдельный вход.",
+        "title": "Групповой выезд 20 декабря",
+        "text": "Hiking y Aventura Costa Rica упоминает 20 декабря в анонсе Науяки. Вход и год в подписи не названы. Спросите, где встречается группа, сколько километров придётся пройти и включён ли обратный транспорт. Перед покупкой билета сверьте название оператора с подтверждением.",
         "sources": [
-          "nauyaca-nature-visitor",
+          "ig-depth-dfgxl8ydyqb",
           "nauyaca-don-lulo-hike",
-          "nauyaca-independent"
+          "nauyaca-nature-visitor"
         ]
       }
     ],
@@ -552,10 +567,19 @@
         "phone": "+506 8771 4222",
         "email": "info@nauyacawaterfall.com",
         "url": "https://www.nauyacawaterfall.com/contacto/?lang=es"
+      },
+      {
+        "name": "Hiking y Aventura Costa Rica",
+        "source": "ig-depth-dfgxl8ydyqb",
+        "note": "Запросить конкретный вход, дату и состав групповой программы через аккаунт организатора.",
+        "url": "https://www.instagram.com/hikingtourscr/"
       }
     ],
     "nearby": [
+      "lindora-dominical-nauyaca-3",
       "nauyaca-don-lulo",
+      "nauyaca-office-11",
+      "dominical-coco-beach-roof",
       "dominical-surf",
       "marino-ballena",
       "diamante-baru-day",
@@ -566,6 +590,11 @@
   },
   "nauyaca-don-lulo": {
     "stops": [
+      {
+        "point": "nauyaca-ticket-office-k",
+        "role": "Купить билет до спуска",
+        "note": "Начните здесь. К нижней парковке направляйтесь по инструкции сотрудника. У Nature Park своя касса со стороны Сан-Сальвадора."
+      },
       {
         "point": "nauyaca-lulo-parking",
         "role": "Нижняя стоянка Don Lulo",
@@ -593,6 +622,20 @@
       }
     ],
     "sections": [
+      {
+        "title": "Билет и изменения в 2027 году",
+        "text": "До конца 2026 года пеший билет стоит $10 для иностранца и ₡3 500 для граждан и резидентов с удостоверением. На 2027 год объявлено $15 и ₡4 000 для граждан. Резидентам стоит уточнить ставку 2027 года отдельно. Парковка у доезда стоит $5 или ₡2 500 за автомобиль.",
+        "sources": [
+          "nauyaca-don-lulo-hike"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Для пешего посещения оператор указывает вход с 07:00, в воскресенье с 08:00. Последний вход в 14:00, выход от каскадов до 15:30. При неблагоприятной погоде проход могут закрыть. С животными нельзя. Обратная поездка на 4×4 за $13 наличными зависит от свободных мест.",
+        "sources": [
+          "nauyaca-don-lulo-hike"
+        ]
+      },
       {
         "title": "Около 7 км туда и обратно от нижней парковки",
         "text": "Don Lulo публикует 3,5 км от стоянки до водопада в одну сторону. Наземную часть до стоянки сверяйте с кассой. Возвращение на машине бывает доступно по остаточным местам, так что планируйте силы на пеший обратный путь. В GPX 3,4 км от нанесённой точки рядом со стоянкой до береговой тропы. От кассы без машины оператор указывает 11 км туда и обратно. У нижней парковки есть туалеты и раздевалки.",
@@ -622,7 +665,11 @@
       }
     ],
     "nearby": [
+      "lindora-manuel-antonio-villa-4",
+      "lindora-dominical-nauyaca-3",
+      "nauyaca-office-11",
       "nauyaca-nature",
+      "dominical-coco-beach-roof",
       "dominical-surf"
     ],
     "track": "nauyaca-don-lulo-hike",
@@ -697,6 +744,7 @@
       }
     ],
     "nearby": [
+      "lindora-dominical-nauyaca-3",
       "nauyaca-don-lulo",
       "nauyaca-nature",
       "marino-ballena",
@@ -2520,6 +2568,14 @@
           "fb-selvatura-618-dec11j",
           "salva"
         ]
+      },
+      {
+        "title": "Из центральной долины без машины",
+        "text": "У Costa Rica Mochilera есть анонс Монтеверде с восемью мостами и посадкой в Сан-Хосе, Эредии или Алахуэле. В посте от 10 декабря перечислены 19 и 25 декабря, 16, 17, 30 и 31 января. Восемь мостов есть у Selvatura, но название парка и год в анонсе отсутствуют. До брони запросите название парка и время обратной посадки.",
+        "sources": [
+          "fb-mochilera-bridges-dec11k",
+          "selvatura-family-faq"
+        ]
       }
     ],
     "contacts": [
@@ -2530,9 +2586,20 @@
         "phone": "+506 4001 7895",
         "whatsapp": "https://wa.me/50640017895",
         "email": "info@selvatura.com"
+      },
+      {
+        "name": "Costa Rica Mochilera",
+        "source": "fb-mochilera-bridges-dec11k",
+        "note": "Сверьте дату отправления, город посадки, название парка и состав билета.",
+        "phone": "+506 7008 8044",
+        "whatsapp": "https://wa.me/50670088044",
+        "email": "costaricamochilera@gmail.com",
+        "url": "https://www.facebook.com/people/Costa-Rica-Mochilera/100070543098281/"
       }
     ],
     "nearby": [
+      "lindora-castillo-rio-chiquito-3",
+      "poco-a-poco-monteverde-family",
       "monteverde-santamaria-night-rooftent",
       "lindora-grecia-miramar-monteverde-roof-5",
       "treetopia",
@@ -2543,6 +2610,9 @@
     "galleries": [
       "fb-selvatura-618-dec11j",
       "fb-selvatura-272-dec11i"
+    ],
+    "videos": [
+      "fb-mochilera-bridges-dec11k"
     ]
   },
   "treetopia": {
@@ -2762,6 +2832,7 @@
       }
     ],
     "nearby": [
+      "lindora-dominical-nauyaca-3",
       "lindora-posada-savegre-ocean-3",
       "jaco-surf",
       "vista-suenos",
@@ -3099,6 +3170,8 @@
       }
     ],
     "nearby": [
+      "lindora-manuel-antonio-villa-4",
+      "manuel-antonio-tree-house-family",
       "manuel-antonio-shana-family-biesanz",
       "quepos-catamaran",
       "carara",

@@ -35,7 +35,7 @@ RECORD_FIELDS = (
 LIST_FIELDS = ("activities", "audience", "access", "sleep", "sources")
 REGIONS = {
     "central", "north", "guanacaste", "nicoya", "centralpac", "mountains", "south", "caribbean",
-    "ometepe", "rivas-coast", "rio-san-juan", "chiriqui-coast", "chiriqui-highlands", "bocas",
+    "ometepe", "leon", "rivas-coast", "rio-san-juan", "chiriqui-coast", "chiriqui-highlands", "bocas",
 }
 
 
@@ -635,6 +635,20 @@ def main():
         for key, dossier in json.loads(path.read_text()).items():
             if key in dossiers:
                 raise ValueError(f"Duplicate dossier for {key}")
+            if "profile" in dossier:
+                profile = dossier["profile"]
+                valid_numbers = all(
+                    type(profile[name]) is int and profile[name] >= (1 if name == "minutes" else 0)
+                    for name in ("gain", "drop", "minutes") if name in profile
+                )
+                if (
+                    not valid_numbers or "gain" not in profile
+                    or profile.get("source") not in sources_by_id
+                    or profile["source"] != dossier.get("track")
+                    or ("shape" in profile and profile["shape"] not in {"loop", "return", "oneway"})
+                    or ("terrain" in profile and not profile["terrain"].strip())
+                ):
+                    raise ValueError(f"Invalid trail profile for {key}")
             if "accessNotice" in dossier:
                 access = dossier["accessNotice"]
                 if not (access["title"].strip() and access["text"].strip() and access["sources"]

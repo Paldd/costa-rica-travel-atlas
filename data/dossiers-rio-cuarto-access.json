@@ -86,7 +86,11 @@
       "laguna-hule-trail",
       "rio-cuarto-hule-2"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 205,
+      "source": "manantiales-35-hike-track"
+    }
   },
   "rio-cuarto-manantiales-camp": {
     "stops": [

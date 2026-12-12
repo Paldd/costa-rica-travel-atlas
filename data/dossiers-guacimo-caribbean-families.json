@@ -115,7 +115,13 @@
       "pocora-dos-novillos-guided-falls",
       "suerre-pozas-guacimo-mtb-9"
     ],
-    "track": "chindama-2026-acosta-track"
+    "track": "chindama-2026-acosta-track",
+    "profile": {
+      "gain": 453,
+      "source": "chindama-2026-acosta-track",
+      "shape": "return",
+      "minutes": 467
+    }
   },
   "suerre-pozas-guacimo-camp-4x4": {
     "stops": [
@@ -263,7 +269,12 @@
       "suerre-pozas-guacimo-hike-17"
     ],
     "track": "suerre-pozas-mtb-field-2026",
-    "line": "suerre-escuela-pozas-road-osm"
+    "line": "suerre-escuela-pozas-road-osm",
+    "profile": {
+      "gain": 501,
+      "source": "suerre-pozas-mtb-field-2026",
+      "shape": "oneway"
+    }
   },
   "penshurt-aviarios-buttercup-canoe": {
     "stops": [
@@ -628,6 +639,12 @@
       "suerre-pozas-guacimo-camp-4x4",
       "suerre-pozas-guacimo-mtb-9",
       "guacimo-caribe-camp-canoe-3"
-    ]
+    ],
+    "profile": {
+      "gain": 488,
+      "source": "suerre-pozas-hike-field-2026",
+      "shape": "loop",
+      "minutes": 379
+    }
   }
 }

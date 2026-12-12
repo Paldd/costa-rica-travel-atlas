@@ -544,7 +544,12 @@
       "lucha-walk",
       "mosqueritos-dota-short-trail"
     ],
-    "track": "mosqueritos-hernandez-track"
+    "track": "mosqueritos-hernandez-track",
+    "profile": {
+      "gain": 213,
+      "source": "mosqueritos-hernandez-track",
+      "shape": "loop"
+    }
   },
   "mosqueritos-dota-short-trail": {
     "stops": [

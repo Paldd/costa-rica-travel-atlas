@@ -684,7 +684,11 @@
       "mora-ermitas-etapa-2",
       "mora-ermitas-5-days"
     ],
-    "track": "mora-ermita-1-gps"
+    "track": "mora-ermita-1-gps",
+    "profile": {
+      "gain": 539,
+      "source": "mora-ermita-1-gps"
+    }
   },
   "mora-ermitas-etapa-2": {
     "stops": [
@@ -809,7 +813,11 @@
       "mora-ermitas-etapa-4",
       "mora-ermitas-5-days"
     ],
-    "track": "mora-ermita-3-gps"
+    "track": "mora-ermita-3-gps",
+    "profile": {
+      "gain": 504,
+      "source": "mora-ermita-3-gps"
+    }
   },
   "mora-ermitas-etapa-4": {
     "stops": [

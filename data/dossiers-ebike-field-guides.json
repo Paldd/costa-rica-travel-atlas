@@ -190,7 +190,12 @@
     "track": "ebike-esparza-diablo-community",
     "galleries": [
       "ebike-esparza-diablo-community"
-    ]
+    ],
+    "profile": {
+      "gain": 1840,
+      "source": "ebike-esparza-diablo-community",
+      "shape": "oneway"
+    }
   },
   "hacienda-vieja-san-mateo-ebike-40": {
     "stops": [
@@ -323,7 +328,11 @@
     ],
     "videos": [
       "chayote-quelites-film"
-    ]
+    ],
+    "profile": {
+      "gain": 1670,
+      "source": "ebike-naranjo-atenas-community"
+    }
   },
   "nosara-ostional-pachamama-guided-ebike": {
     "stops": [

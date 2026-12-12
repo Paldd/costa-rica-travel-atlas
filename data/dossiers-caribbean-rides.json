@@ -295,7 +295,12 @@
       "caribe-cabecar-emtb-rider-video"
     ],
     "connectStops": false,
-    "track": "caribe-pera-xavier-gravel-2021"
+    "track": "caribe-pera-xavier-gravel-2021",
+    "profile": {
+      "gain": 907,
+      "source": "caribe-pera-xavier-gravel-2021",
+      "shape": "loop"
+    }
   },
   "ride-del-caribe-2027-ebike": {
     "stops": [

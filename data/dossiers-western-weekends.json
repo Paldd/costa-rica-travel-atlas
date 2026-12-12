@@ -277,7 +277,12 @@
       "barva-paso-llano-birri-cycle"
     ],
     "track": "barva-ap-mtb-loop-report",
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 181,
+      "source": "barva-ap-mtb-loop-report",
+      "shape": "loop"
+    }
   },
   "turrubares-hisopa-local-camp-mtb": {
     "stops": [

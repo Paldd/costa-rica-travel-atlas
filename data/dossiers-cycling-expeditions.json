@@ -261,7 +261,12 @@
       "sarapiqui-jungle-kayak-10"
     ],
     "track": "sarapiqui-tirimbina-mtb-ride",
-    "connectStops": false
+    "connectStops": false,
+    "profile": {
+      "gain": 549,
+      "source": "sarapiqui-tirimbina-mtb-ride",
+      "shape": "loop"
+    }
   },
   "gfaa-cartago-sarapiqui-155-2027": {
     "stops": [

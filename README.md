@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Тренировки и маршруты с ночёвкой
+
+[Походы на 15–20 км в пределах часа от Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&sort=drive) можно сузить до [кольцевых с набором до 800 м](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&shape=loop&gainMax=800). Время в дороге рассчитано без пробок. Для каждого выхода проверьте доступ и прогноз. На [карте Эскасу](https://paldd.github.io/costa-rica-travel-atlas/#place/escazu-network-municipal) по отдельности показываются 18 участков из файла муниципалитета. Доступна ссылка на полный исходный GPX.
+
+[Горные маршруты на e-bike с набором от 1 000 м](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=ebike&gainMin=1000&sort=drive) включают архивные треки. Проверяйте режим доступа к частным участкам на дату поездки. Время автора может включать длительные остановки.
+
+Для поездки с палаткой на крыше сравните [три дня от Ареналя до Монтеверде](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-castillo-rio-chiquito-3) и [две ночи в Доминикале](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-dominical-nauyaca-3). На отдельной [схеме дорог](https://paldd.github.io/costa-rica-travel-atlas/#place/arenal-monteverde-road-options) можно выбрать берег озера и скачать линию только этого переезда. Ещё два варианта на четыре дня — [семейный дом и катамаран в Кепосе](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-manuel-antonio-villa-4) и [Леон без своей машины](https://paldd.github.io/costa-rica-travel-atlas/#place/liberia-leon-cerro-negro-4).
+
 ## Поиск вокруг остановки
 
 Под картой любой карточки выберите остановку и радиус 5, 10, 25 или 50 км. Нажмите «Найти рядом». В каталоге можно добавить условия для стоянки, выбрать вид спорта и переключиться на карту. Радиус считается по прямой до первой метки каждой другой карточки. Для лагеря такой меткой иногда служит посёлок или поворот с шоссе. Фактический подъезд проверяйте в описании.

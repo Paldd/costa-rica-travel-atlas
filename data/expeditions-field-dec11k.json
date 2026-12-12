@@ -1,0 +1,563 @@
+[
+  {
+    "id": "leon-cerro-negro-board",
+    "kind": "trail",
+    "region": "leon",
+    "countries": [
+      "ni"
+    ],
+    "title": "Серро-Негро · подъём и спуск на доске от 16 лет",
+    "native": "Cerro Negro · León · Bigfoot Volcano Boarding Day Tour · Nicaragua",
+    "level": "hard",
+    "days": 0.5,
+    "activities": [
+      "hiking",
+      "volcano",
+      "sandboarding",
+      "summit",
+      "views"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo",
+      "family-teen"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "day"
+    ],
+    "sources": [
+      "intur-cerro-negro",
+      "ineter-cerro-negro",
+      "bigfoot-cerro-day",
+      "leon-cerro-pin",
+      "leon-cathedral-map"
+    ],
+    "summary": "Сначала подъём с гидом по чёрному вулканическому склону в окрестностях Леона. На обратном пути можно спуститься на специальной доске. Для поездки из Коста-Рики оставьте ночь в Леоне до старта.",
+    "plan": "Дневной тур начинается в 08:00. На подъём оператор отводит от 45 минут до часа. Возвращение около 13:00 к Bigfoot. Если доска не нужна, заранее согласуйте с гидом пеший вариант.",
+    "conditions": "Потребуются закрытые ботинки, минимум литр воды на человека, защита от солнца и репеллент. Возьмите смену одежды. Бронирование проверьте накануне, особенно с подростками.",
+    "distance": null
+  },
+  {
+    "id": "liberia-leon-cerro-negro-4",
+    "kind": "trip",
+    "region": "guanacaste",
+    "countries": [
+      "cr",
+      "ni"
+    ],
+    "regions": [
+      "rivas-coast",
+      "leon"
+    ],
+    "title": "Из Либерии в Леон · океан, старый город и чёрный вулкан",
+    "native": "Liberia · Peñas Blancas · San Juan del Sur · León · Cerro Negro · Nicaragua",
+    "level": "hard",
+    "days": 4,
+    "activities": [
+      "border",
+      "beach",
+      "history",
+      "hiking",
+      "volcano",
+      "sandboarding"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo",
+      "family-teen"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "frontier-interbus-cr-ni",
+      "frontier-ni-tourist-req",
+      "frontier-ni-land-vehicle",
+      "los-chamos-sjds-leon",
+      "volcanonic-penas",
+      "bigfoot-cerro-day",
+      "leon-heritage-intur",
+      "intur-cerro-negro",
+      "ict-cr-reentry",
+      "publisher-site-conocedores",
+      "conocedores-agenda-calendar",
+      "fb-conocedores-december-calendar-dec11k",
+      "fb-conocedores-ny-dec11d",
+      "ig-conocedores-nicaragua-dec11d"
+    ],
+    "summary": "Четыре дня без своей машины. Одна ночь на побережье, две в Леоне. Главный выход с гидом на Серро-Негро. Самостоятельная программа по рейсам нескольких перевозчиков.",
+    "plan": "Сначала подтвердите документы и транспорт с обеих сторон границы. Затем забронируйте дневное восхождение и гостиницы с возможностью отмены. Отдельно проверьте допустимый возраст на спуске.",
+    "conditions": "У перевозчиков разные тарифы и правила. В заложенные четыре дня не входит доезд от Сан-Хосе до Либерии. Ограниченный график границы или отмена рейса могут потребовать ещё одну ночь.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Либерия → Пеньяс-Бланкас → Сан-Хуан-дель-Сур",
+        "note": "Заранее согласуйте с Interbus место в Либерии, сопровождение на двух сторонах границы и адрес ночёвки. После заселения пройдитесь по бухте. Не привязывайте вечер к последнему экскурсионному рейсу.",
+        "stops": [],
+        "points": [
+          "liberia-cycle-tour-start",
+          "frontier-penas-cr",
+          "frontier-penas-ni",
+          "frontier-san-juan-del-sur"
+        ],
+        "sources": [
+          "frontier-interbus-cr-ni",
+          "frontier-ni-tourist-req",
+          "frontier-ni-land-vehicle"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "С побережья в колониальный Леон",
+        "note": "У Los Chamos указан прямой утренний трансфер около 09:00, примерно четыре часа, $35 за человека. Подтвердите багаж и высадку. После обеда оставьте время на центр и собор, где похоронен Рубен Дарио. Уточните утренний сбор на вулкан.",
+        "stops": [],
+        "points": [
+          "frontier-san-juan-del-sur",
+          "leon-basilica"
+        ],
+        "sources": [
+          "los-chamos-sjds-leon",
+          "leon-heritage-intur",
+          "bigfoot-cerro-day"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Серро-Негро и вторая ночь в Леоне",
+        "note": "Утром заберёт гид, возвращение к Bigfoot около 13:00. Возьмите закрытую обувь и сменную одежду. Остаток дня оставьте на отдых и подготовку обратной дороги. При отмене замените вулкан прогулкой по центру.",
+        "stops": [
+          "leon-cerro-negro-board"
+        ],
+        "points": [
+          "leon-basilica",
+          "cerro-negro-near-leon"
+        ],
+        "sources": [
+          "bigfoot-cerro-day",
+          "intur-cerro-negro",
+          "leon-heritage-intur"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Леон → Пеньяс-Бланкас → Либерия",
+        "note": "Закажите ранний выезд из Леона. До границы у Volcano около четырёх часов, от $190 на 1–4 пассажиров. Уточните итог за автомобиль. Согласуйте отдельный транспорт после контроля, оставьте запас для перехода и не ставьте в этот день вылет.",
+        "stops": [],
+        "points": [
+          "leon-basilica",
+          "frontier-penas-ni",
+          "frontier-penas-cr",
+          "liberia-cycle-tour-start"
+        ],
+        "sources": [
+          "volcanonic-penas",
+          "frontier-ni-land-vehicle",
+          "ict-cr-reentry",
+          "frontier-interbus-cr-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-castillo-rio-chiquito-3",
+    "kind": "trip",
+    "region": "north",
+    "title": "Ареналь и Монтеверде · две ночи на крыше",
+    "native": "Lindora · La Fortuna · El Castillo · El Millón · Río Chiquito · Santamaría · Selvatura",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "offroad",
+      "forest",
+      "lake",
+      "volcano",
+      "hiking",
+      "hanging-bridges",
+      "wildlife",
+      "views"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof"
+    ],
+    "sources": [
+      "el-castillo-camp-host-listing",
+      "el-millon-camp-approach-osm-nov23",
+      "mirador-castillo-camp-guide-f",
+      "drive-osrm-fossgis",
+      "mopt-el-castillo-bridge",
+      "scdigital-puente-el-castillo",
+      "tvn14-mopt-castillo",
+      "santamaria-chamber-night-monteverde",
+      "santamaria-rtt-park4night",
+      "selvatura-bridges-map",
+      "selvatura-family-faq",
+      "poco-family-faq"
+    ],
+    "summary": "Первая ночь над озером с видом на Ареналь, вторая на лесной финке у Санта-Элены. Между ними переезд по южному берегу озера, в финале восемь подвесных мостов.",
+    "plan": "Запросите фото свободного места на обеих стоянках, отдельно согласуйте костровую и время ночной экскурсии. Сохраните в телефоне обе схемы объезда озера. Третий день начинайте с первого доступного сеанса в Selvatura.",
+    "conditions": "Основная линия рассчитана для проверенного в день поездки южного проезда. При закрытии пересчитайте день через Ла-Фортуну и Тиларан, заложите лишнее время и перенесите вечернюю прогулку.",
+    "distance": 356.9,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → Ла-Фортуна → Эль-Мильон",
+        "note": "154,5 км, около 3 ч 10 мин по дорожной сети. Ещё 2,5 км по Calle El Millón без оценки времени. Заедьте за продуктами в Ла-Фортуну. Поднимайтесь к площадке засветло. После установки палатки пройдите к месту для костра, уточните разрешение и где взять дрова.",
+        "stops": [
+          "el-castillo-fogata-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "fortuna-park",
+          "el-millon-via936-turn",
+          "el-millon-camp-road-end"
+        ],
+        "sources": [
+          "el-castillo-camp-host-listing",
+          "el-millon-camp-approach-osm-nov23",
+          "mirador-castillo-camp-guide-f",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-castillo-rio-chiquito-3-day-1",
+          "lindora-castillo-rio-chiquito-3-day-1-last"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Эль-Мильон → Рио-Чикито → Санта-Элена",
+        "note": "55,4 км, около 1 ч 49 мин по дорожной сети. Ещё 2,5 км по Calle El Millón без оценки времени. Спуститесь обратно на 936. Сверьте обстановку до выезда на южный берег. У финки найдите место на машине до экскурсии, чтобы потом не разворачивать палатку в темноте.",
+        "stops": [
+          "monteverde-santamaria-night-rooftent"
+        ],
+        "points": [
+          "el-millon-camp-road-end",
+          "el-millon-via936-turn",
+          "rio-chiquito-bike-road-start",
+          "st-elena",
+          "santamaria-night-park"
+        ],
+        "sources": [
+          "mopt-el-castillo-bridge",
+          "scdigital-puente-el-castillo",
+          "tvn14-mopt-castillo",
+          "santamaria-chamber-night-monteverde",
+          "santamaria-rtt-park4night",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-castillo-rio-chiquito-3-day-2-last",
+          "lindora-castillo-rio-chiquito-3-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Подвесные мосты → Линдора",
+        "note": "142,0 км, около 3 ч 10 мин по дорожной сети. До парка от финки около 5 км. На петлю с восемью мостами отведите утро. Возвращайтесь в долину с запасом на горный спуск и пробки.",
+        "stops": [
+          "selvatura"
+        ],
+        "points": [
+          "santamaria-night-park",
+          "selvatura-park-gate",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "selvatura-bridges-map",
+          "selvatura-family-faq",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-castillo-rio-chiquito-3-day-3"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac"
+    ]
+  },
+  {
+    "id": "lindora-dominical-nauyaca-3",
+    "kind": "trip",
+    "region": "south",
+    "title": "Доминикаль и Науяка · две ночи у океана",
+    "native": "Lindora · Carara · Dominical · El Coco · Nauyaca Don Lulo · Dominicalito",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "beach",
+      "surf",
+      "school",
+      "hiking",
+      "waterfall",
+      "forest",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "carara-sinac-footpaths",
+      "cg-dominical-coco-j",
+      "drive-osrm-fossgis",
+      "nauyaca-don-lulo-hike",
+      "nauyaca-don-lulo-office-pin",
+      "dominicalito-surf-family-direct",
+      "ict-surf",
+      "nauyaca-nature-visitor"
+    ],
+    "summary": "Можно не менять стоянку все выходные. На пути к морю короткая лесная петля в Караре, на следующий день водопады и утром перед выездом урок сёрфинга при подходящих условиях.",
+    "plan": "Попросите в El Coco место на две ночи. Уточните, останется ли оно за вами, когда вы сложите палатку и уедете к водопадам. Для поездки к Don Lulo нужна метка кассы у трассы 243.",
+    "conditions": "Шум прибоя и ресторана важен для чутко спящих детей. Отдельная костровая здесь не подтверждена. Участок от офиса до нижней парковки отсутствует в расчёте, возможность проезда зависит от условий.",
+    "distance": 407.7,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → Карара → Доминикаль",
+        "note": "193,3 км, около 3 ч 40 мин по дорожной сети. Если успеваете к открытой кассе, сделайте круг около 1,2 км в Караре. Приезжайте к океану до темноты. Уточните, где душ, как закрываются ворота и можно ли готовить.",
+        "stops": [
+          "carara",
+          "dominical-coco-beach-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "dominical-school-local"
+        ],
+        "sources": [
+          "carara-sinac-footpaths",
+          "cg-dominical-coco-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-dominical-nauyaca-3-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Доминикаль → касса Don Lulo → Доминикаль",
+        "note": "21,3 км, около 30 мин по дорожной сети. Сначала оплатите вход. Если разрешат спуститься на машине к парковке, дальше идите пешком 3,5 км до водопадов и столько же обратно. От офиса целиком пешком около 11 км. Выберите только один вариант.",
+        "stops": [
+          "nauyaca-don-lulo"
+        ],
+        "points": [
+          "dominical-school-local",
+          "nauyaca-ticket-office-k"
+        ],
+        "sources": [
+          "nauyaca-don-lulo-hike",
+          "nauyaca-don-lulo-office-pin",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-dominical-nauyaca-3-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Урок у океана и возвращение в долину",
+        "note": "193,0 км, около 3 ч 39 мин по дорожной сети. Встречайтесь с инструктором только по подтверждению. Если урок перенесут в Доминикалито, уточните, кто доставит вас с досками. Освободите площадку вовремя и оставьте запас на обратную дорогу.",
+        "stops": [
+          "dominical-surf"
+        ],
+        "points": [
+          "dominical-school-local",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "dominicalito-surf-family-direct",
+          "ict-surf",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-dominical-nauyaca-3-day-3"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac"
+    ]
+  },
+  {
+    "id": "lindora-manuel-antonio-villa-4",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Мануэль-Антонио · вилла, водопады и катамаран",
+    "native": "Lindora · Carara · Tree House Villas · Nauyaca · Marina Pez Vela · Quepos",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "swim",
+      "boat",
+      "catamaran",
+      "hiking",
+      "waterfall",
+      "forest",
+      "wildlife",
+      "beach"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "tree-house-villas-conditions",
+      "carara-sinac-footpaths",
+      "drive-osrm-fossgis",
+      "nauyaca-don-lulo-hike",
+      "nauyaca-don-lulo-office-pin",
+      "kstr-naranjito-wildlife-guided",
+      "ocean-king",
+      "ocean-king-report",
+      "kstr-naranjito-connect"
+    ],
+    "summary": "Четыре дня и три ночи в одном доме у Мануэль-Антонио. Подходит для двух семей с детьми школьного возраста. У каждой длинной активности есть короткая замена.",
+    "plan": "Водопады и морскую экскурсию можно поменять местами. Если не хочется ещё одного переезда на юг, проведите утро в парке Мануэль-Антонио по заранее купленным билетам или выберите экскурсию в приют.",
+    "conditions": "На вилле есть ступени и бассейн с горкой. Для выходов в море сверяйте прогноз, возрастные ограничения, детские жилеты и условия переноса. Пробег рассчитан до ориентиров. Дополнительные заезды и трансфер от офиса не учтены.",
+    "distance": 431.3,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Карара и заселение в виллу",
+        "note": "156,6 км, около 3 ч 1 мин по дорожной сети. По пути на юг остановитесь в основном секторе Карары. Если устали, оставьте парк до обратной дороги. Заезд в дом с 15:00. Осмотрите лестницы и выходы к воде вместе с детьми.",
+        "stops": [
+          "carara",
+          "manuel-antonio-tree-house-family"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "tree-house-sports-field"
+        ],
+        "sources": [
+          "tree-house-villas-conditions",
+          "carara-sinac-footpaths",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manuel-antonio-villa-4-day-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "К водопадам или короткий день рядом",
+        "note": "109,6 км, около 2 ч 17 мин по дорожной сети. На карте показан вариант с поездкой к офису Don Lulo и обратно. Для подготовленных детей от нижней парковки около 7 км пешком. При плохой погоде уточните, работает ли приют в Наранхито, или останьтесь в доме.",
+        "stops": [
+          "nauyaca-don-lulo"
+        ],
+        "points": [
+          "tree-house-sports-field",
+          "nauyaca-ticket-office-k"
+        ],
+        "sources": [
+          "nauyaca-don-lulo-hike",
+          "nauyaca-don-lulo-office-pin",
+          "kstr-naranjito-wildlife-guided",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manuel-antonio-villa-4-day-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Кепос и катамаран",
+        "note": "8,7 км, около 18 мин по дорожной сети. Сверьте место встречи в Marina Pez Vela и заложите время на регистрацию. Если есть трансфер, оставьте автомобиль дома. Не обещайте детям снорклинг до разговора с экипажем.",
+        "stops": [
+          "quepos-catamaran"
+        ],
+        "points": [
+          "tree-house-sports-field",
+          "quepos-marina"
+        ],
+        "sources": [
+          "ocean-king",
+          "ocean-king-report",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manuel-antonio-villa-4-day-3"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Выезд из дома и дорога домой",
+        "note": "156,4 км, около 3 ч 1 мин по дорожной сети. Выезд до 10:00. Если пропустили Карару в первый день, проверьте билеты и время входа. При позднем выезде двигайтесь прямо в Линдору.",
+        "stops": [],
+        "points": [
+          "tree-house-sports-field",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "tree-house-villas-conditions",
+          "carara-sinac-footpaths",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-manuel-antonio-villa-4-day-4"
+        ]
+      }
+    ],
+    "regions": [
+      "south"
+    ]
+  }
+]

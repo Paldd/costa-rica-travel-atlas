@@ -1,0 +1,1726 @@
+{
+  "escazu-network-municipal": {
+    "stops": [
+      {
+        "point": "zpce-junction-1",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-2",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-3",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-4",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-5",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-6",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-7",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-8",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-9",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-10",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-11",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-12",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-13",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-14",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-15",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-16",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-17",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-18",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-19",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-20",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      },
+      {
+        "point": "zpce-junction-21",
+        "role": "Конец или стык участка",
+        "note": "Положение по файлу муниципалитета. Для въезда или парковки запросите отдельную точку."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как читать схему",
+        "text": "Тонкие ответвления ведут к разным подходам. Например, участки 4, 5 и 6 идут к гребню со стороны Кебрадильяс. У 7, 8 и 9 другие развилки. Длины рассчитаны по горизонтали между последовательными координатами. Соседние окончания в пределах шести метров объединены одной меткой.",
+        "sources": [
+          "escazu-zpce-original-gpx",
+          "escazu-municipal-trails"
+        ]
+      },
+      {
+        "title": "Что взять в телефон",
+        "text": "Откройте исходный GPX муниципалитета и сохраните его для работы вне сети. Внутри 18 отдельных записей без высот. На сайте показана облегчённая схема, а в выгрузке точек сохранены выбранные ориентиры. Проверьте, что приложение не соединяет разные тропы автоматически.",
+        "sources": [
+          "escazu-zpce-original-gpx"
+        ]
+      },
+      {
+        "title": "Выбор прогулки",
+        "text": "Для короткой разведки попросите гида показать смотровую или каньон Вентолеры. Для длинного дня сравните возврат в Бебедеро и спуск в Сан-Антонио. Обсудите транспорт до выхода на тропу.",
+        "sources": [
+          "brujo-advanced-routes",
+          "escazu-huerta-muni"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Brujo Tours · горные маршруты Эскасу",
+        "source": "brujo-advanced-routes",
+        "note": "Спросите про конкретный трек, доступ через частные участки, стоимость и возврат к машине. У проводника есть собственные варианты.",
+        "phone": "+506 6127 5055",
+        "email": "elbrujotours@gmail.com",
+        "url": "https://elbrujotours.com/senderismo-cerros-de-escazu/"
+      }
+    ],
+    "galleries": [
+      "brujo-advanced-routes",
+      "escazu-huerta-muni"
+    ],
+    "nearby": [
+      "bebedero-ventolera-pico-blanco-16",
+      "bebedero-bandera-san-antonio-16",
+      "escazu-bebedero-palmichal-guided-20",
+      "salitral-eolicas-bebedero-13"
+    ],
+    "connectStops": false,
+    "line": "escazu-network-municipal",
+    "track": "escazu-zpce-original-gpx",
+    "accessNotice": {
+      "title": "На некоторых участках нужна договорённость",
+      "text": "Муниципалитет рекомендует местного проводника. До поездки проверьте право прохода и точку выхода. Ветер на открытом склоне и мокрая глина в лесу заметно меняют темп.",
+      "sources": [
+        "escazu-municipal-trails",
+        "escazu-huerta-muni",
+        "brujo-advanced-routes"
+      ]
+    }
+  },
+  "bebedero-ventolera-pico-blanco-16": {
+    "stops": [
+      {
+        "point": "escazu-bebedero-locality",
+        "role": "Встреча в Бебедеро",
+        "note": "Время в пути посчитано до посёлка. Спросите, открыта ли парковка выше церкви, и получите её адрес."
+      },
+      {
+        "point": "escazu-ventolera-sector",
+        "role": "Вентолера",
+        "note": "Ориентир на открытом склоне. В облаках сверяйтесь с треком и проводником."
+      },
+      {
+        "point": "zpce-junction-9",
+        "role": "Гребень Пико-Бланко",
+        "note": "Развилка из муниципального файла. Метка не указывает на видовую скалу."
+      },
+      {
+        "point": "zpce-junction-10",
+        "role": "Ответвление на Авионету",
+        "note": "На карте один из стыков. Финальный путь определяет проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Парковка и первые 1,2 км",
+        "text": "Автор оставил автомобиль у Mirador Las Golondrinas примерно в 700 м выше церкви. В марте 2026 он заплатил ₡2 000 за день под присмотром. Дальше до Вентолеры он прошёл 1,2 км по гравию. Текущую ставку и часы проверьте до выезда.",
+        "sources": [
+          "bebedero-pico-1638"
+        ]
+      },
+      {
+        "title": "Почему закладывать целый день",
+        "text": "По GPS крайние высоты составляют 1 598 и 2 237 м. У автора остановки добавили больше двух часов. На последнем спуске к камням он несколько раз скользил. Возьмите цепкую обувь, воду, еду, защиту от ветра и скачанную карту.",
+        "sources": [
+          "bebedero-pico-1638",
+          "escazu-huerta-muni"
+        ]
+      },
+      {
+        "title": "Как согласовать пятницу",
+        "text": "У El Brujo уточните старт именно от Бебедеро и возврат по той же стороне. Их походы в секторе различаются по длине. Попросите проверить, открыты ли ограждения, и согласуйте время встречи у машины.",
+        "sources": [
+          "brujo-advanced-routes",
+          "escazu-municipal-trails"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Brujo Tours · горные маршруты Эскасу",
+        "source": "brujo-advanced-routes",
+        "note": "Спросите про конкретный трек, доступ через частные участки, стоимость и возврат к машине. У проводника есть собственные варианты.",
+        "phone": "+506 6127 5055",
+        "email": "elbrujotours@gmail.com",
+        "url": "https://elbrujotours.com/senderismo-cerros-de-escazu/"
+      }
+    ],
+    "galleries": [
+      "bebedero-pico-1638",
+      "escazu-huerta-muni",
+      "brujo-advanced-routes"
+    ],
+    "nearby": [
+      "escazu-network-municipal",
+      "bebedero-bandera-san-antonio-16",
+      "escazu-bebedero-palmichal-guided-20",
+      "escazu-ventolera-salitral-emtb-15"
+    ],
+    "connectStops": false,
+    "track": "bebedero-pico-1638",
+    "accessNotice": {
+      "title": "На некоторых участках нужна договорённость",
+      "text": "Муниципалитет рекомендует местного проводника. До поездки проверьте право прохода и точку выхода. Ветер на открытом склоне и мокрая глина в лесу заметно меняют темп.",
+      "sources": [
+        "escazu-municipal-trails",
+        "escazu-huerta-muni",
+        "brujo-advanced-routes"
+      ]
+    },
+    "profile": {
+      "source": "bebedero-pico-1638",
+      "gain": 782,
+      "shape": "loop",
+      "terrain": "Гравий, открытый склон, лесная глина и камни",
+      "minutes": 394,
+      "drop": 782
+    }
+  },
+  "bebedero-bandera-san-antonio-16": {
+    "stops": [
+      {
+        "point": "escazu-bebedero-locality",
+        "role": "Встреча в Бебедеро",
+        "note": "Время в пути посчитано до посёлка. Спросите, открыта ли парковка выше церкви, и получите её адрес."
+      },
+      {
+        "point": "escazu-ventolera-sector",
+        "role": "Вентолера",
+        "note": "Ориентир на открытом склоне. В облаках сверяйтесь с треком и проводником."
+      },
+      {
+        "point": "zpce-junction-9",
+        "role": "Гребень Пико-Бланко",
+        "note": "Развилка из муниципального файла. Метка не указывает на видовую скалу."
+      },
+      {
+        "point": "zpce-junction-8",
+        "role": "Участок Серро-Бандера",
+        "note": "Южный конец муниципальной линии Cerro Bandera."
+      },
+      {
+        "point": "escazu-anthonypadua",
+        "role": "Район финиша в Сан-Антонио",
+        "note": "Церковь как место встречи по договорённости. Точный конец авторского трека проверьте по ссылке."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Спуск длиннее подъёма",
+        "text": "Автор потратил на путь с остановками 6 ч 34 мин. Высшая точка записи 2 246 м, нижняя 1 242 м. Проверяйте состояние коленей на первых спусках. Пригодятся палки и обувь, которая держит на глине.",
+        "sources": [
+          "bebedero-pico-1584"
+        ]
+      },
+      {
+        "title": "Отличия двух записей",
+        "text": "Вариант 2022 года короче, 15,03 км с набором 826 м и общим временем 6 ч 03 мин. Перед походом выберите один трек целиком и сопоставьте его с актуальными участками муниципалитета.",
+        "sources": [
+          "bebedero-pico-1503",
+          "bebedero-pico-1584",
+          "escazu-zpce-original-gpx"
+        ]
+      },
+      {
+        "title": "Логистика группы",
+        "text": "Если припарковались над церковью Бебедеро, обсудите с гидом более короткое завершение у машины. Тогда длина изменится. Уточните проезд и место высадки в Сан-Антонио до выхода из зоны связи.",
+        "sources": [
+          "brujo-advanced-routes",
+          "bebedero-pico-1584",
+          "escazu-padua-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Brujo Tours · горные маршруты Эскасу",
+        "source": "brujo-advanced-routes",
+        "note": "Спросите про конкретный трек, доступ через частные участки, стоимость и возврат к машине. У проводника есть собственные варианты.",
+        "phone": "+506 6127 5055",
+        "email": "elbrujotours@gmail.com",
+        "url": "https://elbrujotours.com/senderismo-cerros-de-escazu/"
+      }
+    ],
+    "galleries": [
+      "bebedero-pico-1584",
+      "bebedero-pico-1503",
+      "escazu-huerta-muni"
+    ],
+    "nearby": [
+      "escazu-network-municipal",
+      "bebedero-ventolera-pico-blanco-16",
+      "escazu-bebedero-palmichal-guided-20"
+    ],
+    "connectStops": false,
+    "track": "bebedero-pico-1584",
+    "accessNotice": {
+      "title": "На некоторых участках нужна договорённость",
+      "text": "Муниципалитет рекомендует местного проводника. До поездки проверьте право прохода и точку выхода. Ветер на открытом склоне и мокрая глина в лесу заметно меняют темп.",
+      "sources": [
+        "escazu-municipal-trails",
+        "escazu-huerta-muni",
+        "brujo-advanced-routes"
+      ]
+    },
+    "profile": {
+      "source": "bebedero-pico-1584",
+      "gain": 923,
+      "shape": "oneway",
+      "terrain": "Тропа по гребню, камни, лес и спуск к посёлку",
+      "minutes": 394,
+      "drop": 1296
+    }
+  },
+  "salitral-eolicas-bebedero-13": {
+    "stops": [
+      {
+        "point": "santa-ana-salitral-town",
+        "role": "Салитраль",
+        "note": "Ориентир на дороге у остановки. Конечную вашего рейса и точную точку старта сверьте заранее."
+      },
+      {
+        "point": "escazu-ventolera-sector",
+        "role": "Вентолера",
+        "note": "Ориентир на открытом склоне. В облаках сверяйтесь с треком и проводником."
+      },
+      {
+        "point": "escazu-bebedero-locality",
+        "role": "Финиш в Бебедеро",
+        "note": "Назначьте встречу на общественной дороге. До стартовой остановки потребуется отдельная поездка."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как пройти день с двумя машинами",
+        "text": "Оставьте одну машину в оговорённом месте в Бебедеро, второй доедьте до Салитраля. Автор начинал на конечной автобуса. Подъём шёл по дороге, после ветряков он описал крутой спуск с камнями и новый набор высоты по пути к Вентолере.",
+        "sources": [
+          "sali-be-2021"
+        ]
+      },
+      {
+        "title": "Прикинуть время",
+        "text": "У автора 4 ч 49 мин в движении и 7 ч 02 мин от старта до финиша. Гид предлагает переход между Эскасу и ветряками и в другом направлении. Сверьте, какая версия открыта и где придётся пройти по частным участкам.",
+        "sources": [
+          "sali-be-2021",
+          "brujo-advanced-routes"
+        ]
+      },
+      {
+        "title": "Если хотите добавить ночь",
+        "text": "У Eólicos Camping запросите отдельный въезд, возможность оставить машину на день, состояние грунта и время закрытия. Участок между смотровыми и кемпингом требует согласования. Ветер на гребне бывает сильным.",
+        "sources": [
+          "eolicos-camp-host-listing",
+          "santa-ana-eolicos-costarider-trip",
+          "escazu-huerta-muni"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Brujo Tours · горные маршруты Эскасу",
+        "source": "brujo-advanced-routes",
+        "note": "Спросите про конкретный трек, доступ через частные участки, стоимость и возврат к машине. У проводника есть собственные варианты.",
+        "phone": "+506 6127 5055",
+        "email": "elbrujotours@gmail.com",
+        "url": "https://elbrujotours.com/senderismo-cerros-de-escazu/"
+      },
+      {
+        "name": "Eólicos Camping",
+        "source": "eolicos-camp-host-listing",
+        "url": "https://camping.cr/listing/eolicos-camping/",
+        "note": "Площадка для машины, доступ на ночь, время приезда, ветер и режим костровой.",
+        "phone": "+506 7012 9106"
+      }
+    ],
+    "galleries": [
+      "sali-be-2021",
+      "escazu-huerta-muni"
+    ],
+    "nearby": [
+      "eolicos-santa-ana-campfire",
+      "escazu-network-municipal",
+      "bebedero-ventolera-pico-blanco-16",
+      "bebedero-bandera-san-antonio-16",
+      "escazu-ventolera-salitral-emtb-15"
+    ],
+    "connectStops": false,
+    "track": "sali-be-2021",
+    "accessNotice": {
+      "title": "На некоторых участках нужна договорённость",
+      "text": "Муниципалитет рекомендует местного проводника. До поездки проверьте право прохода и точку выхода. Ветер на открытом склоне и мокрая глина в лесу заметно меняют темп.",
+      "sources": [
+        "escazu-municipal-trails",
+        "escazu-huerta-muni",
+        "brujo-advanced-routes"
+      ]
+    },
+    "profile": {
+      "source": "sali-be-2021",
+      "gain": 1208,
+      "shape": "oneway",
+      "terrain": "Дорога, сыпучий каменистый спуск и открытые склоны",
+      "minutes": 422,
+      "drop": 769
+    }
+  },
+  "santa-ana-eolicas-corralar-emtb-28": {
+    "stops": [
+      {
+        "point": "santa-ana-rec-park-k",
+        "role": "Городской ориентир",
+        "note": "Парк для встречи перед выездом. Автор начинал у дома, городская точка не является его фактическим стартом."
+      },
+      {
+        "point": "santa-ana-salitral-town",
+        "role": "Салитраль",
+        "note": "Ориентир на дороге у остановки. Конечную вашего рейса и точную точку старта сверьте заранее."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Покрытие и техника",
+        "text": "В отчёте на Calle Venegas потребовался высокий режим помощи. К Корралару на спуске была вязкая глина, на возвращении к Салитралю мешал сухой рыхлый гравий. Черёд подъёмов лучше смотреть в профиле высот у автора.",
+        "sources": [
+          "salitral-corralar-bike-report"
+        ]
+      },
+      {
+        "title": "План по батарее",
+        "text": "Ориентируйтесь на набор высоты, массу велосипеда и фактический расход на первой горе. До спуска в Корралар оставьте резерв на повторный набор и возвращение. Зарядка по пути не подтверждена. Возьмите насос, ремкомплект и запас воды.",
+        "sources": [
+          "salitral-corralar-bike-report",
+          "brasil-calle-mulas-ebike"
+        ]
+      },
+      {
+        "title": "Как связать с ночёвкой",
+        "text": "В ролике показана поездка к ветрякам с ночёвкой. Для Eólicos Camping спросите место хранения велосипедов, режим ворот и правила огня при ветре. Для более короткого маршрута смотрите 15,37 км из Эскасу с отдельным финишем.",
+        "sources": [
+          "film-sanchez-eolicos-bike-camp",
+          "eolicos-camp-host-listing",
+          "escazu-ventolera-ebike-rider"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Eólicos Camping",
+        "source": "eolicos-camp-host-listing",
+        "url": "https://camping.cr/listing/eolicos-camping/",
+        "note": "Вопросы по парковке и ночёвке у ветряков. Доступ через другие земли подтвердите отдельно.",
+        "phone": "+506 7012 9106"
+      },
+      {
+        "name": "Муниципалитет Эскасу",
+        "source": "escazu-public-road-contact",
+        "note": "Запрос по доступу со стороны соседнего кантона Эскасу для короткой альтернативы."
+      }
+    ],
+    "galleries": [
+      "salitral-corralar-bike-report",
+      "brasil-calle-mulas-ebike",
+      "santa-ana-eolicos-costarider-trip"
+    ],
+    "nearby": [
+      "brasil-mora-eolicas-bebedero-emtb-31",
+      "escazu-ventolera-salitral-emtb-15",
+      "eolicos-santa-ana-campfire",
+      "santa-ana-light-emtb",
+      "salitral-eolicas-bebedero-13"
+    ],
+    "connectStops": false,
+    "videos": [
+      "film-sanchez-eolicos-bike-camp"
+    ],
+    "track": "salitral-corralar-bike-report",
+    "accessNotice": {
+      "title": "Допуск e‑MTB на дату поездки нужно проверить",
+      "text": "Автор проехал этот вариант с мотором в 2017 году. Повторный проезд через ворота и режим частных дорог заранее проверьте на месте. Видео с велосипедистом у ветряков не подтверждает открытие всего круга.",
+      "sources": [
+        "salitral-corralar-bike-report",
+        "film-sanchez-eolicos-bike-camp"
+      ]
+    },
+    "profile": {
+      "source": "salitral-corralar-bike-report",
+      "gain": 1853,
+      "shape": "loop",
+      "terrain": "Крутая грунтовка, глина и каменная крошка",
+      "drop": 1841
+    }
+  },
+  "heredia-dantas-monte-17": {
+    "stops": [
+      {
+        "point": "monte-cruz",
+        "role": "Парк в начале прогулки",
+        "note": "При въезде узнайте, можно ли оставить машину до вашего возвращения. Ворота закрываются в 16:00."
+      },
+      {
+        "point": "monte-cruz-dantas-road-fork",
+        "role": "Развилка на Дантас",
+        "note": "Дальше по гравийной дороге к приюту. Уточните состояние деревянных переходов."
+      },
+      {
+        "point": "cerro-dantas-refuge-arrival",
+        "role": "Refugio Cerro Dantas",
+        "note": "Отметьтесь в приюте и выберите открытый маршрут. Согласуйте время возвращения."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как получить 15–20 км",
+        "text": "В треке октября 2026 указаны 17,46 км и 5 ч 15 мин движения. В январской записи у другого автора вышло 15,57 км, 609 м набора и 6 ч 53 мин с паузами. Сравните петли по ссылкам. Короткая карточка на 10,5 км показывает лишь нанесённый на карту подход и возврат.",
+        "sources": [
+          "dantas-october-walk",
+          "dantas-2026",
+          "dantas-owner"
+        ]
+      },
+      {
+        "title": "Две отдельные оплаты",
+        "text": "Муниципальная площадка работает с 08:00 до 16:00. Страница парка указывает ₡2 500 за машину отдельно от входа. За посещение Дантаса в блоге августа 2026 указаны ₡2 500. Спросите у приюта про оплату наличными и предварительный заказ обеда.",
+        "sources": [
+          "monte-cruz-municipio-precios",
+          "dantas-fiebre-field-2026",
+          "dantas-2026"
+        ]
+      },
+      {
+        "title": "Грязь, туман и запас времени",
+        "text": "Возьмите обувь с протектором, запасные носки, дождевик, еду и офлайн-карту. В январе участники видели повреждённые переходы. По дороге от парка хозяева считают около 5,8 км в одну сторону. Точное расстояние зависит от точки стоянки и открытых троп.",
+        "sources": [
+          "dantas-owner",
+          "dantas-2026",
+          "dantas-intro-host"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Refugio Cerro Dantas",
+        "source": "dantas-owner",
+        "note": "Сверьте допуск на подход, парковку, часы входа, актуальный режим двух внутренних троп и ночёвку.",
+        "phone": "+506 2274 1997",
+        "url": "https://cerrodantas.co.cr/espanol/directions-es"
+      },
+      {
+        "name": "Paradero Turístico Monte de la Cruz",
+        "source": "monte-cruz-municipio-precios",
+        "note": "Спросите о стоянке на время похода и о часе закрытия ворот.",
+        "phone": "+506 2267 6401"
+      }
+    ],
+    "galleries": [
+      "dantas-october-walk",
+      "dantas-2026",
+      "dantas-fiebre-field-2026"
+    ],
+    "nearby": [
+      "cerro-dantas-10",
+      "monte-de-la-cruz",
+      "heredia-castillo-dantas-trailrun-16"
+    ],
+    "connectStops": false,
+    "track": "dantas-october-walk",
+    "videos": [
+      "dantas-pura-vida-running-video"
+    ],
+    "profile": {
+      "source": "dantas-october-walk",
+      "gain": 648,
+      "shape": "return",
+      "terrain": "Гравийная дорога, мостки и лесная тропа",
+      "minutes": 427,
+      "drop": 648
+    }
+  },
+  "heredia-castillo-dantas-trailrun-16": {
+    "stops": [
+      {
+        "point": "el-castillo-club-area",
+        "role": "Район Эль-Кастильо",
+        "note": "Метка клуба помогает найти дорогу. Въезд и стоянка на его территории не подтверждены."
+      },
+      {
+        "point": "monte-cruz-dantas-road-fork",
+        "role": "Развилка на Дантас",
+        "note": "Дальше по гравийной дороге к приюту. Уточните состояние деревянных переходов."
+      },
+      {
+        "point": "cerro-dantas-refuge-arrival",
+        "role": "Refugio Cerro Dantas",
+        "note": "Отметьтесь в приюте и выберите открытый маршрут. Согласуйте время возвращения."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что отличает беговую версию",
+        "text": "В этой записи диапазон высот 1 622–2 134 м. Набор больше перепада из-за повторных подъёмов. Начало ниже муниципального парка, поэтому километраж отличается от обычного подхода.",
+        "sources": [
+          "dantas-run-from-uvita",
+          "dantas-owner"
+        ]
+      },
+      {
+        "title": "Если бежать не хочется",
+        "text": "В отчёте о пешем варианте от клуба указано 16,94 км с набором 608 м. Автор отдельно описывает замедление на мокром спуске к приюту. Нельзя рассчитывать пройти его в темпе, который был на гравийке.",
+        "sources": [
+          "dantas-club-walk"
+        ]
+      },
+      {
+        "title": "До тренировки",
+        "text": "Уточните у приюта, доступна ли дорога и разрешён ли бег на выбранных участках. Возьмите воду, лёгкую непромокаемую куртку, налобный фонарь и наличные для оплаты у приюта. Связь в лесу ненадёжна.",
+        "sources": [
+          "dantas-2026",
+          "dantas-owner",
+          "dantas-run-from-uvita"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Refugio Cerro Dantas",
+        "source": "dantas-owner",
+        "note": "Сверьте допуск на подход, парковку, часы входа, актуальный режим двух внутренних троп и ночёвку.",
+        "phone": "+506 2274 1997",
+        "url": "https://cerrodantas.co.cr/espanol/directions-es"
+      },
+      {
+        "name": "Paradero Turístico Monte de la Cruz",
+        "source": "monte-cruz-municipio-precios",
+        "note": "Спросите о стоянке на время похода и о часе закрытия ворот.",
+        "phone": "+506 2267 6401"
+      }
+    ],
+    "galleries": [
+      "dantas-run-from-uvita",
+      "dantas-club-walk",
+      "dantas-fiebre-field-2026"
+    ],
+    "nearby": [
+      "heredia-dantas-monte-17",
+      "cerro-dantas-10",
+      "monte-de-la-cruz"
+    ],
+    "connectStops": false,
+    "track": "dantas-run-from-uvita",
+    "videos": [
+      "dantas-pura-vida-running-video"
+    ],
+    "profile": {
+      "source": "dantas-run-from-uvita",
+      "gain": 782,
+      "shape": "return",
+      "terrain": "Гравий, камни, грязь и ручьи",
+      "minutes": 176,
+      "drop": 782
+    }
+  },
+  "diamante-senderismo-jan-2027": {
+    "stops": [
+      {
+        "point": "diamante-baru-falls",
+        "role": "Район водопада",
+        "note": "Для встречи нужен отдельный адрес организатора. Не стройте автомобильный маршрут к точке в ущелье."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как различить программы",
+        "text": "Год и кантон взяты из афиши, вид ночёвки и спуск указаны в посте. У Pacific Journeys есть отдельная программа с ночёвкой в саду. Её стоимость и комплект снаряжения действуют только при бронировании этой программы.",
+        "sources": [
+          "ig-senderismo-diamante-dec11d",
+          "diamante-agenda-enero-27",
+          "diamante-perez-dest",
+          "diamante-journeys-garden"
+        ]
+      },
+      {
+        "title": "Подготовка группы",
+        "text": "Спросите про минимальный возраст, необходимый опыт, квалификацию гида на спуске, включение каски, системы и страховки. До оплаты выясните, что произойдёт при изменении уровня воды и какой участок придётся пройти с рюкзаком.",
+        "sources": [
+          "senderismo-terms-contact",
+          "ig-senderismo-diamante-dec11d"
+        ]
+      },
+      {
+        "title": "Что положить в рюкзак",
+        "text": "Подготовьте запас сухой одежды в гермомешке, обувь с цепкой подошвой, налобный фонарь, дождевик и воду. Согласуйте, кто несёт палатку, спальник и коврик. В афише упомянуто питание, состав и ограничения уточните до поездки.",
+        "sources": [
+          "diamante-agenda-enero-27",
+          "ig-senderismo-diamante-dec11d"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Senderismo Costa Rica",
+        "source": "senderismo-terms-contact",
+        "note": "Попросите программу именно на 30–31 января, итоговую сумму и подтверждение старта.",
+        "phone": "+506 8499 8931",
+        "whatsapp": "https://wa.me/50684998931",
+        "email": "senderismocostarica@gmail.com",
+        "url": "https://www.senderismocostarica.co.cr/terminos"
+      }
+    ],
+    "galleries": [
+      "ig-senderismo-diamante-dec11d",
+      "diamante-agenda-enero-27"
+    ],
+    "nearby": [
+      "diamante-baru-overnight",
+      "diamante-baru-day",
+      "nauyaca-nature"
+    ],
+    "connectStops": false,
+    "accessNotice": {
+      "title": "Точка сбора пока не объявлена",
+      "text": "Перед выездом дождитесь подтверждения регистрации, адреса встречи и списка снаряжения от Senderismo Costa Rica.",
+      "sources": [
+        "diamante-agenda-enero-27",
+        "ig-senderismo-diamante-dec11d"
+      ]
+    }
+  },
+  "nauyaca-office-11": {
+    "stops": [
+      {
+        "point": "nauyaca-ticket-office-k",
+        "role": "Купить билет до спуска",
+        "note": "Начните здесь. К нижней парковке направляйтесь по инструкции сотрудника. У Nature Park своя касса со стороны Сан-Сальвадора."
+      },
+      {
+        "point": "nauyaca-lulo-parking",
+        "role": "После первых двух километров",
+        "note": "Здесь начинается короткий вариант. Отметьте время, к которому надо вернуться."
+      },
+      {
+        "point": "nauyaca-lower-landmark",
+        "role": "Район нижнего каскада",
+        "note": "Подход к воде зависит от режима на месте."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Почему на карте два старта",
+        "text": "Запись от кассы и прогулка от стоянки используют один билет Don Lulo. У второго владельца, Nature Park, собственная касса, другая дорога и свои трансферы. Один вход нельзя подставлять в бронь другого.",
+        "sources": [
+          "nauyaca-don-lulo-hike",
+          "nauyaca-nature-visitor"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Для пешего посещения оператор указывает вход с 07:00, в воскресенье с 08:00. Последний вход в 14:00, выход от каскадов до 15:30. При неблагоприятной погоде проход могут закрыть. С животными нельзя. Обратная поездка на 4×4 за $13 наличными зависит от свободных мест.",
+        "sources": [
+          "nauyaca-don-lulo-hike"
+        ]
+      },
+      {
+        "title": "Билет и изменения в 2027 году",
+        "text": "До конца 2026 года пеший билет стоит $10 для иностранца и ₡3 500 для граждан и резидентов с удостоверением. На 2027 год объявлено $15 и ₡4 000 для граждан. Резидентам стоит уточнить ставку 2027 года отдельно. Парковка у доезда стоит $5 или ₡2 500 за автомобиль.",
+        "sources": [
+          "nauyaca-don-lulo-hike"
+        ]
+      },
+      {
+        "title": "Групповой выезд 20 декабря",
+        "text": "Hiking y Aventura Costa Rica упоминает 20 декабря в анонсе Науяки. Вход и год в подписи не названы. Спросите, где встречается группа, сколько километров придётся пройти и включён ли обратный транспорт. Перед покупкой билета сверьте название оператора с подтверждением.",
+        "sources": [
+          "ig-depth-dfgxl8ydyqb",
+          "nauyaca-don-lulo-hike",
+          "nauyaca-nature-visitor"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Nauyaca Waterfalls · Don Lulo",
+        "source": "nauyaca-don-lulo-hike",
+        "note": "Пеший билет, нижняя стоянка и организованный транспорт.",
+        "phone": "+506 2787 0541",
+        "url": "https://nauyacawaterfallscostarica.com/producto/caminata/",
+        "email": "info@cataratasnauyaca.com"
+      },
+      {
+        "name": "Hiking y Aventura Costa Rica",
+        "source": "ig-depth-dfgxl8ydyqb",
+        "note": "Запросить конкретный вход, дату и состав групповой программы через аккаунт организатора.",
+        "url": "https://www.instagram.com/hikingtourscr/"
+      }
+    ],
+    "galleries": [
+      "media-nauyaca-commons",
+      "nauyaca-don-lulo-hike"
+    ],
+    "nearby": [
+      "lindora-dominical-nauyaca-3",
+      "nauyaca-don-lulo",
+      "nauyaca-nature",
+      "dominical-coco-beach-roof",
+      "diamante-senderismo-jan-2027"
+    ],
+    "connectStops": false,
+    "videos": [
+      "media-nauyaca-lulo"
+    ],
+    "track": "nauyaca-don-lulo-hike"
+  },
+  "manuel-antonio-tree-house-family": {
+    "stops": [
+      {
+        "point": "tree-house-sports-field",
+        "role": "Ориентир до поворота",
+        "note": "Сайт указывает 300 м южнее спортивного центра. Подтвердите ворота и парковку. На метке спортивная площадка."
+      },
+      {
+        "point": "manuel-antonio-puesto",
+        "role": "Отдельная поездка в национальный парк",
+        "note": "Проверяйте билеты на нужную дату. Не планируйте парк на вторник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как расселить две семьи",
+        "text": "В меньшей вилле одна кровать king и четыре queen, три полных ванных комнаты и дополнительный санузел. В большой две king и четыре queen, четыре полных ванных и дополнительный санузел. Для большой группы спросите план этажей и число парковочных мест.",
+        "sources": [
+          "tree-house-villas-conditions"
+        ]
+      },
+      {
+        "title": "Цена за весь дом",
+        "text": "На странице вилл указано от $675 в сутки плюс 13% налога и минимум три ночи. Нижняя расчётная сумма за три ночи $2 288,25 с налогом при доступности этого тарифа. Акция по $250 из поста закончилась 15 ноября 2025 года. Заезд в 15:00, выезд в 10:00.",
+        "sources": [
+          "tree-house-villas-conditions",
+          "ig-tree-house-pool-dec11k"
+        ]
+      },
+      {
+        "title": "Что говорят гости",
+        "text": "В подборке на сайте вилл семья из четырёх взрослых и пяти детей выделяет горку и возможность дойти до соседнего Sukia. Это выбранный владельцем отзыв. Проверьте, входит ли завтрак и посещение парка бабочек в конкретную бронь.",
+        "sources": [
+          "tree-house-villas-reviews",
+          "ig-tree-house-pool-dec11k"
+        ]
+      },
+      {
+        "title": "Для дождливого дня",
+        "text": "Перед заездом уточните, есть ли сухой проход из дома к столу под навесом, сушилка для вещей и чем занять детей, если бассейн и зиплайн временно недоступны. Playitas открыт для гостей по отдельной записи с 09:30 до 17:30.",
+        "sources": [
+          "tree-house-villas-conditions"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Manuel Antonio Tree House Villas",
+        "source": "tree-house-villas-conditions",
+        "note": "Спросите полную стоимость на три ночи, план этажа и правила посещения клуба.",
+        "phone": "+506 8808 2300",
+        "whatsapp": "https://wa.me/50688082300",
+        "email": "info@karabivillas.com",
+        "url": "https://www.manuelantoniotreehouse.com/villas"
+      }
+    ],
+    "galleries": [
+      "tree-house-villas-conditions",
+      "tree-house-villas-reviews",
+      "ig-tree-house-pool-dec11k"
+    ],
+    "nearby": [
+      "lindora-manuel-antonio-villa-4",
+      "naranjito-kstr-rescue-tour",
+      "manuel-antonio",
+      "quepos-catamaran",
+      "nauyaca-don-lulo",
+      "manuel-antonio-claro-que-si"
+    ],
+    "connectStops": false
+  },
+  "dreamsea-sonica-2027": {
+    "stops": [
+      {
+        "point": "dreamsea-tamarindo-camp-base",
+        "role": "Площадка фестиваля",
+        "note": "Получите точку регистрации от лагеря. Посадка на шаттл будет в другом месте."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Кому подойдёт",
+        "text": "Вечерние выступления распределены между сценами Endless Summer и The Nest. Уточните время выхода выбранного артиста и понадобится ли отдельный пропуск в приоритетную зону.",
+        "sources": [
+          "dream-sea-sonica-org",
+          "ig-dreamsea-sonica-dec11k"
+        ]
+      },
+      {
+        "title": "Бюджет и ночёвка",
+        "text": "Организаторы продают билеты по этапам и предлагают несколько вариантов размещения от общих комнат до вилл и глэмпинга. Итоговую цену проверяйте в корзине билетного сервиса. Обратную дорогу на ночь согласуйте до начала программы.",
+        "sources": [
+          "dream-sea-sonica-org",
+          "dreamsea-st-ticket-27"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Dreamsea Costa Rica · запрос школы",
+        "source": "dreamsea-tamarindo-contact",
+        "note": "Условия проживания, трансфер, программа сёрфа и удалённость номера от сцен.",
+        "url": "https://dreamseacostarica.com/contact-dreamsea-surf-camp/"
+      }
+    ],
+    "galleries": [
+      "dream-sea-sonica-org",
+      "ig-dreamsea-sonica-dec11k"
+    ],
+    "nearby": [
+      "dreamsea-tamarindo-surf-week"
+    ],
+    "connectStops": false
+  },
+  "poco-a-poco-monteverde-family": {
+    "stops": [
+      {
+        "point": "poco-main-building",
+        "role": "Отель и начало короткой тропы",
+        "note": "Уточните место выгрузки багажа, парковку и этаж номера."
+      }
+    ],
+    "sections": [
+      {
+        "title": "С кем удобнее ехать",
+        "text": "В Garden Family одна кровать king, одна queen и одна односпальная. Для нескольких взрослых сравните с Bromelia. Перед оплатой сообщите число детей и возраст каждого, попросите тариф с налогами и доплатами.",
+        "sources": [
+          "poco-family-faq"
+        ]
+      },
+      {
+        "title": "План на дождь",
+        "text": "В двух сетях Costa Rican Vacations показывает один день в отеле. У бассейна есть крыша и отдельное джакузи, рядом детский домик. Если погода позволяет, пройдите небольшую тропу налегке. Билеты и дорога в Selvatura оплачиваются отдельно.",
+        "sources": [
+          "poco-family-faq",
+          "poco-leisure",
+          "fb-poco-347-dec11k",
+          "ig-poco-355-dec11k"
+        ]
+      },
+      {
+        "title": "Где посидеть вечером",
+        "text": "В отеле есть общий очаг с видом на сад. Это вариант отдыха в номере. Возможность разжечь свой огонь и размещение с палаткой на машине здесь не заявлены.",
+        "sources": [
+          "poco-leisure",
+          "poco-family-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Poco a Poco · бронирование",
+        "source": "poco-family-faq",
+        "note": "WhatsApp отдела бронирования. Телефон рецепции +506 4600 9423. Спросите про доступ без лестниц, кроватку и проживание детей.",
+        "phone": "+506 8776 8777",
+        "whatsapp": "https://wa.me/50687768777",
+        "url": "https://www.hotelpocoapoco.com/faq/"
+      }
+    ],
+    "galleries": [
+      "poco-leisure",
+      "poco-family-faq",
+      "ig-poco-355-dec11k"
+    ],
+    "nearby": [
+      "lindora-castillo-rio-chiquito-3",
+      "selvatura",
+      "monteverde-santamaria-night-rooftent"
+    ],
+    "connectStops": false,
+    "videos": [
+      "fb-poco-347-dec11k"
+    ]
+  },
+  "leon-cerro-negro-board": {
+    "stops": [
+      {
+        "point": "leon-basilica",
+        "role": "Исторический центр Леона",
+        "note": "Ориентир для ночёвки и прогулки. Трансфер назначают отдельно."
+      },
+      {
+        "point": "cerro-negro-near-leon",
+        "role": "Район кратера",
+        "note": "Это точка вершины, не место парковки или самостоятельного старта спуска."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Сколько стоит утренний выезд",
+        "text": "У Bigfoot тур стоит $39,90 и ещё $10 за вход, всего $49,90 на человека. На странице есть и местная сумма входного сбора 370 кордоб. Заранее уточните валюту и форму оплаты. В туре заявлены трансфер, доска, защита, фотографии и обед у местной семьи.",
+        "sources": [
+          "bigfoot-cerro-day"
+        ]
+      },
+      {
+        "title": "Как не попасть на другой выезд",
+        "text": "Для дневной группы нужно четыре участника. При недоборе оператор сообщает о переносе на выезд в 12:30 с вечеринкой или о возможности вернуть деньги в хостеле. Для 16–17 лет откажитесь от такого переноса. До оплаты спросите условия возврата и точку встречи в городе.",
+        "sources": [
+          "bigfoot-cerro-day"
+        ]
+      },
+      {
+        "title": "Рельеф и снаряжение",
+        "text": "Фиксируйте место и время встречи с проводником в Леоне. Если согласован сбор от отеля, окно 07:00–07:45. К вулкану едут на транспорте организатора. Попросите защитные очки и шлем по размеру и обсудите возможность отказаться от спуска на месте.",
+        "sources": [
+          "intur-cerro-negro",
+          "bigfoot-cerro-day",
+          "ineter-cerro-negro"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bigfoot León · дневной тур",
+        "source": "bigfoot-cerro-day",
+        "note": "При бронировании запросите утренний выезд, язык гида, место сбора и подтверждение минимального состава.",
+        "url": "https://www.bigfoothostelleon.com/service-page/bigfoot-volcano-boarding-day-tour"
+      }
+    ],
+    "galleries": [
+      "bigfoot-cerro-day",
+      "intur-cerro-negro"
+    ],
+    "nearby": [
+      "liberia-leon-cerro-negro-4",
+      "penas-blancas-san-juan-surf-3"
+    ],
+    "connectStops": false,
+    "accessNotice": {
+      "title": "Уточните возраст и состав группы",
+      "text": "Утренний спуск на доске заявлен с 16 лет. Вечерний формат с вечеринкой допускает только совершеннолетних. Перед выходом уточните ветер, видимость и ограничения у проводника.",
+      "sources": [
+        "bigfoot-cerro-day",
+        "ineter-cerro-negro"
+      ]
+    }
+  },
+  "liberia-leon-cerro-negro-4": {
+    "stops": [
+      {
+        "point": "liberia-cycle-tour-start",
+        "role": "Либерия",
+        "note": "Городской ориентир. Перевозчик назначит остановку."
+      },
+      {
+        "point": "frontier-penas-cr",
+        "role": "Пеньяс-Бланкас · Коста-Рика",
+        "note": "Заранее уточните, где встретят на обратном пути."
+      },
+      {
+        "point": "frontier-penas-ni",
+        "role": "Пеньяс-Бланкас · Никарагуа",
+        "note": "Стыковку согласуйте с запасом."
+      },
+      {
+        "point": "frontier-san-juan-del-sur",
+        "role": "Первая ночь в бухте",
+        "note": "Попросите адрес посадки до выезда в Леон."
+      },
+      {
+        "point": "leon-basilica",
+        "role": "Исторический центр Леона",
+        "note": "Ориентир для ночёвки и прогулки. Трансфер назначают отдельно."
+      },
+      {
+        "point": "cerro-negro-near-leon",
+        "role": "Район кратера",
+        "note": "Это точка вершины, не место парковки или самостоятельного старта спуска."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что входит в расчёт",
+        "text": "Для двух взрослых поездка по $35 из Сан-Хуана в Леон и два дневных тура с входом дают $169,80. Сверх этого идут дорога из Либерии, путь назад через границу, проживание, питание и сборы. Тариф частного трансфера до границы считайте отдельно от цены за пассажира.",
+        "sources": [
+          "los-chamos-sjds-leon",
+          "bigfoot-cerro-day",
+          "volcanonic-penas"
+        ]
+      },
+      {
+        "title": "Готовый тур у Conocedores",
+        "text": "На сайте есть четырёхдневное направление в Леон. В анонсах поездки 30 декабря — 2 января названы Никарагуа, проживание, транспорт, завтраки и туры, но не указан год и нет подробного маршрута. Уточните, входят ли Леон и Серро-Негро. Сумма ₡15 000 из общей афиши относится к брони. Программа выше составлена самостоятельно.",
+        "sources": [
+          "publisher-site-conocedores",
+          "conocedores-agenda-calendar",
+          "fb-conocedores-ny-dec11d",
+          "ig-conocedores-nicaragua-dec11d",
+          "fb-conocedores-december-calendar-dec11k"
+        ]
+      },
+      {
+        "title": "Проверка перед бронью",
+        "text": "Проверьте правила для гражданства и статуса каждого участника, действительность паспорта, необходимость визы, анкеты и документы ребёнка на выезд и возвращение. При аренде авто в Коста-Рике этот вариант позволяет не пересекать границу на машине. Все нанесённые точки представляют ориентиры, не навигационный трек.",
+        "sources": [
+          "frontier-ni-tourist-req",
+          "frontier-ni-land-vehicle",
+          "ict-cr-reentry"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Interbus Nicaragua · поездка от Либерии",
+        "source": "frontier-interbus-cr-ni",
+        "note": "Спросите адрес посадки, входит ли сопровождение на границе, где пересаживаться и есть ли детское кресло.",
+        "url": "https://www.interbusnicaragua.com/our-routes/"
+      },
+      {
+        "name": "Hostal Los Chamos · Сан-Хуан → Леон",
+        "source": "los-chamos-sjds-leon",
+        "note": "Подтвердите время, оплату и место посадки. На странице есть кнопка связи.",
+        "url": "https://hostalloschamos.com/es/shuttles/"
+      },
+      {
+        "name": "Bigfoot León · дневной тур",
+        "source": "bigfoot-cerro-day",
+        "note": "При бронировании запросите утренний выезд, язык гида, место сбора и подтверждение минимального состава.",
+        "url": "https://www.bigfoothostelleon.com/service-page/bigfoot-volcano-boarding-day-tour"
+      },
+      {
+        "name": "Volcano · Леон → Пеньяс-Бланкас",
+        "source": "volcanonic-penas",
+        "note": "Запросите ранний выезд и полную цену до границы.",
+        "url": "https://volcanonic.com/es/shuttles"
+      },
+      {
+        "name": "Conocedores Costa Rica · выезд группой",
+        "source": "publisher-site-conocedores",
+        "note": "Попросите программу с датой и годом, итоговую сумму, условия возврата, пограничные сборы и адрес посадки.",
+        "phone": "+506 8629 9428",
+        "whatsapp": "https://wa.me/50686299428",
+        "url": "https://conocedorescr.com/"
+      }
+    ],
+    "galleries": [
+      "intur-cerro-negro",
+      "leon-heritage-intur",
+      "bigfoot-cerro-day"
+    ],
+    "nearby": [
+      "leon-cerro-negro-board",
+      "penas-blancas-san-juan-surf-3"
+    ],
+    "connectStops": false,
+    "accessNotice": {
+      "title": "Уточните возраст и состав группы",
+      "text": "Утренний спуск на доске заявлен с 16 лет. Вечерний формат с вечеринкой допускает только совершеннолетних. Перед выходом уточните ветер, видимость и ограничения у проводника.",
+      "sources": [
+        "bigfoot-cerro-day",
+        "ineter-cerro-negro"
+      ]
+    }
+  },
+  "arenal-monteverde-road-options": {
+    "stops": [
+      {
+        "point": "fortuna-park",
+        "role": "Ла-Фортуна",
+        "note": "Остановитесь до поворота вокруг озера, чтобы выбрать берег по текущим условиям и пополнить запас топлива."
+      },
+      {
+        "point": "el-millon-via936-turn",
+        "role": "Поворот у Эль-Кастильо",
+        "note": "Съезд на Calle El Millón нужен только для кемпинга. Для сквозной поездки оставайтесь на дороге 936."
+      },
+      {
+        "point": "rio-chiquito-bike-road-start",
+        "role": "Рио-Чикито",
+        "note": "Ориентир на дороге у подножия подъёма. Проверьте сообщения о ремонте до выезда."
+      },
+      {
+        "point": "nuevo-arenal",
+        "role": "Северный берег",
+        "note": "Нуэво-Ареналь на Ruta 142. Удобная пауза."
+      },
+      {
+        "point": "tilaran",
+        "role": "Объезд через Тиларан",
+        "note": "Перед подъёмом в горы сверьте состояние дороги в Санта-Элену."
+      },
+      {
+        "point": "st-elena",
+        "role": "Санта-Элена",
+        "note": "Центр Монтеверде. Уточните последний участок до места ночёвки."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Через Эль-Кастильо",
+        "text": "24 апреля 2026 года MOPT сообщил об открытии 112-метрового моста через Каньо-Негро. Именно это изменение упоминает Costa Rica Guides. Проезд по дороге 936 и дальше через Рио-Чикито проверяйте отдельно. Истории о старой переправе могут быть устаревшими.",
+        "sources": [
+          "mopt-el-castillo-bridge",
+          "fb-arenal-bridge-guides-dec11k",
+          "adifort-arenal-936"
+        ]
+      },
+      {
+        "title": "Почему может выиграть длинная дорога",
+        "text": "У южного варианта 76,1 км и около 2 ч 18 мин по расчёту, у северного 112,1 км и 2 ч 39 мин. Разница по времени всего 21 минута. Репортажи о плохом состоянии дороги и её ремонте относятся к разным периодам. Открытый мост не гарантирует ровную дорогу на всём пути.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "toorizta-monteverde-changes",
+          "scdigital-puente-el-castillo",
+          "tvn14-mopt-castillo"
+        ]
+      },
+      {
+        "title": "С ночёвкой",
+        "text": "Если палатка на крыше, заранее подтвердите подъём по Calle El Millón. До стоянки ещё 2,5 км от поворота, этот тупик исключён из сравнения. В Санта-Элене альтернатива второй ночи в машине — номер в Poco a Poco.",
+        "sources": [
+          "el-castillo-camp-host-listing",
+          "el-millon-camp-approach-osm-nov23",
+          "poco-family-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping y Mirador El Castillo",
+        "source": "el-castillo-camp-host-listing",
+        "url": "https://camping.cr/listing/camping-y-mirador-el-castillo/",
+        "note": "Место под навесом, последние подъёмы, очаг и габариты палатки.",
+        "phone": "+506 8310 0223"
+      },
+      {
+        "name": "Finca Santamaría · Monteverde",
+        "source": "santamaria-chamber-night-monteverde",
+        "note": "Спросите, принимают ли сейчас на две ночи с автопалаткой и есть ли вечерняя прогулка в день приезда.",
+        "phone": "+506 2645 6548",
+        "email": "nightwalksantamaria@hotmail.com",
+        "url": "https://exploremonteverde.com/place/finca-santamaria/"
+      },
+      {
+        "name": "Poco a Poco · бронирование",
+        "source": "poco-family-faq",
+        "note": "WhatsApp отдела бронирования. Телефон рецепции +506 4600 9423. Спросите про доступ без лестниц, кроватку и проживание детей.",
+        "phone": "+506 8776 8777",
+        "whatsapp": "https://wa.me/50687768777",
+        "url": "https://www.hotelpocoapoco.com/faq/"
+      }
+    ],
+    "galleries": [
+      "mopt-el-castillo-bridge",
+      "scdigital-puente-el-castillo",
+      "toorizta-monteverde-changes"
+    ],
+    "nearby": [
+      "el-castillo-fogata-camp",
+      "monteverde-santamaria-night-rooftent",
+      "poco-a-poco-monteverde-family",
+      "lindora-castillo-rio-chiquito-3"
+    ],
+    "connectStops": false,
+    "line": "arenal-monteverde-road-options",
+    "accessNotice": {
+      "title": "Мост открыт, состояние дороги меняется",
+      "text": "Перед выездом узнайте у хозяев на обоих концах пути, проходим ли южный берег озера для вашей машины сегодня. В дождь или при сомнении выбирайте объезд. Не въезжайте в воду и не объезжайте перекрытия через частные поля.",
+      "sources": [
+        "mopt-el-castillo-bridge",
+        "scdigital-puente-el-castillo",
+        "tvn14-mopt-castillo"
+      ]
+    }
+  },
+  "lindora-castillo-rio-chiquito-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш",
+        "note": "Terrazas Lindora. Добавьте время от дома до отправной точки."
+      },
+      {
+        "point": "fortuna-park",
+        "role": "Ла-Фортуна",
+        "note": "Остановитесь до поворота вокруг озера, чтобы выбрать берег по текущим условиям и пополнить запас топлива."
+      },
+      {
+        "point": "el-millon-via936-turn",
+        "role": "Поворот у Эль-Кастильо",
+        "note": "Съезд на Calle El Millón нужен только для кемпинга. Для сквозной поездки оставайтесь на дороге 936."
+      },
+      {
+        "point": "el-millon-camp-road-end",
+        "role": "Ночь 1 · Mirador El Castillo",
+        "note": "Конец дорожного отрезка у кемпинга. Ворота согласуйте с хозяином."
+      },
+      {
+        "point": "rio-chiquito-bike-road-start",
+        "role": "Рио-Чикито",
+        "note": "Ориентир на дороге у подножия подъёма. Проверьте сообщения о ремонте до выезда."
+      },
+      {
+        "point": "st-elena",
+        "role": "Санта-Элена",
+        "note": "Центр Монтеверде. Уточните последний участок до места ночёвки."
+      },
+      {
+        "point": "santamaria-night-park",
+        "role": "Ночь 2 · Santamaría",
+        "note": "Получите подтверждение на конкретную дату."
+      },
+      {
+        "point": "selvatura-park-gate",
+        "role": "Прогулка по мостам",
+        "note": "Вход Selvatura. За канопи отдельная плата."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что уточнить про огонь",
+        "text": "На первой стоянке место костра отделено короткой тропой от машины. Попросите подтвердить, можно ли пользоваться им только вашей семьёй и разрешён ли огонь именно в эту ночь. Навес для наземной палатки не годится как подтверждение ровного места под авто.",
+        "sources": [
+          "el-castillo-camp-host-listing",
+          "mirador-castillo-camp-guide-f"
+        ]
+      },
+      {
+        "title": "Сколько стоит вторая ночь",
+        "text": "Путешественники упоминали $10 с человека, туалеты и горячий душ. Проверьте у финки действующую цену за машину и пассажиров, приём в воскресенье и стоимость гида. При затяжном дожде сравните с семейным номером у бассейна.",
+        "sources": [
+          "santamaria-chamber-night-monteverde",
+          "santamaria-rtt-park4night",
+          "poco-family-faq"
+        ]
+      },
+      {
+        "title": "Что выгружается на карту",
+        "text": "В расчёт включены оба проезда по 2,5 км на Calle El Millón. На эти последние километры нет оценки времени. Маршрут через северный берег и пеший круг по мостам около 3 км не добавлены к автомобильному пробегу.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "el-millon-camp-approach-osm-nov23",
+          "selvatura-bridges-map"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping y Mirador El Castillo",
+        "source": "el-castillo-camp-host-listing",
+        "url": "https://camping.cr/listing/camping-y-mirador-el-castillo/",
+        "note": "Место под навесом, последние подъёмы, очаг и габариты палатки.",
+        "phone": "+506 8310 0223"
+      },
+      {
+        "name": "Finca Santamaría · Monteverde",
+        "source": "santamaria-chamber-night-monteverde",
+        "note": "Спросите, принимают ли сейчас на две ночи с автопалаткой и есть ли вечерняя прогулка в день приезда.",
+        "phone": "+506 2645 6548",
+        "email": "nightwalksantamaria@hotmail.com",
+        "url": "https://exploremonteverde.com/place/finca-santamaria/"
+      },
+      {
+        "name": "Selvatura Park",
+        "source": "fb-selvatura-272-dec11i",
+        "note": "Опции для семьи, билеты, место встречи и состояние подъезда.",
+        "phone": "+506 4001 7895",
+        "whatsapp": "https://wa.me/50640017895",
+        "email": "info@selvatura.com"
+      },
+      {
+        "name": "Poco a Poco · бронирование",
+        "source": "poco-family-faq",
+        "note": "WhatsApp отдела бронирования. Телефон рецепции +506 4600 9423. Спросите про доступ без лестниц, кроватку и проживание детей.",
+        "phone": "+506 8776 8777",
+        "whatsapp": "https://wa.me/50687768777",
+        "url": "https://www.hotelpocoapoco.com/faq/"
+      }
+    ],
+    "galleries": [
+      "el-castillo-camp-photo-host",
+      "santamaria-rtt-park4night",
+      "selvatura-bridges-map"
+    ],
+    "nearby": [
+      "arenal-monteverde-road-options",
+      "el-castillo-fogata-camp",
+      "monteverde-santamaria-night-rooftent",
+      "selvatura",
+      "poco-a-poco-monteverde-family"
+    ],
+    "connectStops": false,
+    "line": "lindora-castillo-rio-chiquito-3-drives",
+    "accessNotice": {
+      "title": "Мост открыт, состояние дороги меняется",
+      "text": "Перед выездом узнайте у хозяев на обоих концах пути, проходим ли южный берег озера для вашей машины сегодня. В дождь или при сомнении выбирайте объезд. Не въезжайте в воду и не объезжайте перекрытия через частные поля.",
+      "sources": [
+        "mopt-el-castillo-bridge",
+        "scdigital-puente-el-castillo",
+        "tvn14-mopt-castillo"
+      ]
+    }
+  },
+  "lindora-dominical-nauyaca-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш",
+        "note": "Terrazas Lindora. Добавьте время от дома до отправной точки."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Национальный парк Карара",
+        "note": "Решите заранее, в какую сторону удобнее сделать остановку. Вход в основной сектор."
+      },
+      {
+        "point": "dominical-school-local",
+        "role": "Доминикаль · ориентир на побережье",
+        "note": "Встреча у школы сёрфинга. Получите у хозяев отдельную метку парковки El Coco."
+      },
+      {
+        "point": "nauyaca-ticket-office-k",
+        "role": "Купить билет до спуска",
+        "note": "Начните здесь. К нижней парковке направляйтесь по инструкции сотрудника. У Nature Park своя касса со стороны Сан-Сальвадора."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Сколько придётся ходить",
+        "text": "Две версии подхода Don Lulo ведут к одному комплексу водопадов. Для ребёнка оцените обратный подъём по жаре. В дождь заранее свяжитесь с кассой и узнайте, открыт ли вход. Если предпочтительнее выезд наверх на транспорте, заранее оформите другую программу через Nature Park.",
+        "sources": [
+          "nauyaca-don-lulo-hike",
+          "nauyaca-nature-visitor"
+        ]
+      },
+      {
+        "title": "Ночёвка у ресторана",
+        "text": "В путеводителе упомянуты площадка и уличный душ. Запросите фото ровного места, расстояние до соседей, часы доступа к туалету и общий чек за две ночи на всех. Метка школы помогает найти район, финальную точку для заезда даёт El Coco.",
+        "sources": [
+          "cg-dominical-coco-j"
+        ]
+      },
+      {
+        "title": "Надёжная замена уроку",
+        "text": "Не считайте пляж в Доминикале местом для самостоятельного купания детей. Спросите инструктора про индивидуальный урок в Доминикалито и правила переноса. Если море не подходит, выезжайте пораньше и перенесите Карару на обратную дорогу.",
+        "sources": [
+          "dominicalito-surf-family-direct",
+          "ict-surf",
+          "carara-sinac-footpaths"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Restaurante & Cabinas El Coco · Dominical",
+        "source": "cg-dominical-coco-j",
+        "note": "Запросите пин въезда, фото свободного места, итоговый тариф для вашей группы и условия разведения огня.",
+        "whatsapp": "https://wa.me/50683475506",
+        "phone": "+50683475506"
+      },
+      {
+        "name": "Nauyaca Waterfalls · Don Lulo",
+        "source": "nauyaca-don-lulo-hike",
+        "note": "Пеший билет, нижняя стоянка и организованный транспорт.",
+        "phone": "+506 2787 0541",
+        "url": "https://nauyacawaterfallscostarica.com/producto/caminata/",
+        "email": "info@cataratasnauyaca.com"
+      },
+      {
+        "name": "Dominical Surf School",
+        "source": "dominical-lesson-local",
+        "note": "Уроки и место встречи в Доминикале."
+      },
+      {
+        "name": "SINAC · Carara",
+        "source": "carara-sinac-footpaths",
+        "note": "Универсальная тропа, отдельный вход Laguna Meándrica и правила посещения."
+      }
+    ],
+    "galleries": [
+      "cg-dominical-coco-j",
+      "nauyaca-don-lulo-hike",
+      "dominicalito-surf-family-direct"
+    ],
+    "nearby": [
+      "dominical-coco-beach-roof",
+      "nauyaca-don-lulo",
+      "nauyaca-office-11",
+      "nauyaca-nature",
+      "dominical-surf",
+      "carara"
+    ],
+    "connectStops": false,
+    "line": "lindora-dominical-nauyaca-3-drives"
+  },
+  "lindora-manuel-antonio-villa-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш",
+        "note": "Terrazas Lindora. Добавьте время от дома до отправной точки."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Национальный парк Карара",
+        "note": "Решите заранее, в какую сторону удобнее сделать остановку. Вход в основной сектор."
+      },
+      {
+        "point": "tree-house-sports-field",
+        "role": "Ориентир до поворота",
+        "note": "Сайт указывает 300 м южнее спортивного центра. Подтвердите ворота и парковку. На метке спортивная площадка."
+      },
+      {
+        "point": "nauyaca-ticket-office-k",
+        "role": "Купить билет до спуска",
+        "note": "Начните здесь. К нижней парковке направляйтесь по инструкции сотрудника. У Nature Park своя касса со стороны Сан-Сальвадора."
+      },
+      {
+        "point": "quepos-marina",
+        "role": "Marina Pez Vela",
+        "note": "Подтвердите понтон у Ocean King, место выдачи билетов и условия парковки."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как разделить стоимость",
+        "text": "При стартовой цене $675 за ночь и 13% налога три ночи обойдутся от $2 288,25. Для двух семей поровну это около $1 144 на семью за дом. Отдельно оплатите питание, экскурсии, парковки, дорогу и возможные доплаты. Запросите расчёт на ваши даты.",
+        "sources": [
+          "tree-house-villas-conditions"
+        ]
+      },
+      {
+        "title": "Если дети не готовы к 7 км",
+        "text": "В приюте Kids Saving the Rainforest программа с гидом длится полтора часа. Согласуйте язык, время и дорогу. Эта замена находится в Наранхито, в трек второго дня она не включена.",
+        "sources": [
+          "kstr-naranjito-wildlife-guided",
+          "kstr-naranjito-connect"
+        ]
+      },
+      {
+        "title": "На что обратить внимание в марине",
+        "text": "Спросите, где находится тень на палубе и как высаживаются после возвращения. Сверьте актуальную продолжительность рейса и еду с оператором. Путевой отчёт полезен для представления о посадке, но не заменяет подтверждение регистрации.",
+        "sources": [
+          "ocean-king",
+          "ocean-king-report"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Manuel Antonio Tree House Villas",
+        "source": "tree-house-villas-conditions",
+        "note": "Спросите полную стоимость на три ночи, план этажа и правила посещения клуба.",
+        "phone": "+506 8808 2300",
+        "whatsapp": "https://wa.me/50688082300",
+        "email": "info@karabivillas.com",
+        "url": "https://www.manuelantoniotreehouse.com/villas"
+      },
+      {
+        "name": "Nauyaca Waterfalls · Don Lulo",
+        "source": "nauyaca-don-lulo-hike",
+        "note": "Пеший билет, нижняя стоянка и организованный транспорт.",
+        "phone": "+506 2787 0541",
+        "url": "https://nauyacawaterfallscostarica.com/producto/caminata/",
+        "email": "info@cataratasnauyaca.com"
+      },
+      {
+        "name": "Catamaran Adventures CR · Ocean King",
+        "source": "ocean-king-contact",
+        "note": "Причал, время, доступность посадки и программа.",
+        "phone": "+506 2777 7429",
+        "email": "info@catamaranadventurescr.com"
+      },
+      {
+        "name": "KSTR · экскурсии по приюту",
+        "source": "kstr-naranjito-wildlife-guided",
+        "phone": "+506 8568 5335",
+        "whatsapp": "https://wa.me/50685685335",
+        "note": "Уточните тип экскурсии, время старта и детские билеты."
+      }
+    ],
+    "galleries": [
+      "tree-house-villas-conditions",
+      "tree-house-villas-reviews",
+      "ocean-king",
+      "kstr-naranjito-wildlife-guided"
+    ],
+    "nearby": [
+      "manuel-antonio-tree-house-family",
+      "quepos-catamaran",
+      "naranjito-kstr-rescue-tour",
+      "manuel-antonio",
+      "nauyaca-don-lulo"
+    ],
+    "connectStops": false,
+    "line": "lindora-manuel-antonio-villa-4-drives"
+  },
+  "brasil-mora-eolicas-bebedero-emtb-31": {
+    "stops": [
+      {
+        "point": "brasil-mora-reference",
+        "role": "Район в кантоне Мора",
+        "note": "Время в пути до района. Уточните парковку и старт на месте."
+      },
+      {
+        "point": "escazu-bebedero-locality",
+        "role": "Второй подъём",
+        "note": "Бебедеро со стороны Матинильи. Право проезда к антеннам требует согласования."
+      },
+      {
+        "point": "santa-ana-rec-park-k",
+        "role": "Возвращение через Санта-Ану",
+        "note": "Парк в городе для встречи с группой, а не точное место пересечения трека."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как оценить нагрузку",
+        "text": "В карточке Wikiloc указано 1 402 м набора. Автор отдельно упоминает 1 513 м на Garmin. В поиск попадает показатель опубликованного трека. Записанное время 3 ч 06 мин, в движении по словам автора 2 ч 23 мин. На мокрой дороге планируйте больше.",
+        "sources": [
+          "brasil-calle-mulas-ebike"
+        ]
+      },
+      {
+        "title": "Что известно про батарею",
+        "text": "В той поездке райдер вернулся примерно с 20% заряда. Он описывает велосипед массой 21,5 кг и использование режима Eco. Ёмкость батареи не указана, переносить этот остаток на другой велосипед нельзя. Не рассчитывайте на зарядку в пути.",
+        "sources": [
+          "brasil-calle-mulas-ebike"
+        ]
+      },
+      {
+        "title": "Тренировка и палатка",
+        "text": "Если хотите остаться у ветряков, сначала запросите у Eólicos Camping условия для автопалатки и возможность оставить велосипед. Кемпинг и выезд с ночёвкой у местного автора дают представление о районе. Заезд в лагерь не входит в 31,36 км.",
+        "sources": [
+          "film-sanchez-eolicos-bike-camp",
+          "santa-ana-eolicos-costarider-trip",
+          "eolicos-camp-host-listing"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Eólicos Camping",
+        "source": "eolicos-camp-host-listing",
+        "url": "https://camping.cr/listing/eolicos-camping/",
+        "note": "Вопросы по парковке и ночёвке у ветряков. Доступ через другие земли подтвердите отдельно.",
+        "phone": "+506 7012 9106"
+      },
+      {
+        "name": "Муниципалитет Эскасу",
+        "source": "escazu-public-road-contact",
+        "note": "Запрос по доступу со стороны соседнего кантона Эскасу для короткой альтернативы."
+      }
+    ],
+    "galleries": [
+      "brasil-calle-mulas-ebike",
+      "santa-ana-eolicos-costarider-trip"
+    ],
+    "nearby": [
+      "santa-ana-eolicas-corralar-emtb-28",
+      "escazu-ventolera-salitral-emtb-15",
+      "eolicos-santa-ana-campfire",
+      "santa-ana-light-emtb"
+    ],
+    "connectStops": false,
+    "track": "brasil-calle-mulas-ebike",
+    "videos": [
+      "film-sanchez-eolicos-bike-camp"
+    ],
+    "accessNotice": {
+      "title": "Архивная запись e‑MTB 2016 года",
+      "text": "Открытость ворот и право проезда на велосипеде с мотором сейчас не подтверждены. Сверьте условия у местных владельцев и в муниципалитете до выезда.",
+      "sources": [
+        "brasil-calle-mulas-ebike",
+        "escazu-public-road-contact"
+      ]
+    },
+    "profile": {
+      "source": "brasil-calle-mulas-ebike",
+      "gain": 1402,
+      "shape": "loop",
+      "terrain": "Горные дороги, красная глина, городской асфальт",
+      "minutes": 186,
+      "drop": 1402
+    }
+  }
+}

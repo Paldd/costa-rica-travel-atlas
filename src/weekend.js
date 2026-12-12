@@ -91,6 +91,8 @@ export function weekendCriteria(params) {
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
     kmMin: limitValue(params, "kmMin"),
     kmMax: limitValue(params, "kmMax"),
+    gainMin: limitValue(params, "gainMin"),
+    gainMax: limitValue(params, "gainMax"),
     date: calendarDay(params.get("date")),
   };
 }
@@ -145,6 +147,9 @@ export function matchesWeekend(record, criteria) {
   if (driveMax !== null && (!Number.isFinite(minutes) || minutes > driveMax)) return false;
   if (kmMin !== null && (!Number.isFinite(record.distance) || record.distance < kmMin)) return false;
   if (kmMax !== null && (!Number.isFinite(record.distance) || record.distance > kmMax)) return false;
+  const gain = record.dossier?.profile?.gain;
+  if (criteria.gainMin != null && (!Number.isFinite(gain) || gain < criteria.gainMin)) return false;
+  if (criteria.gainMax != null && (!Number.isFinite(gain) || gain > criteria.gainMax)) return false;
   if (date && scheduleStatus(record, date) === "closed") return false;
   return !strictCamp || matchingPitches(record, criteria).length > 0;
 }

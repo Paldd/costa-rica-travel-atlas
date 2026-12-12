@@ -100,6 +100,18 @@ p + p { margin-top: 12px; }
 .extra-filters summary::-webkit-details-marker { display: none; }
 .extra-filters > div { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
 .extra-filters .select-filter { min-width: 157px; }
+.extra-filters > .weekend-hint { margin: 8px 0 0; }
+.trail-profile {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; padding: 17px 22px;
+  background: #e7eee3; border-radius: 12px; color: var(--forest); margin-bottom: 16px;
+}
+.trail-profile dl { display: flex; flex-wrap: wrap; gap: 10px 25px; margin: 0; }
+.trail-profile dt { font-size: .82rem; color: var(--muted); }
+.trail-profile dd { margin: 0; font-weight: 650; }
+.trail-profile p { max-width: 36ch; margin: 0; font-size: .93rem; }
+.trail-profile a { font-size: .87rem; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.trail-profile a svg { vertical-align: middle; }
+.profile-badge { color: var(--forest); font-weight: 650; }
 .weekend-presets { display: flex; flex-wrap: wrap; gap: 7px; }
 .weekend-preset { min-height: 42px; padding: 7px 12px; border: 1px solid #78907e; border-radius: 8px; color: var(--forest); background: #e9eee5; font-size: .87rem; text-align: left; }
 .weekend-preset:hover { background: #dce8db; }

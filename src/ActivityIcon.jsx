@@ -29,6 +29,10 @@ const Paddleboard = sportIcon(<>
   <path d="M3 18c3 2 15 2 18 0M9 17l2-5-1-4 4 4 3 1m1-5v10l-2 2M3 22h18" />
   <circle cx="11" cy="5" r="1.5" />
 </>);
+const Sandboard = sportIcon(<>
+  <circle cx="14.5" cy="4" r="1.8" />
+  <path d="m5 7 5 1 3-1 2 5 4 1M13 7l-3 5 3 2-2 3m-1-5-4 2M2 12q0 2 2 3l13 6q3 1 5-1" />
+</>);
 const Surfboard = sportIcon(<>
   <path d="M4 17 16 5c2-2 5-2 5-2s0 3-2 5L7 20 4 17Zm4 0-3 4m9-12 3 3M2 22h20" />
 </>);
@@ -234,6 +238,7 @@ const groups = [
   ["nature", Canyoning, "canyoning"],
   ["nature", Mountain, "summit"],
   ["nature", Volcano, "volcano"],
+  ["land", Sandboard, "sandboarding"],
   ["nature", Cave, "cave"],
   ["nature", TrailRun, "trailrun"],
   ["nature", HangingBridge, "hanging-bridges"],

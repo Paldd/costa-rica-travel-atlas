@@ -387,7 +387,12 @@
     "videos": [],
     "photos": [
       "guiones-shore"
-    ]
+    ],
+    "profile": {
+      "gain": 135,
+      "source": "guiones-ostional-mtb-report",
+      "shape": "return"
+    }
   },
   "turrialba-peralta-34": {
     "stops": [
@@ -458,7 +463,12 @@
     "videos": [
       "peralta-local-video"
     ],
-    "line": "turrialba-peralta-road"
+    "line": "turrialba-peralta-road",
+    "profile": {
+      "gain": 598,
+      "source": "peralta-local-wikiloc",
+      "shape": "return"
+    }
   },
   "santa-teresa-nosara-gravel-101": {
     "stops": [

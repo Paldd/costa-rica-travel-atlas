@@ -367,7 +367,11 @@
       "guachipelin-ebike-rider",
       "guachipelin-emtb-singletrack"
     ],
-    "track": "guachipelin-ebike-rider"
+    "track": "guachipelin-ebike-rider",
+    "profile": {
+      "gain": 1116,
+      "source": "guachipelin-ebike-rider"
+    }
   },
   "atenas-estanquillos-emtb-42": {
     "stops": [
@@ -424,7 +428,12 @@
     "galleries": [
       "atenas-emtb-estanquillos-track"
     ],
-    "track": "atenas-emtb-estanquillos-track"
+    "track": "atenas-emtb-estanquillos-track",
+    "profile": {
+      "gain": 1663,
+      "source": "atenas-emtb-estanquillos-track",
+      "shape": "loop"
+    }
   },
   "escazu-ventolera-salitral-emtb-15": {
     "stops": [
@@ -480,10 +489,20 @@
       }
     ],
     "nearby": [
+      "brasil-mora-eolicas-bebedero-emtb-31",
+      "santa-ana-eolicas-corralar-emtb-28",
+      "salitral-eolicas-bebedero-13",
       "barva-adventure-emtb-guided"
     ],
     "connectStops": false,
-    "galleries": []
+    "galleries": [],
+    "profile": {
+      "source": "escazu-ventolera-ebike-rider",
+      "gain": 1029,
+      "shape": "oneway",
+      "terrain": "Горные дороги и крутой спуск к Салитралю"
+    },
+    "track": "escazu-ventolera-ebike-rider"
   },
   "cartago-orosi-ujarras-ebike-52": {
     "stops": [
@@ -549,7 +568,12 @@
     "galleries": [
       "cartago-orosi-ebike-rider"
     ],
-    "track": "cartago-orosi-ebike-rider"
+    "track": "cartago-orosi-ebike-rider",
+    "profile": {
+      "gain": 799,
+      "source": "cartago-orosi-ebike-rider",
+      "shape": "loop"
+    }
   },
   "orosi-tucurrique-emtb-42": {
     "stops": [
@@ -613,6 +637,10 @@
     "galleries": [
       "orosi-tucurrique-ebike-rider"
     ],
-    "track": "orosi-tucurrique-ebike-rider"
+    "track": "orosi-tucurrique-ebike-rider",
+    "profile": {
+      "gain": 1688,
+      "source": "orosi-tucurrique-ebike-rider"
+    }
   }
 }

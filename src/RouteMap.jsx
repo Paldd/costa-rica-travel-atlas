@@ -106,13 +106,13 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
     const dayStops = stopsForStage(stage);
     const bounds = stage ? L.latLngBounds(dayStops.map(({ stop }) => stop.coords)) : view.bounds;
     for (const path of view.paths) {
-      path.layer.setStyle({ opacity: !id || path.id === id ? 1 : 0.28 });
+      path.layer.setStyle({ opacity: !id || path.id === id ? 1 : line?.alternatives ? 0 : 0.28 });
       if (id && path.id === id) {
         path.layer.bringToFront();
         bounds.extend(path.layer.getBounds());
       }
     }
-    if (!line) {
+    if (!line || line.network || line.alternatives) {
       const dayMarkers = new Set(dayStops.map(({ index }) => markers.current[index]));
       for (const marker of new Set(markers.current)) {
         if (dayMarkers.has(marker)) marker.addTo(view.map);
@@ -124,7 +124,7 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
 
   return <section className="route-map" aria-label="Карта маршрута">
     <div className="route-map-heading">
-      <h2>{stops.length === 1 ? "Точка на карте" : line || connectStops ? "Карта маршрута" : "Ориентиры на карте"}</h2>
+      <h2>{line?.network ? "Карта троп" : stops.length === 1 ? "Точка на карте" : line || connectStops ? "Карта маршрута" : "Ориентиры на карте"}</h2>
       <button type="button" className="button secondary" onClick={() => {
         const suffix = activeStage ? `-${activeStage.id}` : "";
         downloadGpx(`${record.id}${suffix}.gpx`, exportTitle,
@@ -135,11 +135,11 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
     {stages.length > 0 && <div className="route-map-stage">
       <label>{line?.alternatives ? "Вариант на карте" : "Участок на карте"}
         <select value={stageId} onChange={event => focusStage(event.target.value)}>
-          <option value="">{line?.alternatives ? "Все варианты" : "Весь маршрут"}</option>
+          <option value="">{line?.alternatives ? "Все варианты" : line?.network ? "Все участки" : "Весь маршрут"}</option>
           {stages.map(stage => <option key={stage.id} value={stage.id}>{stage.title}</option>)}
         </select>
       </label>
-      {stageSource && <a href={stageSource.url} target="_blank" rel="noopener noreferrer">Описание этапа ↗</a>}
+      {stageSource && <a href={stageSource.url} target="_blank" rel="noopener noreferrer">{line?.network ? "О тропах" : line?.alternatives ? "О варианте" : "Описание этапа"} ↗</a>}
     </div>}
     <div className="route-map-layout">
       <div ref={container} className="route-map-canvas" aria-label="Интерактивная карта" />

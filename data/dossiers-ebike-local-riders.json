@@ -366,7 +366,12 @@
     "nearby": [
       "escazu-ventolera-salitral-emtb-15",
       "san-jose-expert-singletrack-emtb-private"
-    ]
+    ],
+    "profile": {
+      "gain": 2740,
+      "source": "aserri-dragon-field-track",
+      "shape": "loop"
+    }
   },
   "puriscal-potenciana-grifo-alto-emtb-44": {
     "track": "puriscal-potenciana-field-track",
@@ -537,7 +542,11 @@
       "bijagual-waterfall-hike-7",
       "bijagual-rooftent-visit",
       "jaco-pastor-diaz-ebike-4"
-    ]
+    ],
+    "profile": {
+      "gain": 1561,
+      "source": "pochotal-bijagual-field-track"
+    }
   },
   "upala-santa-clara-emtb-50": {
     "track": "upala-santaclara-field-track",
@@ -661,7 +670,12 @@
       "sardinal-sukka-ebike-weekend-2",
       "sardinal-sukka-camper",
       "coco-coastal-hills-electricbike"
-    ]
+    ],
+    "profile": {
+      "gain": 230,
+      "source": "sardinal-santarita-field-track",
+      "shape": "loop"
+    }
   },
   "curubande-bijagua-emtb-62": {
     "track": "curubande-bijagua-field-track",
@@ -719,7 +733,12 @@
       "guachipelin-emtb-base",
       "bijagua-heliconias-bridges",
       "bijagua-tapir-valley-night"
-    ]
+    ],
+    "profile": {
+      "gain": 1618,
+      "source": "curubande-bijagua-field-track",
+      "shape": "oneway"
+    }
   },
   "buen-camino-san-mateo-weekend-2": {
     "stops": [

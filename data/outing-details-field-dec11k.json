@@ -1,0 +1,323 @@
+{
+  "bebedero-ventolera-pico-blanco-16": {
+    "drive": {
+      "lindora": {
+        "minutes": 26,
+        "point": "escazu-bebedero-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 23,
+        "point": "escazu-bebedero-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "bebedero-bandera-san-antonio-16": {
+    "drive": {
+      "lindora": {
+        "minutes": 26,
+        "point": "escazu-bebedero-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 23,
+        "point": "escazu-bebedero-locality",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "salitral-eolicas-bebedero-13": {
+    "drive": {
+      "lindora": {
+        "minutes": 11,
+        "point": "santa-ana-salitral-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 24,
+        "point": "santa-ana-salitral-town",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "santa-ana-eolicas-corralar-emtb-28": {
+    "drive": {
+      "lindora": {
+        "minutes": 8,
+        "point": "santa-ana-rec-park-k",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 20,
+        "point": "santa-ana-rec-park-k",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "heredia-dantas-monte-17": {
+    "drive": {
+      "lindora": {
+        "minutes": 37,
+        "point": "monte-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 31,
+        "point": "monte-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "heredia-castillo-dantas-trailrun-16": {
+    "drive": {
+      "lindora": {
+        "minutes": 33,
+        "point": "el-castillo-club-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 26,
+        "point": "el-castillo-club-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "monte-de-la-cruz": {
+    "drive": {
+      "lindora": {
+        "minutes": 37,
+        "point": "monte-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 31,
+        "point": "monte-cruz",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "monte-cruz-municipio-precios",
+      "checked": "2026-12-11",
+      "notes": "Муниципальный парк с 08:00 до 16:00, включая праздники. Время доступа к Дантасу проверяйте отдельно."
+    }
+  },
+  "diamante-senderismo-jan-2027": {
+    "schedule": {
+      "weekdays": [
+        6
+      ],
+      "starts": "2027-01-30",
+      "ends": "2027-01-30",
+      "source": "diamante-agenda-enero-27",
+      "notes": "Старт 30 января, возвращение 31 января 2027 года. Наличие мест и точное время подтвердит организатор.",
+      "checked": "2026-12-11"
+    }
+  },
+  "diamante-baru-overnight": {
+    "drive": {
+      "lindora": {
+        "minutes": 233,
+        "point": "diamante-journeys-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 216,
+        "point": "diamante-journeys-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "diamante-baru-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 233,
+        "point": "diamante-journeys-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 216,
+        "point": "diamante-journeys-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "nauyaca-don-lulo": {
+    "drive": {
+      "lindora": {
+        "minutes": 231,
+        "point": "nauyaca-ticket-office-k",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 221,
+        "point": "nauyaca-ticket-office-k",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "nauyaca-don-lulo-hike",
+      "notes": "Вход 07:00–14:00, по воскресеньям 08:00–14:00. Выход от каскадов до 15:30, если позволяет погода."
+    }
+  },
+  "nauyaca-office-11": {
+    "drive": {
+      "lindora": {
+        "minutes": 231,
+        "point": "nauyaca-ticket-office-k",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 221,
+        "point": "nauyaca-ticket-office-k",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    },
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "nauyaca-don-lulo-hike",
+      "notes": "Стартуйте рано. Вход с 07:00, в воскресенье с 08:00. На полный путь туда и обратно нужен запас времени."
+    }
+  },
+  "nauyaca-nature": {
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checked": "2026-12-11",
+      "source": "nauyaca-nature-visitor",
+      "notes": "Билеты 07:30–14:30, последний транспорт обратно в 16:00. Доступ зависит от погоды."
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 243,
+        "point": "nauyaca-nature-check",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 225,
+        "point": "nauyaca-nature-check",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "manuel-antonio-tree-house-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 182,
+        "point": "tree-house-sports-field",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 181,
+        "point": "tree-house-sports-field",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "dreamsea-sonica-2027": {
+    "schedule": {
+      "weekdays": [
+        5,
+        6
+      ],
+      "starts": "2027-01-22",
+      "ends": "2027-01-23",
+      "source": "dream-sea-sonica-org",
+      "checked": "2026-12-11",
+      "notes": "Два вечера 22 и 23 января 2027 года. Проверьте время нужного выступления и трансфер."
+    }
+  },
+  "brasil-mora-eolicas-bebedero-emtb-31": {
+    "drive": {
+      "lindora": {
+        "minutes": 11,
+        "point": "brasil-mora-reference",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 24,
+        "point": "brasil-mora-reference",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  },
+  "poco-a-poco-monteverde-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 187,
+        "point": "poco-main-building",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "poco-main-building",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-11"
+      }
+    }
+  }
+}
