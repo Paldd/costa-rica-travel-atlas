@@ -44,6 +44,7 @@ export function postCsv(posts, atlas, baseUrl) {
     "Соцсеть", "Публикация", "Источник", "Автор из рейтинга", "Профили", "Дата публикации",
     "Другая дата в реестре", "Прямая ссылка проверена", "Формат", "Подпись в Apify",
     "Темы", "По чему найдены темы", "Название", "Описание источника", "Места и маршруты", "Карточки", "Автор вне рейтинга", "Автор сверен",
+    "Идея по теме", "Предложенный маршрут", "Почему предложили", "Проверка идеи",
   ], posts.map(post => {
     const source = atlas.sources[post.source];
     return [
@@ -55,6 +56,9 @@ export function postCsv(posts, atlas, baseUrl) {
       source?.title, source?.scope, post.places.map(id => places.get(id)).join(" | "),
       post.places.map(id => new URL("#place/" + id, baseUrl).href).join(" | "),
       post.externalAuthor?.url, post.externalAuthor?.checked,
+      places.get(post.inspiration?.id),
+      post.inspiration && new URL("#place/" + post.inspiration.id, baseUrl).href,
+      post.inspiration?.note, post.inspiration?.checked,
     ];
   }));
 }

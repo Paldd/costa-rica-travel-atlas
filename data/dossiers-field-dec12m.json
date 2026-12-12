@@ -1,0 +1,1322 @@
+{
+  "colina-goldmine-abangares-camping": {
+    "stops": [
+      {
+        "point": "colina-abangares-hill",
+        "role": "Кафе и лагерь на холме",
+        "note": "Метка у кафе. Хозяева должны показать конкретную площадку и последнюю развилку."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Закат над заливом",
+        "text": "Холм над шахтёрским посёлком подходит для вечера без длинной прогулки. Сначала поставьте палатку, потом выйдите за кофе к панораме долины и островов Никои. В справочнике упомянут вечерний фудтрак. На конкретный вечер спросите часы кухни.",
+        "sources": [
+          "field-dec12m-mintienda0",
+          "field-dec12m-cg6"
+        ]
+      },
+      {
+        "title": "Палатка, машина и огонь",
+        "text": "В описании хозяев есть душ, санузел и тропы. Гриль и стирку уточните для своей зоны. Если едете на пикапе, попросите фото площадки рядом с машиной, ширину проезда, уклон и расстояние до соседей. Разрешение разложить крышу и персональный очаг пока не подтверждены.",
+        "sources": [
+          "field-dec12m-mintienda0",
+          "field-dec12m-cg6"
+        ]
+      },
+      {
+        "title": "Сколько закладывать",
+        "text": "Справочник показывает $20 за ночь без пояснения, за человека это или за весь участок. Хозяева указывают $84 за двоих в Quartz Cabin с кухней, горячим душем и кондиционером. Уточните сборы, свободные даты и время выезда для обоих вариантов.",
+        "sources": [
+          "field-dec12m-cg6",
+          "field-dec12m-mintienda0"
+        ]
+      },
+      {
+        "title": "До выезда",
+        "text": "У хозяев указаны вторник–воскресенье с 10:30 до 18:30. Время заселения и выезда согласуйте отдельно. Спросите по-испански «¿Nos pueden enviar una foto del espacio para abrir la tienda de techo? ¿Cada parcela tiene fogón propio y se permite usarlo esa noche?»",
+        "sources": [
+          "field-dec12m-mintienda0",
+          "field-dec12m-colig",
+          "field-dec12m-colinafb"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Colina Goldmine",
+        "source": "field-dec12m-mintienda0",
+        "note": "Попросите свежие фото ровного места, уточните заезд, стоимость ночи и возможность оставить машину у палатки.",
+        "phone": "+506 8719 3335",
+        "whatsapp": "https://wa.me/50687193335",
+        "email": "info@lacolinagoldmine.com",
+        "url": "https://lacolinagoldmine.com/"
+      }
+    ],
+    "nearby": [
+      "sierra-abangares-mining-trails",
+      "lindora-abangares-colina-2",
+      "sardinal-ojoche-camping"
+    ],
+    "galleries": [
+      "field-dec12m-mintienda0",
+      "field-dec12m-cg6",
+      "field-dec12m-colig"
+    ],
+    "videos": [
+      "field-dec12m-film0",
+      "field-dec12m-film1"
+    ]
+  },
+  "sierra-abangares-mining-trails": {
+    "stops": [
+      {
+        "point": "sierra-mining-museum",
+        "role": "Музей и начало троп",
+        "note": "В Ла-Сьерре подойдите к кассе. Здесь узнают, какие участки открыты, и встречаются с гидом."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Начните с истории рудника",
+        "text": "Зайдите в галерею, посмотрите вводный фильм и найдите старые механизмы под открытым небом. Со смотровой удобно показать детям, как устроена площадка Los Mazos. При коротком визите на этом можно закончить.",
+        "sources": [
+          "field-dec12m-mineo0",
+          "field-dec12m-mineo1"
+        ]
+      },
+      {
+        "title": "Как пройти длинный вариант",
+        "text": "Из сада справа от зданий выходят на Sendero Tres Hermanos. Более трудная часть идёт вверх к тоннелю. Спросите на входе, открыт ли подход, можно ли идти с детьми и нужен ли сопровождающий. Возвращайтесь по разрешённой тропе к Los Mazos.",
+        "sources": [
+          "field-dec12m-mineo0"
+        ]
+      },
+      {
+        "title": "Часы работы и гид",
+        "text": "Муниципалитет указывает вторник–воскресенье с 08:00 до 16:00, по понедельникам и праздникам закрыто. Для группы запросите гида по телефону. Расценки на вход и экскурсию проверьте отдельно. Оба видеосюжета знакомят с окрестностями Лас-Хунтас.",
+        "sources": [
+          "field-dec12m-mineo0",
+          "field-dec12m-mineo1",
+          "field-dec12m-film0",
+          "field-dec12m-film1"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Ecomuseo de las Minas de Abangares",
+        "source": "field-dec12m-mineo0",
+        "note": "Закажите сопровождение по тропам и уточните доступ к тоннелю. Второй номер +506 2690 5239.",
+        "phone": "+506 2690 5236",
+        "url": "https://www.abangares.go.cr/index.php/gestionmunicipal/servicios-municipales/ecomuseo-minero.html"
+      }
+    ],
+    "nearby": [
+      "colina-goldmine-abangares-camping",
+      "lindora-abangares-colina-2"
+    ],
+    "galleries": [
+      "field-dec12m-mineo0",
+      "field-dec12m-mineo1"
+    ],
+    "videos": [
+      "field-dec12m-film0",
+      "field-dec12m-film1"
+    ]
+  },
+  "uvita-descanso-colonia-camping": {
+    "stops": [
+      {
+        "point": "uvita-descanso-colonia",
+        "role": "Кемпинг у Колонии",
+        "note": "Ориентир Camping.cr. Другая карта указывает место примерно на 130 м восточнее. Перед поворотом сверьте ворота с хозяевами."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Два ориентира у пляжа",
+        "text": "В Camping.cr указано 75 м до пляжа. Это оценка справочника. Попросите у хозяев видео от ворот до участка и выясните, каким входом пользоваться для Colonia. Часы и билет в нацпарк проверяйте отдельно.",
+        "sources": [
+          "field-dec12m-cc7",
+          "field-dec12m-ojoche3",
+          "marino"
+        ]
+      },
+      {
+        "title": "Что подтверждает отзыв",
+        "text": "В park4night путешественник в августе 2021 года хорошо оценил лагерь как базу для поездок по району. Это один давний отзыв. Попросите новые фото санузлов и навеса, спросите, бывает ли ночью музыка и где остаётся машина.",
+        "sources": [
+          "field-dec12m-ojoche3",
+          "field-dec12m-fe"
+        ]
+      },
+      {
+        "title": "Как считать бюджет",
+        "text": "В справочнике стоит ₡4 500 за человека за ночь. Для двоих на две ночи ориентир ₡18 000 без парковых билетов и экскурсий. Уточните детский тариф, электричество и возможность занять крытое место. Разрешение на собак в кемпинге не распространяется на территорию парка.",
+        "sources": [
+          "field-dec12m-cc7",
+          "marino"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping El Descanso",
+        "source": "field-dec12m-cc7",
+        "note": "До поездки запросите точку ворот со стороны Colonia, цену для детей и время заезда.",
+        "phone": "+506 8869 9406",
+        "whatsapp": "https://wa.me/50688699406"
+      }
+    ],
+    "nearby": [
+      "lindora-uvita-colonia-3",
+      "uvita-bahia-aventuras-whale-boat",
+      "uvita-colonia-surf",
+      "marino-ballena"
+    ],
+    "galleries": [
+      "field-dec12m-cc7",
+      "field-dec12m-ojoche3"
+    ],
+    "videos": [],
+    "photos": [
+      "atlas-ballena-coast"
+    ]
+  },
+  "sardinal-ojoche-camping": {
+    "stops": [
+      {
+        "point": "sardinal-ojoche-camp",
+        "role": "Финка в районе Artola и Sardinal",
+        "note": "Точка из справочника. Нужен свежий адрес ворот, особенно при заезде к вечеру."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что привезти",
+        "text": "На территории перечислены столы, гамаки, душевые, туалеты и электричество. Можно взять свои велосипеды, походную кухню или гриль. Узнайте про топливо и место для готовки. Наличие гриля у гостей не даёт права развести костёр.",
+        "sources": [
+          "field-dec12m-cc22"
+        ]
+      },
+      {
+        "title": "Сколько места достанется семье",
+        "text": "Хозяева описывают частное владение площадью 14 000 м². Уточните, сколько групп бронируют одновременно и как далеко от палаток ставят машины. Спросите, можно ли разложить крышу прямо на участке.",
+        "sources": [
+          "field-dec12m-cc22",
+          "field-dec12m-fg"
+        ]
+      },
+      {
+        "title": "Кому подойдёт соседний веломаршрут",
+        "text": "Поездка в сторону Санта-Риты на 39 км вынесена в отдельную карточку. Это самостоятельный выезд для подготовленных взрослых. Финка не заявляет собственную трассу или зарядку для e-MTB.",
+        "sources": [
+          "sardinal-santarita-field-track",
+          "field-dec12m-cc22"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Ojoche Camping",
+        "source": "field-dec12m-cc22",
+        "note": "Проверьте, принимают ли сейчас с собственной палаткой. Уточните детский тариф, проход к душу и место машины на ночь.",
+        "phone": "+506 8680 4511",
+        "whatsapp": "https://wa.me/50686804511"
+      }
+    ],
+    "nearby": [
+      "sardinal-sukka-camper",
+      "sardinal-santa-rita-emtb-39",
+      "colina-goldmine-abangares-camping"
+    ],
+    "galleries": [
+      "field-dec12m-cc22"
+    ],
+    "videos": []
+  },
+  "outdoor-adventure-valle-central": {
+    "stops": [
+      {
+        "point": "multipla-escazu-area",
+        "role": "Эскасу · ближе к Линдоре",
+        "note": "Метка центра. Waze указывает второй этаж, помещения 144–145. До выезда подтвердите, что филиал открыт."
+      },
+      {
+        "point": "multipla-curridabat-area",
+        "role": "Курридабат · есть прямой контакт",
+        "note": "Первая очередь Multiplaza, помещение 139. Точка на карте обозначает торговый центр."
+      },
+      {
+        "point": "oxigeno-outdoor-shop",
+        "role": "Эредия · Oxígeno",
+        "note": "Ориентир магазина в комплексе. Уточните удобную парковку перед выездом."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что именно показали в Instagram",
+        "text": "У Outdoor Adventure в публикации бутылка Rambler с трубочкой на 26 американских унций, около 770 мл. Для похода рассчитайте запас под продолжительность, жару и проверенные точки пополнения. Объём одной бутылки говорит только о вместимости.",
+        "sources": [
+          "ig-full-outdoorcostarica",
+          "field-dec12m-rambler"
+        ]
+      },
+      {
+        "title": "Цена и наличие",
+        "text": "У модели Navy при проверке была цена ₡26 900 и пометка об отсутствии. В Multiplaza Curridabat указаны часы 10:00–21:00. Спросите, есть ли нужная комплектация в выбранном магазине и могут ли отложить её до приезда.",
+        "sources": [
+          "field-dec12m-rambler",
+          "field-dec12m-gearm2",
+          "field-dec12m-gear"
+        ]
+      },
+      {
+        "title": "Где искать",
+        "text": "Сеть перечисляет торговые центры на своём сайте. Для Oxígeno есть и отзывы покупателей, для Эскасу дополнительным ориентиром служит Waze. Наличие нужного размера и цвета по карте определить нельзя.",
+        "sources": [
+          "field-dec12m-gearabout",
+          "field-dec12m-gearm1",
+          "field-dec12m-shopsverify4"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Outdoor Adventure · Multiplaza Curridabat",
+        "source": "field-dec12m-gearm2",
+        "note": "Уточните цену, наличие в вашем филиале и часы выдачи.",
+        "phone": "+506 2283 8585",
+        "whatsapp": "https://wa.me/50662237124",
+        "url": "https://www.outdoorcostarica.com/"
+      }
+    ],
+    "nearby": [
+      "bijagual-waterfall-hike-7",
+      "sierra-abangares-mining-trails",
+      "colina-goldmine-abangares-camping"
+    ],
+    "galleries": [
+      "field-dec12m-rambler",
+      "field-dec12m-gearm2",
+      "field-dec12m-gear"
+    ],
+    "videos": []
+  },
+  "herradura-atv-bijagual-variants": {
+    "stops": [
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Разница в цене и времени",
+        "text": "За одиночный ATV на три часа указано $100 за человека. За четыре часа с направлением на Бихагуаль указано $130. В длинном варианте в поле Travellers стоит 4. Для пары лучше заранее получить подтверждение выезда.",
+        "sources": [
+          "field-dec12m-vls13",
+          "field-dec12m-vls0"
+        ]
+      },
+      {
+        "title": "Меньше времени за рулём",
+        "text": "Два часа ATV вместе с дегустацией какао стоят от $100 с человека при группе от двух. Вариант с лошадьми занимает около четырёх часов. В шапке стоит $136, в описании $135. Попросите итог за всю группу.",
+        "sources": [
+          "field-dec12m-vls18",
+          "field-dec12m-vls17"
+        ]
+      },
+      {
+        "title": "Кому можно ехать",
+        "text": "Планируйте взрослого водителя с действующими правами. Пассажиры от девяти лет требуют двухместной машины и согласования. Для младших уточните багги. Ролик парка даёт представление о покрытии, конкретный путь зависит от погоды.",
+        "sources": [
+          "field-dec12m-vls0",
+          "fb-vista-nov24-1052630157150124"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "herradura-canopy-buggy-double",
+      "herradura-horse-cacao",
+      "herradura-tricombo-day",
+      "bijagual-waterfall-hike-7",
+      "bijagual-rooftent-visit"
+    ],
+    "galleries": [
+      "field-dec12m-vls13",
+      "field-dec12m-vls0",
+      "field-dec12m-vls17",
+      "field-dec12m-vls18"
+    ],
+    "videos": [
+      "fb-vista-nov24-1052630157150124",
+      "vista-los-suenos-atv-owner-film"
+    ]
+  },
+  "herradura-canopy-buggy-double": {
+    "stops": [
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "За двоих или за человека",
+        "text": "Оператор обозначил $275 на человека и минимум два участника. Если считать буквально, за двоих выйдет $550. Уточните письменно, как оплачивают одно двухместное транспортное средство и входит ли страховка.",
+        "sources": [
+          "field-dec12m-vls3"
+        ]
+      },
+      {
+        "title": "Более короткие варианты",
+        "text": "Канопи с двухчасовой поездкой на ATV занимает четыре часа, от $125. С трёхчасовым ATV и водопадами около пяти часов, от $145. У пассажиров ATV другие возрастные ограничения. Ролик с квадроциклами показывает местность.",
+        "sources": [
+          "field-dec12m-vls1",
+          "field-dec12m-vls2",
+          "vista-los-suenos-atv-owner-film"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "herradura-tricombo-day",
+      "herradura-atv-bijagual-variants",
+      "herradura-horse-cacao",
+      "lindora-bijagual-herradura-4"
+    ],
+    "galleries": [
+      "field-dec12m-vls3",
+      "field-dec12m-vls1",
+      "field-dec12m-vls2"
+    ],
+    "videos": [
+      "vista-los-suenos-canopy-owner-film",
+      "vista-los-suenos-atv-owner-film"
+    ]
+  },
+  "herradura-horse-cacao": {
+    "stops": [
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Выбор программы",
+        "text": "Только верховая прогулка длится около двух часов и стоит от $80. Прогулка с какао от $100 за человека при двух участниках. Можно заменить шоколад на канопи, за четыре часа указано от $125. Видео показывает этот дополнительный вариант.",
+        "sources": [
+          "field-dec12m-vls20",
+          "field-dec12m-vls4",
+          "field-dec12m-vls19"
+        ]
+      },
+      {
+        "title": "Условия для ребёнка",
+        "text": "Для отдельной прогулки указаны дети четырёх–пяти лет ростом до 1,20 м вместе со взрослым за доплату. От шести лет самостоятельную посадку определяет инструктор. Предел веса 113 кг. Уточните, распространяется ли доплата на пакет с какао.",
+        "sources": [
+          "field-dec12m-vls4",
+          "field-dec12m-vls20"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "herradura-tricombo-day",
+      "herradura-canopy-buggy-double",
+      "quepos-fiesta-vista-combo",
+      "lindora-bijagual-herradura-4"
+    ],
+    "galleries": [
+      "field-dec12m-vls4",
+      "field-dec12m-vls20",
+      "field-dec12m-vls19"
+    ],
+    "videos": [
+      "vista-los-suenos-canopy-owner-film"
+    ]
+  },
+  "herradura-tricombo-day": {
+    "stops": [
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Кому какая машина",
+        "text": "Для 4–8 лет описан багги, для 9–17 лет пассажирское место на двойном ATV. Условия по правам сформулированы неоднозначно. Для планирования выбирайте водителя от 18 лет с правами. Запросите доплаты и допуск к остальным этапам заранее.",
+        "sources": [
+          "field-dec12m-vls14"
+        ]
+      },
+      {
+        "title": "Если не хочется целый день",
+        "text": "Связка лошадей и двухчасового ATV позволяет пропустить спуски по тросам. Уточните, доступен ли подход к воде на вашей дате. Для всех вариантов нужны закрытая обувь, полотенце и сменная одежда.",
+        "sources": [
+          "field-dec12m-vls17",
+          "field-dec12m-vls14"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "lindora-herradura-tricombo-3",
+      "herradura-horse-cacao",
+      "herradura-canopy-buggy-double",
+      "herradura-atv-bijagual-variants",
+      "herradura-los-suenos-marriott"
+    ],
+    "galleries": [
+      "field-dec12m-vls14",
+      "field-dec12m-vls17"
+    ],
+    "videos": [
+      "vista-los-suenos-canopy-owner-film",
+      "fb-vista-nov24-1052630157150124"
+    ]
+  },
+  "jaco-savegre-family-raft-transfer": {
+    "stops": [
+      {
+        "point": "jaco-park-dankers",
+        "role": "Хако · район сбора",
+        "note": "Городской ориентир. Водитель должен подтвердить ваш отель или другую конкретную точку."
+      },
+      {
+        "point": "quepos-center",
+        "role": "Кепос · ориентир по дороге",
+        "note": "Точка в центре города. Конкретный подъезд определяет оператор."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Сколько человек нужно для старта",
+        "text": "Цена от $120 за участника. Вверху страницы стоит 2, но в подробных условиях требуется минимум три участника для выхода. Если вас двое, выясните, набрана ли группа, можно ли присоединиться и что вернут при отмене.",
+        "sources": [
+          "field-dec12m-vls15"
+        ]
+      },
+      {
+        "title": "Встреча и формат лодки",
+        "text": "Указаны Хако, Лос-Суэньос, Плая-Эрмоса и Эстерильос. Для кемпинга в Эррадуре попросите точку на дороге. Организатор упоминает рафты на шесть и два места с сопровождением. Вариант со своим пакрафтом не заявлен.",
+        "sources": [
+          "field-dec12m-vls15"
+        ]
+      },
+      {
+        "title": "Что показывает карта",
+        "text": "Карта отмечает район сбора и направление к Кепосу. Точное место спуска зависит от программы. Архивная съёмка сделана другой командой на той же реке и не подтверждает участок сегодняшнего тура.",
+        "sources": [
+          "field-dec12m-vls15",
+          "savegre-amigos-field-film-nov23"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "savegre-safari-7-family-raft",
+      "savegre-abajo-family-14",
+      "lindora-bijagual-herradura-4",
+      "camp-camping-herradura-sol-y-luna"
+    ],
+    "galleries": [
+      "field-dec12m-vls15"
+    ],
+    "videos": [
+      "savegre-amigos-field-film-nov23"
+    ],
+    "photos": [
+      "atlas-jaco-shore"
+    ]
+  },
+  "san-jose-punta-leona-beach-transfer": {
+    "stops": [
+      {
+        "point": "san-jose-plaza-de-la-cultura",
+        "role": "Сан-Хосе · центр",
+        "note": "Ориентир города. Отель и адрес посадки запросите у перевозчика."
+      },
+      {
+        "point": "punta-leona-club-meeting",
+        "role": "Комплекс Punta Leona",
+        "note": "Конкретный пропуск и пляж зависят от купленного пакета."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что входит в пакет",
+        "text": "Оператор перечисляет транспорт в обе стороны, доступ в Punta Leona Resort, пляжный инвентарь и обед из предложенного меню. Попросите отдельно назвать напитки, шкафчики и доступ к бассейнам.",
+        "sources": [
+          "field-dec12m-vls7"
+        ]
+      },
+      {
+        "title": "Нужен именно пляж Бланка",
+        "text": "У комплекса несколько выходов к воде. Для посещения Playa Blanca согласуйте проход с организатором до оплаты. Семье с коляской стоит уточнить, нужен ли внутренний транспорт и есть ли ступени на пути.",
+        "sources": [
+          "field-dec12m-vls7",
+          "punta-leona-road-june-municipality"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "punta-leona-mantas-blanca-day",
+      "punta-leona-gigantes-butterfly",
+      "punta-leona-blanca-underwater-museum"
+    ],
+    "galleries": [
+      "field-dec12m-vls7"
+    ],
+    "videos": [
+      "punta-leona-operator-film"
+    ],
+    "photos": [
+      "punta-leona-blanca-kajikawa"
+    ]
+  },
+  "quepos-fiesta-vista-combo": {
+    "stops": [
+      {
+        "point": "quepos-center",
+        "role": "Кепос · ориентир по дороге",
+        "note": "Точка в центре города. Конкретный подъезд определяет оператор."
+      },
+      {
+        "point": "el-roble-fiesta-resort-area",
+        "role": "Fiesta Resort · альтернативный сбор",
+        "note": "Договоритесь о посадке возле лобби или у ворот."
+      },
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Если вы живёте у Мануэль-Антонио",
+        "text": "Уточните отель в зоне сбора и доступные пары занятий. Для ребёнка заранее отправьте рост и возраст. Если на побережье дождь, спросите о замене части программы на шоколадную мастерскую.",
+        "sources": [
+          "field-dec12m-vls5"
+        ]
+      },
+      {
+        "title": "Если вы живёте в Fiesta Resort",
+        "text": "В перечне есть зиплайн, лошади, какао, квадроциклы и урок сёрфинга. Попросите цену для сопровождающего без активностей, подтвердите, где оставлять вещи и к какому часу вернутся в отель.",
+        "sources": [
+          "field-dec12m-vls6"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "el-roble-fiesta-family-pools",
+      "herradura-tricombo-day",
+      "herradura-horse-cacao",
+      "san-jose-vista-suenos-two-activities"
+    ],
+    "galleries": [
+      "field-dec12m-vls5",
+      "field-dec12m-vls6"
+    ],
+    "videos": [
+      "vista-los-suenos-atv-owner-film",
+      "vista-los-suenos-canopy-owner-film"
+    ]
+  },
+  "caldera-puntarenas-vista-shore": {
+    "stops": [
+      {
+        "point": "puntarenas-muelle-turistico-area",
+        "role": "Пунтаренас · туристический причал",
+        "note": "Для Кальдеры запросите другой адрес. Доступ внутрь порта проверяет перевозчик."
+      },
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Выбор без квадроцикла",
+        "text": "Лошади и мастерская какао подходят тем, кто хочет избежать езды по грязи. У более активного варианта вместо какао канопи. Уточните ограничения по росту и весу на каждом этапе.",
+        "sources": [
+          "field-dec12m-vls9",
+          "field-dec12m-vls12"
+        ]
+      },
+      {
+        "title": "Если хочется за руль",
+        "text": "У ATV три сочетания. Можно добавить какао, канопи или наблюдение за крокодилами на Тарколесе. Для водителя нужны действующие права и карта под депозит. Уточните доплаты за второго пассажира.",
+        "sources": [
+          "field-dec12m-vls8",
+          "field-dec12m-vls11",
+          "field-dec12m-vls10"
+        ]
+      },
+      {
+        "title": "Что запросить до оплаты",
+        "text": "Попросите расписание именно для вашего корабля и письменное подтверждение возврата к терминалу. При короткой стоянке выбирайте программу, которую можно сократить по времени. Стартовый ориентир на карте относится только к Пунтаренасу.",
+        "sources": [
+          "field-dec12m-vls16"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "tarcoles-mangrove-local-boats",
+      "herradura-horse-cacao",
+      "herradura-canopy-buggy-double",
+      "herradura-atv-bijagual-variants"
+    ],
+    "galleries": [
+      "field-dec12m-vls16",
+      "field-dec12m-vls8",
+      "field-dec12m-vls9",
+      "field-dec12m-vls10",
+      "field-dec12m-vls11",
+      "field-dec12m-vls12"
+    ],
+    "videos": [
+      "vista-los-suenos-canopy-owner-film",
+      "vista-los-suenos-atv-owner-film"
+    ],
+    "photos": [
+      "tarcoles-mangrove-archive"
+    ]
+  },
+  "lindora-abangares-colina-2": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время до него добавьте отдельно."
+      },
+      {
+        "point": "sierra-mining-museum",
+        "role": "Музей и начало троп",
+        "note": "В Ла-Сьерре подойдите к кассе. Здесь узнают, какие участки открыты, и встречаются с гидом."
+      },
+      {
+        "point": "colina-abangares-hill",
+        "role": "Кафе и лагерь на холме",
+        "note": "Метка у кафе. Хозяева должны показать конкретную площадку и последнюю развилку."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Палатка, машина и огонь",
+        "text": "В описании хозяев есть душ, санузел и тропы. Гриль и стирку уточните для своей зоны. Если едете на пикапе, попросите фото площадки рядом с машиной, ширину проезда, уклон и расстояние до соседей. Разрешение разложить крышу и персональный очаг пока не подтверждены.",
+        "sources": [
+          "field-dec12m-mintienda0",
+          "field-dec12m-cg6"
+        ]
+      },
+      {
+        "title": "Сколько закладывать",
+        "text": "Справочник показывает $20 за ночь без пояснения, за человека это или за весь участок. Хозяева указывают $84 за двоих в Quartz Cabin с кухней, горячим душем и кондиционером. Уточните сборы, свободные даты и время выезда для обоих вариантов.",
+        "sources": [
+          "field-dec12m-cg6",
+          "field-dec12m-mintienda0"
+        ]
+      },
+      {
+        "title": "Часы работы и гид",
+        "text": "Муниципалитет указывает вторник–воскресенье с 08:00 до 16:00, по понедельникам и праздникам закрыто. Для группы запросите гида по телефону. Расценки на вход и экскурсию проверьте отдельно. Оба видеосюжета знакомят с окрестностями Лас-Хунтас.",
+        "sources": [
+          "field-dec12m-mineo0",
+          "field-dec12m-mineo1",
+          "field-dec12m-film0",
+          "field-dec12m-film1"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Ecomuseo de las Minas de Abangares",
+        "source": "field-dec12m-mineo0",
+        "note": "Закажите сопровождение по тропам и уточните доступ к тоннелю. Второй номер +506 2690 5239.",
+        "phone": "+506 2690 5236",
+        "url": "https://www.abangares.go.cr/index.php/gestionmunicipal/servicios-municipales/ecomuseo-minero.html"
+      },
+      {
+        "name": "La Colina Goldmine",
+        "source": "field-dec12m-mintienda0",
+        "note": "Попросите свежие фото ровного места, уточните заезд, стоимость ночи и возможность оставить машину у палатки.",
+        "phone": "+506 8719 3335",
+        "whatsapp": "https://wa.me/50687193335",
+        "email": "info@lacolinagoldmine.com",
+        "url": "https://lacolinagoldmine.com/"
+      }
+    ],
+    "nearby": [
+      "colina-goldmine-abangares-camping",
+      "sierra-abangares-mining-trails",
+      "sardinal-ojoche-camping"
+    ],
+    "galleries": [
+      "field-dec12m-mintienda0",
+      "field-dec12m-cg6",
+      "field-dec12m-mineo0"
+    ],
+    "videos": [
+      "field-dec12m-film0",
+      "field-dec12m-film1"
+    ],
+    "line": "lindora-abangares-colina-2-road"
+  },
+  "lindora-uvita-colonia-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время до него добавьте отдельно."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Карара · прибрежная дорога",
+        "note": "Ориентир на шоссе 34. Остановка в парке возможна по режиму работы."
+      },
+      {
+        "point": "uvita-descanso-colonia",
+        "role": "Кемпинг у Колонии",
+        "note": "Ориентир Camping.cr. Другая карта указывает место примерно на 130 м восточнее. Перед поворотом сверьте ворота с хозяевами."
+      },
+      {
+        "point": "bahia-aventuras-office-dec10",
+        "role": "Bahía Aventuras · офис",
+        "note": "Уточните, нужно ли приезжать в офис или сразу к берегу."
+      },
+      {
+        "point": "marino-uvita-gate",
+        "role": "Sector Uvita · вход и точка встречи",
+        "note": "Место посадки на лодку подтвердите отдельно у капитана."
+      },
+      {
+        "point": "colonia-chaman-approach",
+        "role": "Подъезд · сектор Colonia / Chamán",
+        "note": "Точный сбор сообщит школа."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Два ориентира у пляжа",
+        "text": "В Camping.cr указано 75 м до пляжа. Это оценка справочника. Попросите у хозяев видео от ворот до участка и выясните, каким входом пользоваться для Colonia. Часы и билет в нацпарк проверяйте отдельно.",
+        "sources": [
+          "field-dec12m-cc7",
+          "field-dec12m-ojoche3",
+          "marino"
+        ]
+      },
+      {
+        "title": "Как считать бюджет",
+        "text": "В справочнике стоит ₡4 500 за человека за ночь. Для двоих на две ночи ориентир ₡18 000 без парковых билетов и экскурсий. Уточните детский тариф, электричество и возможность занять крытое место. Разрешение на собак в кемпинге не распространяется на территорию парка.",
+        "sources": [
+          "field-dec12m-cc7",
+          "marino"
+        ]
+      },
+      {
+        "title": "Выход с ребёнком",
+        "text": "Для Bahía Aventuras ориентируйтесь на минимальный возраст четыре года из описания экскурсии и подтверждение команды. Попросите жилет подходящего размера и уточните, где проходит посадка. На карте показан офис и вход в парк, водный путь выбирает капитан.",
+        "sources": [
+          "south-water-bahia-aventuras-whale-day",
+          "bahia-aventuras-office-contact",
+          "south-water-ict-whale-seasons"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping El Descanso",
+        "source": "field-dec12m-cc7",
+        "note": "До поездки запросите точку ворот со стороны Colonia, цену для детей и время заезда.",
+        "phone": "+506 8869 9406",
+        "whatsapp": "https://wa.me/50688699406"
+      },
+      {
+        "name": "Bahía Aventuras · выход из Увиты",
+        "source": "bahia-aventuras-office-contact",
+        "note": "Уточните возраст, спасжилет для ребёнка, фактическую посадку и перенос при непогоде.",
+        "phone": "+506 8846 6576",
+        "whatsapp": "https://wa.me/50688466576",
+        "url": "https://www.bahiaaventuras.com/contact/"
+      },
+      {
+        "name": "Uvita 360",
+        "source": "uvita360-chaman-lesson",
+        "note": "Урок на Chamán. Согласуйте возраст, индивидуальный формат, вход в парк и точку сбора.",
+        "phone": "+506 8586 8745",
+        "url": "https://uvita360.com/tour/surf-lessons/",
+        "email": "info@uvita360.com"
+      },
+      {
+        "name": "SINAC · Marino Ballena",
+        "source": "marino-ballena-sector-map",
+        "note": "Окно прохода к косе, входы с берега и режим парка.",
+        "phone": "+506 2786 5392"
+      }
+    ],
+    "nearby": [
+      "uvita-descanso-colonia-camping",
+      "uvita-bahia-aventuras-whale-boat",
+      "uvita-colonia-surf",
+      "marino-ballena",
+      "carara"
+    ],
+    "galleries": [
+      "field-dec12m-cc7",
+      "field-dec12m-ojoche3",
+      "south-water-bahia-aventuras-whale-day",
+      "uvita360-chaman-lesson"
+    ],
+    "videos": [
+      "south-water-uvita-whale-kimiko-film",
+      "carara-qbl-walk-video-nov23"
+    ],
+    "line": "lindora-uvita-colonia-3-road",
+    "photos": [
+      "punta-uvita-commons",
+      "carara-universal-board"
+    ]
+  },
+  "lindora-bijagual-herradura-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время до него добавьте отдельно."
+      },
+      {
+        "point": "wave3-bijagual-entry",
+        "role": "Бихагуаль · вход на тропу",
+        "note": "У ворот проверьте варианты ночёвки. Конкретная разрешённая стоянка может быть в другом месте."
+      },
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      },
+      {
+        "point": "d-camp-camping-herradura-sol-y-luna",
+        "role": "Метка в объявлении",
+        "note": "Координаты из карточки Camping.cr. Запросите точку ворот и место разгрузки у хозяев."
+      },
+      {
+        "point": "supherr-herradura-base",
+        "role": "SUPHERR · станция на берегу Эррадуры",
+        "note": "Точная точка в карте оператора. Уточните регистрацию и хранение вещей перед выходом."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Сначала проверьте ночёвки",
+        "text": "У Бихагуаля справочник перечисляет крышную палатку, но есть и отчёт о дневном посещении без кемпинга. Номер на тропе отличается от контакта по ночёвке. В Sol y Luna есть отзыв об автокемпере. Обе площадки запросите отдельно, включая место сбоку для лестницы и правила огня.",
+        "sources": [
+          "bijagual-camping-roof-directory",
+          "bijagual-waterfall-call",
+          "bijagual-waterfall-trips",
+          "pitchup-herradura-sol-y-luna"
+        ]
+      },
+      {
+        "title": "Сколько человек нужно для старта",
+        "text": "Цена от $120 за участника. Вверху страницы стоит 2, но в подробных условиях требуется минимум три участника для выхода. Если вас двое, выясните, набрана ли группа, можно ли присоединиться и что вернут при отмене.",
+        "sources": [
+          "field-dec12m-vls15"
+        ]
+      },
+      {
+        "title": "За двоих или за человека",
+        "text": "Оператор обозначил $275 на человека и минимум два участника. Если считать буквально, за двоих выйдет $550. Уточните письменно, как оплачивают одно двухместное транспортное средство и входит ли страховка.",
+        "sources": [
+          "field-dec12m-vls3"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Александер · контакт кемпинга из Camping Guide",
+        "source": "bijagual-camping-roof-directory",
+        "phone": "+506 8885 2173",
+        "url": "https://wa.me/50688852173",
+        "note": "Владелец, которого указывает справочник. Подтвердите ночёвку с палаткой на крыше, пропуск и геометку ворот."
+      },
+      {
+        "name": "Bijagual Waterfall · тропы и бронирование",
+        "source": "bijagual-waterfall-call",
+        "note": "Уточните состояние дороги и переправ, время начала, входы и возможность ночёвки на конкретной площадке.",
+        "phone": "+506 8608 9990",
+        "url": "https://bijagualwaterfall.com/contact/",
+        "email": "info@bijagualwaterfall.com"
+      },
+      {
+        "name": "Camping Herradura Sol y Luna",
+        "source": "local-camping-herradura-sol-y-luna-cr",
+        "note": "Запросить участок для carro nómada, высоту ветвей и разрешение на tienda de techo и личный очаг.",
+        "phone": "+506 6192 7294"
+      },
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      },
+      {
+        "name": "SUPHERR · обе береговые станции",
+        "source": "supherr-contacts-costa-rica",
+        "note": "При записи назовите нужную бухту, состав группы, возраст детей и опыт. Подтвердите жилеты, прокат, гида и время по ветру.",
+        "phone": "+506 8597 5000",
+        "whatsapp": "https://wa.me/50685975000"
+      }
+    ],
+    "nearby": [
+      "bijagual-rooftent-visit",
+      "bijagual-waterfall-hike-7",
+      "herradura-horse-cacao",
+      "herradura-canopy-buggy-double",
+      "camp-camping-herradura-sol-y-luna",
+      "jaco-savegre-family-raft-transfer",
+      "herradura-supherr-bay-paddle"
+    ],
+    "galleries": [
+      "bijagual-camping-roof-directory",
+      "field-dec12m-vls4",
+      "field-dec12m-vls15",
+      "pitchup-herradura-sol-y-luna"
+    ],
+    "videos": [
+      "bijagual-waterfall-outing-video",
+      "vista-los-suenos-canopy-owner-film",
+      "savegre-amigos-field-film-nov23",
+      "supherr-herradura-localview"
+    ],
+    "line": "lindora-bijagual-herradura-4-road"
+  },
+  "lindora-herradura-tricombo-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время до него добавьте отдельно."
+      },
+      {
+        "point": "herradura-los-suenos-marriott-pin",
+        "role": "Ориентир для приезда",
+        "note": "Метка гостиницы Los Sueños Marriott Ocean & Golf Resort. Для отправления лодки откройте точку марины в её отдельной карточке."
+      },
+      {
+        "point": "vista-suenos-park-pin",
+        "role": "Регистрация в Vista Los Sueños",
+        "note": "Метка из контактов парка, примерно в 1,7 км от перекрёстка Эррадуры в сторону гор. Время встречи укажите в заявке."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Где разместиться",
+        "text": "У отеля есть разные категории. Для семьи отдельно запросите число спальных мест и доступ к детской зоне. У категории Swim Up указан бассейн для взрослых. Сравните полную сумму за две ночи со сборами и завтраками.",
+        "sources": [
+          "publisher-los-suenos-marriott-resort",
+          "herradura-los-suenos-marriott-overview"
+        ]
+      },
+      {
+        "title": "Кому какая машина",
+        "text": "Для 4–8 лет описан багги, для 9–17 лет пассажирское место на двойном ATV. Условия по правам сформулированы неоднозначно. Для планирования выбирайте водителя от 18 лет с правами. Запросите доплаты и допуск к остальным этапам заранее.",
+        "sources": [
+          "field-dec12m-vls14"
+        ]
+      },
+      {
+        "title": "Выбор программы",
+        "text": "Только верховая прогулка длится около двух часов и стоит от $80. Прогулка с какао от $100 за человека при двух участниках. Можно заменить шоколад на канопи, за четыре часа указано от $125. Видео показывает этот дополнительный вариант.",
+        "sources": [
+          "field-dec12m-vls20",
+          "field-dec12m-vls4",
+          "field-dec12m-vls19"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Los Sueños Marriott Ocean & Golf Resort",
+        "source": "herradura-los-suenos-marriott-overview",
+        "note": "Спросить о семейных номерах, обязательных сборах и дороге от лобби до причала.",
+        "phone": "+506 2630 9000"
+      },
+      {
+        "name": "Vista Los Sueños Adventure Park",
+        "source": "vls-current-contact",
+        "note": "Назовите программу, дату, число взрослых, возраст и рост детей. Попросите расчёт с налогами, трансфером и условиями переноса.",
+        "phone": "+506 2637 6020",
+        "whatsapp": "https://wa.me/50683423683",
+        "email": "info@vlscr.com",
+        "url": "https://vistalossuenosadventurepark.com/contact-us/"
+      }
+    ],
+    "nearby": [
+      "herradura-los-suenos-marriott",
+      "herradura-tricombo-day",
+      "herradura-canopy-buggy-double",
+      "herradura-horse-cacao",
+      "jaco-savegre-family-raft-transfer"
+    ],
+    "galleries": [
+      "publisher-los-suenos-marriott-resort",
+      "field-dec12m-vls14",
+      "field-dec12m-vls4"
+    ],
+    "videos": [
+      "herradura-los-suenos-marriott-youtube",
+      "vista-los-suenos-canopy-owner-film",
+      "fb-vista-nov24-1052630157150124"
+    ],
+    "line": "lindora-herradura-tricombo-3-road"
+  },
+  "lindora-cocos-islita-5": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время до него добавьте отдельно."
+      },
+      {
+        "point": "samara-cocos-camp-pin",
+        "role": "Заезд к кемпингу",
+        "note": "Попросите номер ворот. Местные метки находятся в пределах одного квартала."
+      },
+      {
+        "point": "carrillo-shore-area",
+        "role": "Пляж Каррильо",
+        "note": "Береговой ориентир для велопрогулки и поездки на лодке. Посадку сообщает гид."
+      },
+      {
+        "point": "islita-museo-reception",
+        "role": "Начало прогулки у музея",
+        "note": "Галерею и мастерскую согласуйте заранее."
+      },
+      {
+        "point": "gravel-punta-islita-area",
+        "role": "Пунта-Ислита · ориентир в районе заповедника",
+        "note": "Запросите точку встречи у центра. Прямой проезд к площадке есть по ссылке Waze."
+      },
+      {
+        "point": "samara-coffee",
+        "role": "Самара · центр и точка отсчёта",
+        "note": "Ориентир у кафе. Точную точку выдачи назначает прокат."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что уточнить для палатки на крыше",
+        "text": "Costa Rica Campsites указывает формат Rooftent, ₡6 000 или $12 за человека и контакт +506 8667 5498. В двух других справочниках фигурирует +506 6132 6712. У Camping.cr ориентир ₡5 000. До предоплаты сверьте название участка, геометку, цену и получателя. Спросите, хватит ли места между деревьями для лестницы.",
+        "sources": [
+          "field-dec12m-cg0",
+          "cocos-samara-camping-contact",
+          "cocos-samara-yoko"
+        ]
+      },
+      {
+        "title": "Кому подходит день на велосипеде",
+        "text": "Для этой поездки ориентируйтесь на подростков и взрослых с опытом движения среди машин. Уточните возраст, подходящий размер рамы, запас хода и место выдачи. С младшими детьми можно остаться на пляже в Самаре.",
+        "sources": [
+          "ebike-samara-explorers-rent",
+          "carrillo-hojancha-beach"
+        ]
+      },
+      {
+        "title": "Если хочется одну ночь в отеле",
+        "text": "В Пунта-Ислите есть семейный отель с лесными прогулками. Уточните доступ к программам и стоимость для гостей. При переезде из лагеря потребуется другая бронь и более ранний выезд в последний день.",
+        "sources": [
+          "publisher-hotelpuntaislita-com",
+          "ict-punta-islita-resort"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping Los Cocos",
+        "source": "cocos-samara-camping-contact",
+        "note": "Запросите дату, место машины, электричество и условия крыши и костров.",
+        "phone": "+506 6132 6712",
+        "url": "https://wa.me/50661326712"
+      },
+      {
+        "name": "Carrillo Tours · Самара и Каррильо",
+        "source": "carrillotours-dolphin-snorkel-program",
+        "note": "Подтвердите пляж посадки, трансфер и возраст детей на вашу дату.",
+        "phone": "+506 2656 0584",
+        "whatsapp": "https://wa.me/50687467567",
+        "email": "info@carrillotours.com"
+      },
+      {
+        "name": "Museo Islita · контакт из реестра культуры",
+        "source": "islita-museum-cultura",
+        "note": "Уточните часы галереи, мастерскую, доступ для детей и точку встречи.",
+        "phone": "+506 2661 4044",
+        "url": "https://adminsi.cultura.cr/infraestructura/museo-islita-de-arte-contemporaneo-al-aire-libre"
+      },
+      {
+        "name": "Macaw Recovery Network · визиты в Пунта-Ислите",
+        "source": "islita-macaw-visitor-contact",
+        "note": "Уточните свободную дату, условия с детьми, парковку и точку встречи.",
+        "phone": "+506 8505 3336",
+        "email": "islita@macawrecoverynetwork.org",
+        "url": "https://www.waze.com/live-map/directions/cr/guanacaste-province/punta-islita/macaw-recovery-network-%28previously-the-ara-project%29?to=place.ChIJ63NJ7MMJn48RAoo26i2wlTs"
+      },
+      {
+        "name": "Sámara Explorers · выдача e-bike",
+        "source": "ebike-samara-explorers-rent",
+        "note": "Уточните место выдачи, рост и возраст райдеров, запас заряда и условия возврата.",
+        "phone": "+506 8959 4747",
+        "email": "info@samaraexplorers.com",
+        "whatsapp": "https://wa.me/50689594747"
+      },
+      {
+        "name": "Hotel Punta Islita · стойка бронирования",
+        "source": "publisher-hotelpuntaislita-com",
+        "note": "Уточните дату активности, подтверждение без проживания, стоимость и кто будет проводить занятие.",
+        "phone": "+506 2549 6466",
+        "email": "reservations@hotelpuntaislita.com",
+        "url": "https://www.hotelpuntaislita.com/"
+      }
+    ],
+    "nearby": [
+      "samara-cocos-beach-camp",
+      "samara-carrillo-dolphin-snorkel",
+      "punta-islita-art-walk",
+      "punta-islita-macaw-reserve-tour",
+      "samara-carrillo-ebike-beaches",
+      "punta-islita-family-base"
+    ],
+    "galleries": [
+      "field-dec12m-cg0",
+      "cocos-samara-yoko",
+      "islita-museum-cultura",
+      "islita-mrn-tours"
+    ],
+    "videos": [
+      "carrillo-free-range-squad-dolphin-film",
+      "islita-video-experience",
+      "islita-macaw-live-high",
+      "carrillo-hojancha-video"
+    ],
+    "line": "lindora-cocos-islita-5-road",
+    "photos": [
+      "samara-beach-commons"
+    ]
+  }
+}

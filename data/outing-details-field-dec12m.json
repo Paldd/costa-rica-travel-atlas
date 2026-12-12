@@ -1,0 +1,246 @@
+{
+  "colina-goldmine-abangares-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 179,
+        "point": "colina-abangares-hill",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 192,
+        "point": "colina-abangares-hill",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Своя палатка у La Colina",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "field-dec12m-mintienda0",
+            "field-dec12m-cg6"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Ориентир $20 за ночь. Единицу тарифа, расположение машины и отдельный очаг нужно подтвердить. Из кафе виден залив, обзор именно с участка зависит от размещения."
+        }
+      ]
+    }
+  },
+  "sierra-abangares-mining-trails": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "sierra-mining-museum",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 190,
+        "point": "sierra-mining-museum",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "uvita-descanso-colonia-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 243,
+        "point": "uvita-descanso-colonia",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 241,
+        "point": "uvita-descanso-colonia",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Своя палатка, возможен навес",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "field-dec12m-cc7",
+            "field-dec12m-ojoche3"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Парковка и места под навесом указаны раздельно. Уточните расположение машины, приватность и правила приготовления еды.",
+          "price": {
+            "currency": "CRC",
+            "amount": 4500,
+            "unit": "person-night",
+            "note": "Цена из справочника Camping.cr. Уточните тариф на ваши даты у хозяев."
+          }
+        }
+      ]
+    }
+  },
+  "sardinal-ojoche-camping": {
+    "drive": {
+      "lindora": {
+        "minutes": 263,
+        "point": "sardinal-ojoche-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 275,
+        "point": "sardinal-ojoche-camp",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Поляна на частной финке",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "access": [
+            "car"
+          ],
+          "sources": [
+            "field-dec12m-cc22"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Уточните тариф и возраст детей для бесплатного размещения. Границы отдельной стоянки и персональный очаг неизвестны.",
+          "price": {
+            "currency": "CRC",
+            "amount": 10000,
+            "unit": "person-night",
+            "note": "Цена из справочника Camping.cr. Уточните тариф на ваши даты у хозяев."
+          }
+        }
+      ]
+    }
+  },
+  "outdoor-adventure-valle-central": {
+    "drive": {
+      "lindora": {
+        "minutes": 11,
+        "point": "multipla-escazu-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 14,
+        "point": "multipla-escazu-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "herradura-atv-bijagual-variants": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 102,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "herradura-canopy-buggy-double": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 102,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "herradura-horse-cacao": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 102,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "herradura-tricombo-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 102,
+        "point": "vista-suenos-park-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-cocos-islita-5": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Согласуйте выдачу e-bike, шлем и размер рамы у Sámara Explorers. Участок по общей дороге с движением для подростков и взрослых.",
+      "sources": [
+        "ebike-samara-explorers-rent"
+      ],
+      "checked": "2026-12-12"
+    }
+  }
+}

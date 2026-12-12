@@ -16,6 +16,18 @@
 
 На выходные с детьми посмотрите [Таргуа над Санта-Аной](https://paldd.github.io/costa-rica-travel-atlas/#place/santa-ana-targua-natural), [сбор ягод рядом с Картаго](https://paldd.github.io/costa-rica-travel-atlas/#place/cartago-red-rubies) или [короткие тропы в Гресии](https://paldd.github.io/costa-rica-travel-atlas/#place/grecia-bosque-nino-panorama). Если ночуете в [Selva Madre](https://paldd.github.io/costa-rica-travel-atlas/#place/selva-madre-rooftent-trout), до [тропы в Копее](https://paldd.github.io/costa-rica-travel-atlas/#place/copey-tierra-quetzales-4) около 18 минут без пробок.
 
+## Пять поездок из Линдоры на 2–5 дней
+
+| Сколько дней | Поездка | На что обратить внимание |
+| --- | --- | --- |
+| 2 | [Ла-Сьерра и La Colina](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-abangares-colina-2) | Музей, тропы и закат над заливом Никоя. Своя палатка или домик. Подъезд и стоимость уточняйте у хозяев. |
+| 3 | [Увита через Карару](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-uvita-colonia-3) | Две ночи у Колонии. Лодка выходит по погоде. Для сёрфинга проверьте прилив. |
+| 3 | [Эррадура с детьми](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-herradura-tricombo-3) | Отель, канопи и лошади. Возраст и рост согласуйте с парком до брони. |
+| 4 | [Бихагуаль, Савегре и SUP](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-bijagual-herradura-4) | Если ночёвку у водопада не разрешат, проведите все три ночи в Эррадуре. |
+| 5 | [Самара, Каррильо и Пунта-Ислита](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-cocos-islita-5) | Четыре ночи в Coco’s. Отдельно проверьте место для лестницы и цену, справочники расходятся. |
+
+В каждой поездке есть общий путь на машине, разбивка по дням, контакты и ссылки на первоисточники. GPX охватывает рассчитанные дороги. Для прогулок по воде, троп и трансферов без точного пути оставлены ориентиры и описание.
+
 ## Заправки и магазины в дороге
 
 Откройте [три дня с палаткой на крыше и e‑MTB в долине Сан-Луис](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-indigo-san-luis-emtb-3). Выберите день и включите «На карте и в GPX». Под картой появятся заправки и магазины, ссылки на источники и кнопки приближения. В плане по дням эти же точки можно открыть в разделе «По пути». Доступ к заправке и запас воды в магазине проверьте до выезда.

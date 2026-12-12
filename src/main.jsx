@@ -839,7 +839,9 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   const descriptions = useMemo(() => new Map(items.map(item => {
     const source = atlas.sources[item.source];
     const names = item.places.map(id => places.get(id)).map(p => p.title + " " + p.native);
-    return [item.url, fold([item.url, source?.title, source?.scope, ...names].join(" "))];
+    const suggestion = places.get(item.inspiration?.id);
+    return [item.url, fold([item.url, source?.title, source?.scope, ...names,
+      item.inspiration?.note, suggestion?.title, suggestion?.native].join(" "))];
   })), [items, places, atlas.sources]);
   const topics = useMemo(() => Object.entries(postTopics).map(([id, title]) =>
     [id, title, items.filter(item => item.topics.includes(id)).length])
@@ -961,10 +963,15 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
             {" "}· автор сверен {checkedOn(item.externalAuthor.checked)}</span>}
           {item.coauthorOnly && <span>Совместная публикация</span>}
           {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
-          {item.hasText === false && <span>Без доступной подписи</span>}
+          {item.hasText === false && <span>В выгрузке Apify нет подписи</span>}
           {item.hasText === null && <span>Вне выборки Apify{item.topics.length ? " · темы по описанию" : ""}</span>}
           {sites.map(url => <External key={url} href={url}>Сайт автора · {new URL(url).hostname.replace(/^www\./, "")}</External>)}
           {source && <p>{source.scope}</p>}
+          {item.inspiration && <>
+            <span><strong>Идея по теме</strong> · {item.inspiration.note}</span>
+            <a href={urlFor("place", returnParams, item.inspiration.id)}>
+              {places.get(item.inspiration.id).title} <ArrowRight size={14} aria-hidden="true" /></a>
+          </>}
           {item.places.map(id => <a key={id} href={urlFor("place", returnParams, id)}>
             {places.get(id).title} <ArrowRight size={14} aria-hidden="true" /></a>)}
         </li>;

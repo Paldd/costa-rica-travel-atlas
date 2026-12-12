@@ -1,0 +1,603 @@
+[
+  {
+    "id": "lindora-abangares-colina-2",
+    "kind": "trip",
+    "title": "Над заливом Никоя · шахтёрские тропы и ночь на холме",
+    "native": "Lindora · La Sierra de Abangares · La Colina Goldmine",
+    "level": "moderate",
+    "days": 2,
+    "region": "guanacaste",
+    "activities": [
+      "car",
+      "hiking",
+      "views",
+      "camping",
+      "cafe",
+      "history"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "field-dec12m-mineo0",
+      "field-dec12m-mineo1",
+      "field-dec12m-mintienda0",
+      "field-dec12m-cg6"
+    ],
+    "summary": "Короткий выезд на выходные с одной ночёвкой. До обеда можно заглянуть в старые мастерские, после обеда переехать из посёлка на вершину холма и встретить закат у палатки.",
+    "plan": "Лучше начать в субботу. Сначала запросите место для палатки или Quartz Cabin и проверьте проезд. Позвоните в музей, если нужен гид. На первый день приходится примерно 140 км дорог.",
+    "conditions": "Не рассчитывайте на ночной заезд. В дождь ограничьтесь музейной галереей и кафе, если подъезд открыт. Отдельное место для костра и раскладывание палатки на крыше требуют подтверждения.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Тропы Ла-Сьерры и закат на холме",
+        "note": "Выезд около 06:30 даёт запас до экскурсии в 10:00. В Ла-Сьерре пройдите от музейного сада к Tres Hermanos. После обеда поднимайтесь к La Colina, около 5 км. Поставьте палатку, пока светло.",
+        "stops": [
+          "sierra-abangares-mining-trails",
+          "colina-goldmine-abangares-camping"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sierra-mining-museum",
+          "colina-abangares-hill"
+        ],
+        "sources": [
+          "field-dec12m-mineo0",
+          "field-dec12m-mineo1",
+          "field-dec12m-mintienda0",
+          "field-dec12m-cg6"
+        ],
+        "segments": [
+          "fieldm-drive-gold",
+          "fieldm-drive-cafe"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Кофе и прогулка у La Colina",
+        "note": "После завтрака выберите короткую тропу на участке. Если заранее договорились с хозяевами, оставьте время для их экскурсии по истории рудника. Просушите тент, соберите лагерь и возвращайтесь до вечерних пробок.",
+        "stops": [
+          "colina-goldmine-abangares-camping"
+        ],
+        "points": [
+          "colina-abangares-hill",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12m-mintienda0",
+          "field-dec12m-cg6"
+        ],
+        "segments": [
+          "fieldm-drive-gold-home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-uvita-colonia-3",
+    "kind": "trip",
+    "title": "Увита на три дня · лагерь у Колонии, киты и сёрф",
+    "native": "Lindora · Carara · El Descanso · Bahía Ballena",
+    "level": "moderate",
+    "days": 3,
+    "region": "south",
+    "activities": [
+      "camping",
+      "car",
+      "wildlife",
+      "boat",
+      "beach",
+      "surf",
+      "school",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "carara-map",
+      "field-dec12m-cc7",
+      "field-dec12m-ojoche3",
+      "south-water-bahia-aventuras-whale-day",
+      "bahia-aventuras-office-contact",
+      "marino",
+      "uvita360-chaman-lesson"
+    ],
+    "summary": "Две ночи в одном лагере. На целое утро запланирован выход к китам, а короткий урок сёрфинга можно поставить в подходящее окно прилива. Дорога из Линдоры проходит вдоль Тихого океана.",
+    "plan": "Сначала согласуйте лагерь и условия переноса морской экскурсии. Если лодки не выходят, оставьте день для береговых троп в открытом секторе. За рулём в первый и последний день примерно по четыре часа без остановок.",
+    "conditions": "Не ставьте палатку в нацпарке. Билеты для самостоятельных посещений и вход по программе гида уточняйте отдельно. С собой нужны защита от солнца, вода, гермомешок, обувь для мокрой посадки и сухая одежда.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Через Карару в Увиту",
+        "note": "Двигайтесь по прибрежной дороге через Карару. Если хватает времени, прогуляйтесь у основной станции. До темноты найдите ворота El Descanso и осмотрите навес, кухню и места для машины.",
+        "stops": [
+          "carara",
+          "uvita-descanso-colonia-camping"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "uvita-descanso-colonia"
+        ],
+        "sources": [
+          "carara-map",
+          "field-dec12m-cc7",
+          "field-dec12m-ojoche3"
+        ],
+        "segments": [
+          "fieldm-drive-uvita-via-carara"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро в Баии",
+        "note": "Оставьте около пяти минут чистой езды и запас на регистрацию в Bahía Aventuras. До входа в парк идите по указаниям команды. В море около 2½–3 часов, после возвращения отдых у лагеря. Выход зависит от моря, киты могут не появиться.",
+        "stops": [
+          "uvita-bahia-aventuras-whale-boat",
+          "marino-ballena",
+          "uvita-descanso-colonia-camping"
+        ],
+        "points": [
+          "uvita-descanso-colonia",
+          "bahia-aventuras-office-dec10",
+          "marino-uvita-gate"
+        ],
+        "sources": [
+          "south-water-bahia-aventuras-whale-day",
+          "bahia-aventuras-office-contact",
+          "marino",
+          "field-dec12m-cc7"
+        ],
+        "segments": [
+          "fieldm-drive-whale-office"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Первые волны в Чамане",
+        "note": "Узнайте прилив и место встречи с инструктором заранее. Если урок возможен только во второй половине дня, перенесите его накануне или пропустите. Уберите мокрые вещи в отдельный мешок, выезжайте до обеда через Карару.",
+        "stops": [
+          "uvita-descanso-colonia-camping",
+          "uvita-colonia-surf"
+        ],
+        "points": [
+          "uvita-descanso-colonia",
+          "colonia-chaman-approach",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12m-cc7",
+          "uvita360-chaman-lesson",
+          "carara-map"
+        ],
+        "segments": [
+          "fieldm-drive-uvita-via-home"
+        ]
+      }
+    ],
+    "regions": [
+      "south",
+      "centralpac"
+    ]
+  },
+  {
+    "id": "lindora-bijagual-herradura-4",
+    "kind": "trip",
+    "title": "Бихагуаль и Эррадура · четыре дня с палаткой и рафтингом",
+    "native": "Lindora · Catarata Bijagual · Sol y Luna · Río Savegre · SUPHERR",
+    "level": "moderate",
+    "days": 4,
+    "region": "centralpac",
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "waterfall",
+      "horseback",
+      "rafting",
+      "river",
+      "sup"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "transfer"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "bijagual-waterfall-trips",
+      "bijagual-camping-roof-directory",
+      "bijagual-waterfall-call",
+      "field-dec12m-vls4",
+      "field-dec12m-vls3",
+      "local-camping-herradura-sol-y-luna-cr",
+      "vls-current-contact",
+      "field-dec12m-vls15",
+      "supherr-operator-water-herradura"
+    ],
+    "summary": "Поход к водопаду, полдня на финке, рафтинг с гидом и короткий выход на SUP. Первая ночёвка в горах возможна по договорённости. На побережье удобно остаться на две ночи.",
+    "plan": "Сначала подтвердите стоянку наверху и трансфер на Савегре. Если у водопада доступен только дневной вход, после похода спускайтесь в Эррадуру и бронируйте Sol y Luna на все три ночи. Карта показывает основной вариант.",
+    "conditions": "Расчёт сделан для 4×4 с обычной палаткой. Разрешение ночевать в машине ещё не гарантирует свободное место для лестницы палатки на крыше. Дождь может изменить все три водных этапа.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Семь километров к водопаду",
+        "note": "Выезжайте рано, до ворот около полутора часов без пробок. Обсудите с кассой тропу на 7 км и возвращение до закрытия. На прогулку 3–4 часа. Только при подтверждённом разрешении оставайтесь на ночь у Бихагуаля.",
+        "stops": [
+          "bijagual-waterfall-hike-7",
+          "bijagual-rooftent-visit"
+        ],
+        "points": [
+          "lindora-public-start",
+          "wave3-bijagual-entry"
+        ],
+        "sources": [
+          "bijagual-waterfall-trips",
+          "bijagual-camping-roof-directory",
+          "bijagual-waterfall-call"
+        ],
+        "segments": [
+          "fieldm-drive-bijagual"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "С гор к побережью",
+        "note": "До базы Vista Los Sueños около 21 км. Выберите прогулку верхом с какао на четыре часа или канопи с двухместным багги на пять. Затем до сада Sol y Luna чуть меньше 3 км. Уточните место встречи с водителем на утро.",
+        "stops": [
+          "herradura-horse-cacao",
+          "herradura-canopy-buggy-double",
+          "camp-camping-herradura-sol-y-luna"
+        ],
+        "points": [
+          "wave3-bijagual-entry",
+          "vista-suenos-park-pin",
+          "d-camp-camping-herradura-sol-y-luna"
+        ],
+        "sources": [
+          "field-dec12m-vls4",
+          "field-dec12m-vls3",
+          "local-camping-herradura-sol-y-luna-cr",
+          "vls-current-contact"
+        ],
+        "segments": [
+          "fieldm-drive-vistapark",
+          "fieldm-drive-newsol"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "На Савегре с гидом",
+        "note": "Проведите день без руля. К месту сбора выйдите с документами, водой и комплектом сухой одежды. На программу с дорогой уйдёт около 6½ часа. Вторую ночь проведите в том же саду. На карте оставлена база, место спуска определяет команда.",
+        "stops": [
+          "jaco-savegre-family-raft-transfer",
+          "camp-camping-herradura-sol-y-luna"
+        ],
+        "points": [
+          "d-camp-camping-herradura-sol-y-luna"
+        ],
+        "sources": [
+          "field-dec12m-vls15",
+          "local-camping-herradura-sol-y-luna-cr"
+        ],
+        "segments": []
+      },
+      {
+        "day": 4,
+        "title": "SUP в бухте и домой",
+        "note": "Согласуйте спокойное утреннее окно с SUPHERR. При неблагоприятном ветре замените воду прогулкой вдоль берега. После сдачи инвентаря вернитесь в Линдору. От бухты примерно 84 км.",
+        "stops": [
+          "camp-camping-herradura-sol-y-luna",
+          "herradura-supherr-bay-paddle"
+        ],
+        "points": [
+          "d-camp-camping-herradura-sol-y-luna",
+          "supherr-herradura-base",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "local-camping-herradura-sol-y-luna-cr",
+          "supherr-operator-water-herradura"
+        ],
+        "segments": [
+          "fieldm-drive-sup",
+          "fieldm-drive-back"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-herradura-tricombo-3",
+    "kind": "trip",
+    "title": "Три дня в Эррадуре · семейный отель и парк приключений",
+    "native": "Lindora · Los Sueños Marriott · Vista Los Sueños",
+    "level": "moderate",
+    "days": 3,
+    "region": "centralpac",
+    "activities": [
+      "car",
+      "relax",
+      "swim",
+      "canopy",
+      "atv",
+      "horseback"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "publisher-los-suenos-marriott-resort",
+      "herradura-los-suenos-marriott-overview",
+      "field-dec12m-vls14",
+      "field-dec12m-vls4",
+      "vls-current-contact"
+    ],
+    "summary": "Две ночи в одном отеле у марины. Между спокойным заездом и поздним завтраком есть полный день на тросы, квадроциклы и конную прогулку.",
+    "plan": "До брони проверьте номер для семьи и возрастные ограничения всех трёх этапов. Для первого опыта с лошадьми можно взять полдня с какао и вернуться к бассейну после обеда.",
+    "conditions": "Уточните правила детских бассейнов. Для активной программы понадобятся документы, права, кредитная карта, закрытая обувь и комплект сухой одежды. При переносе тура проверьте правила отмены отеля отдельно.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Приезд к марине",
+        "note": "От Линдоры около 85 км. Оставьте день на заселение, прогулку по территории и бассейн. Согласуйте завтрак пораньше и подтвердите сбор на следующий день.",
+        "stops": [
+          "herradura-los-suenos-marriott"
+        ],
+        "points": [
+          "lindora-public-start",
+          "herradura-los-suenos-marriott-pin"
+        ],
+        "sources": [
+          "publisher-los-suenos-marriott-resort",
+          "herradura-los-suenos-marriott-overview"
+        ],
+        "segments": [
+          "fieldm-drive-resort"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Канопи, грунтовые дороги и финка",
+        "note": "От отеля до Vista Los Sueños и обратно примерно 11 км. Закладывайте восемь часов на Tri Combo. Если младшие не проходят ограничения, выбирайте одну прогулку верхом с дегустацией какао.",
+        "stops": [
+          "herradura-tricombo-day",
+          "herradura-horse-cacao",
+          "herradura-los-suenos-marriott"
+        ],
+        "points": [
+          "herradura-los-suenos-marriott-pin",
+          "vista-suenos-park-pin"
+        ],
+        "sources": [
+          "field-dec12m-vls14",
+          "field-dec12m-vls4",
+          "vls-current-contact",
+          "publisher-los-suenos-marriott-resort"
+        ],
+        "segments": [
+          "fieldm-drive-newcombo"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Бассейн и возвращение",
+        "note": "Оставьте утро свободным, уточните время освобождения номера и место для переодевания после бассейна. На обратную дорогу добавьте запас на воскресное движение.",
+        "stops": [
+          "herradura-los-suenos-marriott"
+        ],
+        "points": [
+          "herradura-los-suenos-marriott-pin",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "publisher-los-suenos-marriott-resort"
+        ],
+        "segments": [
+          "fieldm-drive-return"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-cocos-islita-5",
+    "kind": "trip",
+    "title": "Самара с палаткой на крыше · Каррильо и Пунта-Ислита",
+    "native": "Lindora · Camping Coco’s · Puerto Carrillo · Museo Islita · Sámara Explorers",
+    "level": "moderate",
+    "days": 5,
+    "region": "nicoya",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "boat",
+      "snorkel",
+      "beach",
+      "ebike",
+      "wildlife"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "4x4",
+      "boat"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "field-dec12m-cg0",
+      "cocos-samara-camping-contact",
+      "cocos-samara-yoko",
+      "carrillotours-dolphin-snorkel-program",
+      "islita-museum-cultura",
+      "islita-mrn-tours",
+      "ebike-samara-explorers-rent",
+      "carrillo-hojancha-beach"
+    ],
+    "summary": "Пять дней с одной базой у океана. Сначала лодка и Каррильо, затем деревня с уличным искусством и ара. На четвёртый день машина остаётся в лагере, а к бухте можно вернуться на электровелосипеде.",
+    "plan": "Запросите одну ровную площадку на четыре ночи и обсудите, можно ли сохранять её после выезда днём. Если разбирать палатку каждый раз неудобно, проверьте подвоз к лодке и в Пунта-Ислиту. Дни у моря можно менять местами.",
+    "conditions": "В сезон дождей перед поездкой уточните состояние дороги 160 и объезды. Не полагайтесь на короткий путь через броды. Два справочника расходятся в тарифах и телефонах. Не закладывайте индивидуальный костёр в план.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Поставить лагерь у Самары",
+        "note": "До берега по расчёту около пяти часов без остановок. Приезжайте с запасом до закрытия, оцените нависающие ветки, разложите лестницу и уточните доступ к душу и розеткам.",
+        "stops": [
+          "samara-cocos-beach-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "samara-cocos-camp-pin"
+        ],
+        "sources": [
+          "field-dec12m-cg0",
+          "cocos-samara-camping-contact",
+          "cocos-samara-yoko"
+        ],
+        "segments": [
+          "fieldm-drive-cocos"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Каррильо с воды",
+        "note": "Базовый выход около 08:00 на четыре часа. Сначала проверьте, заберёт ли экипаж от лагеря. Если едете сами, согласуйте конкретный берег и парковку. Снорклинг зависит от видимости, встреча с дельфинами не гарантирована.",
+        "stops": [
+          "samara-cocos-beach-camp",
+          "samara-carrillo-dolphin-snorkel"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "carrillo-shore-area"
+        ],
+        "sources": [
+          "cocos-samara-camping-contact",
+          "carrillotours-dolphin-snorkel-program"
+        ],
+        "segments": [
+          "fieldm-drive-dolphins"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Пунта-Ислита и алые ара",
+        "note": "На дорогу до деревни и обратно около 43 км. Осмотрите площадь и работы на фасадах. Для центра ара заранее запросите точку и слот в 07:30 или 16:00. На карте показан проезд до музея, подъезд к птицам согласуйте отдельно.",
+        "stops": [
+          "punta-islita-art-walk",
+          "punta-islita-macaw-reserve-tour",
+          "samara-cocos-beach-camp"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "islita-museo-reception",
+          "gravel-punta-islita-area"
+        ],
+        "sources": [
+          "islita-museum-cultura",
+          "islita-mrn-tours",
+          "cocos-samara-camping-contact"
+        ],
+        "segments": [
+          "fieldm-drive-islita"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "На электровелосипеде к бухте",
+        "note": "Выдачу согласуйте с Sámara Explorers. Проверьте тормоза, заряд и шлемы. До Каррильо и обратно примерно 8,3 км по дороге с автомобилями. В дождь или при плотном потоке ограничьтесь улицами Самары. Трек открывается в карточке велопрогулки.",
+        "stops": [
+          "samara-cocos-beach-camp",
+          "samara-carrillo-ebike-beaches"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "samara-coffee",
+          "carrillo-shore-area"
+        ],
+        "sources": [
+          "ebike-samara-explorers-rent",
+          "carrillo-hojancha-beach",
+          "cocos-samara-camping-contact"
+        ],
+        "segments": []
+      },
+      {
+        "day": 5,
+        "title": "Утро у океана и возвращение",
+        "note": "Смойте соль с инвентаря, дайте просохнуть тенту и проверьте крепления. От Самары до Линдоры около 228 км. Обед и остановки на отдых добавьте к расчётному времени отдельно.",
+        "stops": [
+          "samara-cocos-beach-camp"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12m-cg0",
+          "cocos-samara-camping-contact"
+        ],
+        "segments": [
+          "fieldm-drive-cocos-return"
+        ]
+      }
+    ]
+  }
+]

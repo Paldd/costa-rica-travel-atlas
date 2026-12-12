@@ -935,6 +935,35 @@ const fullPostCsv = postCsv(joinedPosts, atlas, "https://example.org/atlas/");
 assert.equal(fullPostCsv.trim().split("\r\n").length, joinedPosts.length + 1);
 assert(fullPostCsv.includes("https://example.org/atlas/#place/"));
 assert(fullPostCsv.includes("Нет данных Apify"));
+{
+  const ideas = joinedPosts.filter(post => post.inspiration);
+  assert(ideas.length >= 2);
+  for (const { places, inspiration } of ideas) {
+    assert.equal(places.length, 0);
+    assert.equal(byId.get(inspiration.id).kind, "trip");
+    assert(fullPostCsv.includes(inspiration.note));
+  }
+  for (const [id, days] of Object.entries({
+    "lindora-abangares-colina-2": 2, "lindora-uvita-colonia-3": 3, "lindora-herradura-tricombo-3": 3,
+    "lindora-bijagual-herradura-4": 4, "lindora-cocos-islita-5": 5,
+  })) {
+    const trip = byId.get(id);
+    assert.equal(trip.stages.length, days);
+    const line = atlas.lines[trip.dossier.line];
+    assert.deepEqual(line.stages, trip.stages.flatMap(day => day.segments));
+    assert(line.stages.every(segment => atlas.lines[segment].coords.length > 1));
+    assert(trip.stages.every(day => day.stops.length && day.points.length && day.sources.length));
+  }
+  for (const id of ["colina-goldmine-abangares-camping", "uvita-descanso-colonia-camping", "sardinal-ojoche-camping"]) {
+    const camp = byId.get(id);
+    assert(camp.outings.length && camp.drive.lindora && camp.drive.sanJose);
+    assert(camp.campsite.pitches.every(p => p.sleep.includes("tent") && !p.sleep.includes("roof") && p.fire === "unknown"));
+  }
+  for (const [source, id] of [["field-dec12m-null1", "nosara-surf-simply-week"], ["field-dec12m-null16", "chirripo"]]) {
+    const recovered = atlas.social.postIndex.find(p => p.source === source);
+    assert(!recovered.hasText && recovered.directChecked && recovered.places.includes(id));
+  }
+}
 const pendingPostKeys = publisherReview.nativeCandidates.map(row => publicationKey(row.platform, row.url));
 assert.equal(new Set(pendingPostKeys).size, pendingPostKeys.length);
 assert(pendingPostKeys.every(key => !confirmedPostKeys.has(key)));

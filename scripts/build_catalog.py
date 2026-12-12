@@ -274,6 +274,21 @@ def link_direct_posts(social, sources, source_keys, cards):
         item["platform"] = apify_key(item["url"])[0]
 
 
+def attach_travel_ideas(social, records, sources):
+    """Keep editorial suggestions separate from evidence, source attribution and coverage."""
+    posts = {apify_key(post["url"]): post for post in social["postIndex"] + social["additionalPosts"]}
+    trips = {r["id"] for r in records if r["kind"] == "trip"}
+    fields = ("source", "trip", "reason", "checked")
+    for row in read_table(DATA / "post-inspirations.tsv", fields):
+        key = apify_key(sources[row["source"]]["url"])
+        post = posts.get(key)
+        if (not post or post["places"] or "inspiration" in post
+                or row["trip"] not in trips or not row["reason"].strip()):
+            raise ValueError(f"Check named place or duplicate travel idea for {row['source']}")
+        post["inspiration"] = {"id": row["trip"], "note": row["reason"],
+                               "checked": date.fromisoformat(row["checked"]).isoformat()}
+
+
 def attach_post_index(social, records, sources, formats):
     profiles = {p["url"]: p for p in social["profiles"]}
     source_keys = {key: source_id for source_id, source in sources.items()
@@ -958,6 +973,7 @@ def main():
     attach_camp_links(records, sources_by_id, lodging=True)
     attach_stop_media(records, dossiers)
     attach_post_index(social, records, sources_by_id, formats)
+    attach_travel_ideas(social, records, sources_by_id)
     out = ROOT / "public" / "atlas.json"
     out.write_text(json.dumps({
         "checked": metadata["checked"], "records": records, "recordAliases": aliases,
