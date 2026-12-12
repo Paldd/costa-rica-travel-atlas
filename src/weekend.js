@@ -202,11 +202,12 @@ export function weekendCriteria(params) {
   const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
   const price = limitValue(params, "campPriceMax");
   const size = limitValue(params, "campGuests");
+  const nights = limitValue(params, "campNights") ?? 1;
   const guests = Number.isSafeInteger(size) && size > 0 ? size : null;
   const driveMax = limitValue(params, "driveMax");
   const date = calendarDay(params.get("date"));
   return {
-    sleep, roofProof, fire, privacy, access, amenities, price, guests,
+    sleep, roofProof, fire, privacy, access, amenities, price, guests, nights,
     outing, campTrip, lodgingMax,
     strictCamp: Boolean(lodgingMax || campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     bikeAccess: option(params, "bikeAccess", bikeAccessLabels),
@@ -321,6 +322,30 @@ const priceUnits = {
   "vehicle-night": "за машину за ночь",
   vehicle: "за машину",
 };
+
+// Only nightly rates with a clear base can be scaled to the full party.
+export function pitchEstimate(pitch, guests, nights = 1) {
+  const price = pitch?.price;
+  if (!price || !Number.isSafeInteger(guests) || guests < 1 || guests < pitch.minGuests
+    || !Number.isSafeInteger(nights) || nights < 1) return "";
+  const { unit, currency, amount, followingNight = amount, vehicleFee, pitchFee } = price;
+  const pair = unit === "pair-night" && guests === 2;
+  if (!pair && unit !== "person-night" && unit !== "adult-night") return "";
+  const fees = [];
+  let total = (amount + (nights - 1) * followingNight) * (pair ? 1 : guests);
+  // Hosts may quote a single stay with a vehicle/plot fee but leave its recurrence unspecified.
+  if (vehicleFee || pitchFee) {
+    if (nights > 1) fees.push("без доплат за " + [vehicleFee && "машину", pitchFee && "участок"].filter(Boolean).join(" и "));
+    else {
+      total += (vehicleFee ?? 0) + (pitchFee ?? 0);
+      fees.push("включена плата за " + [vehicleFee && "1 машину", pitchFee && "1 участок"].filter(Boolean).join(" и "));
+    }
+  }
+  if (!Number.isFinite(total) || total < 0 || total > Number.MAX_SAFE_INTEGER) return "";
+  const rate = unit === "adult-night" ? "все по взрослому тарифу" : "без льгот";
+  const sum = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 2 }).format(total);
+  return [`≈ ${sum} ${currency === "CRC" ? "₡" : currency} за ${guests} чел. × ${nights} ноч.`, rate, ...(fees.length ? fees : ["базовая цена"])].join(" · ");
+}
 
 export function pitchPrice(price) {
   if (!price || !Number.isFinite(price.amount) || !price.currency || !price.unit) return "";

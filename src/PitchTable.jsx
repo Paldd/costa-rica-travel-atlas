@@ -20,7 +20,7 @@ export default function PitchTable({ records, criteria, sources, linkTo, distanc
     </div>
     <table>
       <thead><tr>{labels.map(label => <th scope="col" key={label}>{label}</th>)}</tr></thead>
-      <tbody>{rows.map(({ record, pitch, drive, stop, pin, sleep, roofRef, fire, privacy, access, price, amenities, refs, contacts }) =>
+      <tbody>{rows.map(({ record, pitch, drive, stop, pin, sleep, roofRef, fire, privacy, access, price, estimate, amenities, refs, contacts }) =>
         <tr key={record.id + ":" + pitch.name}>
           <th scope="row">
             <a href={linkTo(record.id)}>{pitch.name}</a>
@@ -50,6 +50,7 @@ export default function PitchTable({ records, criteria, sources, linkTo, distanc
             </details>
           </td>
           <td data-label={labels[3]}><strong>{price || "По запросу"}</strong>
+            {estimate && <div className="stay-estimate">{estimate}</div>}
             {pitch.price?.note && <small>{pitch.price.note}</small>}
           </td>
           <td data-label={labels[4]}>{amenities || "Уточнить у хозяина"}

@@ -494,13 +494,14 @@
   },
   "barva-adventure-emtb-guided": {
     "bikeAccess": {
-      "kind": "tour",
-      "notes": "Ride Green предлагает двухподвес с электроприводом за доплату. Это предложение гида. Для самостоятельного катания уточните условия у Adventure Park.",
+      "kind": "check",
+      "notes": "Для своего e-MTB согласуйте доступ с парком. Спросите у гида о наличии электровелосипеда на конкретный день. На странице аренды стоит пометка Coming Soon.",
+      "checked": "2026-12-12",
       "sources": [
         "barva-ride-green-emtb",
+        "field-dec12n-ridegreenprice",
         "adventure-bike"
-      ],
-      "checked": "2026-12-12"
+      ]
     }
   },
   "guachipelin-emtb-base": {

@@ -1,0 +1,126 @@
+{
+  "escapadita-rally-picnic": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "escapadita-camp-map-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 43,
+        "point": "escapadita-camp-map-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "escapadita-las-nubes-2h": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "escapadita-camp-map-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 43,
+        "point": "escapadita-camp-map-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "escapadita-family-glamping": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "escapadita-camp-map-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 43,
+        "point": "escapadita-camp-map-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "higuito-casamata-loop-19": {
+    "drive": {
+      "lindora": {
+        "minutes": 54,
+        "point": "higuito-terminal-host",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 36,
+        "point": "higuito-terminal-host",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "higuito-achio-trail-run-17": {
+    "drive": {
+      "lindora": {
+        "minutes": 54,
+        "point": "higuito-terminal-host",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 36,
+        "point": "higuito-terminal-host",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "higuito-cangreja-piedra-12": {
+    "drive": {
+      "lindora": {
+        "minutes": 50,
+        "point": "higuito-bar-paco-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 33,
+        "point": "higuito-bar-paco-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "valle-azul-enchanted-lodge": {
+    "drive": {
+      "lindora": {
+        "minutes": 129,
+        "point": "valle-azul-enchanted-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 136,
+        "point": "valle-azul-enchanted-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-barva-camp-emtb-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Для своего e-MTB согласуйте доступ с парком. Спросите у гида о наличии электровелосипеда на конкретный день. На странице аренды стоит пометка Coming Soon.",
+      "checked": "2026-12-12",
+      "sources": [
+        "barva-ride-green-emtb",
+        "field-dec12n-ridegreenprice",
+        "adventure-bike"
+      ]
+    }
+  }
+}

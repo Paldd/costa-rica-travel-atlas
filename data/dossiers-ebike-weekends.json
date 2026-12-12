@@ -128,11 +128,12 @@
     ],
     "sections": [
       {
-        "title": "Синглтреки и аренда",
-        "text": "Ride Green описывает 4 часа катания с гидом и отдельную опцию e-MTB с двумя подвесами. Уточните, включены ли трансфер, парк, велосипед и защита, и назовите опыт на корнях и дропах.",
+        "title": "Что входит в $85",
+        "text": "У Ride Green четыре часа стоят $85, отдельно указан депозит $25. В базовом описании указан обычный велосипед с передней амортизацией. На странице электрических моделей фигурируют Lapierre Overvolt и Haibike Xduro по $156 за выезд и пометка Coming Soon. Наличие, размер, доплату и итоговую цену в Барве запросите у гида. Складывать эти суммы без ответа организатора нельзя.",
         "sources": [
           "barva-ride-green-emtb",
-          "adventure-bike"
+          "field-dec12n-ridegreenprice",
+          "field-dec12n-ridegreensite"
         ]
       },
       {
@@ -162,14 +163,18 @@
     ],
     "contacts": [
       {
-        "name": "Ride Green Adventures · гид и прокат e-MTB",
-        "source": "barva-ride-green-emtb",
-        "note": "Проверьте даты, модель, размер, защиту и трансфер."
+        "name": "Ride Green Adventures · запрос гиду",
+        "source": "field-dec12n-ridegreensite",
+        "note": "Запросите доступную модель, размер рамы, защиту и цену тура с прокатом. Спросите о допуске на выбранные спуски.",
+        "email": "ridegreenadventurescr@gmail.com",
+        "url": "https://pericosmtb.wixsite.com/ridegreenadventures/adventurepark"
       },
       {
-        "name": "Adventure Park · доступ к велотропам",
-        "source": "adventure-directions",
-        "note": "Позвоните по контакту на странице парка для допуска своего велосипеда и доступа к лагерю."
+        "name": "Adventure Park · 4×4, кемпинг и MTB",
+        "source": "barva-ap-camp-official",
+        "note": "Скажите, что палатка закреплена на машине. Уточните сектор, ровное место, семейный очаг и наличие душа.",
+        "url": "https://wa.me/50688443102",
+        "phone": "+506 8844 3102"
       }
     ],
     "nearby": [

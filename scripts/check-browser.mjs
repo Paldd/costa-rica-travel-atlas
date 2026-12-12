@@ -195,6 +195,18 @@ async function checkViewport(browser, width) {
     await chachagua.click();
     await page.getByText("Минимум для брони", { exact: true }).waitFor();
     await checkWidth();
+    await open("catalog?campSleep=tent&campFire=private&driveMax=120&campGuests=4&campNights=1&sort=drive&view=table");
+    const vipRow = page.locator(".camp-compare tbody tr").filter({ hasText: "крытая зона с личным очагом" });
+    await vipRow.waitFor();
+    assert.match(await vipRow.innerText(), /24\s*000 ₡/);
+    const nightsFilter = page.getByLabel("Сколько ночей", { exact: true });
+    await nightsFilter.fill("2");
+    await vipRow.getByText(/40\s*000 ₡.*без доплат/).waitFor();
+    await checkWidth();
+    await open("place/escapadita?campGuests=4&campNights=1");
+    await page.locator(".pitch-list .stay-estimate").filter({ hasText: /21\s*000 ₡/ }).waitFor();
+    await page.locator(".pitch-list .stay-estimate").filter({ hasText: /24\s*000 ₡/ }).waitFor();
+    await checkWidth();
     await open("catalog?campSleep=tent&campFire=private&driveMax=60");
     const prados = page.locator('.route-card h3 a[href*="place/atenas-prados-private-fire"]');
     await prados.waitFor();

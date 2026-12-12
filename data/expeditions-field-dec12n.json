@@ -1,0 +1,685 @@
+[
+  {
+    "id": "lindora-escapadita-orquideas-2",
+    "kind": "trip",
+    "title": "Орхидеи и ночь над Картаго · семейный выезд с палаткой",
+    "native": "Lindora · Jardín Botánico Lankester · Escapadita al Bosque",
+    "level": "easy",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "camping",
+      "campfire",
+      "hiking",
+      "forest",
+      "views",
+      "horseback"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "lankester-ucr-rates-2026",
+      "escapadita-drive",
+      "escapadita",
+      "field-dec12n-bosqueres",
+      "field-dec12n-bosqueday",
+      "escapadita-services"
+    ],
+    "summary": "Утро в саду, после обеда лесной лагерь. Семье с маленькими детьми подойдёт крытый участок у парковки. Если важнее панорама, выбирайте место по тропе.",
+    "plan": "Положите в салон вещи для сада, чтобы не разбирать багаж до обеда. Палатку и тёплые спальники достаньте первыми на стоянке. Согласуйте заезд после 13:00 и выезд до 11:00.",
+    "conditions": "Последний участок на своей машине только для 4×4. Для VIP обозначен личный очаг, в лесу он не подтверждён. Обе площадки рассчитаны здесь для наземной палатки.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Ланкестер до обеда, лагерь засветло",
+        "note": "От Линдоры до сада примерно 55 минут без пробок. Сад открыт с 08:30 до 16:30. Оставьте время на коллекцию орхидей и японский сад. После обеда через Игито ещё около 13 км до лагеря. Грунт размокает после дождя.",
+        "stops": [
+          "cartago-lankester-botanical-garden",
+          "escapadita"
+        ],
+        "points": [
+          "lindora-public-start",
+          "lankester-garden-dec07",
+          "higuito-terminal-host",
+          "escapadita-camp-map-pin"
+        ],
+        "sources": [
+          "lankester-ucr-rates-2026",
+          "escapadita-drive",
+          "escapadita",
+          "field-dec12n-bosqueres"
+        ],
+        "segments": [
+          "fieldn-drive-orchid",
+          "fieldn-drive-camp"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Лесной квест и возвращение через Игито",
+        "note": "Сначала сложите вещи и сдайте участок до 11:00. Заранее спросите, можно ли остаться на лесной квест. Прогулка верхом на 15 или 30 минут стоит ₡2 000 или ₡3 000. Проверьте возраст и доступное время. Дорога домой займёт от часа.",
+        "stops": [
+          "escapadita",
+          "escapadita-rally-picnic"
+        ],
+        "points": [
+          "escapadita-camp-map-pin",
+          "higuito-terminal-host",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12n-bosqueday",
+          "escapadita-services",
+          "escapadita",
+          "escapadita-drive"
+        ],
+        "segments": [
+          "fieldn-drive-esca-home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cartago-escapadita-transporte-2",
+    "kind": "trip",
+    "title": "Из Картаго без машины · автобус, лесной трансфер и глэмпинг",
+    "native": "Cartago · Ruta 328 · Higuito · Glamping Familiar",
+    "level": "easy",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "glamping",
+      "views",
+      "forest",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "public",
+      "transfer"
+    ],
+    "sleep": [
+      "glamping"
+    ],
+    "sources": [
+      "field-dec12n-nh52",
+      "field-dec12n-busesn0",
+      "field-dec12n-pubhin3",
+      "escapadita-drive",
+      "field-dec12n-hbus",
+      "field-dec12n-bosquecab",
+      "field-dec12n-bosqueres",
+      "field-dec12n-pubhin2",
+      "field-dec12n-pubhin10"
+    ],
+    "summary": "Лёгкий багаж, ночёвка с постельным бельём и два коротких переезда. Начало у колледжа San Luis Gonzaga в Картаго. Трансфер на грунтовом участке заказывают отдельно.",
+    "plan": "Сначала согласуйте оба рейса с перевозчиком и обратный выезд с хозяевами. Возьмите тёплую одежду, ужин, воду и наличные для мелких расходов.",
+    "conditions": "На выходных расписания расходятся. Согласуйте место и время встречи до оплаты ночлега. Метки показывают пересадки, точный путь и график водителя неизвестны.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Картаго до конца асфальта",
+        "note": "У спортзала Colegio San Luis Gonzaga найдите автобус на Higuito. На конечной пересядьте в заказанный 4×4. Заезд с 13:00 до 17:00. Уточните, где поужинать и как пользоваться очагом.",
+        "stops": [
+          "cartago-higuito-autobus-328",
+          "escapadita-family-glamping"
+        ],
+        "points": [
+          "cartago-gonzaga-gym",
+          "higuito-terminal-host",
+          "escapadita-camp-map-pin"
+        ],
+        "sources": [
+          "field-dec12n-nh52",
+          "field-dec12n-busesn0",
+          "field-dec12n-pubhin3",
+          "escapadita-drive",
+          "field-dec12n-hbus",
+          "field-dec12n-bosquecab",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Завтрак и две стыковки",
+        "note": "До 11:00 освободите глэмпинг. Время обратной машины подберите с запасом до рейса в Картаго. Попросите водителя высадить у нужной остановки в Игито и уточните конечную в городе.",
+        "stops": [
+          "escapadita-family-glamping",
+          "cartago-higuito-autobus-328"
+        ],
+        "points": [
+          "escapadita-camp-map-pin",
+          "higuito-terminal-host",
+          "cartago-gonzaga-gym"
+        ],
+        "sources": [
+          "field-dec12n-bosquecab",
+          "escapadita-drive",
+          "field-dec12n-pubhin2",
+          "field-dec12n-busesn0",
+          "field-dec12n-pubhin10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-higuito-eolicas-3",
+    "kind": "trip",
+    "title": "Каса-Мата · два вечера у костра и день на гребне",
+    "native": "Lindora · Higuito · Eólicas Casa Mata · Santa Clara · Vistas del Cielo",
+    "level": "hard",
+    "days": 3,
+    "region": "central",
+    "activities": [
+      "camping",
+      "campfire",
+      "hiking",
+      "forest",
+      "views"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "escapadita-drive",
+      "escapadita",
+      "field-dec12n-bosqueres",
+      "field-dec12n-hbus",
+      "field-dec12n-walkn0",
+      "field-dec12n-walkn1",
+      "vistas-higuito-main",
+      "vistas-higuito-plaza"
+    ],
+    "summary": "Два вечера в одном лагере и длинная пешая петля налегке. По пути к ветрякам около 1 100 м суммарного подъёма. Последний день оставлен для отдыха в Vistas del Cielo.",
+    "plan": "Согласуйте две ночи подряд и ранний выезд к конечной в Игито. Днём идите по проверенной записи автора. Возвращение из Игито к палаткам согласуйте до старта.",
+    "conditions": "Для подготовленной группы. Нужны разрешение на проход и договорённость о парковке или подвозе. Выбранный трек начинается в Игито, не у палатки. На карте пешего дня только ориентиры.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Подготовить базу в лесу",
+        "note": "До Игито около 54 минут без пробок. От конечной ещё 2,6 км до лагеря. Заселитесь после 13:00 и проверьте, как выехать до открытия ворот, где оставить машину у тропы и можно ли оставить лагерь без присмотра.",
+        "stops": [
+          "escapadita"
+        ],
+        "points": [
+          "lindora-public-start",
+          "higuito-terminal-host",
+          "escapadita-camp-map-pin"
+        ],
+        "sources": [
+          "escapadita-drive",
+          "escapadita",
+          "field-dec12n-bosqueres",
+          "field-dec12n-hbus"
+        ],
+        "segments": [
+          "fieldn-drive-higuito",
+          "fieldn-drive-to-camp"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Игито, ветряки и Санта-Клара",
+        "note": "Из лагеря доберитесь до старта отдельно. Заложите 7–8 часов на 18,58 км пешком. Сначала идёт подъём по щебню, затем лес и гребень. После Санта-Клары остаётся ещё один набор и спуск мимо Vistas del Cielo. Вернитесь в Игито и оттуда в лагерь.",
+        "stops": [
+          "higuito-casamata-loop-19",
+          "escapadita"
+        ],
+        "points": [
+          "escapadita-camp-map-pin",
+          "higuito-terminal-host",
+          "higuito-santa-clara-area",
+          "vistas-higuito-gate"
+        ],
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1",
+          "field-dec12n-hbus",
+          "vistas-higuito-main",
+          "escapadita-drive"
+        ],
+        "segments": []
+      },
+      {
+        "day": 3,
+        "title": "Площадь Игито и завтрак с видом",
+        "note": "Сверните лагерь до 11:00. Задайте сначала площадь Игито, от неё по Calle Palo Blanco до входа в Vistas del Cielo. Всего около 7 км от базы. Проверьте часы ресторана. Обратно через ту же площадь до Линдоры около 48 км.",
+        "stops": [
+          "escapadita",
+          "vistas-del-cielo-higuito"
+        ],
+        "points": [
+          "escapadita-camp-map-pin",
+          "higuito-terminal-host",
+          "vistas-higuito-plaza",
+          "vistas-higuito-gate",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "escapadita-drive",
+          "vistas-higuito-main",
+          "vistas-higuito-plaza",
+          "escapadita"
+        ],
+        "segments": [
+          "fieldn-drive-to-vistas",
+          "fieldn-drive-vistas-home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-barva-camp-emtb-2",
+    "kind": "trip",
+    "title": "Барва · велотропы, ночь среди кипарисов и e‑MTB по запросу",
+    "native": "Lindora · Adventure Park Costa Rica · Ride Green",
+    "level": "hard",
+    "days": 2,
+    "region": "central",
+    "activities": [
+      "camping",
+      "campfire",
+      "cycling",
+      "mtb",
+      "ebike",
+      "forest"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "barva-ap-camp-official",
+      "barva-ap-faq",
+      "barva-ap-mtb-loop-report",
+      "barva-ride-green-emtb",
+      "adventure-bike",
+      "field-dec12n-ridegreenprice",
+      "field-dec12n-ridegreensite"
+    ],
+    "summary": "Два дня в одном парке. Сначала короткий круг на своём велосипеде, затем выезд с гидом на MTB. Электрическая версия по запросу. До входа от Линдоры около 25 км.",
+    "plan": "Согласуйте размер велосипеда и время встречи с гидом до бронирования лагеря. По приезде возьмите схему открытых троп. Выберите стоянку для 4×4, сложите вещи до второй тренировки.",
+    "conditions": "Шлем обязателен. Уточните возраст участников, защиту и допуск на выбранные спуски. Розетку у палатки не обещают. Для костра есть отведённое место, личный очаг не подтверждён.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Посмотреть грунт на короткой петле",
+        "note": "У офиса уточните проезд и действующую схему. В отчёте о круге на 4,93 км набрано 181 м, около 38 минут в движении. После дождя попросите персонал подобрать открытый вариант. К вечеру вернитесь на согласованную площадку.",
+        "stops": [
+          "barva-adventure-4x4-camp",
+          "barva-adventure-mtb-5"
+        ],
+        "points": [
+          "lindora-public-start",
+          "adventure-park-entry",
+          "barva-ap-pump-track",
+          "barva-ap-cipres-camp"
+        ],
+        "sources": [
+          "barva-ap-camp-official",
+          "barva-ap-faq",
+          "barva-ap-mtb-loop-report"
+        ],
+        "segments": [
+          "fieldn-drive-barva"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро с гидом или второй круг на своём MTB",
+        "note": "У Ride Green есть четырёхчасовой выезд. Встретьтесь с гидом по его инструкции, уточните выдачу и возврат велосипеда. По правилам на разных страницах выезд из лагеря до 16:00 или 17:00. Планируйте закончить до 16:00. До Линдоры около 24 км.",
+        "stops": [
+          "barva-adventure-emtb-guided",
+          "barva-adventure-4x4-camp"
+        ],
+        "points": [
+          "barva-ap-cipres-camp",
+          "barva-ap-pump-track",
+          "adventure-park-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "barva-ride-green-emtb",
+          "adventure-bike",
+          "barva-ap-camp-official",
+          "barva-ap-faq",
+          "field-dec12n-ridegreenprice",
+          "field-dec12n-ridegreensite"
+        ],
+        "segments": [
+          "fieldn-drive-barva-home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-sarchi-valle-azul-4",
+    "kind": "trip",
+    "title": "Три ночи в Валье-Асуль · Сарчи, гондола и термы",
+    "native": "Lindora · Sarchí · Valle Azul · Sky Tram · Baldi",
+    "level": "easy",
+    "days": 4,
+    "region": "north",
+    "activities": [
+      "forest",
+      "views",
+      "thermal",
+      "swim",
+      "relax",
+      "history",
+      "lake",
+      "volcano"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "sarchi-carreta-owner",
+      "sarchi-eloy-municipal-factory",
+      "field-dec12n-evmap",
+      "field-dec12n-ev3",
+      "field-dec12n-enchanted1",
+      "sky-tram-owner",
+      "sky-tram-terms",
+      "field-dec12n-enchanted2",
+      "baldi"
+    ],
+    "summary": "Семейный автотрип с одной базой и двумя радиальными выездами. По пути мастерская расписных повозок, в окрестностях Ареналя видовая гондола и горячие источники.",
+    "plan": "Забронируйте домик на три ночи подряд. Подберите отдельные билеты в парк и термы. Между выездами можно остаться в саду с бассейном или уточнить у хозяев правила рыбалки на пруду.",
+    "conditions": "Это самостоятельный план. Указано время в движении без пробок. В дождь уточните состояние дороги к гондоле и ограничения для обычной машины. Проверьте детские тарифы и ростовые ограничения.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Колёса Сарчи и дорога к домику",
+        "note": "От Линдоры примерно 39 км до площади Сарчи. Оставьте машину в разрешённом месте и пройдите около 385 м к мастерской Eloy Alfaro. Согласуйте время экскурсии. После обеда ещё 63 км, примерно 1 ч 40 мин до Валье-Асуль.",
+        "stops": [
+          "sarchi-square-factory-walk",
+          "valle-azul-enchanted-lodge"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sarchi-central-park",
+          "valle-azul-enchanted-pin"
+        ],
+        "sources": [
+          "sarchi-carreta-owner",
+          "sarchi-eloy-municipal-factory",
+          "field-dec12n-evmap",
+          "field-dec12n-ev3",
+          "field-dec12n-enchanted1"
+        ],
+        "segments": [
+          "fieldn-drive-sarchi",
+          "fieldn-drive-to-lodge"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Увидеть Ареналь с высоты",
+        "note": "До Sky Adventures и обратно около 103 км, 2 ч 43 мин в дороге. Выберите билет на одну гондолу, приезжайте минимум за 15 минут до сеанса. Если вершину закрыло и билеты позволяют, поменяйте этот день с посещением терм.",
+        "stops": [
+          "arenal-sky-aerial-hand",
+          "valle-azul-enchanted-lodge"
+        ],
+        "points": [
+          "valle-azul-enchanted-pin",
+          "arenal-sky-entry"
+        ],
+        "sources": [
+          "sky-tram-owner",
+          "sky-tram-terms",
+          "field-dec12n-enchanted2"
+        ],
+        "segments": [
+          "fieldn-drive-forest"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Термы в Ла-Фортуне",
+        "note": "Уточните дневной вход в Baldi, зоны для детей, шкафчики и условия питания. Запаситесь сменной одеждой и водой. До терм и обратно чуть более 70 км, почти два часа за рулём. Возвращайтесь в домик засветло.",
+        "stops": [
+          "baldi",
+          "valle-azul-enchanted-lodge"
+        ],
+        "points": [
+          "valle-azul-enchanted-pin",
+          "baldi-main"
+        ],
+        "sources": [
+          "baldi",
+          "field-dec12n-enchanted2"
+        ],
+        "segments": [
+          "fieldn-drive-spa"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Утро у пруда и домой",
+        "note": "После завтрака оставьте время на тропинки у домика. Уточните расчётное время выезда. Обратный путь до Линдоры около 93 км и 2 ч 08 мин без остановок. Заложите отдельный перерыв для детей.",
+        "stops": [
+          "valle-azul-enchanted-lodge"
+        ],
+        "points": [
+          "valle-azul-enchanted-pin",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "field-dec12n-evmap",
+          "field-dec12n-enchanted1",
+          "field-dec12n-enchanted2",
+          "field-dec12n-ev3"
+        ],
+        "segments": [
+          "fieldn-drive-azul-home"
+        ]
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "valle-azul-costa-rica-secreta-5",
+    "kind": "trip",
+    "title": "Costa Rica Secreta · от Сарчи до Исла-Тортуга за пять дней",
+    "native": "Enchanted Valley · Costa Rica Secreta · Sarchí · Río Celeste o Mano del Arenal · Baldi · Puntarenas · Isla Tortuga",
+    "level": "moderate",
+    "days": 5,
+    "region": "north",
+    "activities": [
+      "boat",
+      "snorkel",
+      "beach",
+      "white-sand",
+      "hiking",
+      "thermal",
+      "forest",
+      "history",
+      "views"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "field-dec12n-evpackage",
+      "field-dec12n-ev0",
+      "field-dec12n-ev3",
+      "field-dec12n-evmap",
+      "sarchi-carreta-owner",
+      "tenorio",
+      "sky-tram-owner",
+      "baldi",
+      "bay-island-tortuga-puntarenas-boat"
+    ],
+    "summary": "План организатора на пять дней с трансферами, экскурсиями и размещением. На выбор лесная тропа или панорама Ареналя. Даты и состав пакета требуют письменного подтверждения.",
+    "plan": "Запросите у Enchanted Valley полную программу по дням, место встречи, размещение по ночам и время выезда в порт. Отдельно согласуйте экскурсию второго дня, страхование и условия отмены морской части.",
+    "conditions": "Карточка программы и календарь расходятся. Точки даны для ориентации. Организатор не уточняет все объекты, конкретный причал, судно или подрядчиков. Связанные карточки показывают варианты для сравнения.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Сарчи и ремесленные мастерские",
+        "note": "Встреча по инструкции организатора, расписные повозки и мастерские Сарчи. Валье-Асуль и комплекс показаны как ориентиры организатора. Запросите фактический адрес первой ночи и длительность переездов.",
+        "stops": [
+          "sarchi-square-factory-walk",
+          "valle-azul-enchanted-lodge"
+        ],
+        "points": [
+          "sarchi-central-park",
+          "valle-azul-town",
+          "valle-azul-enchanted-pin"
+        ],
+        "sources": [
+          "field-dec12n-evpackage",
+          "field-dec12n-ev0",
+          "field-dec12n-ev3",
+          "field-dec12n-evmap",
+          "sarchi-carreta-owner"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Один вариант из двух",
+        "note": "Уточните выбор между Рио-Селесте и Mano del Arenal. Точки входа в Тенорио и Sky Adventures показаны как возможные ориентиры двух разных программ. Что включено в ваш билет, подтверждает организатор.",
+        "stops": [
+          "tenorio-celeste",
+          "arenal-sky-aerial-hand"
+        ],
+        "points": [
+          "tenorio-pilon-entry",
+          "arenal-sky-entry"
+        ],
+        "sources": [
+          "field-dec12n-evpackage",
+          "tenorio",
+          "sky-tram-owner"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "День в Baldi",
+        "note": "В программе горячие источники у Ареналя. Спросите о длительности посещения, доступе детей в разные бассейны и наличии полотенец и еды.",
+        "stops": [
+          "baldi"
+        ],
+        "points": [
+          "baldi-main"
+        ],
+        "sources": [
+          "field-dec12n-evpackage",
+          "baldi"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Пунтаренас и белый берег острова",
+        "note": "Организатор указывает набережную, прогулку на остров и снорклинг. Сверьте время выхода и точку регистрации в порту. Запросите детские жилеты, правила при волнении и время возвращения. Вид судна пока неизвестен.",
+        "stops": [
+          "puntarenas-tortuga-bay-island"
+        ],
+        "points": [
+          "puntarenas-muelle-turistico-area",
+          "isla-tortuga-tolinga-landing-area"
+        ],
+        "sources": [
+          "field-dec12n-evpackage",
+          "bay-island-tortuga-puntarenas-boat"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Обратный трансфер",
+        "note": "Опубликован только трансфер на выезд. Контактная точка комплекса приведена для связи. Выясните, откуда забирают, до какого города везут и каков запас до вашего рейса.",
+        "stops": [
+          "valle-azul-enchanted-lodge"
+        ],
+        "points": [
+          "valle-azul-enchanted-pin"
+        ],
+        "sources": [
+          "field-dec12n-evpackage",
+          "field-dec12n-ev3",
+          "field-dec12n-ev0"
+        ]
+      }
+    ],
+    "regions": [
+      "north",
+      "central",
+      "centralpac"
+    ]
+  }
+]

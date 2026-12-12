@@ -365,6 +365,10 @@ function SearchFilters({ query, setQuery, active, nearby }) {
           <input type="number" min="1" step="1" inputMode="numeric" placeholder="Гостей" aria-describedby="guests-hint"
             value={query.get("campGuests") || ""} onChange={event => change("campGuests", event.target.value)} />
         </label>
+        <label className="weekend-number">Сколько ночей
+          <input type="number" min="1" step="1" inputMode="numeric" placeholder="1" aria-describedby="guests-hint"
+            value={query.get("campNights") || ""} onChange={event => change("campNights", event.target.value)} />
+        </label>
         <label className="weekend-number">Тариф до, ₡
           <input type="number" min="0" step="any" inputMode="decimal" value={query.get("campPriceMax") || ""}
             onChange={event => change("campPriceMax", event.target.value)} />
@@ -389,7 +393,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
       {weekend.sleep === "roof" && <p className="weekend-hint">{weekend.roofProof === "vehicle"
         ? "Здесь подтверждён въезд в лагерь. До поездки спросите, можно ли раскрыть палатку на крыше и выдвинуть лестницу."
         : "В этой подборке палатка на крыше прямо упомянута в источнике. Личное кострище проверяем отдельно для той же площадки."}</p>}
-      <p id="guests-hint" className="weekend-hint">Скроем места, где требуется больше гостей. Если минимум не указан, место останется в списке. Уточните, как учитывают детей.</p>
+      <p id="guests-hint" className="weekend-hint">Укажите число гостей, чтобы увидеть примерную стоимость по полному тарифу. По умолчанию считаем одну ночь. Детские скидки и дополнительные услуги уточните у хозяев. Фильтр «Тариф до» сравнивает исходные цены. Места с большим минимумом гостей скроем.</p>
       <p className="weekend-hint">Тариф может быть за человека, площадку или ночь. Единица расчёта указана в карточке.</p>
     </details>
     <div className="filter-subrow">
@@ -489,7 +493,7 @@ function RouteCard({ row, lines, context, saved, toggle, weekend, kmAway, outing
         <a href={urlFor("place", context, row.id)}>{outingIndex.get(dayChoices[0].id).title}</a>
         {dayChoices.length > 1 && <small>Ещё вариантов · {dayChoices.length - 1}</small>}
       </div>}
-      <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} pitch={matchingPitches(row, weekend)[0]} />
+      <RoutePlanningNotes record={row} origin={weekend.origin} date={weekend.date} guests={weekend.guests} nights={weekend.nights} pitch={matchingPitches(row, weekend)[0]} />
       <AccessNotice notice={row.dossier?.accessNotice} />
       <div className="card-media-meta">
         {stops.length > 0 && <span><MapIcon size={14} aria-hidden="true" />{stops.length === 1 ? "Точка на карте" : `Карта · ${stops.length}`}</span>}

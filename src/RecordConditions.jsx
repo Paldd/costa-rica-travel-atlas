@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import {
   bikeAccessLabels, checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
-  pitchPrice, pitchPrivacy, pitchSleepLabel, pitchWhatsApp, scheduleLabel,
+  pitchEstimate, pitchPrice, pitchPrivacy, pitchSleepLabel, pitchWhatsApp, scheduleLabel,
 } from "./weekend.js";
 
 function SourceLinks({ ids, sources }) {
@@ -11,9 +11,10 @@ function SourceLinks({ ids, sources }) {
   </div>;
 }
 
-export function RoutePlanningNotes({ record, origin, date, pitch }) {
+export function RoutePlanningNotes({ record, origin, date, pitch, guests, nights }) {
   const drive = record.drive?.[origin];
   const schedule = scheduleLabel(record, date);
+  const estimate = pitchEstimate(pitch, guests, nights);
   if (!drive && !schedule && !pitch && !record.bikeAccess) return null;
   return <ul className="card-planning-notes">
     {drive && <li>≈ {driveDuration(drive.minutes)} · {departurePoints[origin]}</li>}
@@ -25,6 +26,7 @@ export function RoutePlanningNotes({ record, origin, date, pitch }) {
       {pitch.sleep?.length > 0 && <> · {pitchSleepLabel(pitch)}</>}
       {pitchFire[pitch.fire] && <> · {pitchFire[pitch.fire]}</>}
       {pitch.price && <> · {pitchPrice(pitch.price)}</>}
+      {estimate && <div className="stay-estimate">{estimate}</div>}
     </li>}
   </ul>;
 }
@@ -66,7 +68,8 @@ function HostQuestions({ pitch, query, contacts }) {
   const [status, setStatus] = useState("");
   const [arrival, setArrival] = useState(query.get("date") || "");
   const [guests, setGuests] = useState(query.get("campGuests") || "");
-  const [nights, setNights] = useState("");
+  const [nights, setNights] = useState(query.get("campNights") || "");
+  const estimate = pitchEstimate(pitch, Number(guests), Number(nights || 1));
   const [family, setFamily] = useState(["family-small", "family-mid", "family-teen"].includes(query.get("audience")));
   const [roof, setRoof] = useState(query.get("campSleep") === "roof" || (!query.get("campSleep") && pitch.sleep.includes("roof")));
   const date = checkedOn(arrival);
@@ -99,7 +102,9 @@ function HostQuestions({ pitch, query, contacts }) {
       setStatus("Выделите и скопируйте текст вручную");
     }
   }
-  return <details className="host-questions">
+  return <>
+  {estimate && <div className="stay-estimate" aria-live="polite">{estimate}</div>}
+  <details className="host-questions">
     <summary>Вопросы хозяину на испанском</summary>
     <div className="host-controls" onChange={() => setStatus("")}>
       <label>Дата заезда<input type="date" value={arrival} onChange={event => setArrival(event.target.value)} /></label>
@@ -123,7 +128,8 @@ function HostQuestions({ pitch, query, contacts }) {
     </div>
     {host && <div className="host-hint">Получатель — {host.name}. Текст можно проверить до отправки.</div>}
     <span role="status">{status}</span>
-  </details>;
+  </details>
+  </>;
 }
 
 export function CampPitches({ record, sources, query }) {

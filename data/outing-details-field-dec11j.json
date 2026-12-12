@@ -839,32 +839,66 @@
     "campsite": {
       "pitches": [
         {
-          "name": "Escapadita al Bosque · Эль-Гуарко",
-          "sources": [
-            "yoko-escapadita-j",
-            "escapadita"
+          "name": "VIP · крытая зона с личным очагом",
+          "requestName": "la zona VIP techada, cerca del parqueo",
+          "sleep": [
+            "tent"
           ],
+          "fire": "private",
+          "privacy": "unknown",
           "access": [
             "4x4"
           ],
           "amenities": [
             "toilet",
             "shower",
-            "kitchen",
-            "view"
+            "electricity"
           ],
-          "notes": "На подъезде рекомендован 4×4. В справочнике среда отмечена выходным. Проверьте работу транспорта и ключи от въезда. Уточните расположение очага у хозяев.",
-          "fire": "permitted",
-          "privacy": "unknown",
+          "checked": "2026-12-12",
+          "sources": [
+            "escapadita",
+            "escapadita-drive",
+            "field-dec12n-bosqueres"
+          ],
+          "notes": "Отдельный доступ к воде, электричеству, Wi-Fi, столу, грилю и очагу. Зона на одну–две палатки расположена у парковки. Расстояние до соседей и установка палатки на машине не указаны. Спросите, где именно находится очаг по отношению к навесу.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "pitchFee": 3000,
+            "vehicleFee": 1000,
+            "note": "Плюс ₡3 000 за одну зону VIP. За ночёвку с 13:00 до 11:00. Въезд на своей машине ещё ₡1 000. Спросите, как считают доплаты при нескольких ночах."
+          }
+        },
+        {
+          "name": "Лесная площадка с видом на Картаго",
+          "requestName": "la zona al aire libre con vista a Cartago",
           "sleep": [
             "tent"
           ],
-          "checked": "2026-12-11",
+          "fire": "unknown",
+          "privacy": "unknown",
+          "access": [
+            "4x4"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "checked": "2026-12-12",
+          "sources": [
+            "escapadita",
+            "escapadita-drive",
+            "field-dec12n-bosqueres"
+          ],
+          "notes": "Сюда ведёт тропа. Машина может подъехать по грунту, после дождя бывает грязно. Хозяева не обещают очаг прямо у палатки, персональную розетку или место для автомобиля на ночь.",
           "price": {
+            "currency": "CRC",
             "amount": 5000,
             "unit": "person-night",
-            "note": "Тариф категории nacional в местном справочнике. Уточните применимость для участников вашей группы.",
-            "currency": "CRC"
+            "vehicleFee": 1000,
+            "note": "За ночёвку с 13:00 до 11:00. Въезд на своей машине ещё ₡1 000. Спросите, как считают доплаты при нескольких ночах."
           }
         }
       ]

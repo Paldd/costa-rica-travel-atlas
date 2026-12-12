@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { ArrowUpRight, CarFront, ChevronDown, CalendarPlus } from "lucide-react";
 import { activities, audiences, chosenActivities, difficulty } from "./catalog.js";
 import { checkedOn, dayActivities, departurePoints, driveDuration, matchingOutings, matchingPitches,
-  bikeAccessLabels, rideLabels, outingCriteria, pitchFire, pitchPrice, pitchSleepLabel, scheduleLabel, scheduleStatus, weekendCriteria } from "./weekend.js";
+  bikeAccessLabels, rideLabels, outingCriteria, pitchFire, pitchEstimate, pitchPrice, pitchSleepLabel, scheduleLabel, scheduleStatus, weekendCriteria } from "./weekend.js";
 
 export function OutingFilters({ query, change, local = false }) {
   return <fieldset className="outing-filters">
@@ -110,7 +110,7 @@ export function CampOutings({ camp, byId, query, sources, linkTo, create }) {
     const dayOne = [
       origin && departurePoints[weekend.origin] + " → лагерь ≈ " + driveDuration(origin.minutes) + ".",
       [pitch.name, pitchSleepLabel(pitch), pitchFire[pitch.fire], pitchPrice(pitch.price)].filter(Boolean).join(" · "),
-      pitch.price?.note, pitch.notes, scheduleLabel(camp, arrival),
+      pitchEstimate(pitch, weekend.guests, 1), pitch.price?.note, pitch.notes, scheduleLabel(camp, arrival),
     ];
     const dayTwo = [
       "На машине ≈ " + roadLabel(link) + " в одну сторону.",

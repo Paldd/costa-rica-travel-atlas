@@ -123,6 +123,10 @@ def read_outing_details(sources, points, record_ids):
                         raise ValueError(f"Unexpected roof evidence on ground-only pitch for {key}")
                     if "price" in pitch:
                         price = pitch["price"]
+                        for fee in ("followingNight", "vehicleFee", "pitchFee"):
+                            if fee in price and (price["unit"] != "person-night" or price["currency"] != "CRC"
+                                                 or type(price[fee]) is not int or price[fee] < 0):
+                                raise ValueError(f"Invalid {fee} for {key}: {pitch['name']}")
                         amount = price["amount"]
                         if (type(amount) not in {int, float} or not math.isfinite(amount) or amount < 0
                                 or price["currency"] not in {"CRC", "USD"}

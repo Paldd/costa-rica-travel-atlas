@@ -1,6 +1,6 @@
 import {
   departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire,
-  pitchPrice, pitchPrivacy, pitchSleepLabel, roofProofLabels,
+  pitchEstimate, pitchPrice, pitchPrivacy, pitchSleepLabel, roofProofLabels,
 } from "./weekend.js";
 
 import { encodeCsv } from "./csv.js";
@@ -23,6 +23,7 @@ export function pitchRows(records, criteria, sources) {
       access: pitch.access.map(id => pitchAccess[id]).join(" · "),
       amenities: pitch.amenities.map(id => pitchAmenities[id]).join(" · "),
       price: pitchPrice(pitch.price),
+      estimate: pitchEstimate(pitch, criteria.guests, criteria.nights),
       refs: pitch.sources.map(id => sources[id]),
     }));
   });
@@ -34,7 +35,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     "Ориентир", "Что отмечено", "Карта", "Подъезд", "Костёр", "Приватность",
     "Удобства", "Тариф", "Условия тарифа", "Примечание", "Ограничения",
     "Контакты", "Карточка", "Сверено", "Источники",
-    "Установка на крыше", "Источник по автопалатке", "Дата проверки автопалатки", "Минимум гостей для брони",
+    "Установка на крыше", "Источник по автопалатке", "Дата проверки автопалатки", "Минимум гостей для брони", "Ориентир за проживание",
   ];
   const values = rows.map(row => [
     row.record.title, row.pitch.name, row.sleep, row.drive?.minutes,
@@ -43,7 +44,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     row.contacts.map(c => [c.name, c.phone, c.whatsapp, c.email, c.url, c.note].filter(Boolean).join(" · ")).join(" | "),
     new URL("#place/" + row.record.id, baseUrl).href, row.pitch.checked,
     row.refs.map(s => s.url).join(" | "),
-    row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked, row.pitch.minGuests,
+    row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked, row.pitch.minGuests, row.estimate,
   ]);
     return encodeCsv(header, values);
 }

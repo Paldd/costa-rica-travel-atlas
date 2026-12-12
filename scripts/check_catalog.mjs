@@ -9,7 +9,7 @@ import { createGpx } from "../src/gpx.js";
 import { roadPlan, stageLine } from "../src/roadServices.js";
 import { distanceKm, matchingClosures, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
-import { followingDay, matchingCampTrips, matchingLodging, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
+import { followingDay, matchingCampTrips, matchingLodging, matchingOutings, matchesWeekend, outingCriteria, pitchEstimate, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
 const atlas = JSON.parse(readFileSync(new URL("../public/atlas.json", import.meta.url)));
 const records = atlas.records;
@@ -187,7 +187,7 @@ for (const input of ["-1", "0", "1.5", "NaN", ""]) {
 const groupPitches = pitchRows(find(groupOnly), weekendCriteria(new URLSearchParams(groupOnly)), atlas.sources);
 const groupCsv = pitchCsv(groupPitches, "lindora", "https://example.org/atlas/");
 assert(groupCsv.includes("Минимум гостей для брони"));
-assert(groupCsv.split("\r\n").some(line => line.includes(groupPlace) && /,"?10"?$/.test(line)));
+assert(groupCsv.split("\r\n").some(line => line.includes(groupPlace) && line.endsWith(',"10",""')));
 assert(find({ ...picoShape, gainMin: 1100 }).some(row => row.id === "berlin-tinajita-loop-18"));
 assert(find({ activity: "offroad", shape: "oneway", kmMin: 30 }).some(row => row.id === "atenas-zopilota-tinajitas-4x4-30"));
 assert(find({ activity: "climbing", kind: "place" }).some(row => row.id === "camp-escalada-cachi-aventura-cachi"));
@@ -463,6 +463,41 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+{
+  for (const key of ["barva-adventure-emtb-guided", "lindora-barva-camp-emtb-2"]) {
+    assert.equal(byId.get(key).bikeAccess.kind, "check");
+  }
+  const sites = byId.get("escapadita").campsite.pitches;
+  const vip = sites.find(p => p.fire === "private");
+  const forest = sites.find(p => p.amenities.includes("view"));
+  assert(vip && forest && vip !== forest);
+  assert(!sites.some(p => p.sleep.includes("roof")));
+  assert.match(pitchEstimate(forest, 4), /21\s*000 ₡/);
+  assert.match(pitchEstimate(vip, 4), /24\s*000 ₡/);
+  assert.match(pitchEstimate(vip, 4, 2), /40\s*000 ₡.*без доплат за машину и участок/);
+  const barva = byId.get("barva-adventure-4x4-camp").campsite.pitches[0];
+  assert.match(pitchEstimate(barva, 4, 2), /52\s*000 ₡/);
+  for (const value of [null, 0, 1.5, -2, Infinity, NaN, Number.MAX_SAFE_INTEGER]) {
+    assert.equal(pitchEstimate(vip, value), "");
+    assert.equal(pitchEstimate(vip, 4, value), "");
+  }
+  assert.equal(pitchEstimate({ ...vip, minGuests: 5 }, 4), "");
+  const unknown = { price: { unit: "person", currency: "CRC", amount: 4500 } };
+  assert.equal(pitchEstimate(unknown, 4), "");
+  const pair = { price: { ...unknown.price, unit: "pair-night" } };
+  assert.equal(pitchEstimate(pair, 3), "");
+  assert.match(pitchEstimate(pair, 2, 2), /9\s*000 ₡/);
+  const query = { campSleep: "tent", campFire: "private", driveMax: "60", campGuests: "4", campNights: "1" };
+  const matches = pitchRows(find(query), weekendCriteria(new URLSearchParams(query)), atlas.sources);
+  const escRows = matches.filter(row => row.record.id === "escapadita");
+  assert.equal(escRows.length, 1);
+  assert.equal(escRows[0].pitch, vip);
+  assert.match(pitchCsv(escRows, "lindora", "https://example.org/atlas/"), /24\s*000 ₡/);
+  for (const id of ["cartago-escapadita-transporte-2", "valle-azul-costa-rica-secreta-5"]) {
+    assert(!byId.get(id).dossier.line);
+    assert.equal(byId.get(id).dossier.connectStops, false);
+  }
+}
 {
   const trip = byId.get("lindora-indigo-san-luis-emtb-3");
   const line = atlas.lines[trip.dossier.line];

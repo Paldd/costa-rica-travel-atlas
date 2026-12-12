@@ -16,6 +16,19 @@
 
 На выходные с детьми посмотрите [Таргуа над Санта-Аной](https://paldd.github.io/costa-rica-travel-atlas/#place/santa-ana-targua-natural), [сбор ягод рядом с Картаго](https://paldd.github.io/costa-rica-travel-atlas/#place/cartago-red-rubies) или [короткие тропы в Гресии](https://paldd.github.io/costa-rica-travel-atlas/#place/grecia-bosque-nino-panorama). Если ночуете в [Selva Madre](https://paldd.github.io/costa-rica-travel-atlas/#place/selva-madre-rooftent-trout), до [тропы в Копее](https://paldd.github.io/costa-rica-travel-atlas/#place/copey-tierra-quetzales-4) около 18 минут без пробок.
 
+## Где переночевать и чем заняться наутро
+
+Начните со [сравнения участков с личным кострищем в двух часах от Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=tent&campFire=private&driveMax=120&campGuests=4&campNights=1&sort=drive&view=table). Значения «Сколько вас» и «Сколько ночей» пересчитают ориентир за проживание по полному тарифу там, где есть цена за ночь. Подробности остаются в карточке и в CSV. Для [поездки с палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&campFire=allowed&driveMax=120&campGuests=4&campNights=1&sort=drive&view=table) проверяйте, кто подтверждает установку, и какой очаг доступен на конкретной площадке.
+
+| Дни | План | Что уточнить |
+| --- | --- | --- |
+| 2 | [Сад Ланкестер и кемпинг Escapadita](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-escapadita-orquideas-2) | Участок с личным очагом находится у парковки. Панораму обещают на лесной площадке. |
+| 2 | [Из Картаго в глэмпинг без своей машины](https://paldd.github.io/costa-rica-travel-atlas/#place/cartago-escapadita-transporte-2) | Время автобуса № 328 в обе стороны и встречу на 4×4 нужно согласовать заранее. |
+| 2 | [Барва, палатка и велотропы](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-barva-camp-emtb-2) | Вторая ночь дешевле. Аренда e-MTB требует отдельного подтверждения. |
+| 3 | [Игито и ветряки Каса-Мата](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-higuito-eolicas-3) | На [петле в 18,58 км](https://paldd.github.io/costa-rica-travel-atlas/#place/higuito-casamata-loop-19) свыше 1 100 м подъёма. Уточните проход и ранний выезд из лагеря. |
+| 4 | [Сарчи и три ночи в Валье-Асуль](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-sarchi-valle-azul-4) | Уточните адрес въезда к домикам и перенос билетов из-за погоды. |
+| 5 | [Программа Costa Rica Secreta](https://paldd.github.io/costa-rica-travel-atlas/#place/valle-azul-costa-rica-secreta-5) | Согласуйте продолжительность и единицу тарифа. Календарь отличается от описания программы. |
+
 ## Пять поездок из Линдоры на 2–5 дней
 
 | Сколько дней | Поездка | На что обратить внимание |

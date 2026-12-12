@@ -1,0 +1,1200 @@
+{
+  "escapadita-rally-picnic": {
+    "stops": [
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Сколько стоит вход",
+        "text": "Дневной пропуск с 09:00 до 17:00 стоит ₡3 000 с человека, вечерний с 13:00 до 20:00 — ₡4 000. Парковка ₡1 000 за машину. Поздний вход на сайте указан на воскресенье, понедельник, вторник и четверг.",
+        "sources": [
+          "field-dec12n-bosqueday"
+        ]
+      },
+      {
+        "title": "Чем заняться после квеста",
+        "text": "Хозяева предлагают 15 минут верхом за ₡2 000 или 30 минут за ₡3 000. Уточните наличие лошадей и цену для сопровождающего. В перечне общих удобств есть гамаки и грили. Расходные материалы проверьте до выезда.",
+        "sources": [
+          "field-dec12n-bosqueday",
+          "escapadita-services"
+        ]
+      },
+      {
+        "title": "Два места встречи без своего внедорожника",
+        "text": "От конечной автобуса в Игито проезд на местном 4×4 туда и обратно стоит ₡1 000 с человека. От парковки Restaurante Donde Paco указан тариф ₡2 000 в обе стороны. Водителю нужен предварительный заказ. Опубликованный график действует по субботам, воскресеньям и праздничным понедельникам, другие дни только по согласованию.",
+        "sources": [
+          "escapadita-drive",
+          "field-dec12n-hbus",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "Что заметили гости",
+        "text": "В отзывах 2021–2023 годов на странице хозяев повторяются вид на огни Картаго и прохладные вечера. Есть упоминания крутого подъёма, троп, качелей и удобной зоны для палатки. Отзывы не дают актуальных данных о тишине по субботам, соседях и состоянии душа. Запросите фотографии на вашу дату.",
+        "sources": [
+          "field-dec12n-bosquerev",
+          "field-dec12n-nh12"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      },
+      {
+        "name": "Autotransportes El Guarco · информация о рейсах",
+        "source": "field-dec12n-pubhin10",
+        "note": "Контакты из объявлений за октябрь 2026 года. На сайте лагеря другой номер автобусов. Подтвердите даты, багаж и остановку у спортзала.",
+        "phone": "+506 2573 3195",
+        "whatsapp": "https://wa.me/50661548153"
+      }
+    ],
+    "nearby": [
+      "escapadita",
+      "escapadita-family-glamping",
+      "cartago-higuito-autobus-328",
+      "escapadita-las-nubes-2h",
+      "lindora-escapadita-orquideas-2"
+    ],
+    "galleries": [
+      "field-dec12n-bosqueday",
+      "escapadita-services",
+      "field-dec12n-bosqueig"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm"
+    ]
+  },
+  "escapadita-las-nubes-2h": {
+    "stops": [
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Плата за прогулку",
+        "text": "Указаны два часа и ₡2 000 с человека дополнительно. При визите без ночёвки попросите общий расчёт с пропуском, парковкой или местным подвозом. Уточните, действует ли экскурсия при малой группе.",
+        "sources": [
+          "escapadita-services",
+          "field-dec12n-bosqueday"
+        ]
+      },
+      {
+        "title": "Что делать в дождь",
+        "text": "Если проводник закрыл тропу к воде, ограничьтесь прогулкой по открытым участкам у базы и пикником. Для семьи с маленькими детьми сначала уточните перепады высот и необходимость переходить ручьи.",
+        "sources": [
+          "escapadita-services",
+          "escapadita-drive"
+        ]
+      },
+      {
+        "title": "Два места встречи без своего внедорожника",
+        "text": "От конечной автобуса в Игито проезд на местном 4×4 туда и обратно стоит ₡1 000 с человека. От парковки Restaurante Donde Paco указан тариф ₡2 000 в обе стороны. Водителю нужен предварительный заказ. Опубликованный график действует по субботам, воскресеньям и праздничным понедельникам, другие дни только по согласованию.",
+        "sources": [
+          "escapadita-drive",
+          "field-dec12n-hbus",
+          "field-dec12n-bosqueres"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      }
+    ],
+    "nearby": [
+      "escapadita",
+      "escapadita-family-glamping",
+      "escapadita-rally-picnic",
+      "cartago-escapadita-transporte-2"
+    ],
+    "galleries": [
+      "escapadita-services",
+      "field-dec12n-bosqueig"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm"
+    ]
+  },
+  "escapadita-family-glamping": {
+    "stops": [
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Семейный шатёр",
+        "text": "За ₡40 000 хозяева предлагают размещение троих взрослых либо двоих взрослых с двумя детьми. Указаны одна двуспальная и одна односпальная кровать. До брони выясните, как разместится второй ребёнок. Включены лёгкий завтрак, один костёр и парковка одной машины. Душ холодный.",
+        "sources": [
+          "field-dec12n-bosquecab",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "С горячим душем",
+        "text": "В La Cabaña есть кухня, Wi-Fi, гриль и собственный санузел. За двоих указано ₡30 000, троих ₡35 000, четверых ₡40 000, пятерых ₡45 000 и шестерых ₡50 000. Завтрак для этой категории уточните отдельно.",
+        "sources": [
+          "field-dec12n-bosquecab"
+        ]
+      },
+      {
+        "title": "Вдвоём в лесу",
+        "text": "Парный шатёр стоит ₡30 000, El Panal — ₡35 000. От главной зоны около 400 м пешком, грунтовый подъезд после дождя может размокнуть. У этих вариантов электричество и Wi-Fi расположены в общей зоне.",
+        "sources": [
+          "field-dec12n-bosquecab"
+        ]
+      },
+      {
+        "title": "Два места встречи без своего внедорожника",
+        "text": "От конечной автобуса в Игито проезд на местном 4×4 туда и обратно стоит ₡1 000 с человека. От парковки Restaurante Donde Paco указан тариф ₡2 000 в обе стороны. Водителю нужен предварительный заказ. Опубликованный график действует по субботам, воскресеньям и праздничным понедельникам, другие дни только по согласованию.",
+        "sources": [
+          "escapadita-drive",
+          "field-dec12n-hbus",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "Что заметили гости",
+        "text": "В отзывах 2021–2023 годов на странице хозяев повторяются вид на огни Картаго и прохладные вечера. Есть упоминания крутого подъёма, троп, качелей и удобной зоны для палатки. Отзывы не дают актуальных данных о тишине по субботам, соседях и состоянии душа. Запросите фотографии на вашу дату.",
+        "sources": [
+          "field-dec12n-bosquerev",
+          "field-dec12n-nh12"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      }
+    ],
+    "nearby": [
+      "escapadita",
+      "escapadita-las-nubes-2h",
+      "escapadita-rally-picnic",
+      "cartago-escapadita-transporte-2",
+      "lindora-escapadita-orquideas-2",
+      "vistas-del-cielo-higuito"
+    ],
+    "galleries": [
+      "field-dec12n-bosquecab",
+      "field-dec12n-bosqueig",
+      "field-dec12n-bosqueres"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm"
+    ]
+  },
+  "cartago-higuito-autobus-328": {
+    "stops": [
+      {
+        "point": "cartago-gonzaga-gym",
+        "role": "Картаго · спортзал колледжа",
+        "note": "Ориентир у юго-западного угла Colegio San Luis Gonzaga. На табличке автобуса ищите Higuito. Точный край посадки уточняйте у перевозчика."
+      },
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Деньги на дорогу",
+        "text": "Два справочника указывают примерно ₡350 за одну поездку на автобусе. При обратном билете по той же цене и подвозе из Игито получится около ₡1 700 на человека туда и обратно без входа и багажа. От Donde Paco действует более дорогой подвоз.",
+        "sources": [
+          "field-dec12n-nh52",
+          "field-dec12n-pubhin2",
+          "field-dec12n-pubhin3",
+          "escapadita-drive"
+        ]
+      },
+      {
+        "title": "Почему нет обещанного времени отправления",
+        "text": "В одной сводке опубликованы рейсы выходного дня, у Moovit для субботы по одному направлению нет обслуживания. Перевозчик публикует временные изменения. Спросите о двух конкретных датах и оставьте запас на пересадку.",
+        "sources": [
+          "field-dec12n-nh52",
+          "field-dec12n-pubhin2",
+          "field-dec12n-busesn0",
+          "field-dec12n-pubhin10"
+        ]
+      },
+      {
+        "title": "Два места встречи без своего внедорожника",
+        "text": "От конечной автобуса в Игито проезд на местном 4×4 туда и обратно стоит ₡1 000 с человека. От парковки Restaurante Donde Paco указан тариф ₡2 000 в обе стороны. Водителю нужен предварительный заказ. Опубликованный график действует по субботам, воскресеньям и праздничным понедельникам, другие дни только по согласованию.",
+        "sources": [
+          "escapadita-drive",
+          "field-dec12n-hbus",
+          "field-dec12n-bosqueres"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Autotransportes El Guarco · информация о рейсах",
+        "source": "field-dec12n-pubhin10",
+        "note": "Контакты из объявлений за октябрь 2026 года. На сайте лагеря другой номер автобусов. Подтвердите даты, багаж и остановку у спортзала.",
+        "phone": "+506 2573 3195",
+        "whatsapp": "https://wa.me/50661548153"
+      },
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      }
+    ],
+    "nearby": [
+      "cartago-escapadita-transporte-2",
+      "escapadita-rally-picnic",
+      "escapadita-family-glamping",
+      "escapadita",
+      "higuito-casamata-loop-19"
+    ],
+    "galleries": [
+      "field-dec12n-bosqueday",
+      "escapadita-services"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm"
+    ]
+  },
+  "higuito-casamata-loop-19": {
+    "stops": [
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "higuito-santa-clara-area",
+        "role": "Санта-Клара",
+        "note": "Общий ориентир посёлка. Держитесь трека и указаний на местности."
+      },
+      {
+        "point": "vistas-higuito-gate",
+        "role": "Vistas del Cielo · ориентир у дороги",
+        "note": "На длинном маршруте проходят мимо комплекса. Вход на территорию или парковку согласуйте отдельно."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Два измерения одного направления",
+        "text": "В мае 2024 года icol2006 записал 18,58 км, набор 1 139 м и высшую точку 2 172 м. В движении 5 ч 56 мин, всего 6 ч 21 мин. У Elena CV в октябре 2023 года получилось 19,31 км, набор 1 103 м и 7 ч 40 мин с остановками. В фильтре использована первая запись.",
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1"
+        ]
+      },
+      {
+        "title": "Как выбрать транспорт",
+        "text": "От Линдоры до района старта около 54 минут без пробок. Для автобуса ориентиром служит спортзал San Luis Gonzaga. Узнайте у перевозчика о первом и последнем рейсах в выбранный день. Для машины заранее договоритесь об охраняемом месте.",
+        "sources": [
+          "field-dec12n-nh52",
+          "field-dec12n-pubhin2",
+          "field-dec12n-busesn0",
+          "escapadita-drive"
+        ]
+      },
+      {
+        "title": "Доступ и запасной план",
+        "text": "Трек опубликован участником. Условия входа на лесные и частные участки на вашу дату неизвестны. Запросите разрешение до старта, разворачивайтесь у закрытых ворот. Не заходите в старые выработки. При сомнении выберите обустроенные тропы Vistas del Cielo с отдельным входом.",
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1",
+          "vistas-higuito-main"
+        ]
+      },
+      {
+        "title": "Рельеф и оценка нагрузки",
+        "text": "По описанию первой группы, около 70% пути приходится на горную местность, четверть на грунт и щебень, остальное на асфальт. Оба автора оценивают прохождение как умеренное. В атласе оно отнесено к сложным из-за километража, набора и неопределённого доступа.",
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Autotransportes El Guarco · информация о рейсах",
+        "source": "field-dec12n-pubhin10",
+        "note": "Контакты из объявлений за октябрь 2026 года. На сайте лагеря другой номер автобусов. Подтвердите даты, багаж и остановку у спортзала.",
+        "phone": "+506 2573 3195",
+        "whatsapp": "https://wa.me/50661548153"
+      },
+      {
+        "name": "Vistas del Cielo · хозяева",
+        "source": "vistas-higuito-main",
+        "note": "Только для посещения самого комплекса и его парковки. Разрешение на чужие участки у владельцев этих участков запрашивают отдельно.",
+        "phone": "+506 6283 9159",
+        "email": "vistasdelcielohiguito@gmail.com"
+      }
+    ],
+    "nearby": [
+      "higuito-achio-trail-run-17",
+      "higuito-cangreja-piedra-12",
+      "vistas-del-cielo-higuito",
+      "cartago-higuito-autobus-328",
+      "escapadita",
+      "lindora-higuito-eolicas-3"
+    ],
+    "galleries": [
+      "field-dec12n-walkn1"
+    ],
+    "videos": [
+      "vistas-higuito-film"
+    ],
+    "track": "field-dec12n-walkn0",
+    "trackKind": "track",
+    "profile": {
+      "gain": 1139,
+      "source": "field-dec12n-walkn0",
+      "shape": "loop",
+      "minutes": 381
+    }
+  },
+  "higuito-achio-trail-run-17": {
+    "stops": [
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "vistas-higuito-gate",
+        "role": "Vistas del Cielo · ориентир у дороги",
+        "note": "На длинном маршруте проходят мимо комплекса. Вход на территорию или парковку согласуйте отдельно."
+      },
+      {
+        "point": "higuito-santa-clara-area",
+        "role": "Санта-Клара",
+        "note": "Общий ориентир посёлка. Держитесь трека и указаний на местности."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что подтверждено",
+        "text": "Длина и набор взяты из каталога пробежек в Игито, провинция Картаго. В названии трека есть возврат в Игито. Высоту старта, фактический финиш и изменения дороги проверьте в файле перед бегом. Общедоступность всей петли не подтверждена.",
+        "sources": [
+          "field-dec12n-hrun0",
+          "field-dec12n-hikesn24"
+        ]
+      },
+      {
+        "title": "Как отличить от пешего варианта",
+        "text": "Пешеходный круг через Каса-Мату идёт по другому описанию и имеет две записи длиннее 18 км. Беговой трек начинайте только после сверки местности. Съёмка Teletica показывает соседний комплекс, а не линию пробежки.",
+        "sources": [
+          "field-dec12n-hikesn24",
+          "field-dec12n-walkn0",
+          "vistas-higuito-film"
+        ]
+      },
+      {
+        "title": "Доступ и запасной план",
+        "text": "Трек опубликован участником. Условия входа на лесные и частные участки на вашу дату неизвестны. Запросите разрешение до старта, разворачивайтесь у закрытых ворот. Не заходите в старые выработки. При сомнении выберите обустроенные тропы Vistas del Cielo с отдельным входом.",
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1",
+          "vistas-higuito-main"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Autotransportes El Guarco · информация о рейсах",
+        "source": "field-dec12n-pubhin10",
+        "note": "Контакты из объявлений за октябрь 2026 года. На сайте лагеря другой номер автобусов. Подтвердите даты, багаж и остановку у спортзала.",
+        "phone": "+506 2573 3195",
+        "whatsapp": "https://wa.me/50661548153"
+      },
+      {
+        "name": "Vistas del Cielo · хозяева",
+        "source": "vistas-higuito-main",
+        "note": "Только для посещения самого комплекса и его парковки. Разрешение на чужие участки у владельцев этих участков запрашивают отдельно.",
+        "phone": "+506 6283 9159",
+        "email": "vistasdelcielohiguito@gmail.com"
+      }
+    ],
+    "nearby": [
+      "higuito-casamata-loop-19",
+      "higuito-cangreja-piedra-12",
+      "vistas-del-cielo-higuito",
+      "cartago-higuito-autobus-328",
+      "escapadita"
+    ],
+    "galleries": [
+      "field-dec12n-hikesn24",
+      "vistas-higuito-main"
+    ],
+    "videos": [
+      "vistas-higuito-film"
+    ],
+    "track": "field-dec12n-hikesn24",
+    "trackKind": "track",
+    "profile": {
+      "gain": 936,
+      "source": "field-dec12n-hikesn24",
+      "shape": "loop"
+    }
+  },
+  "higuito-cangreja-piedra-12": {
+    "stops": [
+      {
+        "point": "higuito-bar-paco-area",
+        "role": "Bar de Paco · ориентир у старта",
+        "note": "Старый полевой отчёт указывает старт у бара. Перед поездкой сверьте пин с оригинальной записью. Стоянка на весь день не подтверждена."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Основная запись",
+        "text": "В октябре 2018 года группа записала 12,11 км с набором 562 м. Высшая точка 1 936 м. В движении 2 ч 49 мин, с остановками 4 ч 01 мин. Автор отмечает местами много камней.",
+        "sources": [
+          "field-dec12n-hini0"
+        ]
+      },
+      {
+        "title": "Другой круг в том же районе",
+        "text": "Запись Leorv за декабрь 2019 года показывает 10,01 км и 434 м набора. Есть панорамные фото, время с остановками 3 ч 45 мин. У неё может быть другая точка начала. Не соединяйте треки в середине.",
+        "sources": [
+          "field-dec12n-hmore0"
+        ]
+      },
+      {
+        "title": "С трансфером в лагерь",
+        "text": "У Escapadita есть подвоз от ресторана Donde Paco по предварительной записи. Сравните точку сбора с началом своего трека у бара. Они могут различаться. Разрешение на длительную стоянку и проход по частным участкам отдельно не подтверждено.",
+        "sources": [
+          "escapadita-drive",
+          "field-dec12n-hini0"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Только для связи по трансферу от Donde Paco и ночлегу в Escapadita. Поход независимый.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      }
+    ],
+    "nearby": [
+      "higuito-casamata-loop-19",
+      "higuito-achio-trail-run-17",
+      "cartago-higuito-autobus-328",
+      "escapadita",
+      "escapadita-family-glamping"
+    ],
+    "galleries": [
+      "field-dec12n-hini0",
+      "field-dec12n-hmore0"
+    ],
+    "videos": [],
+    "track": "field-dec12n-hini0",
+    "trackKind": "track",
+    "profile": {
+      "gain": 562,
+      "source": "field-dec12n-hini0",
+      "shape": "loop",
+      "minutes": 241
+    }
+  },
+  "valle-azul-enchanted-lodge": {
+    "stops": [
+      {
+        "point": "valle-azul-town",
+        "role": "Валье-Асуль",
+        "note": "Ориентир по пути в комплекс. Конкретный заезд присылают хозяева."
+      },
+      {
+        "point": "valle-azul-enchanted-pin",
+        "role": "Enchanted Valley · размещение",
+        "note": "Именная точка хозяев, согласуйте последний поворот. Альтернативная ссылка внизу страницы ведёт примерно на 1,2 км севернее."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Когда вас пять или шесть",
+        "text": "В Villa Tapir три спальни с двуспальными кроватями, два санузла, своя кухня и балкон на втором этаже. Для семьи с малышом уточните лестницу, ограничители и возможность поставить детскую кроватку.",
+        "sources": [
+          "field-dec12n-ev4",
+          "field-dec12n-ev1"
+        ]
+      },
+      {
+        "title": "Когда вас четверо",
+        "text": "У Colibrí, Jaguar, Perezoso, Quetzal, Lapa Roja и Tucán по две комнаты с двуспальными кроватями и один общий санузел внутри домика. В описании указан кондиционер в обеих спальнях. На отдельные односпальные кровати рассчитывать не стоит.",
+        "sources": [
+          "field-dec12n-ev5",
+          "field-dec12n-ev6",
+          "field-dec12n-ev7",
+          "field-dec12n-ev8",
+          "field-dec12n-ev9",
+          "field-dec12n-ev10"
+        ]
+      },
+      {
+        "title": "Чем заняться на месте",
+        "text": "Хозяева показывают садовые дорожки, гамаки, бассейн и пруд с рыбой. Уточните аренду удочек, правила обращения с рыбой и расписание общей зоны у огня. Видеосюжет посвящён самому району Валье-Асуль.",
+        "sources": [
+          "field-dec12n-enchanted2",
+          "field-dec12n-nh40",
+          "field-dec12n-evfilm"
+        ]
+      },
+      {
+        "title": "Где поворачивать",
+        "text": "У именной метки и Google Hotels совпадают район и телефон. Вторая координата на сайте примерно в 1,2 км севернее. Запросите точный въезд перед последним участком. Телефон +506 8363 5285.",
+        "sources": [
+          "field-dec12n-evmap",
+          "field-dec12n-evmap2",
+          "field-dec12n-ev3",
+          "field-dec12n-nh43",
+          "field-dec12n-evfb"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Enchanted Valley · Valle Azul",
+        "source": "field-dec12n-ev3",
+        "note": "Запросите точку въезда, полный тариф, детские места и стоимость трансфера при необходимости.",
+        "phone": "+506 8363 5285",
+        "url": "https://enchantedvalleycr.com/contacto/"
+      }
+    ],
+    "nearby": [
+      "lindora-sarchi-valle-azul-4",
+      "valle-azul-costa-rica-secreta-5",
+      "baldi",
+      "arenal-sky-aerial-hand",
+      "tenorio-celeste",
+      "sarchi-square-factory-walk"
+    ],
+    "galleries": [
+      "field-dec12n-ev2",
+      "field-dec12n-enchanted2",
+      "field-dec12n-ev4",
+      "field-dec12n-ev5",
+      "field-dec12n-evig"
+    ],
+    "videos": [
+      "field-dec12n-evfilm"
+    ]
+  },
+  "lindora-escapadita-orquideas-2": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время от дома добавьте отдельно."
+      },
+      {
+        "point": "lankester-garden-dec07",
+        "role": "Ланкестер · вход со стороны Calle Cóncavas",
+        "note": "Используйте официальную карту UCR. На входе спросите схему маршрутов и доступные коллекции."
+      },
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Две цены для четверых с машиной",
+        "text": "Одна ночь по полному тарифу для четверых обойдётся в ₡20 000 плюс ₡1 000 за машину. В лесу с видом получится ₡21 000, в крытой зоне VIP с личным очагом ₡24 000. В одну зону входят одна или две палатки. Уточните детские тарифы, наличие дров и действующие правила огня.",
+        "sources": [
+          "escapadita",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "Если ожидается сильный дождь",
+        "text": "Проверьте наличие Glamping Familiar за ₡40 000 на двух взрослых с двумя детьми. Внутри только одна двуспальная и одна односпальная кровать. В домике La Cabaña свой горячий душ. Согласуйте смену брони до поездки.",
+        "sources": [
+          "field-dec12n-bosquecab",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "Что заметили гости",
+        "text": "В отзывах 2021–2023 годов на странице хозяев повторяются вид на огни Картаго и прохладные вечера. Есть упоминания крутого подъёма, троп, качелей и удобной зоны для палатки. Отзывы не дают актуальных данных о тишине по субботам, соседях и состоянии душа. Запросите фотографии на вашу дату.",
+        "sources": [
+          "field-dec12n-bosquerev",
+          "field-dec12n-nh12"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      },
+      {
+        "name": "UCR · приёмная сада Lankester",
+        "source": "lankester-ucr-rates-2026",
+        "note": "Спросите о доступной дорожке, ближайшей остановке и открытии нужной коллекции.",
+        "phone": "+506 2511 7949",
+        "whatsapp": "https://wa.me/50683640374",
+        "email": "jardinbotanico.lankester@ucr.ac.cr",
+        "url": "https://jbl.ucr.ac.cr/"
+      }
+    ],
+    "nearby": [
+      "escapadita",
+      "escapadita-rally-picnic",
+      "escapadita-family-glamping",
+      "cartago-lankester-botanical-garden",
+      "cartago-escapadita-transporte-2",
+      "lindora-higuito-eolicas-3"
+    ],
+    "galleries": [
+      "escapadita",
+      "field-dec12n-bosqueday",
+      "lankester-ucr-japanese-garden"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm",
+      "film-dec12l-62"
+    ],
+    "line": "lindora-escapadita-orquideas-2-road"
+  },
+  "cartago-escapadita-transporte-2": {
+    "stops": [
+      {
+        "point": "cartago-gonzaga-gym",
+        "role": "Картаго · спортзал колледжа",
+        "note": "Ориентир у юго-западного угла Colegio San Luis Gonzaga. На табличке автобуса ищите Higuito. Точный край посадки уточняйте у перевозчика."
+      },
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Два места встречи без своего внедорожника",
+        "text": "От конечной автобуса в Игито проезд на местном 4×4 туда и обратно стоит ₡1 000 с человека. От парковки Restaurante Donde Paco указан тариф ₡2 000 в обе стороны. Водителю нужен предварительный заказ. Опубликованный график действует по субботам, воскресеньям и праздничным понедельникам, другие дни только по согласованию.",
+        "sources": [
+          "escapadita-drive",
+          "field-dec12n-hbus",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "Сколько заложить на дорогу",
+        "text": "В справочнике BuscoBus указан ориентир ₡350 за поездку. При одинаковой цене в обе стороны автобус и трансфер от конечной обойдутся примерно в ₡1 700 с человека. У Moovit и BuscoBus есть расхождение по субботам. Для проверки указан телефон службы пассажиров из объявлений за октябрь 2026 года.",
+        "sources": [
+          "field-dec12n-nh52",
+          "field-dec12n-pubhin2",
+          "field-dec12n-busesn0",
+          "field-dec12n-pubhin10",
+          "escapadita-drive"
+        ]
+      },
+      {
+        "title": "Как разместиться с детьми",
+        "text": "Пакет за ₡40 000 рассчитан на трёх взрослых или двух взрослых и двоих детей. Есть двуспальная и односпальная кровати, электричество и лёгкий завтрак. Обсудите размещение четвёртого гостя. Общий душ с холодной водой.",
+        "sources": [
+          "field-dec12n-bosquecab",
+          "field-dec12n-bosqueres"
+        ]
+      },
+      {
+        "title": "Что заметили гости",
+        "text": "В отзывах 2021–2023 годов на странице хозяев повторяются вид на огни Картаго и прохладные вечера. Есть упоминания крутого подъёма, троп, качелей и удобной зоны для палатки. Отзывы не дают актуальных данных о тишине по субботам, соседях и состоянии душа. Запросите фотографии на вашу дату.",
+        "sources": [
+          "field-dec12n-bosquerev",
+          "field-dec12n-nh12"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      },
+      {
+        "name": "Autotransportes El Guarco · информация о рейсах",
+        "source": "field-dec12n-pubhin10",
+        "note": "Контакты из объявлений за октябрь 2026 года. На сайте лагеря другой номер автобусов. Подтвердите даты, багаж и остановку у спортзала.",
+        "phone": "+506 2573 3195",
+        "whatsapp": "https://wa.me/50661548153"
+      }
+    ],
+    "nearby": [
+      "cartago-higuito-autobus-328",
+      "escapadita-family-glamping",
+      "escapadita-rally-picnic",
+      "escapadita",
+      "lindora-escapadita-orquideas-2",
+      "escapadita-las-nubes-2h"
+    ],
+    "galleries": [
+      "field-dec12n-bosquecab",
+      "field-dec12n-bosqueday"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm"
+    ]
+  },
+  "lindora-higuito-eolicas-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время от дома добавьте отдельно."
+      },
+      {
+        "point": "higuito-terminal-host",
+        "role": "Конечная автобуса в Игито",
+        "note": "Ориентир из инструкции хозяев у конца асфальта. При поездке на тропу проверьте старт по записи автора. Это не парковка."
+      },
+      {
+        "point": "escapadita-camp-map-pin",
+        "role": "Escapadita · основная площадка",
+        "note": "Отметка комплекса из карты хозяев. Конкретное место лагеря или домика получите при бронировании."
+      },
+      {
+        "point": "higuito-santa-clara-area",
+        "role": "Санта-Клара",
+        "note": "Общий ориентир посёлка. Держитесь трека и указаний на местности."
+      },
+      {
+        "point": "vistas-higuito-gate",
+        "role": "Vistas del Cielo · ориентир у дороги",
+        "note": "На длинном маршруте проходят мимо комплекса. Вход на территорию или парковку согласуйте отдельно."
+      },
+      {
+        "point": "vistas-higuito-plaza",
+        "role": "Ориентир для навигатора",
+        "note": "Сначала введите Plaza de Higuito del Guarco. От площадки продолжайте к Refugio Silvestre."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Доступ и запасной план",
+        "text": "Трек опубликован участником. Условия входа на лесные и частные участки на вашу дату неизвестны. Запросите разрешение до старта, разворачивайтесь у закрытых ворот. Не заходите в старые выработки. При сомнении выберите обустроенные тропы Vistas del Cielo с отдельным входом.",
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1",
+          "vistas-higuito-main"
+        ]
+      },
+      {
+        "title": "Подъём и спуск",
+        "text": "У icol2006 получилось 18,58 км с набором 1 139 м за 6 ч 21 мин вместе с паузами. У Elena CV около 19,31 км и 7 ч 40 мин. Возьмите загруженный трек, еду, запас воды, защиту от ветра и дождя. Если нет подтверждения прохода через лес, замените день прогулкой по территории лагеря.",
+        "sources": [
+          "field-dec12n-walkn0",
+          "field-dec12n-walkn1",
+          "field-dec12n-bosqueday"
+        ]
+      },
+      {
+        "title": "Две цены для четверых с машиной",
+        "text": "Одна ночь по полному тарифу для четверых обойдётся в ₡20 000 плюс ₡1 000 за машину. В лесу с видом получится ₡21 000, в крытой зоне VIP с личным очагом ₡24 000. В одну зону входят одна или две палатки. Уточните детские тарифы, наличие дров и действующие правила огня.",
+        "sources": [
+          "escapadita",
+          "field-dec12n-bosqueres"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Escapadita al Bosque",
+        "source": "field-dec12n-bosqueres",
+        "note": "Спросите о свободном месте и цене для детей. Если нужен трансфер, укажите время приезда, объём багажа и место встречи.",
+        "phone": "+506 8609 0338",
+        "whatsapp": "https://wa.me/50686090338",
+        "email": "info@escapaditaalbosque.com",
+        "url": "https://www.escapaditaalbosque.com/reservar/"
+      },
+      {
+        "name": "Vistas del Cielo · хозяева",
+        "source": "vistas-higuito-main",
+        "note": "Только для посещения самого комплекса и его парковки. Разрешение на чужие участки у владельцев этих участков запрашивают отдельно.",
+        "phone": "+506 6283 9159",
+        "email": "vistasdelcielohiguito@gmail.com"
+      }
+    ],
+    "nearby": [
+      "escapadita",
+      "higuito-casamata-loop-19",
+      "vistas-del-cielo-higuito",
+      "higuito-achio-trail-run-17",
+      "escapadita-rally-picnic",
+      "lindora-escapadita-orquideas-2"
+    ],
+    "galleries": [
+      "field-dec12n-walkn0",
+      "field-dec12n-walkn1",
+      "escapadita"
+    ],
+    "videos": [
+      "field-dec12n-bosquefilm",
+      "vistas-higuito-film"
+    ],
+    "line": "lindora-higuito-eolicas-3-road"
+  },
+  "lindora-barva-camp-emtb-2": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время от дома добавьте отдельно."
+      },
+      {
+        "point": "adventure-park-entry",
+        "role": "Вход и регистрация",
+        "note": "От церкви San José de la Montaña ехать по указателям парка."
+      },
+      {
+        "point": "barva-ap-pump-track",
+        "role": "Велоплощадка",
+        "note": "Заезд на технические трассы отдельно согласуют на регистрации."
+      },
+      {
+        "point": "barva-ap-cipres-camp",
+        "role": "Сектор Bosque de Cipreses",
+        "note": "Распределение мест в лагере уточняет администрация."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Сколько стоит остаться ещё на ночь",
+        "text": "Четыре гостя по полному тарифу заплатят ₡32 000 за одну ночь и ₡52 000 за две. В FAQ включены въезд 4×4, дрова и пользование пешими и велотропами. Программу с гидом считают отдельно.",
+        "sources": [
+          "barva-ap-faq",
+          "barva-ap-camp-official"
+        ]
+      },
+      {
+        "title": "Что входит в $85",
+        "text": "У Ride Green четыре часа стоят $85, отдельно указан депозит $25. В базовом описании указан обычный велосипед с передней амортизацией. На странице электрических моделей фигурируют Lapierre Overvolt и Haibike Xduro по $156 за выезд и пометка Coming Soon. Наличие, размер, доплату и итоговую цену в Барве запросите у гида. Складывать эти суммы без ответа организатора нельзя.",
+        "sources": [
+          "barva-ride-green-emtb",
+          "field-dec12n-ridegreenprice",
+          "field-dec12n-ridegreensite"
+        ]
+      },
+      {
+        "title": "Как читать карту",
+        "text": "Дорога заканчивается у входа. Площадка среди кипарисов и памп-трек показаны как ориентиры парка. На месте согласуйте свою зону. Парк описывает сеть примерно в 30 км, два подъёма и семь спусков. Это несколько разных линий.",
+        "sources": [
+          "adventure-bike",
+          "barva-ap-mtb-loop-report",
+          "barva-ap-camp-official"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Adventure Park · 4×4, кемпинг и MTB",
+        "source": "barva-ap-camp-official",
+        "note": "Скажите, что палатка закреплена на машине. Уточните сектор, ровное место, семейный очаг и наличие душа.",
+        "url": "https://wa.me/50688443102",
+        "phone": "+506 8844 3102"
+      },
+      {
+        "name": "Ride Green Adventures · запрос гиду",
+        "source": "field-dec12n-ridegreensite",
+        "note": "Запросите доступную модель, размер рамы, защиту и цену тура с прокатом. Спросите о допуске на выбранные спуски.",
+        "email": "ridegreenadventurescr@gmail.com",
+        "url": "https://pericosmtb.wixsite.com/ridegreenadventures/adventurepark"
+      }
+    ],
+    "nearby": [
+      "barva-adventure-4x4-camp",
+      "barva-adventure-emtb-guided",
+      "barva-adventure-mtb-5"
+    ],
+    "galleries": [
+      "barva-ap-camp-official",
+      "barva-trailforks-emtb",
+      "barva-ap-mtb-loop-report"
+    ],
+    "videos": [
+      "barva-ap-teletica-video",
+      "barva-emtb-enduro-video"
+    ],
+    "line": "lindora-barva-camp-emtb-2-road"
+  },
+  "lindora-sarchi-valle-azul-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора · начало и конец поездки",
+        "note": "Общественный ориентир для расчёта дороги. Время от дома добавьте отдельно."
+      },
+      {
+        "point": "sarchi-central-park",
+        "role": "Центральный парк",
+        "note": "Начните у расписной повозки в Sarchí Norte."
+      },
+      {
+        "point": "valle-azul-enchanted-pin",
+        "role": "Enchanted Valley · размещение",
+        "note": "Именная точка хозяев, согласуйте последний поворот. Альтернативная ссылка внизу страницы ведёт примерно на 1,2 км севернее."
+      },
+      {
+        "point": "arenal-sky-entry",
+        "role": "Sky Adventures · вход и нижняя станция гондолы",
+        "note": "Верхняя площадка находится на территории экскурсии. К ней поднимаются на гондоле."
+      },
+      {
+        "point": "baldi-main",
+        "role": "Baldi Hot Springs · ресепшен и дневной вход",
+        "note": "На входе уточните маршрут к детским бассейнам и правила горок."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Спальные места и последняя миля",
+        "text": "Villa Tapir рассчитана на шестерых. У домиков на четверых по две спальни с двуспальными кроватями. На сайте две разные метки в Валье-Асуль. Здесь выбрана именная точка хозяев. До поездки запросите въезд и итоговый тариф на ваши даты.",
+        "sources": [
+          "field-dec12n-ev4",
+          "field-dec12n-ev5",
+          "field-dec12n-enchanted2",
+          "field-dec12n-evmap",
+          "field-dec12n-evmap2",
+          "field-dec12n-ev3"
+        ]
+      },
+      {
+        "title": "Что оставить на дождливый день",
+        "text": "Заранее уточните доступ к бассейну и общим зонам при непогоде. В домиках есть закрытые комнаты. Если прогноз нестабилен, не оплачивайте два выезда без проверки правил переноса.",
+        "sources": [
+          "field-dec12n-enchanted2",
+          "sky-tram-terms",
+          "baldi"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Enchanted Valley · Valle Azul",
+        "source": "field-dec12n-ev3",
+        "note": "Запросите точку въезда, полный тариф, детские места и стоимость трансфера при необходимости.",
+        "phone": "+506 8363 5285",
+        "url": "https://enchantedvalleycr.com/contacto/"
+      },
+      {
+        "name": "Fábrica de Carretas Eloy Alfaro",
+        "source": "sarchi-eloy-municipal-factory",
+        "note": "Экскурсия по станкам и колесу, цена, длительность и доступ с детской коляской.",
+        "phone": "+506 2454 4131",
+        "email": "carretaseloyalfaro@gmail.com",
+        "url": "https://wa.me/50688243450"
+      },
+      {
+        "name": "Sky Adventures · гондола",
+        "source": "sky-tram-owner",
+        "note": "Время подъёма и спуска, детский билет, доступ с коляской и перенос при плохой видимости.",
+        "phone": "+506 2479 4100",
+        "whatsapp": "https://wa.me/50624794100",
+        "email": "explore@skyadventures.travel"
+      },
+      {
+        "name": "Baldi Hot Springs · вход и проживание",
+        "source": "baldi-tel",
+        "note": "Дневные пропуска, питание, вода и правила детской зоны.",
+        "phone": "+506 2479 2190"
+      }
+    ],
+    "nearby": [
+      "valle-azul-enchanted-lodge",
+      "sarchi-square-factory-walk",
+      "arenal-sky-aerial-hand",
+      "baldi",
+      "valle-azul-costa-rica-secreta-5"
+    ],
+    "galleries": [
+      "field-dec12n-ev2",
+      "field-dec12n-ev4",
+      "sarchi-eloy-el-jardin-gallery",
+      "sky-tram-owner"
+    ],
+    "videos": [
+      "field-dec12n-evfilm",
+      "eloy-alfaro-teletica-film",
+      "ig-full-skyadventurescr",
+      "fb-baldi-operator-november-reel"
+    ],
+    "line": "lindora-sarchi-valle-azul-4-road"
+  },
+  "valle-azul-costa-rica-secreta-5": {
+    "stops": [
+      {
+        "point": "sarchi-central-park",
+        "role": "Центральный парк",
+        "note": "Начните у расписной повозки в Sarchí Norte."
+      },
+      {
+        "point": "valle-azul-town",
+        "role": "Валье-Асуль",
+        "note": "Ориентир по пути в комплекс. Конкретный заезд присылают хозяева."
+      },
+      {
+        "point": "valle-azul-enchanted-pin",
+        "role": "Enchanted Valley · размещение",
+        "note": "Именная точка хозяев, согласуйте последний поворот. Альтернативная ссылка внизу страницы ведёт примерно на 1,2 км севернее."
+      },
+      {
+        "point": "tenorio-pilon-entry",
+        "role": "Вход El Pilón",
+        "note": "Вход по забронированному времени."
+      },
+      {
+        "point": "arenal-sky-entry",
+        "role": "Sky Adventures · вход и нижняя станция гондолы",
+        "note": "Верхняя площадка находится на территории экскурсии. К ней поднимаются на гондоле."
+      },
+      {
+        "point": "baldi-main",
+        "role": "Baldi Hot Springs · ресепшен и дневной вход",
+        "note": "На входе уточните маршрут к детским бассейнам и правила горок."
+      },
+      {
+        "point": "puntarenas-muelle-turistico-area",
+        "role": "Район порта · Muelle Turístico Puntarenas",
+        "note": "Проверяйте адрес регистрации и фактический причал по ваучеру."
+      },
+      {
+        "point": "isla-tortuga-tolinga-landing-area",
+        "role": "Берег острова · Толинга / Isla Tortuga",
+        "note": "Капитан назначит место высадки."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что проверить до оплаты",
+        "text": "В карточке тура указаны пять дней и цена $1 500. На странице предложений опубликованы интервалы по восемь календарных дней. Запросите точные даты, число ночей, валюту расчёта и подтверждение, относится ли эта сумма к одному человеку или к группе.",
+        "sources": [
+          "field-dec12n-evpackage",
+          "field-dec12n-ev0"
+        ]
+      },
+      {
+        "title": "Что будет в смете",
+        "text": "Попросите отдельно перечислить проживание, питание, билеты, наземный и морской трансфер, прокат масок и сборы. При семейной поездке уточните возрастные ограничения. Ссылка на отдельный круиз из Пунтаренаса приведена для сравнения.",
+        "sources": [
+          "field-dec12n-evpackage",
+          "field-dec12n-ev3",
+          "bay-island-tortuga-puntarenas-boat"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Enchanted Valley · Valle Azul",
+        "source": "field-dec12n-ev3",
+        "note": "Запросите точку въезда, полный тариф, детские места и стоимость трансфера при необходимости.",
+        "phone": "+506 8363 5285",
+        "url": "https://enchantedvalleycr.com/contacto/"
+      }
+    ],
+    "nearby": [
+      "valle-azul-enchanted-lodge",
+      "sarchi-square-factory-walk",
+      "tenorio-celeste",
+      "arenal-sky-aerial-hand",
+      "baldi",
+      "puntarenas-tortuga-bay-island",
+      "lindora-sarchi-valle-azul-4"
+    ],
+    "galleries": [
+      "field-dec12n-ev2",
+      "field-dec12n-enchanted2",
+      "media-rio-celeste-op-gallery",
+      "sky-tram-owner"
+    ],
+    "videos": [
+      "field-dec12n-evfilm",
+      "eloy-alfaro-teletica-film",
+      "fb-baldi-operator-november-reel"
+    ]
+  }
+}
