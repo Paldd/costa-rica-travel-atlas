@@ -37,14 +37,25 @@ class ReviewTest(unittest.TestCase):
             path = Path(directory) / "posts.json"
             output = path.with_name("analysis.json")
             path.write_text(json.dumps([shared, repeat, solo]), encoding="utf-8")
-            command = ["review", "--instagram", str(path), "--out", str(output), "--expect-instagram"]
+            index = path.with_name("index.tsv")
+            command = ["review", "--instagram", str(path), "--out", str(output),
+                       "--link-index", str(index), "--expect-instagram"]
             with patch.object(sys, "argv", command + ["4"]), redirect_stderr(io.StringIO()):
                 with self.assertRaises(SystemExit):
                     review.main()
             self.assertFalse(output.exists())
+            self.assertFalse(index.exists())
             with patch.object(sys, "argv", command + ["3"]), redirect_stdout(io.StringIO()):
                 review.main()
             report = review.read_json(output)
+            links = index.read_text(encoding="utf-8")
+        self.assertEqual(len(links.splitlines()), 3)  # Header and two distinct permalinks
+        self.assertEqual(links.count("Example1234"), 1)
+        self.assertIn("Example5678", links)
+        self.assertIn(two, links)
+        self.assertNotIn(tagged, links)
+        self.assertNotIn("ref=ignored", links)
+        self.assertNotIn(shared["caption"], links)
         self.assertEqual(report["datasetRows"], {"Instagram": 3})
         self.assertEqual(report["uniquePosts"], 2)
         self.assertEqual(report["coauthorOnly"], 1)

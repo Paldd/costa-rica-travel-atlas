@@ -1325,13 +1325,24 @@
           "gandoca",
           "uva-caribe-kayak"
         ]
+      },
+      {
+        "title": "Какой купол бронировать с семьёй",
+        "text": "Хозяева указывают два взрослых места для Standard, Deluxe и Luxury Harmony. В двухуровневом Harmony есть кондиционер, кровать queen, диван и гамаки, но это не подтверждает дополнительные спальные места. На Booking указано, что дети допускаются. Уточните у отеля размещение всех участников по возрастам, число соседних куполов и итог с завтраками.",
+        "sources": [
+          "faith-room-standard-dec11e",
+          "faith-room-deluxe-dec11e",
+          "faith-room-luxury-harmony-dec11e",
+          "faith-children-policy-dec11e",
+          "faith-glamp-home"
+        ]
       }
     ],
     "contacts": [
       {
         "name": "Faith Glamping Dome Costa Rica",
         "source": "faith-glamp-home",
-        "note": "Купол, парковка, время заезда и локальный пин.",
+        "note": "Спросите о вместимости и размещении детей. Второй телефон на сайте +506 2750 0696.",
         "phone": "+506 8723 0101",
         "url": "https://wa.me/50687230101",
         "email": "faithglampingdomecr@gmail.com"
@@ -1342,7 +1353,12 @@
       "punta-uva",
       "jaguar-rescue"
     ],
-    "track": "faith-glamp-home"
+    "track": "faith-glamp-home",
+    "galleries": [
+      "faith-room-standard-dec11e",
+      "faith-room-deluxe-dec11e",
+      "faith-room-luxury-harmony-dec11e"
+    ]
   },
   "jaguar-rescue": {
     "stops": [
@@ -2452,6 +2468,14 @@
           "tree",
           "treetopia-contact-point"
         ]
+      },
+      {
+        "title": "Как выделить время на мосты",
+        "text": "В выезде Qué Buen Lugar акцент на видовых переходах. Если в группе не все хотят на зиплайн, перед оплатой уточните билет только на прогулку, возможность встретиться после канатной дороги и условия переноса при низкой облачности.",
+        "sources": [
+          "ig-qbl-tree-bridges-dec11e",
+          "tree"
+        ]
       }
     ],
     "contacts": [
@@ -2465,7 +2489,8 @@
     "nearby": [
       "selvatura",
       "chira-glamp",
-      "monteverde-reserve"
+      "monteverde-reserve",
+      "lindora-overland-two-coasts-21"
     ],
     "track": "treetopia-tram-official"
   },
@@ -2669,6 +2694,14 @@
           "fb-vista-suenos-jungle-restaurant-original",
           "los-suenos"
         ]
+      },
+      {
+        "title": "Трансфер из Сан-Хосе",
+        "text": "У парка есть дневной выезд от $180 за человека для двух и более гостей. В стоимость входят дорога, обед и два занятия на выбор. Если едете с ребёнком, утвердите конкретную технику и возраст до оплаты. Уточните адрес отеля для утренней посадки.",
+        "sources": [
+          "vls-jaco-day-dec11e",
+          "vls-park-restrictions-dec11e"
+        ]
       }
     ],
     "contacts": [
@@ -2692,7 +2725,8 @@
       "herradura-tortuga-costa-cat",
       "herradura-vista-buggy-waterfalls",
       "herradura-bijagual-buggy-4",
-      "herradura-vista-canyoning"
+      "herradura-vista-canyoning",
+      "san-jose-vista-suenos-two-activities"
     ],
     "track": "herradura-adventure-faq"
   },

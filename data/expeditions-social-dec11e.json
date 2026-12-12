@@ -1,0 +1,511 @@
+[
+  {
+    "id": "monteverde-moon-expedition-99",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Moon Run · 99,53 км за три дня из Монтеверде, архив 2026",
+    "native": "Moon Run Expedition Trail · Monteverde · Solania · Río Chiquito · Monteverde",
+    "level": "expedition",
+    "days": 3,
+    "activities": [
+      "trailrun",
+      "multi",
+      "views",
+      "forest"
+    ],
+    "audience": [
+      "friends",
+      "mens",
+      "solo",
+      "family-adults"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "confirm"
+    ],
+    "sources": [
+      "moon-mtv-course-dec11e",
+      "moon-mtv-series-dec11e",
+      "ig-moonrun-mtv-dec11e",
+      "solania-locality-dec11e",
+      "ign-localities-cr-2026"
+    ],
+    "summary": "Три дня бега между облачным лесом и районом озера Ареналь. В июне 2026 года участники прошли 99,53 км с общим набором 3 712 м. Сильнее всего ноги нагружает спуск первого дня, а самый большой набор остаётся на финал.",
+    "plan": "Изучите три этапа как пример подготовки к многодневной гонке. Для участия запросите у Unlimited CR новый регламент, допуск, места стартов и официальный трек. Солания и Рио-Чикито обозначают границы этапов.",
+    "conditions": "Событие состоялось 26–28 июня 2026 года. Свободный доступ через фермы не подтверждён. Вне организованной гонки не рассчитывайте на пункты помощи, трансфер и разрешение пересекать участки.",
+    "distance": 99.53,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Монтеверде — Солания · 38 км",
+        "note": "26 июня, старт в 08:30. Набор 978 м, спуск 1 700 м. В списке организатора одна помощь на 15,3 км. Следующий отрезок до финиша дня составляет 22,7 км. Подготовьте запас воды и питания по актуальному регламенту.",
+        "stops": [],
+        "points": [
+          "st-elena",
+          "solania-libano-village"
+        ],
+        "sources": [
+          "moon-mtv-course-dec11e",
+          "solania-locality-dec11e"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Солания — Рио-Чикито · 36,05 км",
+        "note": "27 июня, старт в 05:45. Набор 1 253 м, спуск 1 283 м. Помощь на 14,2 и 26,2 км. Вечером нужны сухая обувь и время на восстановление. Размещение в посёлке согласуют отдельно.",
+        "stops": [],
+        "points": [
+          "solania-libano-village",
+          "rio-chiquito"
+        ],
+        "sources": [
+          "moon-mtv-course-dec11e",
+          "moon-mtv-series-dec11e"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Рио-Чикито — Монтеверде · 25,48 км",
+        "note": "28 июня, старт в 07:00. Набор 1 481 м и спуск 790 м. До пункта помощи 15,3 км, затем остаётся 10,18 км. Организуйте встречу на официальном финише своего выпуска.",
+        "stops": [],
+        "points": [
+          "rio-chiquito",
+          "st-elena"
+        ],
+        "sources": [
+          "moon-mtv-course-dec11e",
+          "moon-mtv-series-dec11e"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-overland-two-coasts-21",
+    "kind": "trip",
+    "region": "central",
+    "title": "Кольцо из Линдоры · 21 день с палаткой на крыше от Тихого океана до Карибов",
+    "native": "Costa Rica Overland · Lindora · La Fortuna · Tenorio · Junquillal · Sámara · Monteverde · Parrita · Uvita · Osa · Tarrazú · Orosi · Cahuita",
+    "level": "expedition",
+    "days": 21,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "thermal",
+      "views",
+      "forest",
+      "wildlife",
+      "beach",
+      "surf",
+      "coffee",
+      "volcano",
+      "waterfall"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof"
+    ],
+    "sources": [
+      "costarider-circuit-21-dec11e",
+      "family-roof-rental-dec11e",
+      "ig-campervan-rental-dec11e",
+      "drive-osrm-fossgis",
+      "arenal-laureles-host-dec11b",
+      "junquillal-malinches-roof-field",
+      "babsita-camping-direct",
+      "tapanti-maestros-overland-dec11"
+    ],
+    "summary": "Три недели в одной машине, 20 ночей на 12 площадках. Около 1 927 км с радиальными поездками. Первые восемь баз занимают по две ночи. После Осы переезжаем через горы и кофейные районы к Карибскому морю.",
+    "plan": "Начните с подтверждения площадок в Осе, Таррасу и Ороси. Сверьте день недели для Мануэль-Антонио и отлив в Увите. После этого резервируйте остальные ночёвки. Скачайте GPX и сохраните контакты офлайн до выезда.",
+    "conditions": "Указан маршрут для высокой машины с двумя палатками или одной крышной палаткой. Каждая стоянка требует подтверждения на даты поездки. Дороги рассчитаны по карте, без проверки текущих размывов, пробок и права проезда на частные территории.",
+    "distance": 1927,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к Ареналю",
+        "note": "137,9 км на машине, около 2 ч 45 мин без остановок. Остановитесь в Termales Los Laureles на две ночи. Сначала осмотрите уклон, расстояние между машинами и высоту ветвей. Термальные бассейны оставьте на вечер. Подтвердите часы доступа и возможность пользоваться очагом.",
+        "stops": [
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-laureles-camping-access"
+        ],
+        "sources": [
+          "arenal-laureles-host-dec11b",
+          "ig-campervan-rental-dec11e",
+          "family-roof-rental-dec11e",
+          "costarider-circuit-21-dec11e",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Подвесные мосты Místico",
+        "note": "30,9 км туда и обратно, около 49 мин без остановок. Утром отправляйтесь к мостам по подтверждённому времени входа. Перед выездом сложите палатку и договоритесь, как сохранить участок. После прогулки вернитесь в Los Laureles, без второй экскурсии. При сильном дожде оставьте день свободным.",
+        "stops": [
+          "arenal-laureles-rooftent-termales",
+          "mistico"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "mistico-park-entry"
+        ],
+        "sources": [
+          "arenal-laureles-host-dec11b",
+          "mistico",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Из Ла-Фортуны в La Aurora",
+        "note": "76,5 км на машине, около 1 ч 19 мин без остановок. Заправьтесь перед выездом. По приезде попросите место с ровным основанием, где лестница не выйдет на дорожку. Выясните правила пользования очагом и распорядок въезда. На следующий день запланирован ранний выход.",
+        "stops": [
+          "tenorio-la-aurora-rooftent"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "tenorio-la-aurora-camp-access-dec11b"
+        ],
+        "sources": [
+          "tenorio-aurora-camping-guide-dec11b",
+          "bijagua-conflict-dec11e",
+          "costarider-circuit-21-dec11e",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Рио-Селесте без длинного переезда",
+        "note": "5,7 км туда и обратно, около 13 мин без остановок. Подъезжайте к сектору El Pilón по времени входа SINAC. С детьми решите у развилки, идти ли к водопаду по ступеням. В ненастье уточните открытые участки у сотрудников. Вторая ночь в La Aurora.",
+        "stops": [
+          "tenorio-la-aurora-rooftent",
+          "tenorio-celeste"
+        ],
+        "points": [
+          "tenorio-la-aurora-camp-access-dec11b",
+          "tenorio-pilon-entry"
+        ],
+        "sources": [
+          "tenorio-aurora-camping-guide-dec11b",
+          "tenorio",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Через Гуанакасте к океану",
+        "note": "181,5 км на машине, около 3 ч 43 мин без остановок. До Los Malinches на берегу у Санта-Крус едем засветло. Это Плайя-Хункильяль на полуострове Никоя. Одноимённый заповедник у Ла-Крус находится далеко на севере. До заката проверьте площадку, питьевую воду и место для огня.",
+        "stops": [
+          "junquillal-malinches-rooftent"
+        ],
+        "points": [
+          "tenorio-la-aurora-camp-access-dec11b",
+          "junquillal-malinches-arrival"
+        ],
+        "sources": [
+          "junquillal-malinches-roof-field",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Хункильяль пешком",
+        "note": "Без смены лагеря. Машину можно оставить в лагере. Откройте прогулку Verdiazul — Malinches — Playa Blanca, начните с ближайшей к лагерю части. Сверьте проход у воды с приливом. На ночь вернитесь к той же палатке.",
+        "stops": [
+          "junquillal-malinches-rooftent",
+          "junquillal-verdiazul-malinches-blanca-4"
+        ],
+        "points": [
+          "junquillal-malinches-arrival",
+          "junquillal-verdiazul-point"
+        ],
+        "sources": [
+          "junquillal-malinches-roof-field",
+          "junquillal-foot-osm"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Переезд в Самару по внутренним дорогам",
+        "note": "93,1 км на машине, около 2 ч 22 мин без остановок. Ориентиры Санта-Крус и Никоя специально уводят с прибрежных грунтовок. Пополните запас воды и еды в городе. В Camping Los Cocos до заселения согласуйте высоту машины с раскрытой палаткой и время выезда.",
+        "stops": [
+          "samara-cocos-beach-camp"
+        ],
+        "points": [
+          "junquillal-malinches-arrival",
+          "nicoya-santa-cruz-area",
+          "nicoya-town-area",
+          "samara-cocos-camp-pin"
+        ],
+        "sources": [
+          "cocos-samara-camping-contact",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 8,
+        "title": "День без сборки лагеря",
+        "note": "Без смены лагеря. Согласуйте время урока в Pato Surf с инструктором с учётом волн и возраста детей. От кемпинга до школы по карте совсем близко, проход уточните на месте. Остальным оставьте свободное утро у берега.",
+        "stops": [
+          "samara-cocos-beach-camp",
+          "pato-samara-school"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "samara-pato"
+        ],
+        "sources": [
+          "cocos-samara-camping-contact",
+          "pato-surf"
+        ]
+      },
+      {
+        "day": 9,
+        "title": "С Никои в облачный лес",
+        "note": "131,4 км на машине, около 3 ч 20 мин без остановок. Через Никою и мост Ла-Амистад поднимайтесь к Ruta 606. До выезда уточните состояние подъёма в горы. В Camping Turín выберите защищённое от ветра место, достаньте тёплые вещи и тент от дождя.",
+        "stops": [
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "samara-cocos-camp-pin",
+          "nicoya-town-area",
+          "amistad-bridge",
+          "turin-camp-606"
+        ],
+        "sources": [
+          "turin-camp-cr",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 10,
+        "title": "Птицы в Curi-Cancha",
+        "note": "22,3 км туда и обратно, около 45 мин без остановок. Запросите ранний вход и гида, возьмите бинокль и закрытую обувь. Прогулку подберите по состоянию дорожек. Днём можно заехать в Санта-Элену, вечером вернуться к горячему душу в Turín.",
+        "stops": [
+          "monteverde-turin-roof-camp",
+          "curi-cancha"
+        ],
+        "points": [
+          "turin-camp-606",
+          "curi-cancha-gate"
+        ],
+        "sources": [
+          "turin-camp-cr",
+          "curi",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 11,
+        "title": "По пути к Паррите через Карару",
+        "note": "166,3 км на машине, около 3 ч 50 мин без остановок. Ранний спуск из Монтеверде. Если запас времени достаточный, остановитесь у центра Карары и выберите короткую тропу. Иначе продолжайте сразу в Rosa del Mar. Въезд на участок до темноты важнее дополнительной остановки.",
+        "stops": [
+          "parrita-rosa-del-mar-rooftent",
+          "carara"
+        ],
+        "points": [
+          "turin-camp-606",
+          "carara-reception",
+          "parrita-rosa-camp-access-dec11b"
+        ],
+        "sources": [
+          "parrita-rosa-host-dec11b",
+          "carara-map",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 12,
+        "title": "Запасной день для Мануэль-Антонио",
+        "note": "91,7 км туда и обратно, около 2 ч 56 мин без остановок. Вторник у парка выходной. Если на этот день нет билетов или погода испортилась, оставайтесь в лагере у моря. При поездке согласуйте ранний вход, оставьте время на парковку и возвращайтесь на вторую ночь в Rosa del Mar.",
+        "stops": [
+          "parrita-rosa-del-mar-rooftent",
+          "manuel-antonio"
+        ],
+        "points": [
+          "parrita-rosa-camp-access-dec11b",
+          "manuel-antonio-puesto"
+        ],
+        "sources": [
+          "parrita-rosa-host-dec11b",
+          "ma",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 13,
+        "title": "По побережью в Увиту",
+        "note": "98,1 км на машине, около 2 ч 04 мин без остановок. Устройте день с одним переездом. В Casa Viva запросите открытое пространство для обеих створок и лестниц. Сверьте таблицу приливов на завтра и уточните режим входа в парк.",
+        "stops": [
+          "uvita-casa-viva-forest-camp"
+        ],
+        "points": [
+          "parrita-rosa-camp-access-dec11b",
+          "uvita-casa-viva-camp-entry"
+        ],
+        "sources": [
+          "uvita-casa-viva-camp-field",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 14,
+        "title": "Коса в Марино-Бальена",
+        "note": "7,4 км туда и обратно, около 15 мин без остановок. Для выхода на «китовый хвост» нужен отлив. Время разворота спросите у сотрудников сектора Увита. Если окно не подходит, оставьте прогулку по разрешённой части берега. Вторая ночь в Casa Viva.",
+        "stops": [
+          "uvita-casa-viva-forest-camp",
+          "marino-ballena"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "marino-uvita-gate"
+        ],
+        "sources": [
+          "uvita-casa-viva-camp-field",
+          "marino",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 15,
+        "title": "К заливу Гольфо-Дульсе",
+        "note": "128,0 км на машине, около 1 ч 57 мин без остановок. Через Чакариту сворачивайте на полуостров Оса к Playa Blanca. Проверьте конкретный въезд в Camping Zompopas. Не путайте этот пляж с одноимёнными пляжами в Кауите или на Никое.",
+        "stops": [
+          "osa-zompopas-rooftent-playa-blanca"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "chacarita-osa",
+          "osa-zompopas-camp-pin"
+        ],
+        "sources": [
+          "osa-zompopas-camp-guide",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 16,
+        "title": "Плайя-Бланка без переезда",
+        "note": "Без смены лагеря. День для отдыха у залива. При желании договоритесь с хозяином о местном выходе на воду, уточните тип лодки, наличие жилетов по размеру и условия отмены. Возьмите провизию на завтра и соберите всё, кроме палатки.",
+        "stops": [
+          "osa-zompopas-rooftent-playa-blanca"
+        ],
+        "points": [
+          "osa-zompopas-camp-pin",
+          "osa-playa-blanca-coast"
+        ],
+        "sources": [
+          "osa-zompopas-camp-guide"
+        ]
+      },
+      {
+        "day": 17,
+        "title": "Из Осы к кофейным склонам",
+        "note": "280,3 км на машине, около 5 ч 27 мин без остановок. Самый длинный перегон. Выезжайте с первыми лучами, сделайте остановку в районе Сан-Исидро и оцените погоду перед подъёмом на Ruta 2. У Лос-Кетсалес только дорожный ориентир. Если туман или задержка, перенесите остаток пути на утро и предупредите Las Mercedes.",
+        "stops": [
+          "san-pablo-las-mercedes-roof"
+        ],
+        "points": [
+          "osa-zompopas-camp-pin",
+          "chacarita-osa",
+          "quetzales-entry",
+          "las-mercedes-farm"
+        ],
+        "sources": [
+          "las-mercedes-roof-guide",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 18,
+        "title": "Завтрак в Таррасу и переезд в Ороси",
+        "note": "57,1 км на машине, около 1 ч 51 мин без остановок. В Las Mercedes завтрак нужно заказывать заранее. На экскурсию идите только при подтверждённом времени. В Los Maestros запросите точку въезда и разрешение раскрыть палатку. Картографическая линия заканчивается на Calle Tapantí.",
+        "stops": [
+          "tapanti-los-maestros-rooftent-finca",
+          "tarrazu-mercedes-breakfast-walk"
+        ],
+        "points": [
+          "las-mercedes-farm",
+          "tapanti-calle-road-approach",
+          "tapanti-maestros-finca-area-dec11"
+        ],
+        "sources": [
+          "tapanti-maestros-overland-dec11",
+          "las-mercedes-coffee-tour",
+          "las-mercedes-open-kitchen",
+          "tapanti-calle-approach-dec11e",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 19,
+        "title": "С гор на карибский берег",
+        "note": "188,6 км на машине, около 3 ч 46 мин без остановок. Из района Ороси через Турриальбу к Playa Estrella. Перед выездом сверьте открытые дороги. На месте в Babsita уточните, где поставить машину, не задевая ветви, и какое кострище разрешено. Планируйте ужин до темноты.",
+        "stops": [
+          "babsita-roof-estrella"
+        ],
+        "points": [
+          "tapanti-calle-road-approach",
+          "turrialba-city-anchor",
+          "babsita-playa-estrella-camp"
+        ],
+        "sources": [
+          "babsita-camping-direct",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 20,
+        "title": "От Рио-Эстрелья до Кауиты",
+        "note": "17,3 км на машине, около 25 мин без остановок. Выберите одно занятие на утро. Варианты включают прогулку на воде с местным проводником у Babsita или маршрут от входа Playa Blanca в Кауите. Для входа со стороны посёлка возьмите наличные на взнос. Ночёвка на Плайя-Негра в Camping María.",
+        "stops": [
+          "maria-cahuita-roof",
+          "rio-estrella-babsita-paddle",
+          "cahuita-trail"
+        ],
+        "points": [
+          "babsita-playa-estrella-camp",
+          "cahuita-kelly",
+          "camping-maria-cahuita-pitch"
+        ],
+        "sources": [
+          "maria-cahuita-roof-capacity",
+          "babsita-paddle-direct",
+          "cahuita",
+          "drive-osrm-fossgis"
+        ]
+      },
+      {
+        "day": 21,
+        "title": "Возвращение в Линдору",
+        "note": "212,5 км на машине, около 4 ч 20 мин без остановок. Просушите и сложите палатку, проверьте крепления и остаток топлива. Сверьте дорожную обстановку до старта. Из-за возможных задержек в горах не совмещайте возвращение с вылетом в тот же день.",
+        "stops": [],
+        "points": [
+          "camping-maria-cahuita-pitch",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "costarider-circuit-21-dec11e",
+          "drive-osrm-fossgis"
+        ]
+      }
+    ]
+  }
+]

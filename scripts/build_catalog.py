@@ -6,7 +6,7 @@ import math
 import re
 from datetime import date
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 from editorial_urls import canonical, host
 
@@ -20,6 +20,7 @@ POST_COPY_ITEM_FIELDS = ("profile", "published", "summary", "record")
 PUBLISHER_FIELDS = ("profile", "site", "archive", "checked")
 PROFILE_CHECK_FIELDS = ("profile", "checked", "status", "detail")
 APIFY_FIELDS = ("profile", "checked", "status", "count", "texts", "first", "last")
+APIFY_LINK_FIELDS = ("url", "published", "profile", "coauthors", "text", "topics")
 PROFILE_CHECK_STATUSES = {"feed-visible", "grid-visible", "profile-only", "login-required"}
 RANK_FIELDS = ("platform", "profile", "rank", "followers", "precision", "checked", "countSource", "category", "zone")
 SOCIAL_DOMAINS = {
@@ -145,6 +146,83 @@ def publication_path(value, platform):
     if platform == "Instagram":
         return parts if len(parts) in {2, 3} and parts[-2] in {"p", "reel"} else None
     return parts if len(parts) >= 2 and parts[-2] in {"posts", "reel", "videos"} else None
+
+
+def apify_key(url):
+    """Accept only public, canonical permalinks. Do not expose media or tracking URLs."""
+    parsed = urlsplit(url)
+    if parsed.scheme != "https" or parsed.fragment or parsed.netloc not in {"www.instagram.com", "www.facebook.com"}:
+        return None
+    if parsed.netloc == "www.instagram.com":
+        match = re.fullmatch(r"/(?:[\w.]+/)?(?:p|reel|tv|reels)/([\w-]{7,16})/?", parsed.path)
+        if match and not parsed.query:
+            return "Instagram", match[1]
+    elif parsed.path == "/permalink.php":
+        args = parse_qs(parsed.query)
+        if (re.fullmatch(r"id=\d+&story_fbid=[A-Za-z0-9]+", parsed.query)
+                and "story_fbid" in args):
+            return "Facebook", args["story_fbid"][0]
+    elif not parsed.query:
+        match = re.fullmatch(r"/(?:[A-Za-z0-9._-]+/)?(?:posts|videos|reel)/([A-Za-z0-9_-]+|\d+:\d+)/?", parsed.path)
+        if match:
+            return "Facebook", match[1]
+    return None
+
+
+def attach_post_index(social, records, sources):
+    profiles = {p["url"]: p for p in social["profiles"]}
+    source_keys = {key: source_id for source_id, source in sources.items()
+                   if (key := apify_key(source["url"]))}
+    cards = {}
+    for record in records:
+        dossier = record.get("dossier", {})
+        refs = set(record["sources"] + dossier.get("videos", []) + dossier.get("galleries", []))
+        for section in dossier.get("sections", []):
+            refs.update(section["sources"])
+        links = [sources[ref]["url"] for ref in refs] + [post["url"] for post in record["posts"]]
+        for url in links:
+            if key := apify_key(url):
+                cards.setdefault(key, set()).add(record["id"])
+    index, seen, grouped = [], set(), {}
+    for row in read_table(DATA / "apify-post-index.tsv", APIFY_LINK_FIELDS):
+        key = apify_key(row["url"])
+        if not key or key in seen or row["text"] not in {"0", "1"}:
+            raise ValueError(f"Invalid or repeated Apify post: {row['url']}")
+        seen.add(key)
+        topics = row["topics"].split(",") if row["topics"] != "-" else []
+        if len(set(topics)) != len(topics) or (topics and row["text"] == "0"):
+            raise ValueError(f"Invalid topics for {row['url']}")
+        feeds = [] if row["profile"] == "-" else [row["profile"]]
+        if row["coauthors"] != "-":
+            feeds.extend(row["coauthors"].split(","))
+        if not feeds or len(set(feeds)) != len(feeds):
+            raise ValueError(f"Invalid credits for {row['url']}")
+        item = {"url": row["url"], "published": row["published"], "hasText": row["text"] == "1",
+                "profiles": feeds, "topics": topics, "places": sorted(cards.get(key, []))}
+        if row["profile"] == "-":
+            item["coauthorOnly"] = True
+        if key in source_keys:
+            item["source"] = source_keys[key]
+        for url in feeds:
+            profile = profiles[url]
+            sample = profile.get("apify")
+            if (not sample or sample["status"] != "sample" or key[0] != profile["platform"]
+                    or date.fromisoformat(row["published"]) > date.fromisoformat(sample["checked"])):
+                raise ValueError(f"Post does not match the sampled profile: {url}")
+            grouped.setdefault(url, []).append(item)
+        index.append(item)
+    for url, profile in profiles.items():
+        sample = profile.get("apify")
+        if not sample or sample["status"] != "sample":
+            continue
+        items = grouped.get(url, [])
+        dates = sorted(item["published"] for item in items)
+        if (not dates or [len(items), sum(item["hasText"] for item in items), dates[0], dates[-1]]
+                != [sample["count"], sample["texts"], sample["first"], sample["last"]]):
+            raise ValueError(f"Published links do not match coverage for {url}")
+    social["postIndex"] = sorted(index, key=lambda item: item["published"], reverse=True)
+    social["overview"]["apifyWithText"] = sum(item["hasText"] for item in index)
+    social["overview"]["apifyProfilesWithText"] = sum(p.get("apify", {}).get("texts", 0) > 0 for p in profiles.values())
 
 
 def build_social(sources_by_id, record_ids, aliases, *,
@@ -643,6 +721,7 @@ def main():
                 if not isinstance(ids, list) or not ids or len(set(ids)) != len(ids) or not set(ids) <= map_points:
                     raise ValueError(f"Invalid map points for day {stage['day']} in {record['id']}")
     attach_stop_media(records, dossiers)
+    attach_post_index(social, records, sources_by_id)
     out = ROOT / "public" / "atlas.json"
     out.write_text(json.dumps({
         "checked": metadata["checked"], "records": records, "recordAliases": aliases,

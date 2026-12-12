@@ -1,6 +1,7 @@
 """Compare public post exports with the atlas, without fetching or publishing posts."""
 
 import argparse
+import csv
 import json
 import re
 from collections import Counter, defaultdict
@@ -24,7 +25,7 @@ NAME_BOUNDARIES = {"el", "la", "los", "las", "un", "una", "al", "de", "del", "pa
 GENERIC_PLACES = {"reserva natural", "parque nacional", "finca de cacao"}
 TOPICS = {
     "rooftent": r"tienda (?:de|en el) techo|(?:roof ?top|roof|car top) tent|rooftoptent|overland(?:ing)?",
-    "camping": r"acampar|camping|campamento|glamping|campsite",
+    "camping": r"acamp\w*|camping|campamentos?|glamping|campsites?|campervans?",
     "hiking": r"sendero\w*|senderismo|caminata\w*|hike|hiking|trekking|trail ?running",
     "cycling": r"ciclismo|bicicleta\w*|gravel|mtb|ebike|e-bike|mountain bik\w*",
     "paddle": r"pack ?raft\w*|rafting|kayak\w*|paddle ?board\w*|sup",
@@ -36,9 +37,18 @@ TOPICS = {
     "boat": r"lanchas?|embarcaciones?|ferr(?:y|ies|is)|catamaran\w*|boats?|pangas?|liveaboards?",
     "border": r"fronteras?|puestos? migratorios?|border crossings?|land border",
     "thermal": r"termales?|aguas calientes|hot springs?",
-    "trailrun": r"trail[- ]?run\w*|carrera(?:s)? de montana",
+    "trailrun": r"trail[- ]?run\w*|expedition trail|ultratrail|carreras? (?:de montana|multi etapa)",
     "utv": r"utvs?|side[- ]by[- ]sides?|bugg(?:y|ies)|cuadraciclos?|atvs?",
     "offroad": r"4x4|todo terreno|off[- ]?road\w*",
+    "farm": r"fincas?|coffee (?:tours?|farms?)|haciendas?|agroturismo|farm tours?",
+    "coffee": r"cafecito|cafetales?|coffee (?:tours?|farms?|plantations?)|tour de cafe",
+    "beach": r"playas?|beach(?:es)?|arena blanca|arena negra",
+    "falls": r"cataratas?|cascadas?|waterfalls?",
+    "horse": r"cabalgatas?|caballos?|horseback|horse riding",
+    "canopy": r"canop[yíi]|zip[- ]?lines?|tirolesas?|puentes colgantes|hanging bridges",
+    "wildlife": r"fauna|wildlife|avistamiento|aves|birdwatching|birding|perezosos?|tortugas?|ballenas?|whales?|turtles?",
+    "bio": r"biolumini?scen\w*|bioluminescen\w*",
+    "family": r"ninos|ninas|peques|children|kids|family[- ]friendly",
 }
 HOSTS = {
     "Instagram": {"instagram.com", "www.instagram.com"},
@@ -154,9 +164,12 @@ def main():
         parser.add_argument(f"--expect-{network}", type=int, help="Final totalItemCount over the supplied exports")
     parser.add_argument("--embeds", type=Path, help="Local caption report from read_native_embeds.py")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--link-index", type=Path, help="Export dated Apify links and topic flags without captions")
     args = parser.parse_args()
     if not (args.sample or args.instagram or args.facebook or args.embeds):
         parser.error("Supply a source via --sample, --instagram, --facebook or --embeds")
+    if args.link_index and (args.sample or args.embeds or args.link_index == args.out):
+        parser.error("The Apify link index requires only actor exports and its own output file")
 
     profiles = read_json(DATA / "social-coverage.json")["profiles"]
     profile_index = {(p["platform"], profile_key(p["url"], p["platform"])): p["url"] for p in profiles}
@@ -200,6 +213,8 @@ def main():
         post = posts.setdefault(key, {"url": url, "caption": "", "profile": None,
                                      "coauthors": set(), "indexed": False})
         post["indexed"] |= (platform, url) in registered
+        if published := publication_date(timestamp):
+            post.setdefault("published", published)
         post["coauthors"].update(coauthors)
         if profile:
             post["profile"] = profile
@@ -215,7 +230,7 @@ def main():
                 stats["newPosts"].add(key)
             if caption:
                 stats["textPosts"].add(key)
-            if published := publication_date(timestamp):
+            if published:
                 stats["dates"].add(published)
 
     if args.sample:
@@ -267,7 +282,8 @@ def main():
         text = normalized(" ".join(caption.split()))
         distinct_texts.add(text)
         record_ids = set().union(*(by_name[phrase] for phrase in patterns.findall(text)))
-        posts_by_topic.update(topic for topic, pattern in topics.items() if pattern.search(text))
+        post["topics"] = [topic for topic, pattern in topics.items() if pattern.search(text)]
+        posts_by_topic.update(post["topics"])
         if record_ids:
             matches.append({"url": post["url"], "profile": post["profile"], "coauthors": sorted(post["coauthors"]),
                             "alreadyIndexed": post["indexed"], "cards": sorted(record_ids)})
@@ -285,6 +301,18 @@ def main():
             if post["url"] not in item["publicationUrls"]:
                 item["count"] += 1
                 item["publicationUrls"].add(post["url"])
+
+    if args.link_index:
+        if any(not p.get("published") for p in posts.values()):
+            parser.error("Every link in the public index needs a verified publication date")
+        args.link_index.parent.mkdir(parents=True, exist_ok=True)
+        with args.link_index.open("w", encoding="utf-8", newline="") as out:
+            out.write("# original, published, Instagram author or Facebook feed, coauthors in ranking, has text, topics\n")
+            writer = csv.writer(out, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE)
+            for post in sorted(posts.values(), key=lambda p: p["url"]):
+                writer.writerow([post["url"], post["published"], post["profile"] or "-",
+                                 ",".join(sorted(post["coauthors"])) or "-", int(bool(post["caption"])),
+                                 ",".join(post.get("topics", [])) or "-"])
 
     result = {
         "datasetRows": rows_read,

@@ -185,9 +185,30 @@ async function checkViewport(browser, width) {
     await stage.locator("summary").click();
     await stage.locator('a[href*="place/' + trip.dossier.stageCover.record + '"]').first().waitFor();
     await checkWidth();
+    await open("sources?posts=1&topic=camping");
+    const library = page.locator(".post-library");
+    const matches = atlas.social.postIndex.filter(item => item.topics.includes("camping"));
+    await library.getByText(`Найдено ${matches.length} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();
+    await library.getByRole("checkbox", { name: "Только с карточкой атласа" }).check();
+    await library.getByRole("combobox", { name: "Тема публикации" }).selectOption("trailrun");
+    const race = library.locator('a[href*="place/monteverde-moon-expedition-99"]');
+    await race.first().waitFor();
+    await checkWidth();
+    await capture("post-index", library);
+    await race.first().click();
+    await heading(records.get("monteverde-moon-expedition-99"));
+    await page.getByRole("link", { name: "К публикациям" }).click();
+    await race.first().waitFor();
+    assert.equal(await library.getByRole("combobox", { name: "Тема публикации" }).inputValue(), "trailrun");
+    assert(await library.getByRole("checkbox", { name: "Только с карточкой атласа" }).isChecked());
     await open("sources?coverage=apify");
     await page.locator(".apify-sample").first().waitFor();
     assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifySamples);
+    const sampled = atlas.social.profiles.find(profile => profile.apify.count > 0);
+    await page.locator(".profile-identity").getByText("Посты из выборки →", { exact: true }).first().click();
+    await library.getByText(`Найдено ${sampled.apify.count} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();
+    assert.equal(await library.getByRole("searchbox", { name: "Автор публикации" }).inputValue(), sampled.url);
+    await open("sources?coverage=apify");
     const profileFilter = page.getByRole("combobox", { name: "Материалы профиля" });
     await profileFilter.selectOption("apify-blocked");
     assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifyChecked - atlas.social.overview.apifySamples);
@@ -357,6 +378,21 @@ async function checkViewport(browser, width) {
       has: page.locator('h3 a[href*="place/dinoland-pura-vida-dry-slide"]'),
     });
     await slides.locator(".card-activity .activity-land svg").waitFor();
+    await checkWidth();
+
+    await open("catalog?campSleep=roof");
+    const circuit = records.get("lindora-overland-two-coasts-21");
+    await page.getByRole("link", { name: "21 день между двумя побережьями" }).click();
+    await heading(circuit);
+    assert.equal(await page.locator(".stages > li").count(), circuit.days);
+    const circuitMap = page.getByRole("region", { name: "Карта маршрута" });
+    const circuitGpx = await exportText(circuitMap.getByRole("button", { name: "Скачать GPX", exact: true }));
+    assert.equal((circuitGpx.match(/<wpt /g) || []).length, circuit.dossier.stops.length);
+    assert.equal((circuitGpx.match(/<trk>/g) || []).length, 18);
+    await checkWidth();
+    await page.getByRole("button", { name: "Взять за основу поездки" }).click();
+    await page.locator(".trip-day").last().waitFor();
+    assert.equal(await page.locator(".trip-day").count(), 21);
     await checkWidth();
 
     assert.deepEqual(errors, []);

@@ -4,6 +4,7 @@ import {
   accessModes, activities, audiences, countries, difficulty, kinds, lodging, mapsLink, regions, resolveRecordId, sourceKinds, visibleRecords,
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
+import { postTopics } from "../src/catalog.js";
 import { resolveTripRoutes } from "../src/tripPlans.js";
 import { matchesWeekend, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
@@ -272,6 +273,24 @@ const tentCircuitGpx = createGpx(tentCircuit.title, [{
   title: tentCircuit.title, line: tentCircuitLine, stops: tentCircuit.dossier.stops,
 }], atlas);
 assert.equal((tentCircuitGpx.match(/<trkseg>/g) || []).length, 3);
+const coasts = find({ activity: "rooftent", duration: "long" }, "expeditions")
+  .find(row => row.id === "lindora-overland-two-coasts-21");
+assert.equal(coasts.stages.length, 21);
+const nights = coasts.stages.slice(0, -1).map(stage => stage.stops[0]);
+assert.equal(new Set(nights).size, 12);
+assert(nights.every(id => roofOptions.some(record => record.id === id)));
+const coastRoads = atlas.lines[coasts.dossier.line];
+assert.equal(coastRoads.stages.length, 18);
+const tapantiRoad = coasts.dossier.stops.find(stop => stop.point === "tapanti-calle-road-approach");
+assert.deepEqual(atlas.lines["two-coasts-car-day-18"].coords.at(-1), tapantiRoad.coords);
+assert.deepEqual(atlas.lines["two-coasts-car-day-19"].coords[0], tapantiRoad.coords);
+const coastGpx = createGpx(coasts.title, [{ title: coasts.title, line: coastRoads, stops: coasts.dossier.stops }], atlas);
+assert.equal((coastGpx.match(/<trk>/g) || []).length, 18);
+assert.equal((coastGpx.match(/<wpt /g) || []).length, 30);
+for (const id of ["puntarenas-quesera-tortuga", "papagayo-huevos-nacascolito-jicaro", "monteverde-moon-expedition-99"]) {
+  const route = records.find(row => row.id === id);
+  assert(!route.dossier.connectStops && !route.dossier.line && route.dossier.stops.length >= 3);
+}
 assert(find({ activity: "rooftent", region: "nicoya" }).some(row => row.id === "junquillal-malinches-rooftent"));
 assert(find({ activity: "scuba", sleep: "liveaboard", duration: "long" }, "expeditions")
   .some(row => row.id === "cocos-sea-hunter-11-liveaboard"));
@@ -345,6 +364,16 @@ for (const platform of ["Instagram", "Facebook"]) {
   });
 }
 const profilesWithSites = atlas.social.profiles.filter(row => row.publisher);
+const publications = atlas.social.postIndex;
+assert.equal(new Set(publications.map(post => post.url)).size, publications.length);
+assert.equal(publications.filter(post => post.hasText).length, atlas.social.overview.apifyWithText);
+assert.equal(atlas.social.overview.apifyChecked, atlas.social.profiles.length);
+for (const post of publications) {
+  assert(post.topics.every(id => Object.hasOwn(postTopics, id)), post.url);
+  assert(post.places.every(id => known.has(id)), post.url);
+  assert(!post.source || post.source in atlas.sources);
+  assert(!("caption" in post || "text" in post || "inputUrl" in post));
+}
 assert.equal(atlas.social.overview.publisherLinks, profilesWithSites.length);
 assert.equal(atlas.social.overview.publisherArchiveLinks, profilesWithSites.filter(row => row.publisher.archive).length);
 assert(profilesWithSites.some(row => row.platform === "Instagram" && row.publisher.archive));

@@ -40,6 +40,14 @@ export const activities = {
   cave: "Пещеры", history: "Исторические места", multi: "Многодневные походы",
 };
 
+export const postTopics = {
+  ...Object.fromEntries(["rooftent", "cycling", "ebike", "scuba", "snorkel", "trailrun", "boat",
+    "border", "surf", "beach", "thermal", "fishing", "hiking", "wildlife"].map(key => [key, activities[key]])),
+  camping: "Кемпинги и глэмпинги", farm: "Финки и асьенды", coffee: "Кофе", horse: "Конные прогулки",
+  falls: "Водопады", bio: "Биолюминесценция", family: "Отдых с детьми", paddle: "Рафтинг, каяк и SUP",
+  offroad: "4×4 и бездорожье", canopy: "Зиплайны и мосты", utv: "Багги и квадроциклы",
+};
+
 export const audiences = {
   "family-adults": "Семья без детей",
   "family-small": "С малышами",

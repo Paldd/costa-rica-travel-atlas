@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import {
   accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
-  lodging, mapsLink, regions, resolveRecordId, secondaryFilters, sourceKinds, visibleRecords,
+  lodging, mapsLink, postTopics, regions, resolveRecordId, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
   checkedOn, departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
@@ -197,6 +197,10 @@ function SearchFilters({ query, setQuery, active }) {
       {quickTrips.map(([label, values]) => <button key={label} className="weekend-preset" type="button"
         onClick={() => chooseTrip(values)}>{label}</button>)}
     </div>
+    {weekend.sleep === "roof" && !weekend.fire && <p className="weekend-hint">
+      <a href="#expeditions?activity=rooftent">Поездки с палаткой на крыше</a>
+      {" · "}<a href="#place/lindora-overland-two-coasts-21">21 день между двумя побережьями</a>
+    </p>}
     <div className="drive-filters">
       <label>Откуда едем
         <select value={weekend.origin} onChange={event => change("origin", event.target.value === "lindora" ? "" : event.target.value)}>
@@ -511,7 +515,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
   const query = new URLSearchParams(route.filters);
   const from = query.get("from");
   query.delete("from");
-  const back = urlFor(from in nav && from !== "sources" ? from : "catalog", query);
+  const back = urlFor(Object.hasOwn(nav, from) ? from : "catalog", query);
   const photo = photoFor(row);
   const inTrip = activePlan?.days.some(day => day.entries.some(entry => entry.recordId === row.id));
   const byId = new Map(atlas.records.map(r => [r.id, r]));
@@ -524,7 +528,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
     [Users, "С кем", row.audience.map(id => audiences[id]).join(", ")],
   ];
   return <>
-    <a href={back} className="back-link"><ArrowLeft size={18} /> {from === "trips" ? "К моим поездкам" : "К каталогу"}</a>
+    <a href={back} className="back-link"><ArrowLeft size={18} /> {from === "trips" ? "К моим поездкам" : from === "sources" ? "К публикациям" : "К каталогу"}</a>
     <section className="detail-hero">
       <div>
         <h1>{row.title}</h1>
@@ -625,8 +629,87 @@ function ReadPublisherPages({ pages }) {
   </details>;
 }
 
-function SourcesPage({ atlas, initialCoverage }) {
-  const [query, setQuery] = useState("");
+function PostLibrary({ atlas, params, setQuery }) {
+  const [limit, setLimit] = useState(12);
+  const library = useRef(null);
+  const returnParams = new URLSearchParams(params);
+  returnParams.set("from", "sources");
+  returnParams.set("posts", "1");
+  const { postIndex: items, profiles, overview } = atlas.social;
+  const authors = useMemo(() => new Map(profiles.map(p => [p.url, p])), [profiles]);
+  const places = useMemo(() => new Map(atlas.records.map(p => [p.id, p.title])), [atlas.records]);
+  const topics = useMemo(() => Object.entries(postTopics).map(([id, title]) =>
+    [id, title, items.filter(item => item.topics.includes(id)).length])
+    .filter(([, , count]) => count).sort((a, b) => a[1].localeCompare(b[1], "ru")), [items]);
+  const topic = topics.find(([id]) => id === params.get("topic"))?.[0] || "";
+  const network = ["Instagram", "Facebook"].find(key => params.get("network") === key) || "";
+  const search = params.get("author") || "";
+  const directProfile = authors.has(search) ? search : "";
+  const isLibrary = params.has("posts");
+  useEffect(() => {
+    if (!isLibrary || document.activeElement?.tagName === "INPUT") return;
+    const id = requestAnimationFrame(() => library.current?.scrollIntoView({ block: "start" }));
+    return () => cancelAnimationFrame(id);
+  }, [isLibrary, directProfile]);
+  const term = fold(search.trim());
+  const linked = params.get("linked") === "1";
+  const filtered = items.filter(item => (!topic || item.topics.includes(topic))
+    && (!linked || item.places.length)
+    && item.profiles.some(url => (!network || authors.get(url).platform === network)
+      && (directProfile ? directProfile === url : !term || fold(authors.get(url).name + " " + url).includes(term))));
+  function change(key, value) {
+    const next = new URLSearchParams(params);
+    next.set("posts", "1");
+    if (value) next.set(key, value);
+    else if (key) next.delete(key);
+    setLimit(12);
+    setQuery(next);
+  }
+  return <details className="evidence-list post-library" ref={library} open={params.has("posts") || Boolean(topic || search || network || linked) || undefined}>
+    <summary>Публикации Instagram и Facebook · {items.length}<ChevronDown size={18} /></summary>
+    <p>Текст есть у {overview.apifyWithText} публикаций из {overview.apifyProfilesWithText} профилей. Темы определены по словам в подписях. Ссылки на карточки с условиями поездки и контактами есть у {items.filter(item => item.places.length).length} из {items.length}.</p>
+    <div className="profile-filters">
+      <label className="search-box"><Search size={18} aria-hidden="true" />
+        <input aria-label="Автор публикации" type="search" placeholder="Название или адрес профиля"
+          value={search} onChange={e => change("author", e.target.value)} /></label>
+      <div className="profile-platform"><select aria-label="Соцсеть публикации" value={network} onChange={e => change("network", e.target.value)}>
+        <option value="">Обе сети</option><option>Instagram</option><option>Facebook</option>
+      </select></div>
+      <div className="profile-platform"><select aria-label="Тема публикации" value={topic} onChange={e => change("topic", e.target.value)}>
+        <option value="">Все темы</option>
+        {topics.map(([id, name, count]) => <option key={id} value={id}>{name} ({count})</option>)}
+      </select></div>
+    </div>
+    <div className="post-scope">
+      <label><input type="checkbox" checked={linked} onChange={e => change("linked", e.target.checked ? "1" : "")} /> Только с карточкой атласа</label>
+      <span role="status">Найдено {filtered.length} из {items.length}</span>
+      {(network || topic || search || linked) && <button type="button" onClick={() => {
+        setLimit(12);
+        setQuery(new URLSearchParams({ posts: "1" }));
+      }}>Сбросить</button>}
+    </div>
+    <ul className="post-results">
+      {filtered.slice(0, limit).map(item => {
+        const source = atlas.sources[item.source];
+        return <li key={item.url}>
+          <span>{authors.get(item.profiles[0]).platform} · <time dateTime={item.published}>{checkedOn(item.published)}</time></span>
+          <External href={item.url}>{source?.title || item.profiles.map(url => authors.get(url).name).join(" · ")}</External>
+          {item.coauthorOnly && <span>Совместная публикация</span>}
+          {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
+          {!item.hasText && <span>Без доступной подписи</span>}
+          {source && <p>{source.scope}</p>}
+          {item.places.map(id => <a key={id} href={urlFor("place", returnParams, id)}>
+            {places.get(id)} <ArrowRight size={14} aria-hidden="true" /></a>)}
+        </li>;
+      })}
+    </ul>
+    {filtered.length > limit && <button className="button secondary" type="button"
+      onClick={() => setLimit(value => value + 12)}>Ещё публикации</button>}
+  </details>;
+}
+
+function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
+  const [query, setProfileSearch] = useState("");
   const [platform, setPlatform] = useState("");
   const [coverage, setCoverage] = useState(initialCoverage);
   const { overview, publisherReview } = atlas.social;
@@ -670,8 +753,8 @@ function SourcesPage({ atlas, initialCoverage }) {
     <p className="page-lede">Проверки доступа, правила площадок и опыт путешественников.</p>
     <div className="source-summary">
       <article><strong>{overview.profiles || 0}</strong><span>профилей в реестре</span></article>
-      <article><strong>{overview.instagramUniquePosts}</strong><span>уникальных постов Instagram в выборке</span></article>
-      <article><strong>{overview.facebookPosts}</strong><span>постов Facebook открыто</span></article>
+      <article><strong>{atlas.social.postIndex.length}</strong><span>публикаций в подборке Apify</span></article>
+      <article><strong>{overview.apifyProfilesWithText}</strong><span>профилей с текстами публикаций в Apify</span></article>
       <article><strong>{Object.keys(atlas.sources).length}</strong><span>источников каталога</span></article>
     </div>
     <p>Через Apify запрошено профилей из рейтинга — {overview.apifyChecked}. Получены публикации из {overview.apifySamples}.
@@ -679,6 +762,7 @@ function SourcesPage({ atlas, initialCoverage }) {
     <p>По прямым ссылкам проверено {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. Публикации с подтверждённой привязкой видны в {overview.placesWithPostLinks} карточках.</p>
     <p><External href="https://github.com/Paldd/costa-rica-travel-atlas/blob/main/docs/API.md">Проверка доступов и методика</External>{" · "}
       <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/refresh.yml">Ежедневное чтение открытых архивов</External></p>
+    <PostLibrary atlas={atlas} params={params} setQuery={setQuery} />
     <details className="evidence-list" open={Boolean(initialCoverage) || undefined}>
       <summary>Рейтинг Instagram и Facebook <ChevronDown size={18} /></summary>
       <p>По {overview.instagramProfiles} профилей на каждой платформе с аудиторией свыше 1 000 подписчиков. Замер от <time dateTime={measurementDate}>{measurementDate?.split("-").reverse().join(".")}</time>.</p>
@@ -694,7 +778,7 @@ function SourcesPage({ atlas, initialCoverage }) {
       </p>}
       <div className="profile-filters">
         <label className="search-box"><Search size={19} aria-hidden="true" /><span className="visually-hidden">Поиск соцпрофиля</span>
-          <input type="search" value={query} placeholder="Профиль, сайт, регион или категория" onChange={event => setQuery(event.target.value)} />
+          <input type="search" value={query} placeholder="Профиль, сайт, регион или категория" onChange={event => setProfileSearch(event.target.value)} />
         </label>
         <div className="profile-platform">
           <select aria-label="Платформа" value={platform} onChange={event => setPlatform(event.target.value)}>
@@ -727,6 +811,7 @@ function SourcesPage({ atlas, initialCoverage }) {
         {profiles.map(row => <div key={row.url}>
           <div className="profile-identity">
             <External href={row.url}>{row.name}</External>
+            {row.apify?.count > 0 && <a href={urlFor("sources", new URLSearchParams({ posts: "1", author: row.url, network: row.platform }))}>Посты из выборки →</a>}
             <span>{row.category} · {row.zone}</span>
           </div>
           <div className="profile-count">
@@ -963,7 +1048,7 @@ function App() {
         : route.page === "place" ? record ? <Detail key={record.id} row={record} atlas={atlas} route={route} saved={saved} toggle={toggle}
           activePlan={activePlan} addRoute={id => updatePlans(state => addRouteToTrip(state, id))} useTemplate={createTrip} />
           : <div className="empty"><h1>Карточка не найдена</h1><a className="button primary" href="#catalog">К каталогу</a></div>
-        : route.page === "sources" ? <SourcesPage key={route.filters.toString()} atlas={atlas}
+        : route.page === "sources" ? <SourcesPage key={route.filters.get("coverage") || "all"} atlas={atlas} params={route.filters} setQuery={setQuery}
           initialCoverage={["apify", "apify-blocked", "apify-pending"].find(id => id === route.filters.get("coverage")) || ""} />
         : route.page === "trips" ? <Suspense fallback={<p className="loading" role="status">Загружаем поездки…</p>}>
           <TripPlanner atlas={atlas} plans={tripPlans} storageError={storageError} linkTo={placeInPlanner}

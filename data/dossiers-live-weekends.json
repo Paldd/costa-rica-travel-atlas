@@ -39,6 +39,14 @@
           "las-mercedes-roof-guide",
           "las-mercedes-cabin"
         ]
+      },
+      {
+        "title": "Как совместить с завтраком",
+        "text": "Владелец принимает заказы на завтрак с 08:00 до 10:00 по предварительной записи. Прогулка с дегустацией указана за $40, с завтраком за $50. Уточните детский тариф. Для отдельного визита смотрите дневную программу фермы.",
+        "sources": [
+          "las-mercedes-coffee-tour",
+          "las-mercedes-open-kitchen"
+        ]
       }
     ],
     "contacts": [
@@ -53,14 +61,18 @@
     "nearby": [
       "las-mercedes-dota-roof-ebike-2",
       "dota-cedral-san-marcos-ebike-39",
-      "santa-maria-copey-road-bike"
+      "santa-maria-copey-road-bike",
+      "tarrazu-mercedes-breakfast-walk",
+      "lindora-overland-two-coasts-21"
     ],
     "galleries": [
       "las-mercedes-roof-guide",
       "las-mercedes-cabin",
       "las-mercedes-open-kitchen"
     ],
-    "videos": ["las-mercedes-film"],
+    "videos": [
+      "las-mercedes-film"
+    ],
     "connectStops": false
   },
   "turrialba-virtudes-campfire": {
@@ -122,7 +134,9 @@
       "virtudes-camp-listing",
       "virtudes-firsthand"
     ],
-    "videos": ["virtudes-field-video"],
+    "videos": [
+      "virtudes-field-video"
+    ],
     "connectStops": false
   },
   "guayabo-archaeology-walk": {
@@ -239,7 +253,9 @@
     "galleries": [
       "arenal-balsa-atv-owner"
     ],
-    "videos": ["arenal-balsa-atv-video"],
+    "videos": [
+      "arenal-balsa-atv-video"
+    ],
     "connectStops": false
   },
   "arenal-balsa-adrenaline-12": {
@@ -367,7 +383,9 @@
       "las-mercedes-roof-guide",
       "dota-cedral-ebike-field"
     ],
-    "videos": ["las-mercedes-film"],
+    "videos": [
+      "las-mercedes-film"
+    ],
     "connectStops": false
   },
   "virtudes-guayabo-camp-2": {
