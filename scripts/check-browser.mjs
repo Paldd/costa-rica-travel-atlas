@@ -290,7 +290,8 @@ async function checkViewport(browser, width) {
     const library = page.locator(".post-library");
     const matches = atlas.social.postIndex.filter(item => item.topics.includes("camping"));
     await library.getByText(`Найдено ${matches.length} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();
-    await library.getByRole("checkbox", { name: "Только с карточкой атласа" }).check();
+    const binding = library.getByRole("combobox", { name: "Привязка к атласу" });
+    await binding.selectOption("1");
     await library.getByRole("combobox", { name: "Тема публикации" }).selectOption("trailrun");
     const race = library.locator('a[href*="place/monteverde-moon-expedition-99"]');
     await race.first().waitFor();
@@ -301,7 +302,13 @@ async function checkViewport(browser, width) {
     await page.getByRole("link", { name: "К публикациям" }).click();
     await race.first().waitFor();
     assert.equal(await library.getByRole("combobox", { name: "Тема публикации" }).inputValue(), "trailrun");
-    assert(await library.getByRole("checkbox", { name: "Только с карточкой атласа" }).isChecked());
+    assert.equal(await binding.inputValue(), "1");
+    await open("sources?posts=1&linked=0&text=available");
+    assert.equal(await binding.inputValue(), "0");
+    const unmatched = atlas.social.postIndex.filter(item => item.hasText && item.places.length === 0);
+    await library.getByText(`Найдено ${unmatched.length} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();
+    assert.equal(await library.locator('.post-results a[href*="place/"]').count(), 0);
+    await checkWidth();
     await open("sources?posts=1&text=missing");
     const countMissing = atlas.social.postIndex.filter(item => !item.hasText).length;
     await library.getByText(`Найдено ${countMissing} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();

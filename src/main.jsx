@@ -773,10 +773,12 @@ function PostLibrary({ atlas, params, setQuery }) {
   const place = params.get("place") || "";
   const locationTerm = fold(place.trim());
   const textFilter = ["missing", "available"].find(key => key === params.get("text")) || "";
-  const linked = params.get("linked") === "1";
+  const linked = ["0", "1"].includes(params.get("linked")) ? params.get("linked") : "";
+  const linkedItems = items.filter(item => item.places.length);
+  const linkedCardCount = new Set(linkedItems.flatMap(item => item.places)).size;
   const hasFilters = Boolean(topic || search || network || linked || place || textFilter);
   const filtered = items.filter(item => (!topic || item.topics.includes(topic))
-    && (!linked || item.places.length)
+    && (!linked || Boolean(item.places.length) === (linked === "1"))
     && (!textFilter || item.hasText === (textFilter === "available"))
     && (!locationTerm || descriptions.get(item.url).includes(locationTerm))
     && item.profiles.some(url => (!network || authors.get(url).platform === network)
@@ -791,7 +793,8 @@ function PostLibrary({ atlas, params, setQuery }) {
   }
   return <details className="evidence-list post-library" ref={library} open={params.has("posts") || hasFilters || undefined}>
     <summary>Публикации Instagram и Facebook · {items.length}<ChevronDown size={18} /></summary>
-    <p>Текст есть у {overview.apifyWithText} публикаций из {overview.apifyProfilesWithText} профилей. Темы определены по словам в подписях. Ссылки на карточки с условиями поездки и контактами есть у {items.filter(item => item.places.length).length} из {items.length}.</p>
+    <p>Текст есть у {overview.apifyWithText} публикаций из {overview.apifyProfilesWithText} профилей. Темы определены по словам в подписях. Публикаций с привязкой к атласу — {linkedItems.length} из {items.length}. Связанных карточек — {linkedCardCount}. В их число входят и маршруты, где автор показал одну из остановок.</p>
+    {linked === "0" && <p className="weekend-hint">Здесь собраны посты без привязки к месту или маршруту, в том числе повторные публикации и анонсы без точного адреса.</p>}
     <div className="profile-filters">
       <label className="search-box"><Search size={18} aria-hidden="true" />
         <input aria-label="Автор публикации" type="search" placeholder="Название или адрес профиля"
@@ -815,7 +818,13 @@ function PostLibrary({ atlas, params, setQuery }) {
     <p className="weekend-hint">Поиск места учитывает названия связанных карточек и описания источников.
       {textFilter === "missing" && " По ссылке на сайт автора можно проверить его программы. Содержание поста без подписи не подтверждено."}</p>
     <div className="post-scope">
-      <label><input type="checkbox" checked={linked} onChange={e => change("linked", e.target.checked ? "1" : "")} /> Только с карточкой атласа</label>
+      <div className="profile-platform">
+        <select aria-label="Привязка к атласу" value={linked} onChange={e => change("linked", e.target.value)}>
+          <option value="">Все связи</option>
+          <option value="1">С карточкой ({linkedItems.length})</option>
+          <option value="0">Без карточки ({items.length - linkedItems.length})</option>
+        </select>
+      </div>
       <span role="status">Найдено {filtered.length} из {items.length}</span>
       {hasFilters && <button type="button" onClick={() => {
         setLimit(12);
@@ -825,7 +834,7 @@ function PostLibrary({ atlas, params, setQuery }) {
     <ul className="post-results">
       {filtered.slice(0, limit).map(item => {
         const source = atlas.sources[item.source];
-        const sites = item.hasText ? [] : [...new Set(item.profiles.map(url =>
+        const sites = item.hasText && item.places.length ? [] : [...new Set(item.profiles.map(url =>
           atlas.sources[authors.get(url).publisher?.site]?.url).filter(Boolean))];
         return <li key={item.url}>
           <span>{authors.get(item.profiles[0]).platform} · <time dateTime={item.published}>{checkedOn(item.published)}</time></span>
