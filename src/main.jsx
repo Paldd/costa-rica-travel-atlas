@@ -19,7 +19,7 @@ import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
 import AccessNotice from "./AccessNotice.jsx";
 import RoutePreview from "./RoutePreview.jsx";
 import { downloadFile } from "./downloads.js";
-import { collections, formatLabels, libraryPosts, postCsv, provenance } from "./postLibrary.js";
+import { collections, formatLabels, libraryPosts, matchesAuthor, postCsv, postQuery, provenance } from "./postLibrary.js";
 import "./styles.css";
 
 const PitchTable = lazy(() => import("./PitchTable.jsx"));
@@ -858,7 +858,7 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   }, [isLibrary, directProfile]);
   const term = fold(search.trim());
   const place = params.get("place") || "";
-  const locationTerm = fold(place.trim());
+  const locationTerm = fold(postQuery(place).trim());
   const textFilter = ["missing", "available", "unknown"].find(key => key === params.get("text")) || "";
   const linked = ["0", "1"].includes(params.get("linked")) ? params.get("linked") : "";
   const linkedItems = items.filter(item => item.places.length);
@@ -872,8 +872,7 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
     && (!collection || collections[collection][1](item))
     && (!network || item.platform === network)
     && (!locationTerm || descriptions.get(item.url).includes(locationTerm))
-    && (!term || item.profiles.some(url => directProfile ? directProfile === url
-      : fold(authors.get(url).name + " " + url).includes(term))));
+    && matchesAuthor(item, term, directProfile, authors));
   function change(key, value) {
     const next = new URLSearchParams(params);
     next.set("posts", "1");
@@ -899,8 +898,8 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
         {topics.map(([id, name, count]) => <option key={id} value={id}>{name} ({count})</option>)}
       </select></div>
       <label className="search-box"><MapPin size={18} aria-hidden="true" />
-        <input aria-label="Место или маршрут в публикации" type="search" placeholder="Место или маршрут"
-          value={place} onChange={e => change("place", e.target.value)} /></label>
+        <input aria-label="Место или маршрут в публикации" type="search" placeholder="Место, маршрут или ссылка"
+          value={place} onChange={e => change("place", postQuery(e.target.value))} /></label>
       <div className="profile-platform"><select aria-label="Формат публикации" value={format} onChange={e => change("format", e.target.value)}>
         <option value="">Все форматы</option>
         {Object.entries(formatLabels).map(([id, label]) => <option key={id} value={id}>
@@ -958,6 +957,8 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
             {item.registryPublished && <> · в реестре {checkedOn(item.registryPublished)}</>}
             {item.directChecked && <> · ссылка сверена {checkedOn(item.directChecked)}</>}</span>
           <External href={item.url}>{source?.title || item.profiles.map(url => authors.get(url).name).join(" · ")}</External>
+          {item.externalAuthor && <span><External href={item.externalAuthor.url}>@{item.externalAuthor.handle}</External>
+            {" "}· автор сверен {checkedOn(item.externalAuthor.checked)}</span>}
           {item.coauthorOnly && <span>Совместная публикация</span>}
           {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
           {item.hasText === false && <span>Без доступной подписи</span>}

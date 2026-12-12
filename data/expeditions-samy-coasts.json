@@ -1,0 +1,827 @@
+[
+  {
+    "id": "sierpe-sirena-overnight-2",
+    "kind": "trip",
+    "region": "south",
+    "title": "Из Сьерпе в Сирену · два дня и ночь в Корковадо",
+    "native": "Sierpe Tours · Estación Sirena overnight · Parque Nacional Corcovado",
+    "level": "hard",
+    "days": 2,
+    "activities": [
+      "boat",
+      "forest",
+      "hiking",
+      "wildlife",
+      "multi"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "boat",
+      "transfer"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "sierpe-tours-sirena-overnight",
+      "osa-sirena-sinac",
+      "osa-sirena-adi",
+      "sierpe-tours-pier",
+      "sierpe-tours-faq"
+    ],
+    "summary": "Редкий шанс выйти на тропу у самой станции на рассвете. Переход по воде на общей лодке, пешие выходы с отдельным гидом и ночь в общей спальне в лесу.",
+    "plan": "Заложите ещё ночь в Сьерпе до старта. Программа оставляет два длинных дня для наблюдения за животными. После возвращения удобнее вновь переночевать в посёлке.",
+    "conditions": "Запросите доступные даты станции и список гостей до оплаты. Подтвердите разрешения, кровати, питание и расписание лодки. Встречи с животными и состояние троп меняются.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Ранняя лодка и прибрежный лес",
+        "note": "По программе выезд около 05:00 и высадка около 07:00. С гидом распределите прогулки между завтраком, обедом и ужином. Оставьте силы на утро. Ночёвка в общей спальне станции.",
+        "stops": [
+          "corcovado-sirena"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "osa-sirena-landing",
+          "osa-sirena-station"
+        ],
+        "sources": [
+          "sierpe-tours-sirena-overnight",
+          "osa-sirena-sinac",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Рассвет у станции и возврат в посёлок",
+        "note": "Первый выход с гидом запланирован на 05:00 для ночующих по разрешению. Затем завтрак, вторая прогулка и обед. Лодка по плану в 12:45, прибытие в Сьерпе около 15:00. Согласуйте время посадки на месте.",
+        "stops": [
+          "sierpe-boat"
+        ],
+        "points": [
+          "osa-sirena-station",
+          "osa-sirena-landing",
+          "sierpe-ferry"
+        ],
+        "sources": [
+          "sierpe-tours-sirena-overnight",
+          "sierpe-tours-pier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "samy-costa-rica-two-coasts-15",
+    "kind": "trip",
+    "region": "central",
+    "regions": [
+      "north",
+      "centralpac",
+      "nicoya",
+      "south",
+      "caribbean"
+    ],
+    "title": "Два побережья и облачный лес · 15 дней по маршруту @samyleaves",
+    "native": "@samyleaves · San José · La Fortuna · Monteverde · Santa Teresa · Uvita · Sierpe · Corcovado · Puerto Viejo de Talamanca",
+    "level": "hard",
+    "days": 15,
+    "activities": [
+      "car",
+      "multi",
+      "boat",
+      "thermal",
+      "forest",
+      "wildlife",
+      "hiking",
+      "beach",
+      "surf",
+      "hanging-bridges",
+      "cycling",
+      "ebike",
+      "kayak"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "ig-samyleaves-two-coasts",
+      "drive-osrm-fossgis",
+      "paquera-ferry-live",
+      "sierpe-tours-san-pedrillo",
+      "pedrillo-station-sinac",
+      "arena-blanca-ruta-32",
+      "cahuita-blanca-sinac"
+    ],
+    "summary": "Все семь районов из подборки Samy. Два разных леса, три ночи на пляжах Санта-Тересы, выход в Корковадо из Сьерпе и три ночи у Пуэрто-Вьехо. На двенадцатый день приходится почти 500 км за рулём.",
+    "plan": "Начните в аэропорту SJO. Сначала проведите по два дня у Ареналя и в Монтеверде, смените лес на море и отложите карибскую часть до конца. Финиш в Сан-Хосе. На вылет нужен запас времени.",
+    "conditions": "Сначала проверьте разрешения в Корковадо и оба парома с машиной. Отели и занятия подобраны для примера. Согласуйте число детей, кровати, доступ к бассейну и отмену. При одном водителе закладывайте ещё сутки или выберите семейный вариант с промежуточной ночёвкой.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Прилёт и ночь в Сан-Хосе",
+        "note": "От SJO до района Ла-Урука около 14 км. Получите машину, проверьте документы и заезд на парковку у Barceló. Если прилетели поздно, отложите обзор города. Завтра предстоит первый длинный переезд.",
+        "stops": [
+          "san-jose-barcelo-uruca"
+        ],
+        "points": [
+          "south-water-sjo-airport",
+          "barcelo-city-area"
+        ],
+        "sources": [
+          "barcelo-city-area-osm",
+          "barcelo-uruca-hotel",
+          "south-water-san-jose-sjo-maps"
+        ],
+        "segments": [
+          "samy-drive-arrive"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Сан-Хосе → Ла-Фортуна",
+        "note": "До базы у Ареналя около 143 км. Оставьте на дорогу 3,5–4,5 часа с остановкой. Пример размещения на две ночи — Arenal Manoa. Во второй половине дня отдохните в саду и проверьте режим термальных бассейнов для детей.",
+        "stops": [
+          "arenal-manoa-thermal-lodge"
+        ],
+        "points": [
+          "barcelo-city-area",
+          "arenal-manoa-main-entrance"
+        ],
+        "sources": [
+          "arenal-manoa-thermal-areas",
+          "arenal-manoa-thermal-faq",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-a2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Утро на подвесных мостах Místico",
+        "note": "От базы и обратно около 29 км по дороге. Пешком по лесу 3,2 км и 16 мостов, из них шесть подвесных. Обычно на круг нужно 1,5–2 часа. С гидом и остановками оставьте запас. В грозу следуйте решению парка. Вторая ночь у Ареналя.",
+        "stops": [
+          "arenal-manoa-thermal-lodge",
+          "mistico"
+        ],
+        "points": [
+          "arenal-manoa-main-entrance",
+          "mistico-park-entry"
+        ],
+        "sources": [
+          "mistico-loop-guide",
+          "mistico",
+          "arenal-manoa-thermal-areas"
+        ],
+        "segments": [
+          "samy-drive-bridges"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Вокруг озера в Монтеверде",
+        "note": "Около 107 км через плотину, Нуэво-Ареналь и Тиларан. Сделайте перерыв в посёлке у озера. После дождя уточните покрытие последнего подъёма, закладывайте полдня на весь переезд. База на две ночи — Poco a Poco в Санта-Элене.",
+        "stops": [
+          "poco-a-poco-monteverde-family"
+        ],
+        "points": [
+          "arenal-manoa-main-entrance",
+          "arenal-dam",
+          "nuevo-arenal",
+          "tilaran",
+          "poco-main-building"
+        ],
+        "sources": [
+          "poco-family-faq",
+          "drive-osrm-fossgis",
+          "osm-cr-points"
+        ],
+        "segments": [
+          "samy-drive-a4"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Облачный лес общины Санта-Элена",
+        "note": "До заповедника и обратно 13 км на машине. В лесу выберите одну тропу. Для короткого выхода подойдёт Mundo Joven, для наблюдения за птицами — Encantado. Все 12 км относятся к сети троп. Возьмите непромокаемый слой, после прогулки просушите обувь. Вторая ночь в Санта-Элене.",
+        "stops": [
+          "poco-a-poco-monteverde-family",
+          "santa-elena-reserve-local"
+        ],
+        "points": [
+          "poco-main-building",
+          "st-elena-reserva"
+        ],
+        "sources": [
+          "santa-elena-community-trails",
+          "santa-elena-community-tickets-2026",
+          "poco-family-faq"
+        ],
+        "segments": [
+          "samy-drive-forest"
+        ]
+      },
+      {
+        "day": 6,
+        "title": "На пароме через залив Никоя",
+        "note": "До Пунтаренаса 69 км из Монтеверде, оставьте около трёх часов. Ориентир — рейс на 12:00 с запасом на регистрацию. От Пакеры до Санта-Тересы ещё 48 км. Оставьте день только под дорогу. Пример базы на три ночи — Nantipa.",
+        "stops": [
+          "santa-teresa-nantipa-nanku"
+        ],
+        "points": [
+          "poco-main-building",
+          "puntarenas-terminal-point",
+          "paquera-port-point",
+          "nantipa-main-building"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact",
+          "nantipa-nanku-details",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-a6",
+          "paquera-weekend-ferry",
+          "samy-drive-coast"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Санта-Тереса · первый урок на волне",
+        "note": "Свяжитесь с Santa Teresa Riders накануне. Полуторачасовой урок на сайте стоит $80 в группе или $100 индивидуально. Уточните условия для детей, размер доски и место на Плайя-Кармен по волнам. Сильный прибой — повод перенести занятие на завтра. Ночёвка там же.",
+        "stops": [
+          "santa-teresa-nantipa-nanku",
+          "santa-teresa-riders-surf-atv"
+        ],
+        "points": [
+          "nantipa-main-building",
+          "nalu-carmen-area"
+        ],
+        "sources": [
+          "riders-santa-teresa-lesson",
+          "costa-rica-surf-carmen",
+          "nantipa-nanku-details"
+        ],
+        "segments": []
+      },
+      {
+        "day": 8,
+        "title": "Свободный день у Тихого океана",
+        "note": "Оставьте утро для перенесённого урока или прогулки по берегу. Взрослые могут взять Bimba до Кармен. Возраст от 18 лет, нужен шлем, маршрут идёт в потоке машин. С детьми выберите прогулку у отеля. Заправьтесь и проверьте обратный паром. Третья ночь в Санта-Тересе.",
+        "stops": [
+          "santa-teresa-nantipa-nanku",
+          "santa-teresa-carmen-ebike"
+        ],
+        "points": [
+          "nantipa-main-building",
+          "bimba-somos-santa-teresa",
+          "bimba-guapa-carmen"
+        ],
+        "sources": [
+          "bimba-es-terms",
+          "bimba-santa-teresa-ebike",
+          "bimba-station-list",
+          "paquera-ferry-live"
+        ],
+        "segments": []
+      },
+      {
+        "day": 9,
+        "title": "Обратный паром и переезд в Увиту",
+        "note": "С рассветом выезжайте в сторону Пакеры. До порта 47 км, ориентир — паром на 09:00 при подтверждённой регистрации. После Пунтаренаса ещё 199 км вдоль Тихого океана. Запланируйте обед и перерывы. Вечер без экскурсий. Ночлег в El Tecal на одну ночь.",
+        "stops": [
+          "uvita-el-tecal-family-base"
+        ],
+        "points": [
+          "nantipa-main-building",
+          "paquera-port-point",
+          "puntarenas-terminal-point",
+          "uvita-el-tecal-entry"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "uvita-el-tecal-hotel",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-back",
+          "nicoya-5-paquera-ferry",
+          "samy-drive-uvita"
+        ]
+      },
+      {
+        "day": 10,
+        "title": "В Сьерпе накануне лодки",
+        "note": "При подходящем отливе зайдите в сектор Uvita. Если коса уже скрывается, ограничьтесь прогулкой по открытому берегу. От El Tecal до Сьерпе 57 км. Пример ночлега на две ночи — Oleaje Sereno. Получите точку частного причала и подтвердите список пассажиров до вечера.",
+        "stops": [
+          "marino-ballena",
+          "sierpe-boat"
+        ],
+        "points": [
+          "uvita-el-tecal-entry",
+          "marino-uvita-gate",
+          "sierpe-ferry"
+        ],
+        "sources": [
+          "sierpe-tours-pier",
+          "sierpe-oleaje-booking",
+          "sierpe-stay-options",
+          "marino"
+        ],
+        "segments": [
+          "samy-drive-sierpe"
+        ]
+      },
+      {
+        "day": 11,
+        "title": "Корковадо · из Сьерпе в Сан-Педрильо",
+        "note": "Сбор по указанию гида, выход около 06:30. Программа на 8–9 часов с морским переходом, пешей частью и обедом. Не планируйте купание. Для младших детей вместо похода выберите трёхчасовую прогулку по реке. После возвращения вторая ночь в Сьерпе.",
+        "stops": [
+          "sierpe-pedrillo-river-hike",
+          "sierpe-boat"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "osa-pedrillo-landing"
+        ],
+        "sources": [
+          "sierpe-tours-san-pedrillo",
+          "sierpe-tours-faq",
+          "pedrillo-station-sinac",
+          "sierpe-tours-river-safari"
+        ],
+        "segments": []
+      },
+      {
+        "day": 12,
+        "title": "Самый длинный день · Сьерпе → Коклес",
+        "note": "Почти 500 км через Карару, Сан-Хосе и Лимон. На карте две части по 279 и 220 км, вместе около 8 ч 23 мин без пробок и пауз. Рассчитывайте на 10–12 часов или больше. Нужны ранний старт и смена водителя. При задержке ночуйте в столице и добавьте день. В конце переезда — три ночи у Пуэрто-Вьехо.",
+        "stops": [
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "carara-reception",
+          "barcelo-city-area",
+          "cocles-cariblue-road",
+          "cocles-cariblue-reception"
+        ],
+        "sources": [
+          "drive-osrm-fossgis",
+          "arena-blanca-ruta-32",
+          "publisher-cariblue-com"
+        ],
+        "segments": [
+          "samy-drive-central",
+          "samy-drive-b11"
+        ]
+      },
+      {
+        "day": 13,
+        "title": "Кауита · прогулка между лесом и морем",
+        "note": "На машине около 38 км туда и обратно. Вход Kelly Creek со стороны посёлка с 08:00, для добровольного взноса возьмите наличные. Пройдите посильную часть тропы и развернитесь с запасом до закрытия в 16:00. Вторую половину дня оставьте на отдых в Коклесе. Вторая ночь у Пуэрто-Вьехо.",
+        "stops": [
+          "cocles-cariblue-family",
+          "cahuita-trail"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "cocles-cariblue-road",
+          "cahuita-kelly"
+        ],
+        "sources": [
+          "cahuita-blanca-sinac",
+          "cahuita-current-entry",
+          "publisher-cariblue-com"
+        ],
+        "segments": [
+          "samy-drive-cahuita"
+        ]
+      },
+      {
+        "day": 14,
+        "title": "Коклес и Пунта-Ува · кофе и каяк",
+        "note": "После кофе в Caribeans можно проехать около 7,6 км в одну сторону по дороге 256. Для детей проще договориться о трансфере до Пунта-Ува и обратно. У гида уточните уровень воды, жилеты и спуск к ручью. Если выход отменят, останьтесь на берегу или в отеле. Последняя ночь в Коклесе.",
+        "stops": [
+          "cocles-cariblue-family",
+          "cocles-punta-uva-bike-kayak",
+          "cocles"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "caribeans-cocles-cafe",
+          "punta-uva-shore-area",
+          "cocles-beach"
+        ],
+        "sources": [
+          "aguas-claras-cocles-punta-uva",
+          "publisher-cariblue-com",
+          "caribeans-cacao-contact"
+        ],
+        "segments": []
+      },
+      {
+        "day": 15,
+        "title": "Возвращение в Сан-Хосе",
+        "note": "Выезжайте утром. До Ла-Уруки около 221 км. Дорога до аэропорта в этот день в трек не входит. На трассе 32 возможны ограничения и туман. Оставьте день на возвращение, без стыковки с международным рейсом. Этот день без новой ночёвки.",
+        "stops": [
+          "cocles-cariblue-family",
+          "san-jose-barcelo-uruca"
+        ],
+        "points": [
+          "cocles-cariblue-road",
+          "barcelo-city-area"
+        ],
+        "sources": [
+          "arena-blanca-ruta-32",
+          "drive-osrm-fossgis",
+          "publisher-cariblue-com"
+        ],
+        "segments": [
+          "samy-drive-a15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-samy-family-coasts-14",
+    "kind": "trip",
+    "region": "central",
+    "regions": [
+      "north",
+      "centralpac",
+      "nicoya",
+      "south",
+      "caribbean"
+    ],
+    "title": "Два побережья из Линдоры · 14 дней с детьми и паузой в Сан-Хосе",
+    "native": "@samyleaves · Lindora · La Fortuna · Santa Teresa · Uvita · Sierpe · Corcovado · Puerto Viejo de Talamanca",
+    "level": "moderate",
+    "days": 14,
+    "activities": [
+      "car",
+      "multi",
+      "boat",
+      "thermal",
+      "forest",
+      "wildlife",
+      "hiking",
+      "beach",
+      "surf",
+      "hanging-bridges",
+      "cycling",
+      "ebike",
+      "kayak"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "ig-samyleaves-two-coasts",
+      "drive-osrm-fossgis",
+      "paquera-ferry-live",
+      "sierpe-tours-san-pedrillo",
+      "pedrillo-station-sinac",
+      "arena-blanca-ruta-32",
+      "cahuita-blanca-sinac"
+    ],
+    "summary": "Семейная поездка на 13 ночей. После Ареналя сразу к сёрфу Санта-Тересы. Две ночи в Увите и две в Сьерпе дают время на отлив и лодку без спешки. Дорога с Тихого океана на Карибы разделена ночёвкой в столице.",
+    "plan": "Из Линдоры к термам Ареналя и на паром в Пакеру. После Сьерпе остановка в Сан-Хосе даёт семье время отдохнуть перед дорогой в Коклес. Финиш в Линдоре.",
+    "conditions": "Сначала проверьте разрешения в Корковадо и оба парома с машиной. Отели и занятия подобраны для примера. Согласуйте число детей, кровати, доступ к бассейну и отмену. Если дети не готовы к нескольким часам пешком и долгому морскому переходу, выберите речную прогулку. Прокат Bimba доступен только взрослым.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → Ла-Фортуна",
+        "note": "До базы у Ареналя около 139 км. Оставьте на дорогу 3,5–4,5 часа с остановкой. Пример размещения на две ночи — Arenal Manoa. Во второй половине дня отдохните в саду и проверьте режим термальных бассейнов для детей.",
+        "stops": [
+          "arenal-manoa-thermal-lodge"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-manoa-main-entrance"
+        ],
+        "sources": [
+          "arenal-manoa-thermal-areas",
+          "arenal-manoa-thermal-faq",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-b1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на подвесных мостах Místico",
+        "note": "От базы и обратно около 29 км по дороге. Пешком по лесу 3,2 км и 16 мостов, из них шесть подвесных. Обычно на круг нужно 1,5–2 часа. С гидом и остановками оставьте запас. В грозу следуйте решению парка. Вторая ночь у Ареналя.",
+        "stops": [
+          "arenal-manoa-thermal-lodge",
+          "mistico"
+        ],
+        "points": [
+          "arenal-manoa-main-entrance",
+          "mistico-park-entry"
+        ],
+        "sources": [
+          "mistico-loop-guide",
+          "mistico",
+          "arenal-manoa-thermal-areas"
+        ],
+        "segments": [
+          "samy-drive-bridges"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "На пароме через залив Никоя",
+        "note": "До Пунтаренаса 136 км из Ла-Фортуны, выезжайте с рассветом и отведите 4–5 часов. Ориентир — рейс на 12:00 с запасом на регистрацию. От Пакеры до Санта-Тересы ещё 48 км. Оставьте день только под дорогу. Пример базы на три ночи — Nantipa.",
+        "stops": [
+          "santa-teresa-nantipa-nanku"
+        ],
+        "points": [
+          "arenal-manoa-main-entrance",
+          "puntarenas-terminal-point",
+          "paquera-port-point",
+          "nantipa-main-building"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact",
+          "nantipa-nanku-details",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-b3",
+          "paquera-weekend-ferry",
+          "samy-drive-coast"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Санта-Тереса · первый урок на волне",
+        "note": "Свяжитесь с Santa Teresa Riders накануне. Полуторачасовой урок на сайте стоит $80 в группе или $100 индивидуально. Уточните условия для детей, размер доски и место на Плайя-Кармен по волнам. Сильный прибой — повод перенести занятие на завтра. Ночёвка там же.",
+        "stops": [
+          "santa-teresa-nantipa-nanku",
+          "santa-teresa-riders-surf-atv"
+        ],
+        "points": [
+          "nantipa-main-building",
+          "nalu-carmen-area"
+        ],
+        "sources": [
+          "riders-santa-teresa-lesson",
+          "costa-rica-surf-carmen",
+          "nantipa-nanku-details"
+        ],
+        "segments": []
+      },
+      {
+        "day": 5,
+        "title": "Свободный день у Тихого океана",
+        "note": "Оставьте утро для перенесённого урока или прогулки по берегу. Взрослые могут взять Bimba до Кармен. Возраст от 18 лет, нужен шлем, маршрут идёт в потоке машин. С детьми выберите прогулку у отеля. Заправьтесь и проверьте обратный паром. Третья ночь в Санта-Тересе.",
+        "stops": [
+          "santa-teresa-nantipa-nanku",
+          "santa-teresa-carmen-ebike"
+        ],
+        "points": [
+          "nantipa-main-building",
+          "bimba-somos-santa-teresa",
+          "bimba-guapa-carmen"
+        ],
+        "sources": [
+          "bimba-es-terms",
+          "bimba-santa-teresa-ebike",
+          "bimba-station-list",
+          "paquera-ferry-live"
+        ],
+        "segments": []
+      },
+      {
+        "day": 6,
+        "title": "Обратный паром и переезд в Увиту",
+        "note": "С рассветом выезжайте в сторону Пакеры. До порта 47 км, ориентир — паром на 09:00 при подтверждённой регистрации. После Пунтаренаса ещё 199 км вдоль Тихого океана. Запланируйте обед и перерывы. Вечер без экскурсий. Ночлег в El Tecal на две ночи.",
+        "stops": [
+          "uvita-el-tecal-family-base"
+        ],
+        "points": [
+          "nantipa-main-building",
+          "paquera-port-point",
+          "puntarenas-terminal-point",
+          "uvita-el-tecal-entry"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "uvita-el-tecal-hotel",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-back",
+          "nicoya-5-paquera-ferry",
+          "samy-drive-uvita"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Увита · отлив или сёрфинг в Чамане",
+        "note": "Сверьте отлив и обстановку у рейнджера. Если есть запас времени на обратную дорогу, идите к косе от входа Uvita. Вместо прогулки можно по состоянию воды выбрать урок с Uvita 360 в секторе Colonia. На берегу пригодится защита от солнца. Вторая ночь в Увите.",
+        "stops": [
+          "uvita-el-tecal-family-base",
+          "marino-ballena",
+          "uvita-colonia-surf"
+        ],
+        "points": [
+          "uvita-el-tecal-entry",
+          "marino-uvita-gate",
+          "colonia-chaman-approach"
+        ],
+        "sources": [
+          "marino",
+          "uvita360-chaman-lesson",
+          "uvita-el-tecal-hotel"
+        ],
+        "segments": []
+      },
+      {
+        "day": 8,
+        "title": "В Сьерпе накануне лодки",
+        "note": "Утром спокойно позавтракайте и соберите сухие вещи. От El Tecal до Сьерпе 57 км. Пример ночлега на две ночи — Oleaje Sereno. Получите точку частного причала и подтвердите список пассажиров до вечера.",
+        "stops": [
+          "sierpe-boat"
+        ],
+        "points": [
+          "uvita-el-tecal-entry",
+          "sierpe-ferry"
+        ],
+        "sources": [
+          "sierpe-tours-pier",
+          "sierpe-oleaje-booking",
+          "sierpe-stay-options",
+          "marino"
+        ],
+        "segments": [
+          "samy-drive-sierpe"
+        ]
+      },
+      {
+        "day": 9,
+        "title": "Корковадо · из Сьерпе в Сан-Педрильо",
+        "note": "Сбор по указанию гида, выход около 06:30. Программа на 8–9 часов с морским переходом, пешей частью и обедом. Не планируйте купание. Для младших детей вместо похода выберите трёхчасовую прогулку по реке. После возвращения вторая ночь в Сьерпе.",
+        "stops": [
+          "sierpe-pedrillo-river-hike",
+          "sierpe-boat"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "osa-pedrillo-landing"
+        ],
+        "sources": [
+          "sierpe-tours-san-pedrillo",
+          "sierpe-tours-faq",
+          "pedrillo-station-sinac",
+          "sierpe-tours-river-safari"
+        ],
+        "segments": []
+      },
+      {
+        "day": 10,
+        "title": "Сьерпе → Сан-Хосе · ночёвка между побережьями",
+        "note": "По шоссе 34 мимо Карары и далее к столице около 279 км. С перерывами отведите 6–7 часов. В районе Ла-Урука остановитесь на одну ночь. Уточните обстановку на трассе 32 на следующее утро. Если ночуете дома, смените конечную точку заранее.",
+        "stops": [
+          "san-jose-barcelo-uruca"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "carara-reception",
+          "barcelo-city-area"
+        ],
+        "sources": [
+          "barcelo-city-area-osm",
+          "drive-osrm-fossgis",
+          "arena-blanca-ruta-32"
+        ],
+        "segments": [
+          "samy-drive-central"
+        ]
+      },
+      {
+        "day": 11,
+        "title": "Сан-Хосе → Пуэрто-Вьехо-де-Таламанка",
+        "note": "На восток через Сурки и Лимон, затем вдоль берега. До поворота на Коклес примерно 220 км. Оставьте с остановками 5–6 часов, при закрытии трассы пересмотрите план. Три ночи в районе Пуэрто-Вьехо, пример базы — Cariblue. Вечером прогулка рядом с отелем.",
+        "stops": [
+          "cocles-cariblue-family",
+          "cocles"
+        ],
+        "points": [
+          "barcelo-city-area",
+          "cocles-cariblue-road",
+          "cocles-cariblue-reception",
+          "cocles-beach"
+        ],
+        "sources": [
+          "arena-blanca-ruta-32",
+          "publisher-cariblue-com",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "samy-drive-b11"
+        ]
+      },
+      {
+        "day": 12,
+        "title": "Кауита · прогулка между лесом и морем",
+        "note": "На машине около 38 км туда и обратно. Вход Kelly Creek со стороны посёлка с 08:00, для добровольного взноса возьмите наличные. Пройдите посильную часть тропы и развернитесь с запасом до закрытия в 16:00. Вторую половину дня оставьте на отдых в Коклесе. Вторая ночь у Пуэрто-Вьехо.",
+        "stops": [
+          "cocles-cariblue-family",
+          "cahuita-trail"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "cocles-cariblue-road",
+          "cahuita-kelly"
+        ],
+        "sources": [
+          "cahuita-blanca-sinac",
+          "cahuita-current-entry",
+          "publisher-cariblue-com"
+        ],
+        "segments": [
+          "samy-drive-cahuita"
+        ]
+      },
+      {
+        "day": 13,
+        "title": "Коклес и Пунта-Ува · кофе и каяк",
+        "note": "После кофе в Caribeans можно проехать около 7,6 км в одну сторону по дороге 256. Для детей проще договориться о трансфере до Пунта-Ува и обратно. У гида уточните уровень воды, жилеты и спуск к ручью. Если выход отменят, останьтесь на берегу или в отеле. Последняя ночь в Коклесе.",
+        "stops": [
+          "cocles-cariblue-family",
+          "cocles-punta-uva-bike-kayak",
+          "cocles"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "caribeans-cocles-cafe",
+          "punta-uva-shore-area",
+          "cocles-beach"
+        ],
+        "sources": [
+          "aguas-claras-cocles-punta-uva",
+          "publisher-cariblue-com",
+          "caribeans-cacao-contact"
+        ],
+        "segments": []
+      },
+      {
+        "day": 14,
+        "title": "Возвращение в Линдору",
+        "note": "Выезжайте утром. До Линдоры около 232 км. На трассе 32 возможны ограничения и туман. Оставьте день на возвращение, без стыковки с международным рейсом. Этот день без новой ночёвки.",
+        "stops": [
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "cocles-cariblue-road",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arena-blanca-ruta-32",
+          "drive-osrm-fossgis",
+          "publisher-cariblue-com"
+        ],
+        "segments": [
+          "samy-drive-b14"
+        ]
+      }
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-import { postTopics } from "./catalog.js";
+import { fold, postTopics } from "./catalog.js";
 import { encodeCsv } from "./csv.js";
 
 export const formatLabels = { video: "Видео", photo: "Фото", carousel: "Карусель", post: "Формат не указан" };
@@ -7,10 +7,27 @@ export const collections = {
   apify: ["Выборка Apify", post => post.hasText !== null],
   direct: ["Ссылки из профилей", post => Boolean(post.directChecked)],
   extra: ["Вне Apify", post => post.hasText === null],
-  external: ["Автор не привязан", post => !post.profiles.length],
+  external: ["Вне рейтинга авторов", post => !post.profiles.length],
 };
 
+// Shared links may carry tracking parameters or an optional Instagram username.
+// A shortcode identifies the post even if the library has a different permalink.
+export function postQuery(value) {
+  const trimmed = value.trim();
+  const match = trimmed.match(/^https?:\/\/(?:(?:www|m)\.)?instagram\.com\/(?:[\w.]+\/)?(?:p|reels?|tv)\/([\w-]{7,16})\/?(?:[?#].*)?$/i);
+  return match ? match[1] : value;
+}
+
+export function matchesAuthor(item, term, directProfile, authors) {
+  if (!term) return true;
+  if (directProfile) return item.profiles.includes(directProfile);
+  const external = item.externalAuthor;
+  if (external && fold(`@${external.handle} ${external.url}`).includes(term)) return true;
+  return item.profiles.some(url => fold(authors.get(url).name + " " + url).includes(term));
+}
+
 export function provenance(post) {
+  if (post.externalAuthor) return "Подпись в Instagram · автор вне рейтинга";
   if (post.hasText === null) return post.directChecked ? "Ссылка из профиля" : "Автор не привязан к рейтингу";
   return post.directChecked ? "Apify и ссылка из профиля" : "Apify";
 }
@@ -26,7 +43,7 @@ export function postCsv(posts, atlas, baseUrl) {
   return encodeCsv([
     "Соцсеть", "Публикация", "Источник", "Автор из рейтинга", "Профили", "Дата публикации",
     "Другая дата в реестре", "Прямая ссылка проверена", "Формат", "Подпись в Apify",
-    "Темы", "По чему найдены темы", "Название", "Описание источника", "Места и маршруты", "Карточки",
+    "Темы", "По чему найдены темы", "Название", "Описание источника", "Места и маршруты", "Карточки", "Автор вне рейтинга", "Автор сверен",
   ], posts.map(post => {
     const source = atlas.sources[post.source];
     return [
@@ -37,6 +54,7 @@ export function postCsv(posts, atlas, baseUrl) {
       post.topics.length ? post.hasText === null ? "Описание источника" : "Подпись" : "",
       source?.title, source?.scope, post.places.map(id => places.get(id)).join(" | "),
       post.places.map(id => new URL("#place/" + id, baseUrl).href).join(" | "),
+      post.externalAuthor?.url, post.externalAuthor?.checked,
     ];
   }));
 }

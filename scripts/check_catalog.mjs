@@ -1,4 +1,4 @@
-import { collections, libraryPosts, postCsv } from "../src/postLibrary.js";
+import { collections, libraryPosts, matchesAuthor, postCsv, postQuery } from "../src/postLibrary.js";
 import { pitchCsv, pitchRows } from "../src/pitchTable.js";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -881,6 +881,40 @@ const publicationKey = (platform, url) => {
 const confirmedPostKeys = new Set(atlas.social.profiles.flatMap(row =>
   (row.postLinks || []).map(link => publicationKey(row.platform, atlas.sources[link.source].url))));
 const joinedPosts = libraryPosts(atlas.social);
+{
+  const samy = joinedPosts.find(post => post.source === "ig-samyleaves-two-coasts");
+  const submitted = "https://www.instagram.com/reel/Dg2FkCoMGdm/?utm_source=test";
+  assert.equal(postQuery(submitted), "Dg2FkCoMGdm");
+  assert.equal(postQuery("https://instagram.com/samyleaves/p/Dg2FkCoMGdm/"), postQuery(submitted));
+  assert.equal(postQuery("playa "), "playa ");
+  assert(samy.url.includes(postQuery(submitted)) && samy.hasText === null && !samy.directChecked);
+  assert.equal(samy.profiles.length, 0);
+  assert(matchesAuthor(samy, "@samyleaves", "", new Map()));
+  assert(!matchesAuthor(samy, "samyleaves", "https://www.instagram.com/example/", new Map()));
+  assert(postCsv([samy], atlas, "https://example.org/atlas/").includes(samy.externalAuthor.url));
+  const family = "lindora-samy-family-coasts-14";
+  const full = "samy-costa-rica-two-coasts-15";
+  assert.deepEqual(samy.places, [family, full]);
+  assert.equal(find({ q: "samyleaves", region: "caribbean" }, "expeditions").length, 2);
+  for (const [id, count, marks, day, roadCount] of [[family, 14, 22, 9, 11], [full, 15, 26, 11, 14]]) {
+    const trip = byId.get(id);
+    const route = atlas.lines[trip.dossier.line];
+    assert.equal(trip.stages.length, count);
+    assert.equal(trip.dossier.stops.length, marks);
+    assert.deepEqual(trip.stages.flatMap(s => s.segments), route.stages);
+    const boat = trip.stages[day - 1];
+    assert.deepEqual(boat.points, ["sierpe-ferry", "osa-pedrillo-landing"]);
+    assert.equal(boat.segments.length, 0);
+    assert.equal(route.stages.filter(k => atlas.lines[k].water).length, 2);
+    const road = route.stages.filter(k => !atlas.lines[k].water);
+    assert.equal(road.length, roadCount);
+    assert(road.every(k => atlas.lines[k].coords.every(([lat, lon]) => lat >= 8.79 && lon <= -82.72)));
+    assert.equal(trip.stages[day].segments.length, id === full ? 2 : 1);
+    const xml = createGpx(trip.title, [{ title: trip.title, line: route, stops: trip.dossier.stops }], atlas);
+    assert.equal((xml.match(/<trkseg>/g) || []).length, roadCount);
+    assert.equal((xml.match(/<wpt /g) || []).length, marks);
+  }
+}
 const allPostKeys = new Set(joinedPosts.map(post => publicationKey(post.platform, post.url)));
 assert.equal(joinedPosts.length, allPostKeys.size);
 assert.deepEqual(new Set(joinedPosts.filter(collections.direct[1]).map(post => publicationKey(post.platform, post.url))), confirmedPostKeys);

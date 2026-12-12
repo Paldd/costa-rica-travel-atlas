@@ -5,7 +5,7 @@ import { createOsmMap, routePathStyle } from "./osmMap.js";
 import { downloadGpx, openMapLines } from "./gpx.js";
 import ActivityIcon from "./ActivityIcon.jsx";
 import { SupplyList, SupplySwitch } from "./RoadSupplies.jsx";
-import { roadPlan, serviceLabel, serviceDistance } from "./roadServices.js";
+import { roadPlan, serviceLabel, serviceDistance, stageLine } from "./roadServices.js";
 
 const mapUrl = ([lat, lon]) => `https://www.google.com/maps/search/?api=1&query=${lat},${lon}`;
 const osmPointUrl = ([lat, lon]) => `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=16/${lat}/${lon}`;
@@ -18,24 +18,33 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
   const [showSupplies, setShowSupplies] = useState(false);
   const [selected, setSelected] = useState(null);
   const [stageId, setStageId] = useState("");
-  const stages = useMemo(() => {
-    if (line) return (line.stages || []).map(id => ({ id, ...lines[id] }));
-    return (record.stages || []).filter(stage => stage.points?.length).map(stage => ({
+  const stages = useMemo(() => (line?.stages || []).map(id => ({ id, ...lines[id] })), [line, lines]);
+  // Mixed trips have rest days and days with more than one road or ferry.
+  // A day without a road must export only its own waypoints.
+  const days = useMemo(() => {
+    const itinerary = record.stages || [];
+    if (line && (!line.stages || !itinerary.some(stage => stage.segments?.length)
+      || itinerary.every(stage => stage.segments?.length === 1))) return [];
+    return itinerary.filter(stage => stage.points?.length).map(stage => ({
       id: `day-${stage.day}`,
       title: `День ${stage.day} · ${stage.title}`,
       points: stage.points,
+      segments: stage.segments || [],
+      route: stageLine(stage, line, lines, false),
+      note: stage.note,
       stageSource: stage.sources?.[0],
     }));
-  }, [line, lines, record.stages]);
-  const activeStage = stages.find(stage => stage.id === stageId);
+  }, [record.stages, line, lines]);
+  const findStage = id => days.find(day => day.id === id) || stages.find(stage => stage.id === id);
+  const activeStage = findStage(stageId);
   const numberedStops = stops.map((stop, index) => ({ stop, index }));
   const stopsForStage = stage => stage
     ? stage.points.flatMap(point => numberedStops.filter(({ stop }) => stop.point === point))
     : numberedStops;
   const visibleStops = stopsForStage(activeStage);
-  const lineSource = sources[activeStage?.source || line?.source];
+  const exportLine = activeStage ? (activeStage.segments ? activeStage.route : activeStage) : line;
+  const lineSource = sources[exportLine?.source];
   const stageSource = sources[activeStage?.stageSource];
-  const exportLine = activeStage?.coords ? activeStage : line;
   const supplies = useMemo(() => roadPlan(exportLine, lines), [exportLine, lines]);
   const exportTitle = activeStage?.title || record.title;
   const hasTracks = openMapLines(exportLine, lines, sources).length > 0;
@@ -139,18 +148,19 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
     setSelected(null);
     const view = mapView.current;
     if (!view) return;
-    const stage = stages.find(item => item.id === id);
+    const stage = findStage(id);
     view.map.closePopup();
     const dayStops = stopsForStage(stage);
     const bounds = stage ? L.latLngBounds(dayStops.map(({ stop }) => stop.coords)) : view.bounds;
     for (const path of view.paths) {
-      path.layer.setStyle({ opacity: !id || path.id === id ? 1 : line?.alternatives ? 0 : 0.28 });
-      if (id && path.id === id) {
+      const onRoute = path.id === id || stage?.segments?.includes(path.id);
+      path.layer.setStyle({ opacity: !id || onRoute ? 1 : line?.alternatives || stage?.segments ? 0 : 0.28 });
+      if (id && onRoute) {
         path.layer.bringToFront();
         bounds.extend(path.layer.getBounds());
       }
     }
-    if (!line || line.network || line.alternatives) {
+    if (days.length || !line || line.network || line.alternatives) {
       const dayMarkers = new Set(dayStops.map(({ index }) => markers.current[index]));
       for (const marker of new Set(markers.current)) {
         if (dayMarkers.has(marker)) marker.addTo(view.map);
@@ -170,11 +180,16 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
             accessNote: record.dossier.accessNotice?.title }], { lines, sources });
       }}><Download size={16} aria-hidden="true" /> {hasTracks ? "Скачать GPX" : "Скачать точки GPX"}</button>
     </div>
-    {stages.length > 0 && <div className="route-map-stage">
+    {(stages.length > 0 || days.length > 0) && <div className="route-map-stage">
       <label>{line?.alternatives ? "Вариант на карте" : "Участок на карте"}
         <select value={stageId} onChange={event => focusStage(event.target.value)}>
           <option value="">{line?.alternatives ? "Все варианты" : line?.network ? "Все участки" : "Весь маршрут"}</option>
-          {stages.map(stage => <option key={stage.id} value={stage.id}>{stage.title}</option>)}
+          {days.length > 0 && <optgroup label="По дням">
+            {days.map(day => <option key={day.id} value={day.id}>{day.title}</option>)}
+          </optgroup>}
+          {stages.length > 0 && <optgroup label="По участкам">
+            {stages.map(stage => <option key={stage.id} value={stage.id}>{stage.title}</option>)}
+          </optgroup>}
         </select>
       </label>
       {stageSource && <a href={stageSource.url} target="_blank" rel="noopener noreferrer">{line?.network ? "О тропах" : line?.alternatives ? "О варианте" : "Описание этапа"} ↗</a>}
@@ -202,7 +217,8 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
     </div>
     {showSupplies && Boolean(supplies?.items.length) && <SupplyList plan={supplies} sources={sources} focus={showSupply} />}
     <div className="route-map-links">
-      {line ? <span>{activeStage?.note || line.note} <a href={lineSource.url} target="_blank" rel="noopener noreferrer">
+      {activeStage?.segments && !exportLine ? <span>{activeStage.note} В GPX только точки этого дня.</span>
+        : line ? <span>{activeStage?.note || line.note} <a href={lineSource.url} target="_blank" rel="noopener noreferrer">
         {line.source === "osm-cr-points" ? "Данные маршрута © OpenStreetMap" : lineSource.title} ↗
       </a></span>
         : stops.length > 1 && connectStops && <span>Пунктир показывает порядок остановок.{record.dossier?.trackKind && " По ссылке открывается трек или схема у источника."}</span>}

@@ -228,6 +228,19 @@ def link_direct_posts(social, sources, source_keys, cards):
             if not key or key in direct:
                 raise ValueError(f"Invalid or duplicate permalink in {post['source']}")
             direct[key] = profile["url"], post
+    # A verified byline on a submitted Reel does not add a profile to the ranking
+    # or turn the permalink into an Apify observation.
+    credits = {}
+    ranked = {p["url"].rstrip("/").casefold() for p in social["profiles"]}
+    for row in read_table(DATA / "external-post-authors.tsv", ("source", "handle", "checked")):
+        key = apify_key(sources[row["source"]]["url"])
+        handle = row["handle"]
+        profile = f"https://www.instagram.com/{handle}/"
+        if (not key or key[0] != "Instagram" or key in sample or key in direct or key in credits
+                or not re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.]{0,29}", handle)
+                or profile.rstrip("/").casefold() in ranked or source_keys.get(key) != row["source"]):
+            raise ValueError(f"Check external Instagram author for {row['source']}")
+        credits[key] = dict(handle=handle, url=profile, checked=date.fromisoformat(row["checked"]).isoformat())
     extra = []
     for key in sorted(source_keys):
         author, post = direct.get(key, (None, {}))
@@ -251,6 +264,8 @@ def link_direct_posts(social, sources, source_keys, cards):
                 "format": "video" if video else "post", "places": sorted(cards.get(key, [])),
                 "topics": [k for k, pattern in SOURCE_TOPICS.items() if re.search(pattern, description, re.I)],
             }
+            if key in credits:
+                item["externalAuthor"] = credits[key]
             extra.append(item)
         if author:
             item["directChecked"] = post["checked"]
