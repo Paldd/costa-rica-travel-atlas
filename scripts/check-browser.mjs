@@ -666,7 +666,7 @@ async function checkViewport(browser, width) {
     const nearbyTents = page.locator(".trip-camping");
     await nearbyTents.locator("summary").click();
     await nearbyTents.getByLabel("День поездки", { exact: true }).selectOption("2");
-    await nearbyTents.getByLabel("От лагеря до остановки").selectOption("15");
+    await nearbyTents.getByLabel("От лагеря до остановки").selectOption("30");
     await nearbyTents.getByLabel("Гостей в лагере").fill("4");
     await nearbyTents.locator('a[href*="place/arenal-azucar-view-fire"]').waitFor({ timeout: 8000 });
     const tripCsv = await exportText(nearbyTents.getByRole("button", { name: /Скачать кемпинги/ }));

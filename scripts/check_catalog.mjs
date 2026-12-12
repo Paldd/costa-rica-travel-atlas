@@ -471,9 +471,15 @@ const byId = new Map(records.map(row => [row.id, row]));
   const roofRows = select("campSleep=roof");
   assert(roofRows.every(row => ["host", "guide"].includes(row.pitch.roofEvidence?.kind)));
   assert(roofRows.some(row => row.days.includes(4) && row.camp.id === "malpais-mar-azul-beach-camp"));
-  const short = select("campSleep=roof&campDay=2&campMinutes=15&campGuests=4");
-  assert(short.every(row => row.days.includes(2) && row.link.minutes <= 15));
+  const short = select("campSleep=roof&campDay=2&campMinutes=30&campGuests=4");
+  assert(short.every(row => row.days.includes(2) && row.link.minutes <= 30 && row.end.point === "mistico-park-entry"));
   assert(short.some(row => row.place.id === "mistico" && row.camp.id === "arenal-azucar-view-fire"));
+  assert(rootsAtGate("santa-elena-reserve-local", "st-elena-reserva"));
+  assert(rootsAtGate("mistico", "mistico-park-entry"));
+  function rootsAtGate(id, point) {
+    const links = records.flatMap(r => (r.outings || []).filter(o => o.id === id));
+    return links.length > 0 && links.every(link => link.point === point) && byId.get(id).drive.lindora.point === point;
+  }
   const csv = tripCampCsv(trip, short, atlas.sources, "https://example.org/");
   assert(csv.includes("#place/mistico") && csv.includes("maps/dir/"));
   assert(!csv.includes("malpais-mar-azul"));
