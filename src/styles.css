@@ -382,6 +382,11 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .evidence-list summary::-webkit-details-marker { display: none; }
 .evidence-list[open] summary { margin-bottom: 10px; }
 .profiles-list { margin-top: 12px; max-height: 490px; overflow: auto; }
+.access-summary { margin: 1rem 0; padding: 1rem; border-radius: 14px; background: #eef4ed; color: var(--deep); }
+.access-summary p { margin: .45rem 0 .8rem; }
+.access-summary button { max-width: 100%; white-space: normal; }
+.profile-proof { overflow-wrap: anywhere; color: var(--deep); }
+.post-results .post-read { color: #345e4e; }
 .profile-filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(128px, .42fr) minmax(168px, .5fr); gap: 9px; max-width: 780px; }
 .profile-platform select { width: 100%; height: 100%; color: var(--forest); background: var(--white); padding: 7px; border: 1px solid var(--border); border-radius: 6px; }
 .profile-status, .profiles-list span, .source-directory p { font-size: .84rem; color: var(--muted); }

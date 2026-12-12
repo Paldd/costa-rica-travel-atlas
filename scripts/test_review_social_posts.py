@@ -13,6 +13,37 @@ import review_social_posts as review
 
 
 class ReviewTest(unittest.TestCase):
+    def test_public_embed_evidence(self):
+        from read_native_embeds import CaptionWidget
+        from summarize_public_posts import summarize
+        platform = "Facebook"
+        profile = "https://www.facebook.com/profile.php?id=100000000000100"
+        url = "https://www.facebook.com/reel/100020003000400/"
+        post = {"url": url, "profiles": [profile]}
+        widget = CaptionWidget(platform)
+        widget.feed('<a href="/people/Page/100000000000100/?ref=embed_video" title="Page">Page</a>'
+                    '<div data-testid="post_message">camping by the beach</div>')
+        result = dict(widget.result(url), platform=platform, status="read", id="100020003000400", url=url)
+        stamp = "2026-12-12"
+        row = summarize(post, result, stamp)
+        self.assertEqual(row[4], profile)
+        self.assertNotIn("by the beach", repr(row))
+        self.assertIn("beach", row[5])
+        self.assertEqual(summarize(post, {**result, "owner": "other"}, stamp)[4], "-")
+        self.assertEqual(summarize(post, {**result, "caption": "⛺️"}, stamp)[3:], ["symbols", "-", "-"])
+        with self.assertRaises(ValueError):
+            summarize(post, {**result, "id": "42"}, stamp)
+
+    def test_rotating_public_queue(self):
+        from datetime import date, timedelta
+        from summarize_public_posts import scheduled
+        posts = [{"url": f"example{i}"} for i in range(7)]
+        day = date(2026, 12, 12)
+        batches = [scheduled(posts, 3, day + timedelta(days=i)) for i in range(3)]
+        self.assertEqual(sorted(len(batch) for batch in batches), [1, 3, 3])
+        self.assertCountEqual(sum(batches, []), posts)
+        self.assertEqual(batches[0], scheduled(posts, 3, day + timedelta(days=3)))
+
     def test_local_day(self):
         self.assertEqual(review.publication_date("2026-12-01T01:37:12.000Z"), "2026-11-30")
         self.assertEqual(review.publication_date(1796089032), "2026-11-30")

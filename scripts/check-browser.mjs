@@ -553,6 +553,33 @@ async function checkViewport(browser, width) {
     await open("sources?coverage=apify");
     await page.locator(".apify-sample").first().waitFor();
     assert.equal(await page.locator(".apify-sample").count(), atlas.social.overview.apifySamples);
+    const exportText = async button => {
+      const saving = page.waitForEvent("download");
+      await button.click();
+      return readFile(await (await saving).path(), "utf8");
+    };
+    const receipts = atlas.social.overview.publicAccess;
+    const covered = atlas.social.profiles.filter(p => p.access.credited > 0);
+    for (const flag of ["credited", "unconfirmed"]) {
+      await open("sources?coverage=" + flag);
+      const rows = atlas.social.profiles.filter(p => !!p.access.credited === (flag === "credited"));
+      const csv = await exportText(page.getByRole("button", { name: "Скачать профили · CSV (" + rows.length + ")" }));
+      assert(rows.every(p => csv.includes(p.url)));
+      assert.equal(csv.trim().split(/\r?\n/).length, rows.length + 1);
+      if (flag === "credited") {
+        await page.locator(".profile-proof a").first().click();
+        await countPosts(covered[0].access.credited);
+        await library.locator(".post-read").first().waitFor();
+      }
+      await checkWidth();
+    }
+    await open("sources?posts=1&collection=readable");
+    await countPosts(receipts.texts);
+    await open("sources?posts=1&collection=credited");
+    await countPosts(receipts.creditedPosts);
+    await open("sources?posts=1&collection=noCaption");
+    await countPosts(receipts.posts - receipts.texts);
+    await checkWidth();
     const travelerUrl = "https://www.instagram.com/guanacaste_traveler/";
     await open("sources?posts=1&linked=0&author=" + encodeURIComponent(travelerUrl));
     const authorTours = library.locator(".author-tours");
@@ -669,11 +696,6 @@ async function checkViewport(browser, width) {
     await localMap.locator('a[href="' + localTrack + '"]').waitFor();
     await page.getByRole("list", { name: "Галереи и фотоотчёты" }).getByRole("link", { name: /Senderos de Colón/ }).waitFor();
     await checkWidth();
-    const exportText = async button => {
-      const saving = page.waitForEvent("download");
-      await button.click();
-      return readFile(await (await saving).path(), "utf8");
-    };
     const uvita = records.get("lindora-uvita-colonia-3");
     await open("place/" + uvita.id);
     await heading(uvita);

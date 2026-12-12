@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Маршрут из ролика и поездка с автопалаткой
+
+В [ролике Samy](https://www.instagram.com/reel/Dg2FkCoMGdm/) перечислены 14 ночей. В [полном плане на 15 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15) сохранены семь районов, на 12-й день приходится почти 500 км. В [семейной версии из Линдоры на 14 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14) есть промежуточная ночь в Сан-Хосе. Обе программы можно сохранить, выгрузить в GPX или взять за основу собственной поездки. Места проживания и конкретные переезды предложила редакция.
+
+[Кольцо на восемь дней с палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-arenal-monteverde-roof-8) охватывает две базы, 13 ориентиров и 16 участков автомобильной дороги. Для западного берега озера сверяйте дорогу заранее. Индивидуальный очаг за машиной в Los Laureles и Turín не подтверждён. В карточке есть текст вопроса для хозяев.
+
+[Тексты, доступные по прямой ссылке](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&collection=readable) и [профили с подтверждённой подписью автора](https://paldd.github.io/costa-rica-travel-atlas/#sources?coverage=credited) выгружаются в CSV. В библиотеке можно вставить адрес ролика или открыть связь с маршрутом. Для закрытых лент указаны границы проверки.
+
 ## Сколько стоит ночёвка с детьми
 
 [Сравнить кемпинги с тарифами по возрасту](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campFamily=1&view=table&sort=drive). Укажите общее число гостей, возраст каждого ребёнка и число ночей. Чтобы увидеть варианты с неполным прайсом, снимите флажок «Только с расчётом для детей». В таблице есть дата проверки и ссылка на источник.

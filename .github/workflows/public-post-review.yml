@@ -1,0 +1,60 @@
+name: Review public post links
+
+on:
+  schedule:
+    - cron: "43 15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/public-post-review.yml
+      - scripts/summarize_public_posts.py
+      - scripts/read_native_embeds.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-public-post-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select one rotating batch of known public permalinks
+        run: |
+          python3 scripts/build_catalog.py
+          python3 scripts/summarize_public_posts.py --queue "$RUNNER_TEMP/links.json" --daily 60
+      - name: Read public captions without account credentials
+        run: |
+          umask 077
+          python3 scripts/read_native_embeds.py --only-listed --discovered "$RUNNER_TEMP/links.json" \
+            --limit 60 --out "$RUNNER_TEMP/widgets.json"
+      - name: Keep only link keys, dates, access status, verified profile references and topics
+        run: |
+          python3 scripts/summarize_public_posts.py "$RUNNER_TEMP/widgets.json" --out public-post-checks.tsv
+          python3 - <<'PY'
+          import csv, os
+          from collections import Counter
+          from pathlib import Path
+          with open("public-post-checks.tsv") as f:
+              rows = list(csv.reader(f, delimiter="\t"))
+          counted = Counter(row[3] for row in rows)
+          with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as out:
+              print(f"Checked {len(rows)} public links. Readable captions: {counted['read']}.", file=out)
+              print("Byline matched a ranked profile:", sum(row[4] != "-" for row in rows), file=out)
+              print("Per-link results are review candidates. No automatic changes to published cards.", file=out)
+          if not counted["read"]:
+              print("::warning::No readable captions in this batch. Check provider availability before changing editorial data.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-post-review
+          path: public-post-checks.tsv
+          if-no-files-found: error
+          retention-days: 30

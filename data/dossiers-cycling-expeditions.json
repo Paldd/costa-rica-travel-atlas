@@ -113,14 +113,26 @@
         "sources": [
           "desafio-tumbas-24-owner"
         ]
+      },
+      {
+        "title": "Статус прежней программы · 12 декабря 2026",
+        "text": "При проверке прежняя карточка Desafío с маршрутом 24 км до Тумбаса вернула ошибку 404 на обоих языках. Доступность этого выезда неизвестна. Сейчас открываются предложения на 10 км с каяком или SUP и на 25 км с переездом в Монтеверде. Условия этих программ различаются.",
+        "sources": [
+          "lake-dec12s-ped0",
+          "lake-dec12s-ped1",
+          "lake-dec12s-tu2"
+        ]
       }
     ],
     "contacts": [
       {
         "name": "Desafío Adventure Company",
-        "source": "desafio-tumbas-24-owner",
-        "note": "Подтвердите базу, допустимый вес, наличие велосипеда нужного размера и решение по уровню реки.",
-        "url": "https://www.desafiocostarica.com/service/mountain-bike-around-arenal-lake-tumbas/"
+        "source": "lake-dec12s-ped0",
+        "note": "Открытая страница относится к программе с греблей и 10 км на MTB. Через этот контакт уточните, проводят ли по-прежнему отдельный тур 24 км.",
+        "url": "https://www.desafiocostarica.com/service/pedal-and-paddle-combo/",
+        "phone": "+506 2479 0020",
+        "email": "reservations@desafiocostarica.com",
+        "whatsapp": "https://wa.me/15513790020"
       },
       {
         "name": "Bike Arenal · команда и прокат",
@@ -136,7 +148,11 @@
     ],
     "nearby": [
       "arenal-dam-el-castillo-mtb",
-      "arenal-paddle"
+      "arenal-paddle",
+      "arenal-desafio-pedal-paddle-10",
+      "arenal-bikearenal-kayak-mtb-12",
+      "arenal-flow-kayak-mtb-16",
+      "arenal-to-monteverde-desafio-mtb-25"
     ],
     "connectStops": false,
     "photos": [
@@ -1075,6 +1091,14 @@
           "lake-rent",
           "bikearenal-owner"
         ]
+      },
+      {
+        "title": "Если отдельный заезд до Тумбаса недоступен",
+        "text": "Страница прежнего трёхчасового тура на 24 км не открылась. Выберите день с Desafío на 10 км и с греблей или Bike Arenal с часом на каяке и 12 км на велосипеде. Подтвердите подачу транспорта к вашему кемпингу. Ролик показывает окрестности Ареналя, а не точный трек третьего дня.",
+        "sources": [
+          "lake-dec12s-ped0",
+          "lake-dec12s-ped3"
+        ]
       }
     ],
     "contacts": [
@@ -1102,7 +1126,10 @@
       "arenal-dam-el-castillo-mtb",
       "arenal-tumbas-guided-mtb-24",
       "el-castillo-fogata-camp",
-      "arenal-paddle"
+      "arenal-paddle",
+      "lindora-arenal-monteverde-roof-8",
+      "arenal-fosforo-sup-kayak-rental",
+      "arenal-desafio-pedal-paddle-10"
     ],
     "photos": [
       "arenal-dam"

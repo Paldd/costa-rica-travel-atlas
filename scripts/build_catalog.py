@@ -189,6 +189,57 @@ def publication_path(value, platform):
     return parts if len(parts) >= 2 and parts[-2] in {"posts", "reel", "videos"} else None
 
 
+def attach_public_checks(social, checks, notes):
+    """Keep observed widget access separate from archived text and historical browser reads."""
+    posts = social["postIndex"] + social["additionalPosts"]
+    index = {apify_key(item["url"]): item for item in posts}
+    profiles = {item["url"]: item for item in social["profiles"]}
+    for p in profiles.values():
+        p["access"] = dict(indexed=0, checked=0, texts=0, credited=0, linked=0)
+    for row in checks:
+        key = (row["platform"], row["id"])
+        item = index.get(key)
+        who = [] if row["credited"] == "-" else row["credited"].split(",")
+        topics = [] if row["topics"] == "-" else row["topics"].split(",")
+        checked = date.fromisoformat(row["checked"]).isoformat()
+        status = row["status"]
+        if (item is None or "access" in item or checked < item["published"]
+                or status not in {"read", "caption-missing", "symbols", "size-limit", "http-error", "unavailable"}
+                or len(set(who)) != len(who) or not set(who) <= set(item["profiles"])
+                or len(set(topics)) != len(topics) or (status != "read" and (who or topics))):
+            raise ValueError(f"Inconsistent public post receipt for {key}")
+        item["access"] = dict(checked=checked, status=status, credited=who, topics=topics)
+    for post in sorted(posts, key=lambda x: x["published"], reverse=True):
+        receipt = post.get("access")
+        for url in post["profiles"]:
+            rollup = profiles[url]["access"]
+            rollup["indexed"] += 1
+            rollup["linked"] += int(bool(post["places"]))
+            if not receipt:
+                continue
+            rollup["checked"] += 1
+            rollup["lastCheck"] = max(rollup.get("lastCheck", ""), receipt["checked"])
+            if receipt["status"] == "read":
+                rollup["texts"] += 1
+                if url in receipt["credited"]:
+                    rollup["credited"] += 1
+                    rollup.setdefault("example", post["url"])
+    for note in notes:
+        profile = profiles.get(note["profile"])
+        if not profile or "profileNote" in profile or not note["note"]:
+            raise ValueError("Invalid or repeated profile check")
+        profile["profileNote"] = dict(checked=date.fromisoformat(note["checked"]).isoformat(), note=note["note"])
+    receipts = [item["access"] for item in posts if "access" in item]
+    social["overview"]["publicAccess"] = dict(
+        posts=len(receipts), texts=sum(row["status"] == "read" for row in receipts),
+        creditedPosts=sum(bool(row["credited"]) for row in receipts),
+        profiles=sum(p["access"]["checked"] > 0 or "profileNote" in p for p in profiles.values()),
+        creditedProfiles=sum(p["access"]["credited"] > 0 for p in profiles.values()),
+        first=min((row["checked"] for row in receipts), default=""),
+        last=max((row["checked"] for row in receipts), default=""),
+    )
+
+
 def apify_key(url):
     """Accept only public, canonical permalinks. Do not expose media or tracking URLs."""
     parsed = urlsplit(url)
@@ -1006,6 +1057,11 @@ def main():
     attach_stop_media(records, dossiers)
     attach_post_index(social, records, sources_by_id, formats)
     attach_travel_ideas(social, records, sources_by_id)
+    attach_public_checks(
+        social,
+        read_table(DATA / "public-post-checks.tsv", ("platform", "id", "checked", "status", "credited", "topics")),
+        read_table(DATA / "public-profile-notes.tsv", ("profile", "checked", "note")),
+    )
     out = ROOT / "public" / "atlas.json"
     out.write_text(json.dumps({
         "checked": metadata["checked"], "records": records, "recordAliases": aliases,

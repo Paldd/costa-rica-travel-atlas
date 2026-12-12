@@ -20,7 +20,7 @@ import ActivityIcon, { mainActivity } from "./ActivityIcon.jsx";
 import AccessNotice from "./AccessNotice.jsx";
 import RoutePreview from "./RoutePreview.jsx";
 import { downloadFile } from "./downloads.js";
-import { collections, formatLabels, libraryPosts, matchesAuthor, postCsv, postQuery, provenance } from "./postLibrary.js";
+import { accessLabel, collections, combinedTopics, formatLabels, libraryPosts, matchesAuthor, postCsv, postQuery, profileCsv, provenance } from "./postLibrary.js";
 import "./styles.css";
 
 const PitchTable = lazy(() => import("./PitchTable.jsx"));
@@ -862,7 +862,7 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
       item.inspiration?.note, suggestion?.title, suggestion?.native].join(" "))];
   })), [items, places, atlas.sources]);
   const topics = useMemo(() => Object.entries(postTopics).map(([id, title]) =>
-    [id, title, items.filter(item => item.topics.includes(id)).length])
+    [id, title, items.filter(item => combinedTopics(item).includes(id)).length])
     .filter(([, , count]) => count).sort((a, b) => a[1].localeCompare(b[1], "ru")), [items]);
   const topic = topics.find(([id]) => id === params.get("topic"))?.[0] || "";
   const network = ["Instagram", "Facebook"].find(key => params.get("network") === key) || "";
@@ -885,7 +885,8 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
   const linkedCardCount = new Set(linkedItems.flatMap(item => item.places)).size;
   const format = Object.hasOwn(formatLabels, params.get("format")) ? params.get("format") : "";
   const hasFilters = Boolean(topic || search || network || linked || place || textFilter || format || collection);
-  const filtered = items.filter(item => (!topic || item.topics.includes(topic))
+  const filtered = items.filter(item => (!topic || combinedTopics(item).includes(topic))
+    && (collection !== "credited" || !directProfile || item.access?.credited.includes(directProfile))
     && (!linked || Boolean(item.places.length) === (linked === "1"))
     && (!format || item.format === format)
     && (!textFilter || item.hasText === (textFilter === "unknown" ? null : textFilter === "available"))
@@ -905,6 +906,9 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
     <summary>Публикации Instagram и Facebook · {items.length}<ChevronDown size={18} /></summary>
     <p>В подборке Apify {postIndex.length} публикаций, ещё {additionalPosts.length} нашли по прямым ссылкам.
       {" "}У {linkedItems.length} публикаций есть ссылки на места и маршруты в атласе. Всего связано {linkedCardCount} карточек.</p>
+    <p className="weekend-hint">По прямым ссылкам проверено {overview.publicAccess.posts} публикаций.
+      {" "}Текст виден в {overview.publicAccess.texts}. Дата проверки и результат показаны у каждой ссылки.
+      {" "}Темы определены по ключевым словам, место в маршрут добавляется после сверки.</p>
     {linked === "0" && <p className="weekend-hint">Здесь собраны посты без привязки к месту или маршруту, в том числе повторные публикации и анонсы без точного адреса.</p>}
     <div className="profile-filters">
       <label className="search-box"><Search size={18} aria-hidden="true" />
@@ -927,9 +931,9 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
         </option>)}
       </select></div>
       <div className="profile-platform"><select aria-label="Подпись к публикации" value={textFilter} onChange={e => change("text", e.target.value)}>
-        <option value="">Любая подпись</option>
-        <option value="available">С текстом ({overview.apifyWithText})</option>
-        <option value="missing">Без текста ({postIndex.length - overview.apifyWithText})</option>
+        <option value="">Подпись в Apify</option>
+        <option value="available">С текстом в Apify ({overview.apifyWithText})</option>
+        <option value="missing">Без текста в Apify ({postIndex.length - overview.apifyWithText})</option>
         <option value="unknown">Нет данных Apify ({additionalPosts.length})</option>
       </select></div>
     </div>
@@ -983,7 +987,9 @@ function PostLibrary({ atlas, params, setQuery, cardsByAuthor }) {
           {publisher && <span><External href={publisher.url}>Где упомянуто · {publisher.title}</External>
             {" "}· ссылка на странице сверена {checkedOn(item.embedded.checked)}</span>}
           {item.coauthorOnly && <span>Совместная публикация</span>}
-          {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}
+          {item.access && <span className="post-read">{checkedOn(item.access.checked)} · {accessLabel(item)}
+            {item.access.credited.length > 0 && " · " + item.access.credited.map(url => authors.get(url).name).join(", ")}</span>}
+          {combinedTopics(item).length > 0 && <span>{combinedTopics(item).map(id => postTopics[id]).join(" · ")}</span>}
           {item.hasText === false && <span>В выгрузке Apify нет подписи</span>}
           {item.hasText === null && <span>Вне выборки Apify{item.topics.length ? " · темы по описанию" : ""}</span>}
           {sites.map(url => <External key={url} href={url}>Сайт автора · {new URL(url).hostname.replace(/^www\./, "")}</External>)}
@@ -1052,6 +1058,8 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
     (coverage !== "publisher-pages" || row.publisher?.coverage?.pages?.length) &&
     (coverage !== "publisher-cards" || cardsByAuthor.get(row.url)?.length) &&
     (coverage !== "copies" || row.copySample) &&
+    (coverage !== "credited" || row.access.credited > 0) &&
+    (coverage !== "unconfirmed" || row.access.credited === 0) &&
     (coverage !== "live" || row.liveCheck) &&
     (coverage !== "text-unconfirmed" || row.liveCheck && row.liveCheck.status !== "feed-visible") &&
     (coverage !== "live-pending" || !row.liveCheck) &&
@@ -1084,13 +1092,23 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
     </div>
     <p>Через Apify запрошено профилей из рейтинга — {overview.apifyChecked}. Получены публикации из {overview.apifySamples}.
       {" "}Это выборка. Одни и те же материалы могут встречаться у соавторов, в браузере и в выгрузках.</p>
-    <p>По прямым ссылкам проверено {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. В {overview.placesWithPostLinks} карточках есть отдельный блок публикаций. Поиск ниже также учитывает ссылки из описаний и галерей.</p>
+    <p>В отдельной ручной проверке открылись {overview.instagramOpenedPosts} публикаций из {overview.instagramWithOpenedPosts} профилей Instagram и {overview.facebookPosts} публикаций из {overview.facebookWithPosts} страниц Facebook. В {overview.placesWithPostLinks} карточках есть отдельный блок публикаций. Поиск ниже также учитывает ссылки из описаний и галерей.</p>
     <p><External href="https://github.com/Paldd/costa-rica-travel-atlas/blob/main/docs/API.md">Проверка доступов и методика</External>{" · "}
-      <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/refresh.yml">Ежедневное чтение открытых архивов</External></p>
+      <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/refresh.yml">Ежедневное чтение открытых архивов</External>{" · "}
+      <External href="https://github.com/Paldd/costa-rica-travel-atlas/actions/workflows/public-post-review.yml">Проверка ссылок на посты</External></p>
     <PostLibrary atlas={atlas} params={params} setQuery={setQuery} cardsByAuthor={cardsByAuthor} />
     <details className="evidence-list" open={Boolean(initialCoverage) || undefined}>
       <summary>Рейтинг Instagram и Facebook <ChevronDown size={18} /></summary>
       <p>По {overview.instagramProfiles} профилей на каждой платформе с аудиторией свыше 1 000 подписчиков. Замер от <time dateTime={measurementDate}>{measurementDate?.split("-").reverse().join(".")}</time>.</p>
+      <div className="access-summary">
+        <strong>Подтвердили текст и автора у {overview.publicAccess.creditedProfiles} из {overview.profiles} профилей</strong>
+        <p>На {checkedOn(overview.publicAccess.last)} проверено {overview.publicAccess.posts} известных ссылок.
+          Учитываем видимую подпись и ссылку на автора или соавтора. Это выборка из открытых постов.
+          Сохранённые тексты Apify и прошлые просмотры указаны отдельно.</p>
+        <button type="button" className="button secondary" onClick={() =>
+          downloadFile("costa-rica-profiles.csv", "text/csv;charset=utf-8", profileCsv(profiles, atlas.sources))}>
+          Скачать профили · CSV ({profiles.length})</button>
+      </div>
       {overview.browserChecks > 0 && <p>Результат открытия профиля в браузере отмечен у {overview.browserChecks} страниц. Текст авторских публикаций был виден у {overview.visibleBrowserFeeds} из них.</p>}
       {overview.instagramWithMultipleOpenedPosts > 0 && <p>У {overview.instagramWithMultipleOpenedPosts} профилей Instagram прочитано по несколько оригиналов. Период в строке профиля показывает крайние даты среди прочитанных публикаций с видимой датой.</p>}
       {overview.facebookWithCopies > 0 && <p>В открытых копиях лент изучено {overview.facebookCopiedPosts} публикаций для {overview.facebookWithCopies} профилей. Период выборки указан в строке профиля.</p>}
@@ -1126,8 +1144,10 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
             <option value="archive">Есть архив сайта</option>
             <option value="publisher-pages">Есть прочитанные страницы сайта</option>
             <option value="publisher-cards">Есть карточки по сайту</option>
+            <option value="credited">Текст и автор подтверждены ({overview.publicAccess.creditedProfiles})</option>
+            <option value="unconfirmed">Нет подтверждения по ссылке ({overview.profiles - overview.publicAccess.creditedProfiles})</option>
             <option value="live">С отметкой проверки ленты</option>
-            <option value="text-unconfirmed">Текст автора пока не подтверждён</option>
+            <option value="text-unconfirmed">Прошлый просмотр ленты без текста</option>
             <option value="live-pending">Без отметки проверки ленты</option>
           </select>
         </div>
@@ -1146,6 +1166,14 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
             <External href={row.countSource}>{row.precision === "round" ? "≈ " : ""}{followerFormat.format(row.followers)} подписчиков</External>
           </div>
           <div className="profile-coverage">
+            {row.access.checked > 0 && <span className="profile-proof">
+              {checkedOn(row.access.lastCheck)} · Проверено ссылок {row.access.checked} из {row.access.indexed}.
+              {" "}Виден текст у {row.access.texts}, с подтверждённым автором — {row.access.credited}.
+              {" "}{row.access.credited > 0 && <a href={urlFor("sources", new URLSearchParams({
+                posts: "1", author: row.url, network: row.platform, collection: "credited",
+              }))}>Открыть подтверждённые</a>}
+            </span>}
+            {row.profileNote && <span className="profile-proof">{checkedOn(row.profileNote.checked)} · {row.profileNote.note}</span>}
             {row.apify && <span className="apify-sample">Apify · {checkedOn(row.apify.checked)} · {row.apify.status === "sample"
               ? <>в выборке {row.apify.count}, из них с текстом {row.apify.texts}. Период {checkedOn(row.apify.first)} — {checkedOn(row.apify.last)}</>
               : row.apify.status === "restricted" ? "доступ ограничен" : "нет публикаций в ответе"}</span>}
@@ -1399,7 +1427,7 @@ function App() {
         : route.page === "sources" ? <SourcesPage key={route.filters.get("coverage") || "all"} atlas={atlas} params={route.filters} setQuery={setQuery}
           initialCoverage={["apify", "apify-blocked", "apify-pending", "publisher-cards", "posts", "missing",
             "originals", "multiple-originals", "archive", "publisher-pages", "copies", "live", "text-unconfirmed",
-            "live-pending"].find(id => id === route.filters.get("coverage")) || ""} />
+            "live-pending", "credited", "unconfirmed"].find(id => id === route.filters.get("coverage")) || ""} />
         : route.page === "trips" ? <Suspense fallback={<p className="loading" role="status">Загружаем поездки…</p>}>
           <TripPlanner atlas={atlas} plans={tripPlans} storageError={storageError} linkTo={placeInPlanner}
             renderPhoto={photo => <RoutePhoto photo={photo} className="stop-photo" loading="lazy" />}

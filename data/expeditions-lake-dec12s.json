@@ -1,0 +1,281 @@
+[
+  {
+    "id": "lindora-arenal-monteverde-roof-8",
+    "kind": "trip",
+    "title": "Ареналь и Монтеверде · восемь дней с палаткой на крыше",
+    "native": "Lindora — Termales Los Laureles — El Fósforo — Tilarán — Camping Turín — Santa Elena — Lindora",
+    "level": "moderate",
+    "days": 8,
+    "region": "north",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "thermal",
+      "lake",
+      "forest",
+      "hiking",
+      "views",
+      "volcano",
+      "sup",
+      "kayak",
+      "hanging-bridges",
+      "waterfall",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "lake-dec12s-av22",
+      "arenal-laureles-host-dec11b",
+      "pampacruz-rooftop-guide-dec11b",
+      "arenal-laureles-overland-report-dec11b",
+      "arenal",
+      "reservas",
+      "arenal-water-sports-east-branch",
+      "lake-dec12s-arboard",
+      "lake-dec12s-local6",
+      "lake-dec12s-local4",
+      "lake-dec12s-ped0",
+      "mistico",
+      "mistico-loop-guide",
+      "mistico-family-report",
+      "adifort-falls-faq",
+      "monteverde-road-visit",
+      "lake-dec12s-drb",
+      "turin-camp-cr",
+      "turin-guide",
+      "yoko-dec12r-y23",
+      "monteverde",
+      "monteverde-visitor-map",
+      "monteverde-visitor-shuttle",
+      "santa-elena-community-trails",
+      "santa-elena-community-tickets-2026",
+      "montetours-ebike-sunrise",
+      "fb-arenal-bridge-guides-dec11k",
+      "mopt-el-castillo-bridge"
+    ],
+    "summary": "Кольцо на 536 км для семьи со своей машиной. Четыре ночи у терм Los Laureles и три в Turín. В программу входят застывшая лава, озеро с гидом, подвесные мосты и два разных облачных леса.",
+    "plan": "Сначала согласуйте семь ночей и сохранение площадки при дневных выездах. Затем забронируйте входы и шаттл Монтеверде. Оставьте возможность поменять местами дни на воде и в лесу. По дороге в горы сделайте остановку у северного берега.",
+    "conditions": "Разрешение на ночёвку с крышей уточните для вашей машины и дат. Индивидуальный очаг у машины не подтверждён ни на одной базе. В дождь важны просвет и состояние грунта. Все времена без пробок. Лодка, трансферы, лесные тропы и e-bike в автомобильный GPX не входят.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Линдора → вулкан и первая стоянка",
+        "note": "На выезд в Ла-Фортуну заложите больше трёх часов с перерывом. Сначала покажите хозяевам раскрытую ширину палатки. Проверьте площадку перед бассейнами и договоритесь, сохранится ли место, пока машина уезжает на день. Термы оплачиваются отдельно.",
+        "stops": [
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-laureles-camping-access"
+        ],
+        "sources": [
+          "lake-dec12s-av22",
+          "arenal-laureles-host-dec11b",
+          "pampacruz-rooftop-guide-dec11b",
+          "arenal-laureles-overland-report-dec11b"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Las Coladas · застывшая лава",
+        "note": "Сложите палатку. От лагеря около 18 минут до въезда Sector Volcán. Уточните открытые тропы SINAC. На Las Coladas 1,7 км относится к участку до вида на лаву, добавьте подход и возвращение. По силам зайдите к El Ceibo. Вернитесь к своей стоянке до вечера.",
+        "stops": [
+          "arenal-coladas",
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "arenal-coladas-gate"
+        ],
+        "sources": [
+          "arenal",
+          "reservas",
+          "arenal-laureles-host-dec11b"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-2",
+          "arenal-turin-8-drive-3"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Эль-Фосфоро · тихие бухты с воды",
+        "note": "Около 33 минут до офиса в одну сторону. До выезда запросите у гида подтверждение ветра и точки посадки. Выберите одну программу — 2–2,5 часа с гидом или прогулку на катере с досками. Подросткам с опытом можно выделить весь день на отдельный тур с MTB из Ла-Фортуны и отказаться от этого переезда.",
+        "stops": [
+          "arenal-fosforo-guided-shore",
+          "arenal-fosforo-deck-sup",
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "el-fosforo-aws-office"
+        ],
+        "sources": [
+          "arenal-water-sports-east-branch",
+          "lake-dec12s-arboard",
+          "lake-dec12s-local6",
+          "lake-dec12s-local4",
+          "lake-dec12s-ped0",
+          "arenal-laureles-host-dec11b"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-4",
+          "arenal-turin-8-drive-5"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Península и подвесные мосты Místico",
+        "note": "Утром вид на озеро из сектора Península. На вторую половину дня бронируйте Místico отдельно. Между входами около 12 минут на машине. В полном круге около 3,2 км и шесть подвесных мостов. Уставшим детям оставьте один парк. На ночь вернитесь в Los Laureles.",
+        "stops": [
+          "arenal-peninsula",
+          "mistico",
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "arenal-peninsula-entry",
+          "mistico-park-entry"
+        ],
+        "sources": [
+          "arenal",
+          "reservas",
+          "mistico",
+          "mistico-loop-guide",
+          "mistico-family-report",
+          "arenal-laureles-host-dec11b"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-6",
+          "arenal-turin-8-drive-7",
+          "arenal-turin-8-drive-8"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Ла-Фортуна → северный берег → Turín",
+        "note": "Полностью снимитесь с первой стоянки. Если есть запас времени, спуститесь к водопаду по лестнице примерно в 500 ступеней и оставьте силы на подъём. При позднем старте пропустите водопад. Через Нуэво-Ареналь и Тиларан идите в горы. Заложите от 3,5 часа на переезд с дополнительным запасом на обед, туман и гравий. Разверните палатку в Turín засветло.",
+        "stops": [
+          "fortuna-falls",
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "fortuna-falls-reception",
+          "nuevo-arenal",
+          "tilaran",
+          "turin-camp-606"
+        ],
+        "sources": [
+          "adifort-falls-faq",
+          "monteverde-road-visit",
+          "lake-dec12s-drb",
+          "turin-camp-cr",
+          "turin-guide",
+          "yoko-dec12r-y23",
+          "fb-arenal-bridge-guides-dec11k",
+          "mopt-el-castillo-bridge"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-9",
+          "arenal-turin-8-drive-10"
+        ]
+      },
+      {
+        "day": 6,
+        "title": "В облачный лес на шаттле",
+        "note": "Около 23 минут до центра посетителей Монтеверде без трафика. Билет купите заранее, приезжайте как минимум на 15 минут раньше указанного часа. Время на билете относится к отправлению шаттла. После прогулки вернитесь к машине тем же способом, затем в Turín.",
+        "stops": [
+          "monteverde-reserve",
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "turin-camp-606",
+          "monteverde-visitor-centre"
+        ],
+        "sources": [
+          "monteverde",
+          "monteverde-visitor-map",
+          "monteverde-visitor-shuttle",
+          "turin-camp-cr"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-11",
+          "arenal-turin-8-drive-12"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Санта-Элена · лес по силам семьи",
+        "note": "Завтрак в Санта-Элене. До второго заповедника ещё около 15 минут без задержек. В центре спросите про короткую Mundo Joven или тропы Del Bajo и Encantado. Двенадцать километров относятся ко всей сети. Если планируете сезонный рассветный e-bike, сократите прогулку. Последний вечер проведите в лагере.",
+        "stops": [
+          "santa-elena-reserve-local",
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "turin-camp-606",
+          "st-elena",
+          "st-elena-reserva"
+        ],
+        "sources": [
+          "santa-elena-community-trails",
+          "santa-elena-community-tickets-2026",
+          "montetours-ebike-sunrise",
+          "turin-camp-cr"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-13",
+          "arenal-turin-8-drive-14",
+          "arenal-turin-8-drive-15"
+        ]
+      },
+      {
+        "day": 8,
+        "title": "Turín → Линдора",
+        "note": "После завтрака просушите тент и узнайте состояние дороги вниз. Расчётный путь до Линдоры около 138 км и трёх часов без пробок. Добавьте время на остановки и трафик у Санта-Аны. При раннем вылете перенесите последнюю ночёвку ближе к аэропорту.",
+        "stops": [
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "turin-camp-606",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "turin-camp-cr",
+          "lake-dec12s-drb",
+          "monteverde-road-visit",
+          "lake-dec12s-av22"
+        ],
+        "segments": [
+          "arenal-turin-8-drive-16"
+        ]
+      }
+    ],
+    "regions": [
+      "north",
+      "centralpac"
+    ]
+  }
+]

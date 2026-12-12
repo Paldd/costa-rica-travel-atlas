@@ -59,7 +59,7 @@ class CaptionWidget(HTMLParser):
                         profile = "profile.php?id=" + name if name.isdigit() else name
                         self.owner = "https://www.facebook.com/" + profile
                     elif ("ref=embed_video" in link.query.split("&")
-                          and re.fullmatch(r"/[A-Za-z0-9_.-]+/?", link.path)):
+                          and re.fullmatch(r"/(?:[A-Za-z0-9_.-]+|people/[^/]+/\d+)/?", link.path)):
                         self.owner = href
                     if self.owner:
                         self.author = [attrs["title"]]
@@ -120,13 +120,15 @@ class CaptionWidget(HTMLParser):
         return result
 
 
-def candidates(extra_urls):
+def candidates(extra_urls, only_listed=False):
     review = json.loads((DATA / "publisher-review-coverage.json").read_text(encoding="utf-8"))
     values = [
         *((None, value) for value in extra_urls),
         *((item["platform"], item["url"]) for item in review.get("nativeCandidates", [])),
         *((None, item["url"]) for item in read_sources()),
     ]
+    if only_listed:
+        values = [(None, url) for url in extra_urls]
     result = {}
     for platform, url in values:
         if platform is None:
@@ -155,6 +157,7 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--url", action="append", default=[], help="Additional known public permalink")
     cli.add_argument("--discovered", type=Path, help="Local JSON with URLs from a public profile scan")
+    cli.add_argument("--only-listed", action="store_true", help="Do not add other editorial links to the queue")
     cli.add_argument("--limit", type=int, default=60, help="Maximum number of widget requests")
     cli.add_argument("--out", type=Path, default=Path(".cache/native-embeds.json"))
     args = cli.parse_args()
@@ -163,7 +166,9 @@ def main():
     discovered = json.loads(args.discovered.read_text(encoding="utf-8"))["urls"] if args.discovered else []
     if not isinstance(discovered, list) or any(not isinstance(url, str) for url in discovered):
         cli.error("--discovered must contain a urls array with public link strings")
-    pool = candidates([*args.url, *discovered])
+    pool = candidates([*args.url, *discovered], only_listed=args.only_listed)
+    if args.only_listed and not pool:
+        cli.error("Provide one or more public links with --url or --discovered")
     path = args.out
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
@@ -181,7 +186,8 @@ def main():
         if limited.is_set():
             return None
         (platform, key), url = item
-        result = {"platform": platform, "id": key, "url": url}
+        result = {"platform": platform, "id": key, "url": url,
+                  "checked": datetime.now(timezone.utc).date().isoformat()}
         with spacing:
             start = max(scheduled, monotonic())
             scheduled = start + 0.36

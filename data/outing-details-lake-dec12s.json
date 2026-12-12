@@ -1,0 +1,204 @@
+{
+  "arenal-fosforo-sup-kayak-rental": {
+    "drive": {
+      "lindora": {
+        "minutes": 192,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-fosforo-guided-shore": {
+    "drive": {
+      "lindora": {
+        "minutes": 192,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-fosforo-deck-sup": {
+    "drive": {
+      "lindora": {
+        "minutes": 192,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-fosforo-guapote-fishing": {
+    "drive": {
+      "lindora": {
+        "minutes": 192,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-fosforo-pontoon-private": {
+    "drive": {
+      "lindora": {
+        "minutes": 192,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-fosforo-wakeboard-tube": {
+    "drive": {
+      "lindora": {
+        "minutes": 192,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 199,
+        "point": "el-fosforo-aws-office",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-desafio-pedal-paddle-10": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Заявлен MTB с сопровождением. До бронирования спросите, возможна ли электрическая модель, перевозка вашего байка и замена программы после ливня.",
+      "sources": [
+        "lake-dec12s-ped0"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-bikearenal-kayak-mtb-12": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Заявлен MTB с сопровождением. До бронирования спросите, возможна ли электрическая модель, перевозка вашего байка и замена программы после ливня.",
+      "sources": [
+        "lake-dec12s-ped3"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-flow-kayak-mtb-16": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Заявлен MTB с сопровождением. До бронирования спросите, возможна ли электрическая модель, перевозка вашего байка и замена программы после ливня.",
+      "sources": [
+        "lake-dec12s-ped5"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-to-monteverde-desafio-mtb-25": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Заявлен MTB с сопровождением. До бронирования спросите, возможна ли электрическая модель, перевозка вашего байка и замена программы после ливня.",
+      "sources": [
+        "lake-dec12s-tu2"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 156,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 163,
+        "point": "fortuna-park",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "arenal-pedal-paddle-rio-chiquito-24": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Заявлен MTB с сопровождением. До бронирования спросите, возможна ли электрическая модель, перевозка вашего байка и замена программы после ливня.",
+      "sources": [
+        "lake-dec12s-local3"
+      ],
+      "checked": "2026-12-12"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import { collections, libraryPosts, matchesAuthor, postCsv, postQuery } from "../src/postLibrary.js";
+import { combinedTopics, accessLabel, profileCsv, collections, libraryPosts, matchesAuthor, postCsv, postQuery } from "../src/postLibrary.js";
 import { pitchCsv, pitchRows } from "../src/pitchTable.js";
 import { campApproaches, tripCampCsv, tripPitchRows } from "../src/tripCamping.js";
 import assert from "node:assert/strict";
@@ -990,6 +990,31 @@ const confirmedPostKeys = new Set(atlas.social.profiles.flatMap(row =>
   (row.postLinks || []).map(link => publicationKey(row.platform, atlas.sources[link.source].url))));
 const joinedPosts = libraryPosts(atlas.social);
 {
+  const { publicAccess } = atlas.social.overview;
+  const { profiles } = atlas.social;
+  const count = name => joinedPosts.filter(collections[name][1]).length;
+  assert.equal(count("readable"), publicAccess.texts);
+  assert.equal(count("credited"), publicAccess.creditedPosts);
+  assert.equal(count("noCaption") + count("readable"), publicAccess.posts);
+  assert.equal(publicAccess.creditedProfiles, profiles.filter(p => p.access.credited).length);
+  assert.equal(publicAccess.profiles, profiles.length);
+  const allCsv = profileCsv(profiles, atlas.sources);
+  const postByUrl = new Map(joinedPosts.map(p => [p.url, p]));
+  for (const p of profiles) {
+    assert(allCsv.includes(p.url));
+    const { indexed, checked, texts, credited, example } = p.access;
+    assert(credited <= texts && texts <= checked && checked <= indexed);
+    if (credited) assert(postByUrl.get(example).access.credited.includes(p.url));
+  }
+  for (const p of joinedPosts) {
+    if (!p.access) continue;
+    assert(accessLabel(p));
+    assert(p.access.credited.every(url => p.profiles.includes(url)));
+    assert(p.access.topics.every(topic => combinedTopics(p).includes(topic)));
+    assert(!p.access.credited.length || p.access.status === "read");
+  }
+}
+{
   const samy = joinedPosts.find(post => post.source === "ig-samyleaves-two-coasts");
   const submitted = "https://www.instagram.com/reel/Dg2FkCoMGdm/?utm_source=test";
   assert.equal(postQuery(submitted), "Dg2FkCoMGdm");
@@ -997,6 +1022,22 @@ const joinedPosts = libraryPosts(atlas.social);
   assert.equal(postQuery("playa "), "playa ");
   assert(samy.url.includes(postQuery(submitted)) && samy.hasText === null && !samy.directChecked);
   assert.equal(samy.profiles.length, 0);
+  assert(samy.access && accessLabel(samy).includes("вне рейтинга"));
+  const lakeTrip = byId.get("lindora-arenal-monteverde-roof-8");
+  assert.equal(lakeTrip.stages.length, 8);
+  assert.equal(atlas.lines[lakeTrip.dossier.line].stages.length, 16);
+  assert.equal(lakeTrip.dossier.stops.length, 13);
+  const lakeStop = "el-fosforo-aws-office";
+  assert(lakeTrip.stages[2].points.includes(lakeStop));
+  assert(lakeTrip.dossier.photos.length && lakeTrip.dossier.videos.length);
+  for (const key of ["arenal-fosforo-guided-shore", "arenal-fosforo-guapote-fishing",
+    "arenal-fosforo-deck-sup", "arenal-fosforo-sup-kayak-rental", "arenal-fosforo-wakeboard-tube",
+    "arenal-fosforo-pontoon-private"]) {
+    const lake = byId.get(key);
+    assert.equal(lake.drive.lindora.point, lakeStop);
+    assert(lake.dossier.photos.length && lake.dossier.videos.length && lake.dossier.contacts.length);
+    assert(byId.get("arenal-laureles-rooftent-termales").outings.some(x => x.id === key));
+  }
   assert(matchesAuthor(samy, "@samyleaves", "", new Map()));
   assert(!matchesAuthor(samy, "samyleaves", "https://www.instagram.com/example/", new Map()));
   assert(postCsv([samy], atlas, "https://example.org/atlas/").includes(samy.externalAuthor.url));
