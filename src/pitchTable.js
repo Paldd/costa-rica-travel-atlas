@@ -38,7 +38,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     "Ориентир", "Что отмечено", "Карта", "Подъезд", "Костёр", "Приватность",
     "Удобства", "Тариф", "Условия тарифа", "Примечание", "Ограничения",
     "Контакты", "Карточка", "Сверено", "Источники",
-    "Установка на крыше", "Источник по автопалатке", "Дата проверки автопалатки",
+    "Установка на крыше", "Источник по автопалатке", "Дата проверки автопалатки", "Минимум гостей для брони",
   ];
   const values = rows.map(row => [
     row.record.title, row.pitch.name, row.sleep, row.drive?.minutes,
@@ -47,7 +47,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     row.contacts.map(c => [c.name, c.phone, c.whatsapp, c.email, c.url, c.note].filter(Boolean).join(" · ")).join(" | "),
     new URL("#place/" + row.record.id, baseUrl).href, row.pitch.checked,
     row.refs.map(s => s.url).join(" | "),
-    row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked,
+    row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked, row.pitch.minGuests,
   ]);
   return "\uFEFF" + [header, ...values].map(cells => cells.map(quoteCell).join(",")).join("\r\n") + "\r\n";
 }

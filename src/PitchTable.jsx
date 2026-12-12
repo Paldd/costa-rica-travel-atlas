@@ -42,6 +42,7 @@ export default function PitchTable({ records, criteria, sources, linkTo, distanc
           <td data-label={labels[2]}>
             <strong>{fire}</strong>
             <small>{privacy}</small>
+            {pitch.minGuests && <small>Бронь от {pitch.minGuests} чел.</small>}
             <details><summary>Условия</summary>{pitch.notes}
               {stop?.note && <small><strong>Ориентир на карте.</strong> {stop.note}</small>}
               <small>{record.conditions}</small>

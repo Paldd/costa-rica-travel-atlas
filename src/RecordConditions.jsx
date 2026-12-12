@@ -20,6 +20,7 @@ export function RoutePlanningNotes({ record, origin, date, pitch }) {
     {schedule && <li>{schedule}</li>}
     {pitch && <li>
       <strong>{pitch.name}</strong>
+      {pitch.minGuests && <> · от {pitch.minGuests} чел.</>}
       {pitch.sleep?.length > 0 && <> · {pitchSleepLabel(pitch)}</>}
       {pitchFire[pitch.fire] && <> · {pitchFire[pitch.fire]}</>}
       {pitch.price && <> · {pitchPrice(pitch.price)}</>}
@@ -108,6 +109,7 @@ export function CampPitches({ record, sources, query }) {
             <dd><a href={sources[pitch.roofEvidence.source].url} target="_blank" rel="noopener noreferrer">
               {sources[pitch.roofEvidence.source].title}</a></dd></div>}
           <div><dt>Костёр</dt><dd>{pitchFire[pitch.fire] || pitchFire.unknown}</dd></div>
+          {pitch.minGuests && <div><dt>Минимум для брони</dt><dd>{pitch.minGuests} чел.</dd></div>}
           <div><dt>Приватность</dt><dd>{pitchPrivacy[pitch.privacy] || pitchPrivacy.unknown}</dd></div>
           <div><dt>Подъезд</dt><dd>{pitch.access?.map(id => pitchAccess[id]).join(" · ") || "Подъезд уточнить"}</dd></div>
           <div><dt>Удобства</dt><dd>{pitch.amenities?.map(id => pitchAmenities[id]).join(" · ") || "Удобства уточнить"}</dd></div>

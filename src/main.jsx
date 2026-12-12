@@ -186,6 +186,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
   const driveLimits = { 60: "До 1 часа", 120: "До 2 часов", 180: "До 3 часов" };
   const quickTrips = [
     ["Наземная палатка", { campSleep: "tent" }],
+    ["Отдельная площадка для своей компании", { campSleep: "tent", campPrivacy: "private", sort: "drive" }],
     ["Палатка на крыше", { campSleep: "roof" }],
     ["Поездки по дням с палаткой на крыше", { kind: "trip", sleep: "roof", detail: "line" }],
     ["Автопалатка и костёр", { campSleep: "roof", campFire: "allowed", sort: "drive" }],
@@ -257,12 +258,15 @@ function SearchFilters({ query, setQuery, active, nearby }) {
       {" · "}<a href="#place/lindora-irazu-turrialba-roof-3">3 дня у Ирасу и Турриальбы</a>
       {" · "}<a href="#place/lindora-castillo-rio-chiquito-3">3 дня от Ареналя до Монтеверде</a>
       {" · "}<a href="#place/lindora-dominical-nauyaca-3">3 дня на южном побережье</a>
+      {" · "}<a href="#place/lindora-poas-san-vicente-sarapiqui-roof-4">4 дня через Поас и Сарапики</a>
       {" · "}<a href="#place/lindora-arenal-three-farms-4">4 дня у Ареналя</a>
       {" · "}<a href="#place/lindora-grecia-miramar-monteverde-roof-5">5 дней через Гресию и Монтеверде</a>
       {" · "}<a href="#place/lindora-overland-two-coasts-21">21 день между двумя побережьями</a>
     </p>}
     {weekend.sleep === "tent" && !weekend.fire && <p className="weekend-hint">
-      <a href="#place/lindora-acosta-la-troja-camp-2">2 дня на финке в Акосте</a>
+      <a href="#place/lindora-ujarras-cachi-camp-2">Частное ранчо и скала в Качи</a>
+      {" · "}<a href="#place/lindora-ranoyoca-el-iral-2">Коронадо и пеший круг 15 км</a>
+      {" · "}<a href="#place/lindora-acosta-la-troja-camp-2">2 дня на финке в Акосте</a>
       {" · "}<a href="#place/lindora-katira-tent-2">2 дня у Рио-Селесте</a>
       {" · "}<a href="#place/lindora-bagaces-miravalles-katira-3">3 дня между термами и водопадами</a>
     </p>}
@@ -336,7 +340,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
           host: "По данным хозяев", guide: "По путеводителю", vehicle: "Только въезд · крышу уточнить",
         } }} query={query} change={change} />}
         <SelectFilter filter={{ key: "campFire", label: "Кострище", options: {
-          allowed: "Костёр разрешён · любой формат", private: pitchFire.private, shared: pitchFire.shared,
+          allowed: "Костёр разрешён · любой формат", private: pitchFire.private, group: pitchFire.group, shared: pitchFire.shared,
           designated: "Есть выделенное место", permitted: pitchFire.permitted,
           prohibited: pitchFire.prohibited, unknown: pitchFire.unknown,
         } }} query={query} change={change} />
@@ -344,6 +348,10 @@ function SearchFilters({ query, setQuery, active, nearby }) {
           private: pitchPrivacy.private, shared: pitchPrivacy.shared,
         } }} query={query} change={change} />
         <SelectFilter filter={{ key: "campAccess", label: "Подъезд к площадке", options: pitchAccess }} query={query} change={change} />
+        <label className="weekend-number">Сколько вас
+          <input type="number" min="1" step="1" inputMode="numeric" placeholder="Гостей" aria-describedby="guests-hint"
+            value={query.get("campGuests") || ""} onChange={event => change("campGuests", event.target.value)} />
+        </label>
         <label className="weekend-number">Тариф до, ₡
           <input type="number" min="0" step="any" inputMode="decimal" value={query.get("campPriceMax") || ""}
             onChange={event => change("campPriceMax", event.target.value)} />
@@ -361,6 +369,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
       {weekend.sleep === "roof" && <p className="weekend-hint">{weekend.roofProof === "vehicle"
         ? "Здесь подтверждён въезд в лагерь. До поездки спросите, можно ли раскрыть палатку на крыше и выдвинуть лестницу."
         : "В этой подборке палатка на крыше прямо упомянута в источнике. Личное кострище проверяем отдельно для той же площадки."}</p>}
+      <p id="guests-hint" className="weekend-hint">Скроем места, где требуется больше гостей. Если минимум не указан, место останется в списке. Уточните, как учитывают детей.</p>
       <p className="weekend-hint">Тариф может быть за человека, площадку или ночь. Единица расчёта указана в карточке.</p>
     </details>
     <div className="filter-subrow">

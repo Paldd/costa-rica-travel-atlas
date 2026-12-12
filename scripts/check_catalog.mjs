@@ -169,6 +169,35 @@ assert(!matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private
 assert(find({ campSleep: "tent", campFire: "private", driveMax: "60" }).some(row => row.id === "atenas-prados-private-fire"));
 assert(!find({ campSleep: "roof", campFire: "private" }).some(row => row.id === "atenas-prados-private-fire"));
 const roofOptions = find({ campSleep: "roof" });
+const groupOnly = { campSleep: "tent", campPrivacy: "private", campFire: "group" };
+const groupPlace = "camp-finca-rio-chachaguita";
+assert(find({ ...groupOnly, campGuests: "10" }).some(row => row.id === groupPlace));
+assert(!find({ ...groupOnly, campGuests: "9" }).some(row => row.id === groupPlace));
+assert(!find({ ...groupOnly, campFire: "private" }).some(row => row.id === groupPlace));
+assert(!find({ ...groupOnly, campSleep: "roof" }).some(row => row.id === groupPlace));
+assert(find({ ...groupOnly, campFire: "allowed" }).some(row => row.id === groupPlace));
+assert(find({ campGuests: "2", campPrivacy: "private" }).some(row => row.id === "camp-rancho-la-familia"));
+assert(!find({ campGuests: "3" }).some(row => row.id === "camp-finca-los-segura"));
+assert(find({ campGuests: "4" }).some(row => row.id === "camp-finca-los-segura"));
+for (const input of ["-1", "0", "1.5", "NaN", ""]) {
+  assert.equal(weekendCriteria(new URLSearchParams({ campGuests: input })).strictCamp, false);
+}
+const groupPitches = pitchRows(find(groupOnly), weekendCriteria(new URLSearchParams(groupOnly)), atlas.sources);
+const groupCsv = pitchCsv(groupPitches, "lindora", "https://example.org/atlas/");
+assert(groupCsv.includes("Минимум гостей для брони"));
+assert(groupCsv.split("\r\n").some(line => line.includes(groupPlace) && /,"?10"?$/.test(line)));
+assert(find({ ...picoShape, gainMin: 1100 }).some(row => row.id === "berlin-tinajita-loop-18"));
+assert(find({ activity: "offroad", shape: "oneway", kmMin: 30 }).some(row => row.id === "atenas-zopilota-tinajitas-4x4-30"));
+assert(find({ activity: "climbing", kind: "place" }).some(row => row.id === "camp-escalada-cachi-aventura-cachi"));
+for (const id of ["lindora-poas-san-vicente-sarapiqui-roof-4", "lindora-ranoyoca-el-iral-2",
+  "lindora-vientos-emtb-2", "lindora-berlin-ejad-musas-2", "lindora-ujarras-cachi-camp-2"]) {
+  const trip = records.find(row => row.id === id);
+  const line = atlas.lines[trip.dossier.line];
+  const gpx = createGpx(trip.title, [{ title: trip.title, stops: trip.dossier.stops, line }], atlas);
+  assert.equal((gpx.match(/<trkseg>/g) || []).length, trip.days, id);
+  assert.equal((gpx.match(/<wpt /g) || []).length, trip.dossier.stops.length, id);
+  assert(trip.stages.every(day => day.stops.length && day.segments.length), id);
+}
 const hosted = find({ roofProof: "host" });
 const guided = find({ campSleep: "roof", roofProof: "guide" });
 const vehicle = find({ campSleep: "roof", roofProof: "vehicle" });
@@ -196,7 +225,7 @@ assert(designated.some(row => row.id === "babsita-roof-estrella" && row.activiti
 assert(!designated.some(row => row.id === "junquillal"));
 assert(find({ campSleep: "roof", campFire: "prohibited" }).some(row => row.id === "junquillal"));
 const wantsCampfire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "allowed" }));
-for (const fire of ["permitted", "shared", "designated", "private", "prohibited", "unknown"]) {
+for (const fire of ["permitted", "group", "shared", "designated", "private", "prohibited", "unknown"]) {
   assert.equal(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire, roofEvidence }] } }, wantsCampfire),
     !["unknown", "prohibited"].includes(fire), fire);
 }

@@ -1,0 +1,983 @@
+{
+  "camp-finca-los-vientos": {
+    "drive": {
+      "lindora": {
+        "minutes": 14,
+        "point": "cr-camp-finca-los-vientos",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 27,
+        "point": "cr-camp-finca-los-vientos",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Терраса со своей палаткой",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "electricity",
+            "view"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-los-vientos-cr",
+            "vientos-qbl-terraces"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Для последнего подъёма нужен 4×4. Без него заранее спросите о подвозе. Костёр согласуют только при слабом ветре. Место для раскладывания палатки на машине не подтверждено.",
+          "price": {
+            "currency": "CRC",
+            "amount": 7500,
+            "unit": "person-night",
+            "note": "Со своей палаткой. Цену аренды и типи сверяйте отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-finca-los-segura": {
+    "drive": {
+      "lindora": {
+        "minutes": 49,
+        "point": "cr-camp-finca-los-segura",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 35,
+        "point": "cr-camp-finca-los-segura",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "drinking-water"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-los-segura-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Минимум 4 человека, обязательна предварительная бронь. Половина суммы при записи, остаток на входе. Уточните расстояние от машины и расположение очага.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "Бронирование от четырёх человек. Половина заранее."
+          },
+          "minGuests": 4
+        }
+      ]
+    }
+  },
+  "camp-camping-finca-la-paz-sr": {
+    "drive": {
+      "lindora": {
+        "minutes": 65,
+        "point": "cr-camp-camping-finca-la-paz-sr",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "cr-camp-camping-finca-la-paz-sr",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "drinking-water"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-finca-la-paz-sr-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "В дождливый сезон автомобили остаются у дома. Летом хозяева допускают спуск по состоянию грунта. Ночёвку на машине у воды и отдельное кострище нужно согласовать.",
+          "price": {
+            "currency": "CRC",
+            "amount": 2500,
+            "unit": "person-night",
+            "note": "С человека за ночь. Запросите условия для детей."
+          }
+        }
+      ]
+    }
+  },
+  "camp-quinta-ejad": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-quinta-ejad-cr",
+            "berlin-tinajita-3-km"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Подъезд заявлен для обычной машины. У костра уточните расположение и дрова. Въезд с развёрнутой автопалаткой на поляну не заявлен.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Плата за вход с палаткой. Уточните длительность и повторный въезд."
+          }
+        }
+      ]
+    }
+  },
+  "camp-ranoyoca": {
+    "drive": {
+      "lindora": {
+        "minutes": 42,
+        "point": "cr-camp-ranoyoca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 25,
+        "point": "cr-camp-ranoyoca",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "view",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-ranoyoca-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Костры допускаются, расположение очага уточните. В тарифе пропущен возраст ровно 10 лет. Для раннего выезда в El Iral спросите, когда открывают ворота.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "adult-night",
+            "note": "Для гостей старше 10 лет. Машина и навес оплачиваются отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-finca-la-esperanza": {
+    "drive": {
+      "lindora": {
+        "minutes": 36,
+        "point": "cr-camp-finca-la-esperanza-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 18,
+        "point": "cr-camp-finca-la-esperanza-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "kitchen",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-la-esperanza-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Последние метры до въезда уточните. Минимальный возраст для полосы препятствий, дрова и право на костёр в объявлении не указаны.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "Своя палатка. Отдельно узнать про домик и питание."
+          }
+        }
+      ]
+    }
+  },
+  "camp-armonia-del-campo": {
+    "drive": {
+      "lindora": {
+        "minutes": 71,
+        "point": "cr-camp-armonia-del-campo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 84,
+        "point": "cr-camp-armonia-del-campo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-armonia-del-campo-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Глубину бассейна и его ограждение, режим тишины, место огня и доступ к палатке от машины нужно проверить при бронировании.",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person-night",
+            "note": "Зона под небом или крышей, гриль и бассейн."
+          }
+        }
+      ]
+    }
+  },
+  "camp-hacienda-rio-carara": {
+    "drive": {
+      "lindora": {
+        "minutes": 87,
+        "point": "cr-camp-hacienda-rio-carara-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 99,
+        "point": "cr-camp-hacienda-rio-carara-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "local-hacienda-rio-carara-cr",
+            "rio-carara-host-news"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Доступ на 4×4 по брони. Билет в национальный парк приобретается отдельно. Запросите допустимые места огня, статус речных троп и возможность подъехать к палатке."
+        }
+      ]
+    }
+  },
+  "camp-casa-camping-jaulares": {
+    "drive": {
+      "lindora": {
+        "minutes": 167,
+        "point": "cr-camp-casa-camping-jaulares",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 150,
+        "point": "cr-camp-casa-camping-jaulares",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "view"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "local-casa-camping-jaulares-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "К дому нужен полный привод. Стоимость подвоза от парковки включена в тариф по объявлению. Время трансфера и возможность привезти багаж подтвердите заранее.",
+          "price": {
+            "currency": "CRC",
+            "amount": 6000,
+            "unit": "person-night",
+            "note": "Подвоз от стоянки для гостей без 4×4 включён. До 6 лет бесплатно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-la-posada-del-caminante": {
+    "drive": {
+      "lindora": {
+        "minutes": 88,
+        "point": "cr-camp-la-posada-del-caminante",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 71,
+        "point": "cr-camp-la-posada-del-caminante",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "kitchen"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-la-posada-del-caminante-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Заявлен доступ для обычной машины. Уточните место разгрузки и действующий режим огня. Сеть для связи и зарядку планируйте до выезда.",
+          "price": {
+            "currency": "CRC",
+            "amount": 9000,
+            "unit": "person-night",
+            "note": "Включён завтрак."
+          }
+        }
+      ]
+    }
+  },
+  "camp-finca-rio-chachaguita": {
+    "drive": {
+      "lindora": {
+        "minutes": 161,
+        "point": "cr-camp-finca-rio-chachaguita",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 168,
+        "point": "cr-camp-finca-rio-chachaguita",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Весь участок с одной костровой зоной",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "group",
+          "privacy": "private",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "drinking-water"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-finca-rio-chachaguita-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Бронь от 10 человек. Костровая зона на весь участок, по одному очагу у каждого автомобиля не обещают. Для раскрытия автопалатки запросите отдельное разрешение.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person",
+            "note": "От 10 человек. За весь состав от ₡30 000. Длительность подтвердите."
+          },
+          "minGuests": 10
+        }
+      ]
+    }
+  },
+  "camp-rancho-la-familia": {
+    "drive": {
+      "lindora": {
+        "minutes": 66,
+        "point": "cr-camp-rancho-la-familia",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 49,
+        "point": "cr-camp-rancho-la-familia",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Крытый павильон для одной группы",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "private",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "drinking-water"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-rancho-la-familia-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Отдельная территория для одной компании. В описании упомянут вечер у огня, правила разведения костра и наличие очага уточните. Стоянка на четыре авто сама по себе не подтверждает ночёвку на крыше.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Для групп от 7 взрослых. Детям до 10 бесплатно. Меньшей группе нужна отдельная цена."
+          }
+        }
+      ]
+    }
+  },
+  "camp-escalada-cachi-aventura-cachi": {
+    "drive": {
+      "lindora": {
+        "minutes": 73,
+        "point": "cr-camp-escalada-cachi-aventura-cachi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 56,
+        "point": "cr-camp-escalada-cachi-aventura-cachi",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-escalada-cachi-aventura-cachi-cr",
+            "cachi-climbing-guide"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Посещение по записи. Возраст и допуск к каждой активности согласуйте отдельно. Дрова для готовки не означают разрешение на вечерний костёр.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Со своим снаряжением. Аренда и занятие оплачиваются по другим тарифам."
+          }
+        }
+      ]
+    }
+  },
+  "camp-rustico-camping-el-castillo": {
+    "drive": {
+      "lindora": {
+        "minutes": 190,
+        "point": "cr-camp-rustico-camping-el-castillo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 197,
+        "point": "cr-camp-rustico-camping-el-castillo",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "kitchen",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-rustico-camping-el-castillo-cr",
+            "bikearenal-castillo-map"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Доступ заявлен на любом автомобиле. Наличие спуска к воде прямо от палатки, правила для своей лодки, место огня и ночёвку на крыше нужно проверить отдельно.",
+          "price": {
+            "currency": "CRC",
+            "amount": 4000,
+            "unit": "person-night",
+            "note": "Со своей палаткой. Водные занятия и прокат отдельно."
+          }
+        }
+      ]
+    }
+  },
+  "camp-lumbres-arenal": {
+    "drive": {
+      "lindora": {
+        "minutes": 170,
+        "point": "cr-camp-lumbres-arenal",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 177,
+        "point": "cr-camp-lumbres-arenal",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-lumbres-arenal-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Принимают с питомцами, костры разрешены. Уточните соседей, правила тишины, дрова и можно ли поставить машину вплотную к палатке.",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person",
+            "note": "Указана цена с человека на газоне. Проверьте длительность и доплаты."
+          }
+        }
+      ]
+    }
+  },
+  "camp-rvincr-la-paz-rio-celeste": {
+    "drive": {
+      "lindora": {
+        "minutes": 202,
+        "point": "cr-camp-rvincr-la-paz-rio-celeste-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 209,
+        "point": "cr-camp-rvincr-la-paz-rio-celeste-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-rvincr-la-paz-rio-celeste-cr",
+            "rv-in-cr-operator"
+          ],
+          "checked": "2026-12-12",
+          "notes": "В объявлении предусмотрены обычные палатки и автодома. Проверьте, принимают ли внедорожник с палаткой на крыше и в какую категорию тарифа он попадёт.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Цена из объявления для человека с палаткой. Автодом по отдельному прайсу."
+          }
+        }
+      ]
+    }
+  },
+  "camp-zona-camping-el-amanecer": {
+    "drive": {
+      "lindora": {
+        "minutes": 201,
+        "point": "cr-camp-zona-camping-el-amanecer",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 213,
+        "point": "cr-camp-zona-camping-el-amanecer",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "shared",
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "electricity",
+            "view"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-zona-camping-el-amanecer-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Территория общего пользования. Уединение на выходные и разрешение развести огонь уточняйте. Порядок посещения вершины проверяйте у владельцев тропы отдельно.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5500,
+            "unit": "person",
+            "note": "С человека со своей палаткой. Проката палаток нет."
+          }
+        }
+      ]
+    }
+  },
+  "camp-camping-don-julian": {
+    "drive": {
+      "lindora": {
+        "minutes": 301,
+        "point": "cr-camp-camping-don-julian",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 313,
+        "point": "cr-camp-camping-don-julian",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    },
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка для палаток",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "drinking-water"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "local-camping-don-julian-cr"
+          ],
+          "checked": "2026-12-12",
+          "notes": "При заполнении стоянки автомобиль могут оставить на улице под присмотром. Для палатки на крыше обязательно получите прямое подтверждение. Заезд и стоимость фиксируйте до предоплаты.",
+          "price": {
+            "currency": "CRC",
+            "amount": 4000,
+            "unit": "person-night",
+            "note": "Бронирование с предоплатой 50%."
+          }
+        }
+      ]
+    }
+  },
+  "berlin-tinajitas-summit": {
+    "drive": {
+      "lindora": {
+        "minutes": 71,
+        "point": "berlin-tinajitas-iguana",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 78,
+        "point": "berlin-tinajitas-iguana",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "berlin-fila-tinajita-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "berlin-tinajita-loop-18": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "berlin-piedra-zopilota-22": {
+    "drive": {
+      "lindora": {
+        "minutes": 60,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "cr-camp-quinta-ejad",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "atenas-zopilota-tinajitas-4x4-30": {
+    "drive": {
+      "lindora": {
+        "minutes": 47,
+        "point": "estanquillos-altos-atenas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 59,
+        "point": "estanquillos-altos-atenas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-ramon-zopilota-trocha-43": {
+    "drive": {
+      "lindora": {
+        "minutes": 57,
+        "point": "san-ramon-central-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 64,
+        "point": "san-ramon-central-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  }
+}

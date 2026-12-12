@@ -98,7 +98,8 @@ def read_outing_details(sources, points, record_ids):
                 for pitch in pitches:
                     if (not pitch["name"].strip() or not evidence(pitch, pitch["sources"])
                             or not pitch["sleep"] or not choices(pitch["sleep"], {"tent", "roof"})
-                            or pitch["fire"] not in {"private", "shared", "designated", "permitted", "prohibited", "unknown"}
+                            or ("minGuests" in pitch and (type(pitch["minGuests"]) is not int or pitch["minGuests"] < 1))
+                            or pitch["fire"] not in {"private", "group", "shared", "designated", "permitted", "prohibited", "unknown"}
                             or pitch["privacy"] not in {"private", "shared", "unknown"}
                             or not choices(pitch["access"], {"car", "high", "4x4"})
                             or not choices(pitch["amenities"], {

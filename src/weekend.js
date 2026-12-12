@@ -22,6 +22,7 @@ export function pitchSleepLabel(pitch) {
 
 export const pitchFire = {
   private: "Личное кострище",
+  group: "Костровая зона только для своей группы",
   shared: "Общая костровая зона",
   designated: "Разрешённое кострище · формат уточнить",
   permitted: "Огонь разрешён · место уточнить",
@@ -30,7 +31,7 @@ export const pitchFire = {
 };
 
 const fireChoices = { ...pitchFire, allowed: "Можно развести костёр" };
-const allowsFire = new Set(["private", "shared", "designated", "permitted"]);
+const allowsFire = new Set(["private", "group", "shared", "designated", "permitted"]);
 
 export const pitchPrivacy = {
   private: "Отдельная площадка",
@@ -97,11 +98,13 @@ export function weekendCriteria(params) {
   const access = option(params, "campAccess", pitchAccess);
   const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
   const price = limitValue(params, "campPriceMax");
+  const size = limitValue(params, "campGuests");
+  const guests = Number.isSafeInteger(size) && size > 0 ? size : null;
   const driveMax = limitValue(params, "driveMax");
   const date = calendarDay(params.get("date"));
   return {
-    sleep, roofProof, fire, privacy, access, amenities, price,
-    strictCamp: Boolean(sleep || fire || privacy || access || amenities.length || price !== null),
+    sleep, roofProof, fire, privacy, access, amenities, price, guests,
+    strictCamp: Boolean(sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
     kmMin: limitValue(params, "kmMin"),
@@ -125,6 +128,8 @@ export function matchingPitches(record, criteria) {
       : ["host", "guide"].includes(pitch.roofEvidence?.kind)))
     && (!criteria.fire || (criteria.fire === "allowed" ? allowsFire.has(pitch.fire) : pitch.fire === criteria.fire))
     && (!criteria.privacy || pitch.privacy === criteria.privacy)
+    // A minimum for a discounted rate is not a booking minimum.
+    && (!criteria.guests || !pitch.minGuests || pitch.minGuests <= criteria.guests)
     && (!criteria.access || pitch.access?.includes(criteria.access))
     && criteria.amenities.every(value => pitch.amenities?.includes(value))
     && (criteria.price === null || (pitch.price?.currency === "CRC" && pitch.price.unit

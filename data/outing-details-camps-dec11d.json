@@ -727,17 +727,24 @@
             "electricity",
             "kitchen"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "sarapiqui-campos-azules-host-roof",
             "sarapiqui-campos-community",
-            "yoko-sarapiqui-campos-azules-rooftent-j"
+            "yoko-sarapiqui-campos-azules-rooftent-j",
+            "local-campos-azules-cr"
           ],
           "notes": "В объявлении отдельно перечислены палатки на крышах, питьевая вода и горячий душ. Гамаки, кухня и барбекю общие. Спросите про площадку для своей машины и утреннюю прогулку с биноклем.",
           "roofEvidence": {
             "kind": "host",
             "source": "sarapiqui-campos-azules-host-roof",
             "checked": "2026-12-12"
+          },
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Тариф за кемпинг по объявлению. Доплату за автомобиль уточните."
           }
         }
       ]

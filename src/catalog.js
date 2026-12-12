@@ -28,7 +28,7 @@ export const activities = {
   rooftent: "Палатка на крыше", campfire: "Кемпинг с костровой зоной",
   glamping: "Глэмпинг", offroad: "Оффроуд на 4×4",
   utv: "Багги и UTV", atv: "Квадроциклы ATV", "scenic-flight": "Обзорные полёты",
-  car: "Автомобильные поездки", border: "Через границу", canopy: "Канопи", canyoning: "Каньонинг",
+  car: "Автомобильные поездки", border: "Через границу", canopy: "Канопи", canyoning: "Каньонинг", climbing: "Скалолазание",
   horseback: "Конные прогулки", surf: "Сёрфинг",
   wakeboard: "Вейкборд", wakesurf: "Вейксёрфинг", "water-ski": "Водные лыжи", "tow-tube": "Тюбинг за катером",
   school: "Школы сёрфинга", windsurf: "Виндсёрфинг", kitesurf: "Кайтсёрфинг", wingfoil: "Вингфойл",

@@ -1,0 +1,511 @@
+[
+  {
+    "id": "lindora-vientos-emtb-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Санта-Ана · e-MTB и ночь над долиной",
+    "native": "Lindora · Santa Ana · Finca Los Vientos · Lindora",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "mtb",
+      "ebike",
+      "views",
+      "glamping",
+      "campfire"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "tent",
+      "glamping"
+    ],
+    "sources": [
+      "salitral-corralar-bike-report",
+      "local-finca-los-vientos-cr",
+      "vientos-qbl-terraces",
+      "drive-osrm-fossgis",
+      "vientos-santa-ana-news"
+    ],
+    "summary": "Два коротких переезда рядом с домом и один закат над Центральной долиной. Утром можно добавить тяжёлый велокруг по склонам Корралара, вечером вместе подняться к деревянным типи.",
+    "plan": "Нужен 4×4 с креплением для велосипедов или заранее согласованный подвоз. Отдельно сохраните трек велокруга и точки спуска. Для спокойного выезда пропустите круг и начните с обеда.",
+    "conditions": "В автомобильный GPX входит подъезд к парку и финке. Проход по частным дорогам для e-MTB проверяйте перед выездом. Ночёвка с наземной палаткой или в типи.",
+    "distance": 20.2,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Санта-Ана и террасы Лос-Вьентос",
+        "note": "Дорога 11,2 км, около 0 ч 21 мин без пробок и остановок. Утром встретьтесь у спортивного парка. Подготовленные велосипедисты могут пройти круг 28,33 км с набором 1 853 м, если открыты дороги. Остальные могут присоединиться к выезду на финку после обеда. К 15:30 договоритесь о подъёме на террасу.",
+        "stops": [
+          "santa-ana-eolicas-corralar-emtb-28",
+          "camp-finca-los-vientos"
+        ],
+        "points": [
+          "lindora-public-start",
+          "santa-ana-rec-park-k",
+          "cr-camp-finca-los-vientos"
+        ],
+        "sources": [
+          "salitral-corralar-bike-report",
+          "local-finca-los-vientos-cr",
+          "vientos-qbl-terraces",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-vientos-emtb-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утренний вид на долину",
+        "note": "Дорога 9,0 км, около 0 ч 15 мин без пробок и остановок. Досушите тент, позавтракайте и согласуйте очерёдность спуска с хозяевами. Выезд до 11:00. На крутом участке не закладывайте темп из навигатора.",
+        "stops": [
+          "camp-finca-los-vientos"
+        ],
+        "points": [
+          "cr-camp-finca-los-vientos",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "vientos-qbl-terraces",
+          "local-finca-los-vientos-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-vientos-emtb-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-berlin-ejad-musas-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Берлин · закат у палатки и водопады Сан-Рамона",
+    "native": "Lindora · Quinta Ejad · Las Musas · Lindora",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "views",
+      "waterfall",
+      "swim",
+      "campfire"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "local-quinta-ejad-cr",
+      "berlin-tinajita-3-km",
+      "drive-osrm-fossgis",
+      "lasmusas-attractions",
+      "berlin-tinajita-18-km"
+    ],
+    "summary": "Два разных дня без переезда ночью. Первый проходит на обзорной поляне в Берлине, второй у воды в Лас-Мусас. Машину с высоким клиренсом для основной программы хозяева не требуют.",
+    "plan": "Подтвердите бронь и время выхода в Лас-Мусас. Выберите заранее между прогулкой с гидом и самостоятельным днём на финке. Коврики, фонарь, сухую одежду и обувь для троп возьмите с собой.",
+    "conditions": "Километраж относится к машине. Долгий поход на Тинахиту и грунтовый подъезд к вершине не входят в этот GPX. Проверьте открытие дорожек у воды после дождей.",
+    "distance": 113.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Берлин до заката",
+        "note": "Дорога 42,5 км, около 1 ч 00 мин без пробок и остановок. Встреча в Quinta Ejad. При раннем старте попросите хозяев подобрать прогулку с гидом. С детьми проще оставить день на пикник и наблюдение за птицами. Вечером поставьте палатку и уточните место огня.",
+        "stops": [
+          "camp-quinta-ejad"
+        ],
+        "points": [
+          "lindora-public-start",
+          "cr-camp-quinta-ejad"
+        ],
+        "sources": [
+          "local-quinta-ejad-cr",
+          "berlin-tinajita-3-km",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-berlin-ejad-musas-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Водопады Лас-Мусас",
+        "note": "Дорога 71,0 км, около 1 ч 43 мин без пробок и остановок. Соберите лагерь и уезжайте после завтрака. Спросите у кассы, какие тропы открыты. Выбирайте короткий подход к мосту и бассейну либо более длинный обход водопадов. Возвращайтесь через Сан-Рамон.",
+        "stops": [
+          "camp-quinta-ejad",
+          "sanramon-eco-musas-waterfall-trails"
+        ],
+        "points": [
+          "cr-camp-quinta-ejad",
+          "lasmusas-eco-arrival",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "lasmusas-attractions",
+          "local-quinta-ejad-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-berlin-ejad-musas-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-ujarras-cachi-camp-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Ухаррас и Качи · частное ранчо и первая скала",
+    "native": "Lindora · Ruinas de Ujarrás · Rancho La Familia · Escalada Cachí · La Casona del Cafetal",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "climbing",
+      "history",
+      "swim",
+      "cafe"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "ujarras-muniparaiso-ruinas",
+      "local-rancho-la-familia-cr",
+      "drive-osrm-fossgis",
+      "cachi-climbing-guide",
+      "local-escalada-cachi-aventura-cachi-cr",
+      "cachi-casona"
+    ],
+    "summary": "Выезд для нескольких семей. На ночь в распоряжении компании два павильона и бассейн, утром есть возможность попробовать скалолазание с инструктором на природной стене.",
+    "plan": "Сначала договоритесь о тарифе на закрытую территорию, затем забронируйте время с инструктором. Если скала мокрая или кто-то не хочет участвовать, сохраните обед и прогулку по долине.",
+    "conditions": "На ранчо четыре парковочных места. За группой закрепляется весь участок, разрешение на костёр и автопалатку нужно получить отдельно. Занятие заявлено с 6 лет.",
+    "distance": 127.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Руины Ухарраса и своё ранчо",
+        "note": "Дорога 55,4 км, около 1 ч 12 мин без пробок и остановок. Начните с прогулки у руин в долине. Это другая остановка, чем смотровая над Ухаррасом. Затем заселитесь на ранчо, осмотрите бассейн и перенесите палатки в крытый павильон.",
+        "stops": [
+          "paraiso-ujarras-ruinas",
+          "camp-rancho-la-familia"
+        ],
+        "points": [
+          "lindora-public-start",
+          "ujarras-ruinas-arrival-dec07",
+          "cr-camp-rancho-la-familia"
+        ],
+        "sources": [
+          "ujarras-muniparaiso-ruinas",
+          "local-rancho-la-familia-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-ujarras-cachi-camp-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Скалолазание и обед у Качи",
+        "note": "Дорога 72,2 км, около 1 ч 35 мин без пробок и остановок. Соберите снаряжение до выезда на занятие. На первое знакомство со скалой заложите три часа. После переодевания поезжайте на обед в La Casona del Cafetal, заранее заказав стол на группу.",
+        "stops": [
+          "camp-rancho-la-familia",
+          "camp-escalada-cachi-aventura-cachi",
+          "casona-cafetal"
+        ],
+        "points": [
+          "cr-camp-rancho-la-familia",
+          "cr-camp-escalada-cachi-aventura-cachi",
+          "casona",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "cachi-climbing-guide",
+          "local-escalada-cachi-aventura-cachi-cr",
+          "cachi-casona",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-ujarras-cachi-camp-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-ranoyoca-el-iral-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Коронадо · пятничный кемпинг и круг на 15,25 км",
+    "native": "Lindora · Ranoyoca · El Iral Bosque Nuboso · Lindora",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "trailrun",
+      "forest",
+      "waterfall",
+      "campfire"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "local-ranoyoca-cr",
+      "drive-osrm-fossgis",
+      "iral-run-circuit-15",
+      "iral-day-pass"
+    ],
+    "summary": "С вечера встать лагерем в Коронадо, а утром пройти кольцо с двумя водопадами и набором 923 м. Вариант для друзей или семьи с подготовленными подростками.",
+    "plan": "За день до выезда спросите о раннем выезде с фермы и последних часах возврата в El Iral. Сохраните пеший трек отдельно. Если нужные тропы закрыты, сократите маршрут по рекомендации администрации.",
+    "conditions": "В GPX только переезды. Время бегуна на петле 3 ч 38 мин. При пешем темпе или с детьми не ориентируйтесь на него. Палатку и аренду в Ranoyoca бронируйте отдельно от билета в лес.",
+    "distance": 88.4,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Ночёвка в Коронадо",
+        "note": "Дорога 31,4 км, около 0 ч 42 мин без пробок и остановок. Получите точку у церкви и заезжайте на финку до темноты. Пройдите от палатки до смотровой. С вечера упакуйте воду, перекус и сухую одежду, договоритесь об открытии ворот на рассвете.",
+        "stops": [
+          "camp-ranoyoca"
+        ],
+        "points": [
+          "lindora-public-start",
+          "cr-camp-ranoyoca"
+        ],
+        "sources": [
+          "local-ranoyoca-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-ranoyoca-el-iral-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Полный круг Эль-Ираля или короткая прогулка",
+        "note": "Дорога 57,1 км, около 1 ч 34 мин без пробок и остановок. Расстаньтесь с лагерем пораньше, чтобы прибыть к входу в El Iral к 07:00. Покажите трек администратору. Для ходьбы оставьте 5–7 ч. С детьми выберите открытую короткую тропу и вернитесь в ресторан у входа.",
+        "stops": [
+          "camp-ranoyoca",
+          "coronado-el-iral-cajon-15"
+        ],
+        "points": [
+          "cr-camp-ranoyoca",
+          "el-iral-visitor-centre",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "iral-run-circuit-15",
+          "iral-day-pass",
+          "local-ranoyoca-cr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-ranoyoca-el-iral-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-poas-san-vicente-sarapiqui-roof-4",
+    "kind": "trip",
+    "region": "north",
+    "regions": [
+      "central",
+      "north"
+    ],
+    "title": "Три ночи на крыше · Поас, Сан-Висенте и Сарапики",
+    "native": "Lindora · Hacienda Alsacia · Caprina Land · Pura Calma · Termales del Bosque · Campos Azules · Tirimbina",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "forest",
+      "coffee",
+      "hanging-bridges",
+      "thermal",
+      "wildlife",
+      "hiking"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof"
+    ],
+    "sources": [
+      "alsacia-starbucks-coffee-farm-owner",
+      "poas-caprina-host",
+      "poas-caprina-nomad-trip",
+      "drive-osrm-fossgis",
+      "cg-san-vicente-j",
+      "quesada-termales-bosque-home",
+      "local-campos-azules-cr",
+      "sarapiqui-campos-azules-host-roof",
+      "sarapiqui-tirimbina-official"
+    ],
+    "summary": "Четыре дня от кофейной фермы через горы к влажному лесу. Три разные стоянки с указанием палатки на крыше в источниках, между ними термальные бассейны и прогулка по подвесным мостам.",
+    "plan": "До поездки запросите у каждой финки фото свободной площадки, точку въезда, уклон и место для лестницы. Возьмите тёплые вещи в горы, дождевой тент, проветриваемые сумки для влажной одежды и отдельные пакеты для сухой постели.",
+    "conditions": "У первых двух лагерей автопалатки описаны в путеводителях. В Campos Azules их указывает хозяйка. В каждой точке согласуйте правила огня на выбранную дату. Индивидуальное кострище у машины не подтверждено.",
+    "distance": 294.8,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Альсасия и ночёвка на склоне Поаса",
+        "note": "Дорога 38,0 км, около 1 ч 00 мин без пробок и остановок. Выберите кафе или 90-минутную экскурсию по кофейной ферме. Продолжайте к Calle El Tigre. Получите у Caprina Land точные ворота и выберите сектор для машины, чтобы осталось место для лестницы.",
+        "stops": [
+          "poas-hacienda-alsacia-coffee-and-view",
+          "poas-caprina-roof-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "alsacia-coffee-visitor-center",
+          "poas-caprina-calle-tigre-road",
+          "poas-caprina-camp-entry"
+        ],
+        "sources": [
+          "alsacia-starbucks-coffee-farm-owner",
+          "poas-caprina-host",
+          "poas-caprina-nomad-trip",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-poas-san-vicente-sarapiqui-roof-4-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Подъём к Сан-Висенте",
+        "note": "Дорога 70,3 км, около 2 ч 02 мин без пробок и остановок. Уберите палатку до переезда. От трассы 141 свяжитесь с Габи и узнайте состояние дороги. Ориентир у Soda Dulcelina оставляет последний участок до Pura Calma за рамками GPX. Прибывайте до тумана и темноты.",
+        "stops": [
+          "poas-caprina-roof-camp",
+          "san-vicente-pura-calma-roof"
+        ],
+        "points": [
+          "poas-caprina-calle-tigre-road",
+          "san-vicente-dulcelina"
+        ],
+        "sources": [
+          "poas-caprina-nomad-trip",
+          "cg-san-vicente-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-poas-san-vicente-sarapiqui-roof-4-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Из облачного леса в термы и Сарапики",
+        "note": "Дорога 79,7 км, около 1 ч 42 мин без пробок и остановок. Проверьте дневной билет в Termales del Bosque и куда пускают детей. После купания просушите вещи и отправляйтесь в Campos Azules. Договоритесь заранее об ужине и утренней прогулке за птицами.",
+        "stops": [
+          "san-vicente-pura-calma-roof",
+          "la-marina-termales-del-bosque-daypass",
+          "sarapiqui-campos-azules-rooftent"
+        ],
+        "points": [
+          "san-vicente-dulcelina",
+          "quesada-termales-del-bosque-entrance",
+          "sarapiqui-campos-azules-visitor-area"
+        ],
+        "sources": [
+          "quesada-termales-bosque-home",
+          "local-campos-azules-cr",
+          "sarapiqui-campos-azules-host-roof",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-poas-san-vicente-sarapiqui-roof-4-drive-3"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Лес и подвесные мосты Тиримбины",
+        "note": "Дорога 106,8 км, около 2 ч 47 мин без пробок и остановок. Сложите палатку до отъезда, у входа в заповедник получите карту открытых веток. Полная сеть даёт около 7 км, с детьми выберите короткий участок. До возвращения уточните дорожную обстановку на пути в долину.",
+        "stops": [
+          "sarapiqui-campos-azules-rooftent",
+          "sarapiqui-tirimbina-forest-bridges-7"
+        ],
+        "points": [
+          "sarapiqui-campos-azules-visitor-area",
+          "sarapiqui-tirimbina-lodge-entry-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "sarapiqui-tirimbina-official",
+          "sarapiqui-campos-azules-host-roof",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-poas-san-vicente-sarapiqui-roof-4-drive-4"
+        ]
+      }
+    ]
+  }
+]
