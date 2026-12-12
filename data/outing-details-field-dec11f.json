@@ -31,6 +31,11 @@
             "currency": "CRC",
             "unit": "person",
             "note": "Ориентир для взрослого. Qué Buen Lugar приводит ₡3 000 для ребёнка. Уточните возраст и цену дров."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "retos-camp-guide-f",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -66,6 +71,11 @@
             "currency": "CRC",
             "unit": "person-night",
             "note": "По карточке хозяев, заезд с 13:00, выезд до 11:00."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "mirador-castillo-camp-guide-f",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -119,6 +129,11 @@
             "currency": "CRC",
             "unit": "person-night",
             "note": "С полудня до полудня по записи. Дневной вход без палатки ₡3 000 с человека."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "natural-arenal-camp-guide-f",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -168,6 +183,11 @@
             "currency": "CRC",
             "unit": "person",
             "note": "Цена путеводителя за человека. Подтвердите расчёт за ночь, детский тариф и доплату за машину."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pochotel-camp-guide-f",
+            "checked": "2026-12-12"
           }
         }
       ]

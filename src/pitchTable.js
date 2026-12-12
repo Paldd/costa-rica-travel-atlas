@@ -1,6 +1,6 @@
 import {
   departurePoints, matchingPitches, pitchAccess, pitchAmenities, pitchFire,
-  pitchPrice, pitchPrivacy, pitchSleep,
+  pitchPrice, pitchPrivacy, pitchSleepLabel, roofProofLabels,
 } from "./weekend.js";
 
 // Keep one row per pitch. A place can offer different access and fire rules on different plots.
@@ -13,7 +13,9 @@ export function pitchRows(records, criteria, sources) {
     const contacts = record.dossier?.contacts || [];
     return matchingPitches(record, criteria).map(pitch => ({
       record, pitch, drive, stop, pin, contacts,
-      sleep: pitch.sleep.map(id => pitchSleep[id]).join(" · "),
+      sleep: pitchSleepLabel(pitch),
+      roofProof: roofProofLabels[pitch.roofEvidence?.kind],
+      roofRef: sources[pitch.roofEvidence?.source],
       fire: pitchFire[pitch.fire],
       privacy: pitchPrivacy[pitch.privacy],
       access: pitch.access.map(id => pitchAccess[id]).join(" · "),
@@ -36,6 +38,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     "Ориентир", "Что отмечено", "Карта", "Подъезд", "Костёр", "Приватность",
     "Удобства", "Тариф", "Условия тарифа", "Примечание", "Ограничения",
     "Контакты", "Карточка", "Сверено", "Источники",
+    "Установка на крыше", "Источник по автопалатке", "Дата проверки автопалатки",
   ];
   const values = rows.map(row => [
     row.record.title, row.pitch.name, row.sleep, row.drive?.minutes,
@@ -44,6 +47,7 @@ export function pitchCsv(rows, origin, baseUrl) {
     row.contacts.map(c => [c.name, c.phone, c.whatsapp, c.email, c.url, c.note].filter(Boolean).join(" · ")).join(" | "),
     new URL("#place/" + row.record.id, baseUrl).href, row.pitch.checked,
     row.refs.map(s => s.url).join(" | "),
+    row.roofProof, row.roofRef?.url, row.pitch.roofEvidence?.checked,
   ]);
   return "\uFEFF" + [header, ...values].map(cells => cells.map(quoteCell).join(",")).join("\r\n") + "\r\n";
 }

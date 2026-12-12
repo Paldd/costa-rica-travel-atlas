@@ -204,6 +204,11 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     if (key === "kmMin" || key === "kmMax") next.delete("km");
     if (key === "campSleep") next.delete("sleep");
     if (key === "sleep") next.delete("campSleep");
+    if (key === "sleep" || (key === "campSleep" && value !== "roof")) next.delete("roofProof");
+    if (key === "roofProof" && value) {
+      next.delete("sleep");
+      next.set("campSleep", "roof");
+    }
     setQuery(next);
   }
   function chooseTrip(values) {
@@ -246,12 +251,18 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     </div>
     {weekend.sleep === "roof" && !weekend.fire && <p className="weekend-hint">
       <a href="#expeditions?activity=rooftent">Поездки с палаткой на крыше</a>
+      {" · "}<a href="#place/lindora-pavona-boat-canoe-3">3 дня с лодкой и каноэ в Тортугеро</a>
       {" · "}<a href="#place/lindora-irazu-turrialba-roof-3">3 дня у Ирасу и Турриальбы</a>
       {" · "}<a href="#place/lindora-castillo-rio-chiquito-3">3 дня от Ареналя до Монтеверде</a>
       {" · "}<a href="#place/lindora-dominical-nauyaca-3">3 дня на южном побережье</a>
       {" · "}<a href="#place/lindora-arenal-three-farms-4">4 дня у Ареналя</a>
       {" · "}<a href="#place/lindora-grecia-miramar-monteverde-roof-5">5 дней через Гресию и Монтеверде</a>
       {" · "}<a href="#place/lindora-overland-two-coasts-21">21 день между двумя побережьями</a>
+    </p>}
+    {weekend.sleep === "tent" && !weekend.fire && <p className="weekend-hint">
+      <a href="#place/lindora-acosta-la-troja-camp-2">2 дня на финке в Акосте</a>
+      {" · "}<a href="#place/lindora-katira-tent-2">2 дня у Рио-Селесте</a>
+      {" · "}<a href="#place/lindora-bagaces-miravalles-katira-3">3 дня между термами и водопадами</a>
     </p>}
     <div className="drive-filters">
       <label>Откуда едем
@@ -309,6 +320,9 @@ function SearchFilters({ query, setQuery, active, nearby }) {
       <summary>Условия кемпинга <ChevronDown size={14} aria-hidden="true" /></summary>
       <div className="camp-filter-fields">
         <SelectFilter filter={{ key: "campSleep", label: "Вид палатки", options: pitchSleep }} query={query} change={change} />
+        {weekend.sleep === "roof" && <SelectFilter filter={{ key: "roofProof", label: "Крыша указана в источнике", options: {
+          host: "По данным хозяев", guide: "По путеводителю", vehicle: "Только въезд · крышу уточнить",
+        } }} query={query} change={change} />}
         <SelectFilter filter={{ key: "campFire", label: "Кострище", options: {
           allowed: "Костёр разрешён · любой формат", private: pitchFire.private, shared: pitchFire.shared,
           designated: "Есть выделенное место", permitted: pitchFire.permitted,
@@ -332,6 +346,9 @@ function SearchFilters({ query, setQuery, active, nearby }) {
           </label>)}
         </div>
       </fieldset>
+      {weekend.sleep === "roof" && <p className="weekend-hint">{weekend.roofProof === "vehicle"
+        ? "Здесь подтверждён въезд в лагерь. До поездки спросите, можно ли раскрыть палатку на крыше и выдвинуть лестницу."
+        : "В этой подборке палатка на крыше прямо упомянута в источнике. Личное кострище проверяем отдельно для той же площадки."}</p>}
       <p className="weekend-hint">Тариф может быть за человека, площадку или ночь. Единица расчёта указана в карточке.</p>
     </details>
     <div className="filter-subrow">
@@ -1087,6 +1104,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
     const next = new URLSearchParams(query);
     if (value) next.set(key, value);
     else next.delete(key);
+    if (key === "campSleep") next.delete("roofProof");
     return { label, next, count: visibleRecords(atlas.records, next, page, saved).length };
   }).filter(option => option.count > 0) : [];
   function switchView(value) {

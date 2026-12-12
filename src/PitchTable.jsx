@@ -20,12 +20,15 @@ export default function PitchTable({ records, criteria, sources, linkTo, distanc
     </div>
     <table>
       <thead><tr>{labels.map(label => <th scope="col" key={label}>{label}</th>)}</tr></thead>
-      <tbody>{rows.map(({ record, pitch, drive, stop, pin, sleep, fire, privacy, access, price, amenities, refs, contacts }) =>
+      <tbody>{rows.map(({ record, pitch, drive, stop, pin, sleep, roofRef, fire, privacy, access, price, amenities, refs, contacts }) =>
         <tr key={record.id + ":" + pitch.name}>
           <th scope="row">
             <a href={linkTo(record.id)}>{pitch.name}</a>
             {record.native && <small lang="es">{record.native}</small>}
             <small>{sleep}</small>
+            {roofRef && <small><a href={roofRef.url} target="_blank" rel="noopener noreferrer">
+              Источник по автопалатке · {checkedOn(pitch.roofEvidence.checked)}
+            </a></small>}
             {distances?.has(record.id) && <small>{distances.get(record.id).toFixed(1).replace(".", ",")} км по прямой</small>}
             <small>Сверено {checkedOn(pitch.checked)}</small>
           </th>

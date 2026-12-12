@@ -29,6 +29,11 @@
             "currency": "CRC",
             "unit": "person-night",
             "note": "По прайсу финки. Полевой справочник публикует ₡6 000. Запросите цену и условия."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "donrafa-camp-guide-coast-b",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -58,9 +63,15 @@
           "sources": [
             "sanmiguel-school-camp-coast-b",
             "sanmiguel-school-services-coast-b",
-            "coastal-camper-field-coast-b"
+            "coastal-camper-field-coast-b",
+            "pampacruz-rooftop-guide-dec11b"
           ],
-          "notes": "Туалет и душ в главном здании. Подъезд после дождя, размер площадки, ночной тариф и костёр уточняются у школы."
+          "notes": "Туалет и душ в главном здании. Подъезд после дождя, размер площадки, ночной тариф и костёр уточняются у школы.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pampacruz-rooftop-guide-dec11b",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -97,6 +108,11 @@
             "currency": "CRC",
             "unit": "person",
             "note": "Ориентир из путеводителя. Цена за текущую ночь и условия акции подтверждаются владельцем."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "eddy-stay-guide-coast-b",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -129,7 +145,12 @@
             "junquillal-malinches-directory",
             "coastal-camper-field-coast-b"
           ],
-          "notes": "Над океаном есть места для машины и оборудованные очаги. Привязка личного кострища к площадке не опубликована. На последних километрах грунт, ориентир — указатели от Hotel Iguana Azul."
+          "notes": "Над океаном есть места для машины и оборудованные очаги. Привязка личного кострища к площадке не опубликована. На последних километрах грунт, ориентир — указатели от Hotel Iguana Azul.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "junquillal-malinches-roof-field",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -157,9 +178,15 @@
           "sources": [
             "malpais-mar-azul-camp-guide",
             "malpais-mar-azul-reviews",
-            "coastal-camper-field-coast-b"
+            "coastal-camper-field-coast-b",
+            "pampacruz-rooftop-guide-dec11b"
           ],
-          "notes": "Автопутешественники описывают ночёвку с крышной палаткой. Попросите пин ворот и подтвердите возможность поставить машину на выбранном участке."
+          "notes": "Автопутешественники описывают ночёвку с крышной палаткой. Попросите пин ворот и подтвердите возможность поставить машину на выбранном участке.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pampacruz-rooftop-guide-dec11b",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -187,9 +214,15 @@
           "sources": [
             "cocos-samara-camping-contact",
             "cocos-samara-yoko",
-            "coastal-camper-field-coast-b"
+            "coastal-camper-field-coast-b",
+            "pampacruz-rooftop-guide-dec11b"
           ],
-          "notes": "По полевому отчёту возможна крышная палатка. Под крупный автомобиль запас между пальмами ограничен. Сверьте размер места и стоимость ночёвки с хозяином."
+          "notes": "По полевому отчёту возможна крышная палатка. Под крупный автомобиль запас между пальмами ограничен. Сверьте размер места и стоимость ночёвки с хозяином.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pampacruz-rooftop-guide-dec11b",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }

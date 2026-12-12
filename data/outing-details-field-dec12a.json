@@ -1,0 +1,427 @@
+{
+  "el-roble-fiesta-family-pools": {
+    "drive": {
+      "lindora": {
+        "minutes": 84,
+        "point": "el-roble-fiesta-resort-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 97,
+        "point": "el-roble-fiesta-resort-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "osa-boca-sombrero": {
+    "drive": {
+      "lindora": {
+        "minutes": 392,
+        "point": "playa-sombrero-osa-shore-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 390,
+        "point": "playa-sombrero-osa-shore-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "acosta-la-troja-canyon-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Поляна на финке у каньона",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "amenities": [
+            "view"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "sources": [
+            "troja-yoko-visit",
+            "troja-canyon-guide",
+            "troja-acosta-waze"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Открытый огонь отмечен в YöKö. Попросите показать место и уточните, кто им пользуется. Проезд на 4×4 не гарантирует парковку рядом с палаткой."
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 85,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-pedro-paraiso-turrubares-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Речные поляны у Сан-Педро",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "access": [],
+          "sources": [
+            "paraiso-turrubares-camps",
+            "paraiso-turrubares-site"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Время в подборке рассчитано только до посёлка. Необходимо получить пин и узнать о наличии тихого участка и правилах огня."
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 59,
+        "point": "san-pedro-turrubares-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 72,
+        "point": "san-pedro-turrubares-village",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "katira-blue-river-cacao-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палаточный лагерь в Катире",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kids"
+          ],
+          "access": [],
+          "sources": [
+            "blue-cacao-official",
+            "blue-cacao-field",
+            "blue-cacao-night",
+            "blue-cacao-gmaps"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Оборудованные зоны огня указаны в путеводителе. Уточните, кому доступен выбранный навес, расположение огня и цену дров. Запросите указания для последних метров от дороги.",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Публичный тариф на ночёвку, дневное посещение отдельно. Детские ставки и навес уточните."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 182,
+        "point": "katira-blue-river-cacao-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 189,
+        "point": "katira-blue-river-cacao-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "acosta-crestones-cueva-6": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 85,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "acosta-troja-crestones-15": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 85,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "miravalles-las-hornillas-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Кемпинг на термальной финке",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "hornillas-camp-guide",
+            "hornillas-viaje-qbl",
+            "hornillas-ict-contacts"
+          ],
+          "checked": "2026-12-12",
+          "notes": "В справочнике указана костровая зона. Уточните, доступна ли она в ваши даты, как далеко до парковки и есть ли электричество у самой палатки."
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 240,
+        "point": "miravalles-las-hornillas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 253,
+        "point": "miravalles-las-hornillas",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "miravalles-guayacan-family-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палаточная зона рядом с термами",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "designated",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kids"
+          ],
+          "access": [],
+          "sources": [
+            "guayacan-campsites",
+            "guayacan-bagaces-host",
+            "guayacan-pura-vida-map"
+          ],
+          "checked": "2026-12-12",
+          "notes": "Ночь, пользование бассейнами и доступ к огню подтвердите отдельно. Частное кострище и место для машины у палатки не указаны."
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "miravalles-el-guayacan",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 250,
+        "point": "miravalles-el-guayacan",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "bagaces-llanos-cortes-waterfall": {
+    "drive": {
+      "lindora": {
+        "minutes": 210,
+        "point": "llanos-approach-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 223,
+        "point": "llanos-approach-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "la-pavona-roof-boat-parking": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Открытая стоянка перед посадкой",
+          "sleep": [
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "pampacruz-rooftop-guide-dec11b",
+            "pavona-parking-direct",
+            "smith-parking-trip"
+          ],
+          "checked": "2026-12-12",
+          "notes": "По Pampa Cruz можно переночевать перед рейсом. У оператора опубликованы только цены за парковку. Получите прямое разрешение на ночь с людьми, выясните время въезда и доступ к санузлу. Не планируйте костёр.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pampacruz-rooftop-guide-dec11b",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "pavona-dock",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 159,
+        "point": "pavona-dock",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "tortuguero-no-car": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "pavona-dock",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 159,
+        "point": "pavona-dock",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-acosta-la-troja-camp-2": {
+    "drive": {
+      "lindora": {
+        "minutes": 90,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 85,
+        "point": "acosta-finca-la-troja-waze",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-bagaces-miravalles-katira-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 210,
+        "point": "llanos-approach-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 223,
+        "point": "llanos-approach-turn",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-pavona-boat-canoe-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 177,
+        "point": "pavona-dock",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 159,
+        "point": "pavona-dock",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-katira-tent-2": {
+    "drive": {
+      "lindora": {
+        "minutes": 182,
+        "point": "katira-blue-river-cacao-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 189,
+        "point": "katira-blue-river-cacao-road",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  }
+}

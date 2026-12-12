@@ -105,6 +105,13 @@ def read_outing_details(sources, points, record_ids):
                                 "toilet", "shower", "kitchen", "electricity", "drinking-water", "view", "quiet", "kids",
                             })):
                         raise ValueError(f"Invalid camping pitch for {key}: {pitch['name']}")
+                    proof = pitch.get("roofEvidence")
+                    if "roof" in pitch["sleep"]:
+                        if (not isinstance(proof, dict) or proof.get("kind") not in {"host", "guide", "vehicle"}
+                                or proof.get("source") not in pitch["sources"] or not calendar_date(proof.get("checked"))):
+                            raise ValueError(f"Missing roof evidence for {key}: {pitch['name']}")
+                    elif proof is not None:
+                        raise ValueError(f"Unexpected roof evidence on ground-only pitch for {key}")
                     if "price" in pitch:
                         price = pitch["price"]
                         amount = price["amount"]

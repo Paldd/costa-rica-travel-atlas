@@ -93,7 +93,8 @@ async function checkViewport(browser, width) {
     const caprina = comparison.locator("tbody tr").filter({ hasText: "Caprina Land" });
     await caprina.waitFor();
     assert.match(await caprina.innerText(), /Calle El Tigre/);
-    assert.match(await caprina.innerText(), /Огонь разрешён/);
+    assert.match(await caprina.innerText(), /Разрешённое кострище/);
+    assert.match(await caprina.innerText(), /в путеводителе/);
     const entries = await comparison.locator("tbody tr").count();
     assert(entries >= 4);
     await checkWidth();
@@ -109,10 +110,19 @@ async function checkViewport(browser, width) {
     const rowsText = await readFile(await csvFile.path(), "utf8");
     assert.equal(rowsText.trim().split("\r\n").length, entries + 1);
     assert(rowsText.includes("poas-caprina-roof-camp") && !rowsText.includes("junquillal-cuajiniquil"));
-    await caprina.locator("th a").click();
+    assert.match(await caprina.getByRole("link", { name: /Источник по автопалатке/ }).getAttribute("href"), /costaricacampsites/);
+    await caprina.locator("th a[href*='place/poas-caprina-roof-camp']").click();
     await heading(records.get("poas-caprina-roof-camp"));
     assert.match(page.url(), /view=table/);
 
+    await open("catalog?campSleep=roof");
+    const proof = page.getByLabel("Крыша указана в источнике", { exact: true });
+    await proof.selectOption("host");
+    await page.locator('.route-card h3 a[href*="place/monteverde-aquarius-rooftent"]').waitFor();
+    await proof.selectOption("vehicle");
+    await page.locator('.route-card h3 a[href*="place/barva-adventure-4x4-camp"]').waitFor();
+    await page.getByLabel("Вид палатки", { exact: true }).selectOption("tent");
+    assert(!page.url().includes("roofProof="));
     await open("catalog?campSleep=tent&campFire=private&driveMax=60");
     const prados = page.locator('.route-card h3 a[href*="place/atenas-prados-private-fire"]');
     await prados.waitFor();

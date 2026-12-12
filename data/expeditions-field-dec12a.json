@@ -1,0 +1,456 @@
+[
+  {
+    "id": "lindora-acosta-la-troja-camp-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Линдора — Акоста · каньон и ночь на финке Ла-Троха",
+    "native": "Lindora · Acosta · Ceiba Este · Finca La Troja · Crestones",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "hiking",
+      "views",
+      "forest",
+      "cave"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4",
+      "transfer"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "troja-acosta-waze",
+      "troja-canyon-guide",
+      "troja-yoko-visit",
+      "drive-osrm-fossgis",
+      "acosta-troja-crestones-loop",
+      "troja-crestones-15-guide"
+    ],
+    "summary": "Короткий выезд на 4×4 с одной палаточной ночёвкой. В субботу осмотр финки и лагерь, в воскресенье один пеший вариант на выбор.",
+    "plan": "В пятницу запросите фото дороги и разрешение на огонь. Возьмите свою палатку, непромокаемую обувь, воду и небольшой рюкзак на утро.",
+    "conditions": "Длинный трек и посещение пещеры оставьте только подготовленной группе с проводником. С детьми можно ограничиться прогулкой по территории. Возможность установки на крыше не подтверждена.",
+    "distance": 98.5,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Поворот на финку и лагерь",
+        "note": "Дорога 49,2 км, около 1 ч 30 мин без пробок и остановок. Запросите пин у хозяев. После обеда осмотрите место для палатки и решите, где оставить машину. Пока светло, проверьте дорогу к санузлам и место для костра.",
+        "stops": [
+          "acosta-la-troja-canyon-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "acosta-finca-la-troja-waze",
+          "acosta-la-troja-base",
+          "acosta-la-troja-meadow"
+        ],
+        "sources": [
+          "troja-acosta-waze",
+          "troja-canyon-guide",
+          "troja-yoko-visit",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-acosta-la-troja-camp-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Гребни и обратный путь",
+        "note": "Дорога 49,3 км, около 1 ч 31 мин без пробок и остановок. Согласуйте только один выход. На кольцо 6,09 км заложите время с запасом к 5 ч 29 мин автора. Вариант 15 км согласуйте как самостоятельную программу с ранним стартом. На обратную дорогу оставьте светлое время.",
+        "stops": [
+          "acosta-crestones-cueva-6",
+          "acosta-troja-crestones-15"
+        ],
+        "points": [
+          "acosta-finca-la-troja-waze",
+          "lindora-public-start",
+          "acosta-la-troja-base"
+        ],
+        "sources": [
+          "acosta-troja-crestones-loop",
+          "troja-crestones-15-guide",
+          "troja-acosta-waze",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-acosta-la-troja-camp-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-bagaces-miravalles-katira-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [
+      "north"
+    ],
+    "title": "Три дня у Миравайеса и Рио-Селесте · водопад, термы и палатки",
+    "native": "Lindora · Llanos de Cortés · El Guayacán · Las Hornillas · Blue River Cacao · Tenorio",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "thermal",
+      "waterfall",
+      "hanging-bridges",
+      "river",
+      "hiking",
+      "forest",
+      "volcano",
+      "swim"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "guayacan-campsites",
+      "llanos-municipal-visit",
+      "guayacan-pura-vida-map",
+      "drive-osrm-fossgis",
+      "hornillas-ict-contacts",
+      "hornillas-viaje-qbl",
+      "blue-cacao-night",
+      "blue-cacao-gmaps",
+      "tenorio",
+      "reservas",
+      "blue-cacao-official",
+      "guayacan-bagaces-host",
+      "tenorio-aurora-camping-guide-dec11b"
+    ],
+    "summary": "Две ночи на разных финках. После дороги на север — термальные бассейны, на второй день — вулканические поля и ночёвка у бирюзовой реки. На обратном пути тропа Теньорио.",
+    "plan": "Подтвердите ночи в El Guayacán и Blue River Cacao. Для Las Hornillas выберите короткое посещение или оставьте отдельный день под мосты. Вход El Pilón бронируется отдельно.",
+    "conditions": "Обе ночи запланированы в наземных палатках. Уточните, в какой зоне можно разводить огонь. Линия на карте заканчивается у дорог, а не на поляне у реки.",
+    "distance": 485.6,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Льянос-де-Кортес и Эль-Гуаякан",
+        "note": "Дорога 214,4 км, около 4 ч 21 мин без пробок и остановок. Выехать рано. Перед поворотом к водопаду перепроверить открытие лестницы и последний вход. При задержке ехать прямо к термам, поставить палатку засветло и узнать время закрытия бассейнов.",
+        "stops": [
+          "bagaces-llanos-cortes-waterfall",
+          "miravalles-guayacan-family-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "llanos-approach-turn",
+          "miravalles-el-guayacan"
+        ],
+        "sources": [
+          "guayacan-campsites",
+          "llanos-municipal-visit",
+          "guayacan-pura-vida-map",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-bagaces-miravalles-katira-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Лас-Орнильяс и переезд в Катиру",
+        "note": "Дорога 76,1 км, около 1 ч 28 мин без пробок и остановок. Утром пройти с персоналом по открытой части геотермальной зоны. После обеда переехать на Рио-Селесте и по пину хозяина свернуть к стоянке. Выбрать поляну выше воды. До сна уточнить время выезда.",
+        "stops": [
+          "miravalles-las-hornillas-camp",
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "miravalles-el-guayacan",
+          "miravalles-las-hornillas",
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "hornillas-ict-contacts",
+          "hornillas-viaje-qbl",
+          "blue-cacao-night",
+          "blue-cacao-gmaps",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-bagaces-miravalles-katira-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Водопад Рио-Селесте и Линдора",
+        "note": "Дорога 195,0 км, около 3 ч 50 мин без пробок и остановок. Собрать лагерь до времени билета и оставить запас на дорогу к посту El Pilón. Пройти открытый участок парковой тропы. Взять сухую обувь для дороги домой и не оставлять длинный переезд на ночь.",
+        "stops": [
+          "tenorio-celeste"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "tenorio-pilon-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "tenorio",
+          "reservas",
+          "blue-cacao-official",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-bagaces-miravalles-katira-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-pavona-boat-canoe-3",
+    "kind": "trip",
+    "region": "caribbean",
+    "regions": [],
+    "title": "Ла-Павона и Тортугеро · с крыши внедорожника в каноэ",
+    "native": "Lindora · La Pavona · Tortuguero · Cuatro Esquinas · Caño Mora",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "river",
+      "boat",
+      "canoe",
+      "wildlife",
+      "forest"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "boat"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "smith-parking-trip",
+      "pampacruz-rooftop-guide-dec11b",
+      "pavona-parking-direct",
+      "drive-osrm-fossgis",
+      "tort-smith",
+      "asoprotur-tortuguero-canoe-tour",
+      "tort-acto",
+      "icaco-tortuguero-contacts",
+      "tortuguero-capacity-water-routing",
+      "icaco-tortuguero-lodging",
+      "asoprotur-tortuguero-direct",
+      "osm-cr-points"
+    ],
+    "summary": "Три дня от Линдоры. Первая ночь у причала по согласованию, вторая в посёлке. Автомобиль остаётся на материке, между причалами ходит лодка, а каналы парка можно увидеть с гребного каноэ.",
+    "plan": "Сначала проверьте разрешение на ночёвку у машины, затем рейсы, жильё в посёлке, билет парка и время каноэ. Выберите план без автопалатки, если нет письменного ответа от стоянки.",
+    "conditions": "В километраж входят только поездки на машине. Водные линии схематические. Экскурсионную ветку назначает парк. При несовпадении расписаний оставьте прогулку в посёлке и перенесите каноэ.",
+    "distance": 265.2,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к причалу",
+        "note": "Дорога 133,0 км, около 2 ч 57 мин без пробок и остановок. Приезжайте при свете, найдите заранее согласованную открытую стоянку, уточните ночной доступ к туалету и время сбора лагеря. Если ночёвку у машины не подтвердили, приезжайте раньше к лодке и закажите две ночи в посёлке.",
+        "stops": [
+          "la-pavona-roof-boat-parking"
+        ],
+        "points": [
+          "lindora-public-start",
+          "pavona-dock"
+        ],
+        "sources": [
+          "smith-parking-trip",
+          "pampacruz-rooftop-guide-dec11b",
+          "pavona-parking-direct",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-pavona-boat-canoe-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Лодка и каноэ с местным гидом",
+        "note": "Ориентир для выезда 07:15 или 09:15 по расписанию Smith. Оставьте вещи в посёлке. Если есть доступный сеанс, пройдите с ASOPROTUR на каноэ без мотора около 2,5 часа. Гид подтвердит открытый канал на месте. При переносе на следующее утро пересогласуйте обратный рейс.",
+        "stops": [
+          "tortuguero-no-car",
+          "tortuguero-mora-canoe-kayak"
+        ],
+        "points": [
+          "pavona-dock",
+          "tortuguero-dock",
+          "tortuguero-town",
+          "tortuguero-cuatro-esquinas-station",
+          "tortuguero-cano-mora-mouth",
+          "tortuguero-cano-mora-forest-sector"
+        ],
+        "sources": [
+          "tort-smith",
+          "asoprotur-tortuguero-canoe-tour",
+          "tort-acto",
+          "icaco-tortuguero-contacts",
+          "tortuguero-capacity-water-routing"
+        ],
+        "segments": [
+          "lindora-pavona-boat-canoe-3-shuttle",
+          "lindora-pavona-boat-canoe-3-canoe"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Обратная лодка и машина до Линдоры",
+        "note": "Сначала вернитесь на лодке в Ла-Павону. В расписании из Тортугеро есть 08:40, 10:40 и 14:00. Заранее перепроверьте рейс, оплату стоянки и получение машины. Для спокойной обратной дороги лучше утренний рейс. Дорога 132,1 км, около 3 ч 01 мин без пробок и остановок.",
+        "stops": [
+          "la-pavona-roof-boat-parking"
+        ],
+        "points": [
+          "tortuguero-town",
+          "tortuguero-dock",
+          "pavona-dock",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "smith-parking-trip",
+          "tort-smith",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-pavona-boat-canoe-3-return",
+          "lindora-pavona-boat-canoe-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-katira-tent-2",
+    "kind": "trip",
+    "region": "north",
+    "regions": [],
+    "title": "Выходные у Рио-Селесте · ночь на финке и утро у водопада",
+    "native": "Lindora · Katira · Blue River Cacao · El Pilón · Kantala",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "campfire",
+      "river",
+      "waterfall",
+      "hiking",
+      "cafe",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "blue-cacao-official",
+      "blue-cacao-night",
+      "blue-cacao-field",
+      "drive-osrm-fossgis",
+      "tenorio",
+      "reservas",
+      "hideaway-tapir-stay-faq"
+    ],
+    "summary": "План на две даты для семьи без внедорожного маршрута. В субботу навес на берегу, футбол и своя палатка. В воскресенье поход по нацпарку и обед по предварительной записи.",
+    "plan": "Забронируйте семейное место в Катире, вход в Теньорио и столик в Kantala. Лучше заранее узнать, есть ли на финке встреча большой группы.",
+    "conditions": "Окончание подъезда от Calle La Tilapiera уточняйте у хозяев. При ливне откажитесь от стоянки рядом с водой. Условия въезда и доступность троп зависят от погоды.",
+    "distance": 367.0,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Суббота в Катире",
+        "note": "Дорога 171,8 км, около 3 ч 02 мин без пробок и остановок. Запланируйте приезд после обеда, пока светло. Попросите у хозяев поляну дальше от поля, узнайте про навес и дрова, оставьте время на спокойный вечер.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "blue-cacao-official",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-katira-tent-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Прогулка у El Pilón и обед в Kantala",
+        "note": "Дорога 195,2 км, около 3 ч 50 мин без пробок и остановок. После сборов выезжайте к забронированному окну SINAC. На тропе ориентируйтесь на актуальные ограждения и указания персонала. После прогулки заезжайте на обед, если стол подтверждён. Вернитесь домой с запасом на пробки.",
+        "stops": [
+          "tenorio-celeste",
+          "tenorio-hideaway-tapir-river"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "tenorio-pilon-entry",
+          "nov24-hideaway-tapir-reception",
+          "lindora-public-start",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "tenorio",
+          "reservas",
+          "hideaway-tapir-stay-faq",
+          "blue-cacao-official",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-katira-tent-2-drive-2"
+        ]
+      }
+    ]
+  }
+]

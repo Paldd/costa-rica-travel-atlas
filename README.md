@@ -4,6 +4,18 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Подобрать кемпинг
+
+В [таблице для выезда из Линдоры с автопалаткой и костром](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&campFire=allowed&driveMax=120&sort=drive&view=table) у каждой площадки указано, кто описал палатку на крыше. Для проверки формата ночёвки есть отдельная ссылка с датой. Её можно выгрузить вместе с картой, тарифами и контактами в CSV.
+
+* [По данным хозяев](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&roofProof=host) — страница владельца или его объявление.
+* [По путеводителю](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&roofProof=guide) — автор прямо упоминает автопалатку. Перед поездкой подтвердите условия у хозяина.
+* [Въезд в лагерь, возможность раскрыть палатку уточнить](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&roofProof=vehicle) — варианты для дополнительной проверки. В стандартную подборку они не попадают.
+
+Для личного кострища выбирайте отдельный фильтр. Наличие дров и общей зоны огня само по себе не подтверждает личный очаг рядом с автомобилем.
+
+[Акоста за два дня](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-acosta-la-troja-camp-2) · [Катира с ночёвкой](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-katira-tent-2) · [Термы и водопады на три дня](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-bagaces-miravalles-katira-3) · [Лодка и каноэ в Тортугеро](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-pavona-boat-canoe-3)
+
 ## Тренировки и маршруты с ночёвкой
 
 [Походы на 15–20 км в пределах часа от Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&sort=drive) можно сузить до [кольцевых с набором до 800 м](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&shape=loop&gainMax=800). Время в дороге рассчитано без пробок. Для каждого выхода проверьте доступ и прогноз. На [карте Эскасу](https://paldd.github.io/costa-rica-travel-atlas/#place/escazu-network-municipal) по отдельности показываются 18 участков из файла муниципалитета. Доступна ссылка на полный исходный GPX.
@@ -61,6 +73,8 @@ npm run dev
 Сборка GitHub Pages подготавливается командой `npm run build`. Выходные данные находятся в `dist/`. Адрес отдельной карточки использует фрагмент URL и открывается напрямую на GitHub Pages.
 
 ## Как добавлять данные
+
+Для любой площадки с `roof` в `campsite.pitches[].sleep` укажите `roofEvidence` с тремя полями. В `kind` записывается `host`, `guide` или `vehicle`. В `source` нужен идентификатор из списка источников этой же площадки, а в `checked` — дата проверки формата ночёвки в виде ГГГГ-ММ-ДД. Устанавливайте правила огня и уровень приватности для каждой поляны по отдельности. При неизвестной единице расчёта оставляйте цену в тексте, без числового фильтра.
 
 Маршруты и места находятся в `data/catalog*.tsv`, многодневные программы — в `data/expeditions.json` и `data/expeditions-*.json`. Источники хранятся в `data/sources.tsv` и `data/sources-*.tsv` с общими идентификаторами. Файл `data/profile-ranking.tsv` содержит два рейтинга по 100 профилей с датой замера и источником числа подписчиков. Образец подписей Instagram находится в `data/social-coverage.json`. Проверенные оригиналы Instagram и Facebook добавляются в `data/public-posts.tsv`. Реестр `data/profile-publishers.tsv` связывает профили с подтверждёнными сайтами и их архивами. Допустимые значения фильтров находятся в `src/catalog.js`.
 

@@ -16,9 +16,15 @@
           "checked": "2026-12-11",
           "sources": [
             "tapanti-maestros-overland-dec11",
-            "tapanti-maestros-camino-lodging-dec11"
+            "tapanti-maestros-camino-lodging-dec11",
+            "pampacruz-rooftop-guide-dec11b"
           ],
-          "notes": "Полевой отчёт указывает проезд 2WD и крышную палатку. Размер и уклон стоянки, проезд после дождя, санузел и возможность огня уточняют."
+          "notes": "Полевой отчёт указывает проезд 2WD и крышную палатку. Размер и уклон стоянки, проезд после дождя, санузел и возможность огня уточняют.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pampacruz-rooftop-guide-dec11b",
+            "checked": "2026-12-12"
+          }
         },
         {
           "name": "Крытая зона для своей палатки",

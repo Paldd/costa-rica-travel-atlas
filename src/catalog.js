@@ -1,4 +1,4 @@
-import { matchesWeekend, weekendCriteria } from "./weekend.js";
+import { matchingPitches, matchesWeekend, weekendCriteria } from "./weekend.js";
 
 export const countries = { cr: "Коста-Рика", pa: "Панама", ni: "Никарагуа" };
 
@@ -232,6 +232,8 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
     if (duration && durationBucket(record.days) !== duration) return false;
     if (level && record.level !== level) return false;
     if (sleep && !record.sleep.includes(sleep)) return false;
+    if ((sleep === "roof" || activity.includes("rooftent")) && record.campsite
+      && !matchingPitches(record, { ...weekend, strictCamp: true, sleep: "roof" }).length) return false;
     if (kind && record.kind !== kind) return false;
     if (detail === "map" && !record.dossier?.stops.length) return false;
     if (detail === "line" && !record.dossier?.line) return false;

@@ -156,16 +156,29 @@ for (const activity of ["wakeboard", "wakesurf", "tow-tube", "water-ski"]) {
 }
 assert.equal(records.find(row => row.id === "sabana-oka").dossier.track, "oka-dubondi-21");
 const roofAndFire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "private" }));
+const roofEvidence = { kind: "guide" };
 const separatePitches = [
   { sleep: ["tent"], fire: "private" },
-  { sleep: ["roof"], fire: "designated" },
+  { sleep: ["roof"], fire: "designated", roofEvidence },
 ];
 assert(!matchesWeekend({ activities: ["campfire", "rooftent"] }, roofAndFire));
 assert(!matchesWeekend({ campsite: { pitches: separatePitches } }, roofAndFire));
-assert(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private" }] } }, roofAndFire));
+assert(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private", roofEvidence }] } }, roofAndFire));
+assert(!matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private" }] } }, roofAndFire));
+assert(!matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire: "private", roofEvidence: { kind: "vehicle" } }] } }, roofAndFire));
 assert(find({ campSleep: "tent", campFire: "private", driveMax: "60" }).some(row => row.id === "atenas-prados-private-fire"));
 assert(!find({ campSleep: "roof", campFire: "private" }).some(row => row.id === "atenas-prados-private-fire"));
 const roofOptions = find({ campSleep: "roof" });
+const hosted = find({ roofProof: "host" });
+const guided = find({ campSleep: "roof", roofProof: "guide" });
+const vehicle = find({ campSleep: "roof", roofProof: "vehicle" });
+assert(hosted.some(row => row.id === "monteverde-aquarius-rooftent"));
+assert(guided.some(row => row.id === "poas-caprina-roof-camp"));
+assert(vehicle.some(row => row.id === "barva-adventure-4x4-camp"));
+assert(!roofOptions.some(row => vehicle.includes(row)));
+assert.deepEqual(new Set(roofOptions), new Set([...hosted, ...guided]));
+assert(!find({ campSleep: "roof", campFire: "unknown" }).some(row => row.id === "poas-caprina-roof-camp"));
+assert(find({ campSleep: "tent", campFire: "designated" }).some(row => row.id === "barva-adventure-4x4-camp"));
 assert(roofOptions.some(row => row.id === "monteverde-aquarius-rooftent"));
 assert(!roofOptions.some(row => row.id === "lucha-camping"));
 const designated = find({ campSleep: "roof", campFire: "designated" });
@@ -184,11 +197,11 @@ assert(!designated.some(row => row.id === "junquillal"));
 assert(find({ campSleep: "roof", campFire: "prohibited" }).some(row => row.id === "junquillal"));
 const wantsCampfire = weekendCriteria(new URLSearchParams({ campSleep: "roof", campFire: "allowed" }));
 for (const fire of ["permitted", "shared", "designated", "private", "prohibited", "unknown"]) {
-  assert.equal(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire }] } }, wantsCampfire),
+  assert.equal(matchesWeekend({ campsite: { pitches: [{ sleep: ["roof"], fire, roofEvidence }] } }, wantsCampfire),
     !["unknown", "prohibited"].includes(fire), fire);
 }
 assert(!matchesWeekend({ campsite: { pitches: [
-  { sleep: ["roof"], fire: "unknown" }, { sleep: ["tent"], fire: "private" },
+  { sleep: ["roof"], fire: "unknown", roofEvidence }, { sleep: ["tent"], fire: "private" },
 ] } }, wantsCampfire));
 const permittedCamps = find({ campSleep: "roof", campFire: "allowed", driveMax: "120" });
 assert(permittedCamps.some(row => row.id === "poas-caprina-roof-camp" && row.drive.lindora.point === "poas-caprina-calle-tigre-road"));
@@ -203,6 +216,7 @@ const campRows = pitchRows(permittedCamps, wantsCampfire, atlas.sources);
 assert(campRows.every(({ pitch, stop, drive, pin }) => pitch.sleep.includes("roof") && stop.point === drive.point && pin));
 assert(campRows.some(row => row.fire.includes("место уточнить")));
 const csvTable = pitchCsv(campRows, "lindora", "https://example.org/atlas/#catalog?q=hidden");
+assert(campRows.every(row => row.roofProof && row.roofRef?.url && csvTable.includes(row.roofRef.url)));
 assert(csvTable.startsWith("\uFEFF"));
 assert.equal(csvTable.trim().split("\r\n").length, campRows.length + 1);
 assert(!csvTable.includes("hidden"));
@@ -429,6 +443,23 @@ assert(find({ activity: "scuba", sleep: "liveaboard", duration: "long" }, "exped
   .some(row => row.id === "cocos-sea-hunter-11-liveaboard"));
 assert(find({ country: "pa", region: "chiriqui-coast", activity: "boat" })
   .some(row => row.id === "paso-canoas-boca-chica-family-4"));
+for (const [id, dayCount, waterCount] of [
+  ["lindora-acosta-la-troja-camp-2", 2, 0], ["lindora-katira-tent-2", 2, 0],
+  ["lindora-bagaces-miravalles-katira-3", 3, 0], ["lindora-pavona-boat-canoe-3", 3, 3],
+]) {
+  const trip = records.find(row => row.id === id);
+  const line = atlas.lines[trip.dossier.line];
+  assert.equal(trip.stages.length, dayCount);
+  assert.deepEqual(trip.stages.flatMap(day => day.segments), line.stages);
+  assert.equal(line.stages.filter(seg => atlas.lines[seg].water).length, waterCount);
+  const gpx = createGpx(trip.title, [{ title: trip.title, line, stops: trip.dossier.stops }], atlas);
+  assert.equal((gpx.match(/<trkseg>/g) || []).length, line.stages.length - waterCount);
+  assert.equal((gpx.match(/<wpt /g) || []).length, trip.dossier.stops.length);
+}
+const troja = find({ activity: "hiking", kmMin: 15, kmMax: 20, driveMax: 120, q: "La Troja" });
+assert.deepEqual(troja.map(row => row.id), ["acosta-troja-crestones-15"]);
+assert(!troja[0].dossier.track && !troja[0].dossier.line);
+assert(find({ q: "Troja", gainMin: 550 }).some(row => row.id === "acosta-crestones-cueva-6"));
 const ferry = find({ country: "ni", region: "ometepe", activity: "boat" })
   .find(row => row.id === "ometepe-san-jorge-ferry");
 assert(ferry && decodeURIComponent(mapsLink(ferry)).endsWith("Nicaragua"));
@@ -652,7 +683,9 @@ const farm = records.find(row => row.id === "monteverde-finca-madre-tierra");
 assert(farm.posts?.some(post => post.url === "https://www.instagram.com/p/DfmxPxDFybR/"));
 assert(find({ activity: "utv", material: "gallery", detail: "map" }).some(row => row.id === "herradura-bijagual-buggy-4"));
 assert(find({ activity: "scenic-flight", material: "video" }).some(row => row.id === "cobano-autogyro-nicoya"));
-assert(find({ activity: "campfire", sleep: "roof" }).some(row => row.id === "la-central-rooftop-camp"));
+assert(!find({ activity: "campfire", sleep: "roof" }).some(row => row.id === "la-central-rooftop-camp"));
+assert(find({ activity: "campfire", roofProof: "vehicle" }).some(row => row.id === "la-central-rooftop-camp"));
+assert(!find({ activity: "rooftent" }).some(row => row.id === "barva-adventure-4x4-camp"));
 assert(find({ q: "Avellanas Soul", material: "report" }).some(row => row.reportSources.includes("avellanas-surf-community-recs")));
 assert(find({ q: "Ruta del Quetzal", activity: "offroad" }).some(row => row.dossier.connectStops === false));
 const rioCuarto = records.find(row => row.id === "laguna-rio-cuarto-paddle");

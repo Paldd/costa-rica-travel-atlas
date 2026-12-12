@@ -30,6 +30,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "camp-tronadora",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -64,6 +69,11 @@
             "currency": "CRC",
             "unit": "vehicle-night",
             "note": "Путеводитель также указывает $25 за автомобиль. Уточните, сколько гостей входит в тариф."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "camp-oasis",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -100,6 +110,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "camp-ganadito",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -135,6 +150,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "camp-avellanas",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -164,7 +184,12 @@
             "wildcamp-yoko",
             "wildcamp-social-copy"
           ],
-          "notes": "Хозяева принимают палатки на автомобилях. Уточните отдельный кран для питья и конечный подъезд к стоянке. Скачайте карту до съезда и договоритесь о встрече, в лесу слабая связь."
+          "notes": "Хозяева принимают палатки на автомобилях. Уточните отдельный кран для питья и конечный подъезд к стоянке. Скачайте карту до съезда и договоритесь о встрече, в лесу слабая связь.",
+          "roofEvidence": {
+            "kind": "host",
+            "source": "wildcamp-camp-host-listing",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -199,6 +224,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "uvita-casa-viva-camp-field",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -235,6 +265,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pavones-pineapple-roof-directory",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -272,6 +307,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "cola-ballena-roof-types",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -298,9 +338,15 @@
           "sources": [
             "junquillal-trails",
             "junquillal-booking",
-            "junquillal-roof-local"
+            "junquillal-roof-local",
+            "pampacruz-rooftop-guide-dec11b"
           ],
-          "notes": "Администрация ACG запрещает любой костёр на всей территории, включая пляж и зону кемпинга. Для готовки допустимы только газ или уголь. У размеченных мест есть столы, решётки и мойка."
+          "notes": "Администрация ACG запрещает любой костёр на всей территории, включая пляж и зону кемпинга. Для готовки допустимы только газ или уголь. У размеченных мест есть столы, решётки и мойка.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pampacruz-rooftop-guide-dec11b",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -315,7 +361,7 @@
             "roof"
           ],
           "privacy": "unknown",
-          "fire": "unknown",
+          "fire": "permitted",
           "access": [
             "high"
           ],
@@ -324,7 +370,7 @@
             "shower",
             "view"
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-12",
           "sources": [
             "osa-rio-verde-camping-field",
             "osa-tigre-community-guide"
@@ -335,6 +381,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "osa-rio-verde-camping-field",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -363,7 +414,12 @@
             "osa-luna-rooftop-field",
             "osa-luna-how-to-road"
           ],
-          "notes": "Спросите о допуске именно на ночную стоянку и пользовании душем, рестораном, бассейном и тропами. Получите актуальную схему заезда в Карате и согласуйте вариант трансфера."
+          "notes": "Спросите о допуске именно на ночную стоянку и пользовании душем, рестораном, бассейном и тропами. Получите актуальную схему заезда в Карате и согласуйте вариант трансфера.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "osa-luna-rooftop-field",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -398,6 +454,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "cano-poponjoche-roof-field",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -429,7 +490,12 @@
             "tesoro-rooftent-camp-guide",
             "tesoro-sensorial-late2026"
           ],
-          "notes": "Оператор указывает доплату 3 000 ₡ за человека за ночь к выбранному пакету посещения. В кемпинговом справочнике указан иной ориентир 10 000 ₡. Запросите общую сумму, уклон стоянки и время входа на тропу."
+          "notes": "Оператор указывает доплату 3 000 ₡ за человека за ночь к выбранному пакету посещения. В кемпинговом справочнике указан иной ориентир 10 000 ₡. Запросите общую сумму, уклон стоянки и время входа на тропу.",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "tesoro-rooftent-camp-guide",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -465,6 +531,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "pochote-don-trino-field",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -501,6 +572,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "las-mercedes-roof-guide",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -537,6 +613,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "osa-zompopas-camp-guide",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -574,6 +655,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "garza-mirella-nomad",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -610,6 +696,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "el-jobo-arbol-roof-guide",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -642,7 +733,12 @@
             "sarapiqui-campos-community",
             "yoko-sarapiqui-campos-azules-rooftent-j"
           ],
-          "notes": "В объявлении отдельно перечислены палатки на крышах, питьевая вода и горячий душ. Гамаки, кухня и барбекю общие. Спросите про площадку для своей машины и утреннюю прогулку с биноклем."
+          "notes": "В объявлении отдельно перечислены палатки на крышах, питьевая вода и горячий душ. Гамаки, кухня и барбекю общие. Спросите про площадку для своей машины и утреннюю прогулку с биноклем.",
+          "roofEvidence": {
+            "kind": "host",
+            "source": "sarapiqui-campos-azules-host-roof",
+            "checked": "2026-12-12"
+          }
         }
       ]
     }
@@ -680,6 +776,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "trillizas-camp-field",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -718,6 +819,11 @@
             "currency": "USD",
             "unit": "person-night",
             "note": "На сайте лагеря для палаток и автодомов одинаковый тариф. Дети младше 7 лет бесплатно."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "babsita-roof-camp-review",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -756,6 +862,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "maria-cahuita-roof-capacity",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -792,6 +903,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "alouatta-cahuita-roof-listed",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -828,6 +944,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "kaniki-gandoca-vehicle-camp",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -864,6 +985,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "selva-madre-roof-camp",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -900,6 +1026,11 @@
             "unit": "person",
             "currency": "CRC",
             "note": "Ориентир из Costa Rica Camping Guide. Сверьте тариф и расчётный период перед выездом."
+          },
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "palo-seco-private-roof-camp",
+            "checked": "2026-12-12"
           }
         }
       ]

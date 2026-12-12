@@ -50,6 +50,14 @@
           "tort-acto",
           "acto-tortuguero-canal-map"
         ]
+      },
+      {
+        "title": "Подвоз на машине до причала",
+        "text": "Отдельная карточка Ла-Павоны помогает сравнить стоимость парковки с пересадкой с автобуса. Сверяйте и билет на лодку, и цену за машину. Максимальный срок парковки планируйте до возвращения на причал.",
+        "sources": [
+          "pavona-parking-direct",
+          "smith-parking-trip"
+        ]
       }
     ],
     "contacts": [
@@ -66,6 +74,8 @@
       }
     ],
     "nearby": [
+      "lindora-pavona-boat-canoe-3",
+      "la-pavona-roof-boat-parking",
       "tortuguero-canals",
       "caribe-bus-3",
       "tortuguero-mora-canoe-kayak"

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import {
   checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
-  pitchPrice, pitchPrivacy, pitchSleep, scheduleLabel,
+  pitchPrice, pitchPrivacy, pitchSleepLabel, scheduleLabel,
 } from "./weekend.js";
 
 function SourceLinks({ ids, sources }) {
@@ -20,7 +20,7 @@ export function RoutePlanningNotes({ record, origin, date, pitch }) {
     {schedule && <li>{schedule}</li>}
     {pitch && <li>
       <strong>{pitch.name}</strong>
-      {pitch.sleep?.length > 0 && <> · {pitch.sleep.map(id => pitchSleep[id]).join(" / ")}</>}
+      {pitch.sleep?.length > 0 && <> · {pitchSleepLabel(pitch)}</>}
       {pitchFire[pitch.fire] && <> · {pitchFire[pitch.fire]}</>}
       {pitch.price && <> · {pitchPrice(pitch.price)}</>}
     </li>}
@@ -103,7 +103,10 @@ export function CampPitches({ record, sources, query }) {
       {pitches.map(pitch => <li key={pitch.name}>
         <h4>{pitch.name}</h4>
         <dl className="pitch-details">
-          <div><dt>Палатка</dt><dd>{pitch.sleep?.map(id => pitchSleep[id]).join(" · ") || "Уточнить у владельца"}</dd></div>
+          <div><dt>Палатка</dt><dd>{pitchSleepLabel(pitch) || "Уточнить у владельца"}</dd></div>
+          {pitch.roofEvidence && <div><dt>Установка на крыше · {checkedOn(pitch.roofEvidence.checked)}</dt>
+            <dd><a href={sources[pitch.roofEvidence.source].url} target="_blank" rel="noopener noreferrer">
+              {sources[pitch.roofEvidence.source].title}</a></dd></div>}
           <div><dt>Костёр</dt><dd>{pitchFire[pitch.fire] || pitchFire.unknown}</dd></div>
           <div><dt>Приватность</dt><dd>{pitchPrivacy[pitch.privacy] || pitchPrivacy.unknown}</dd></div>
           <div><dt>Подъезд</dt><dd>{pitch.access?.map(id => pitchAccess[id]).join(" · ") || "Подъезд уточнить"}</dd></div>

@@ -8,6 +8,18 @@ export const pitchSleep = {
   roof: "Палатка на крыше",
 };
 
+export const roofProofLabels = {
+  host: "Палатку на крыше указывают хозяева",
+  guide: "Палатка на крыше указана в путеводителе",
+  vehicle: "Есть въезд, палатку уточнить",
+};
+
+export function pitchSleepLabel(pitch) {
+  return pitch.sleep.map(id => id === "roof"
+    ? roofProofLabels[pitch.roofEvidence?.kind] || "Уточнить палатку на крыше"
+    : pitchSleep[id]).join(" · ");
+}
+
 export const pitchFire = {
   private: "Личное кострище",
   shared: "Общая костровая зона",
@@ -77,15 +89,17 @@ function option(params, key, labels) {
 }
 
 export function weekendCriteria(params) {
-  const sleep = option(params, "campSleep", pitchSleep);
-  const fire = option(params, "campFire", fireChoices);
+  const selected = option(params, "campSleep", pitchSleep);
+  const roofProof = selected === "tent" ? "" : option(params, "roofProof", roofProofLabels);
+  const sleep = roofProof ? "roof" : selected;
+  const fire = params.get("campFire") === "unknown" ? "unknown" : option(params, "campFire", fireChoices);
   const privacy = option(params, "campPrivacy", pitchPrivacy);
   const access = option(params, "campAccess", pitchAccess);
   const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
   const price = limitValue(params, "campPriceMax");
   const driveMax = limitValue(params, "driveMax");
   return {
-    sleep, fire, privacy, access, amenities, price,
+    sleep, roofProof, fire, privacy, access, amenities, price,
     strictCamp: Boolean(sleep || fire || privacy || access || amenities.length || price !== null),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
@@ -103,6 +117,10 @@ export function matchingPitches(record, criteria) {
   if (record.dossier?.accessNotice?.status === "closed") return [];
   return pitches.filter(pitch => (
     (!criteria.sleep || pitch.sleep?.includes(criteria.sleep))
+    // Vehicle access alone is a lead. Include those pitches only on an explicit request.
+    && (criteria.sleep !== "roof" || (criteria.roofProof
+      ? pitch.roofEvidence?.kind === criteria.roofProof
+      : ["host", "guide"].includes(pitch.roofEvidence?.kind)))
     && (!criteria.fire || (criteria.fire === "allowed" ? allowsFire.has(pitch.fire) : pitch.fire === criteria.fire))
     && (!criteria.privacy || pitch.privacy === criteria.privacy)
     && (!criteria.access || pitch.access?.includes(criteria.access))
