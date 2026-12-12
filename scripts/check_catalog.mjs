@@ -770,6 +770,14 @@ assert(!parkRides.some(row => row.id === "pinilla-las-melinas"));
 {
   const alma = byId.get("turrucares-alma-camp");
   const options = { campSleep: "tent", campFamily: "1", campGuests: "4", campNights: "1", campAges: "5, 11", driveMax: "30" };
+  const halfHour = find({ driveMax: "30" });
+  assert(halfHour.length && halfHour.every(item => item.drive?.lindora?.minutes <= 30));
+  assert(halfHour.some(item => item.id === alma.id));
+  assert(!halfHour.some(item => item.id === "barva-adventure-4x4-camp"));
+  assert(find({ driveMax: "60" }).some(item => item.id === "barva-adventure-4x4-camp"));
+  const fromCity = find({ driveMax: "30", origin: "sanJose" });
+  assert(fromCity.length && fromCity.every(item => item.drive?.sanJose?.minutes <= 30));
+  assert(!fromCity.some(item => item.id === alma.id));
   const pitches = pitchRows(find(options), weekendCriteria(new URLSearchParams(options)), atlas.sources);
   const family = pitches.find(item => item.record === alma || item.record.id === alma.id);
   assert(family && family.ageSource);

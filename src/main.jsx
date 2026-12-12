@@ -9,7 +9,7 @@ import {
   lodging, mapsLink, matchingClosures, nearbySearch, postTopics, publisherCards, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
-  campTripDays, checkedOn, departurePoints, driveDuration, lodgingLimits, matchingCampTrips, matchingLodging, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
+  campTripDays, checkedOn, departurePoints, driveDuration, driveLimits, lodgingLimits, matchingCampTrips, matchingLodging, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
   bikeAccessLabels, upcomingFriday, weekendCriteria,
 } from "./weekend.js";
 import TripCamping from "./TripCamping.jsx";
@@ -188,7 +188,6 @@ function SearchFilters({ query, setQuery, active, nearby }) {
   const distanceLabel = weekend.kmMin !== null && weekend.kmMax !== null ? `${weekend.kmMin}–${weekend.kmMax} км`
     : weekend.kmMin !== null ? `От ${weekend.kmMin} км`
     : weekend.kmMax !== null ? `До ${weekend.kmMax} км` : "Расстояние";
-  const driveLimits = { 60: "До 1 часа", 120: "До 2 часов", 180: "До 3 часов" };
   const quickTrips = [
     ["Где парк разрешает e-bike", { activity: "ebike", bikeAccess: "park", sort: "drive" }],
     ["Наземная палатка", { campSleep: "tent" }],
@@ -1264,6 +1263,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
   displayQuery.delete("view");
   const active = displayQuery.size > 0;
   const weekend = weekendCriteria(query);
+  const nextDriveLimit = weekend.driveMax && Object.keys(driveLimits).map(Number).find(limit => limit > weekend.driveMax);
   const needIndex = weekend.outing.active || Boolean(weekend.campTrip || weekend.lodgingMax);
   const outingIndex = useMemo(() => needIndex ? new Map(atlas.records.map(row => [row.id, row])) : null, [atlas, needIndex]);
   const context = new URLSearchParams(query);
@@ -1332,11 +1332,11 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
       <div className="empty-actions">
         {otherPitches.map(({ label, next, count }) => <button key={label} type="button"
           className="button secondary" onClick={() => setQuery(next)}>{label} ({count})</button>)}
-        {weekend.driveMax && weekend.driveMax < 180 && <button type="button" className="button secondary" onClick={() => {
+        {nextDriveLimit && <button type="button" className="button secondary" onClick={() => {
           const next = new URLSearchParams(query);
-          next.set("driveMax", weekend.driveMax + 60);
+          next.set("driveMax", nextDriveLimit);
           setQuery(next);
-        }}>Поискать в пределах {weekend.driveMax === 60 ? 2 : 3} часов</button>}
+        }}>Поискать в пределах {nextDriveLimit === 60 ? "часа" : `${nextDriveLimit / 60} часов`}</button>}
         {active
           ? <button type="button" className="button primary" onClick={() => setQuery(new URLSearchParams())}>Сбросить фильтры</button>
           : <a href="#catalog" className="button primary">Открыть каталог</a>}

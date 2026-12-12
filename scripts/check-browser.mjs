@@ -230,6 +230,18 @@ async function checkViewport(browser, width) {
     await page.locator(".pitch-list .stay-estimate").filter({ hasText: /21\s*000 ₡/ }).waitFor();
     await page.locator(".pitch-list .stay-estimate").filter({ hasText: /24\s*000 ₡/ }).waitFor();
     await checkWidth();
+    await open("catalog?campSleep=tent&driveMax=30&sort=drive&view=table&campGuests=4&campNights=1&campFamily=1&campAges=5%2C11");
+    const driveChoice = page.getByRole("combobox", { name: /^Время в дороге/ });
+    const almaOffer = page.locator(".camp-compare tbody tr").filter({ hasText: "Alma con Calma" });
+    await almaOffer.getByText(/17\s*000 ₡/).first().waitFor();
+    assert.equal(await driveChoice.inputValue(), "30");
+    await checkWidth();
+    await open("catalog?campSleep=roof&campFire=allowed&driveMax=30&sort=drive");
+    await page.getByRole("button", { name: "Поискать в пределах часа", exact: true }).click();
+    await page.locator('.route-card h3 a[href*="place/poas-caprina-roof-camp"]').first().waitFor();
+    assert.equal(await driveChoice.inputValue(), "60");
+    assert.match(page.url(), /campFire=allowed/);
+    await checkWidth();
     await open("catalog?campSleep=tent&campFire=private&driveMax=60");
     const prados = page.locator('.route-card h3 a[href*="place/atenas-prados-private-fire"]');
     await prados.waitFor();

@@ -1,3 +1,5 @@
+export const driveLimits = { 30: "До 30 минут", 60: "До 1 часа", 120: "До 2 часов", 180: "До 3 часов" };
+
 export const departurePoints = {
   lindora: "Terrazas Lindora",
   sanJose: "Центр Сан-Хосе",
@@ -214,7 +216,7 @@ export function weekendCriteria(params) {
     strictCamp: Boolean(ages.trim() || familyOnly || lodgingMax || campTrip || outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
     bikeAccess: option(params, "bikeAccess", bikeAccessLabels),
     origin: option(params, "origin", departurePoints) || "lindora",
-    driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
+    driveMax: Object.hasOwn(driveLimits, driveMax) ? driveMax : null,
     kmMin: limitValue(params, "kmMin"),
     kmMax: limitValue(params, "kmMax"),
     gainMin: limitValue(params, "gainMin"),
