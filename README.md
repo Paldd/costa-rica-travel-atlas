@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Два побережья с палаткой на крыше
+
+[14 дней из Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-roof-coasts-14) с десятью ночами в пяти кемпингах и тремя ночами в гостиницах. В карточке можно переключиться на семейную поездку с ночёвками в номерах или на все семь районов из ролика. Этапы, контакты, точки, видео и GPX хранятся отдельно для каждой версии.
+
+- [Две переправы и вечер в Пакере](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-paquera-eddy-glow-2) за два дня.
+- [Мангры Сьерпе и музей каменных сфер](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-sierpe-finca6-family-3) за три дня.
+- [Две ночи у Кауиты и дом у Пунта-Увы](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-alouatta-olguita-4) за четыре дня.
+
 ## В горы с палаткой и без машины
 
 - [Вулкан Барва с наземной палаткой](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-barva-tent-crater-2) и [прогулка у кратера с выездом на e-MTB в частном парке](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-barva-crater-bike-2) ведут к разным лагерям. Условия оплаты и подъезда смотрите в карточках.
@@ -21,7 +29,7 @@
 
 ## Маршрут из ролика и поездка с автопалаткой
 
-В [ролике Samy](https://www.instagram.com/reel/Dg2FkCoMGdm/) перечислены 14 ночей. В [полном плане на 15 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15) сохранены семь районов, на 12-й день приходится почти 500 км. В [семейной версии из Линдоры на 14 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14) есть промежуточная ночь в Сан-Хосе. Обе программы можно сохранить, выгрузить в GPX или взять за основу собственной поездки. Места проживания и конкретные переезды предложила редакция.
+В [ролике Samy](https://www.instagram.com/reel/Dg2FkCoMGdm/) перечислены 14 ночей. В [полном плане на 15 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15) сохранены семь районов, на 12-й день приходится почти 500 км. В [семейной версии из Линдоры на 14 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14) есть промежуточная ночь в Сан-Хосе. Все три программы можно сохранить, выгрузить в GPX или взять за основу собственной поездки. Места проживания и конкретные переезды предложила редакция.
 
 [Кольцо на восемь дней с палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-arenal-monteverde-roof-8) охватывает две базы, 13 ориентиров и 16 участков автомобильной дороги. Для западного берега озера сверяйте дорогу заранее. Индивидуальный очаг за машиной в Los Laureles и Turín не подтверждён. В карточке есть текст вопроса для хозяев.
 
@@ -59,7 +67,7 @@
 
 [Публикации Instagram и Facebook](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1) можно искать по названию, месту, ссылке или автору. Для первой поездки попробуйте [кемпинги с привязкой к карточке](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&topic=camping&linked=1). Кнопка «Скачать выборку CSV» сохраняет все найденные ссылки и связанные с ними маршруты.
 
-По [подписи @samyleaves](https://www.instagram.com/reel/Dg2FkCoMGdm/) собраны два плана. [Вариант из Линдоры на 14 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14) делит переезд между океанами на два дня. [Все семь районов на 15 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15) сохраняют 14 ночей из подписи. Отели, переправы и экскурсии подобраны редакцией. В Сьерпе можно выбрать [день в Сан-Педрильо](https://paldd.github.io/costa-rica-travel-atlas/#place/sierpe-pedrillo-river-hike), [ночь в Сирене](https://paldd.github.io/costa-rica-travel-atlas/#place/sierpe-sirena-overnight-2) или [короткую прогулку по реке](https://paldd.github.io/costa-rica-travel-atlas/#place/sierpe-boat).
+По [подписи @samyleaves](https://www.instagram.com/reel/Dg2FkCoMGdm/) собраны три плана, включая [вариант с палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-roof-coasts-14). [Вариант из Линдоры на 14 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-samy-family-coasts-14) делит переезд между океанами на два дня. [Все семь районов на 15 дней](https://paldd.github.io/costa-rica-travel-atlas/#place/samy-costa-rica-two-coasts-15) сохраняют 14 ночей из подписи. Отели, переправы и экскурсии подобраны редакцией. В Сьерпе можно выбрать [день в Сан-Педрильо](https://paldd.github.io/costa-rica-travel-atlas/#place/sierpe-pedrillo-river-hike), [ночь в Сирене](https://paldd.github.io/costa-rica-travel-atlas/#place/sierpe-sirena-overnight-2) или [короткую прогулку по реке](https://paldd.github.io/costa-rica-travel-atlas/#place/sierpe-boat).
 
 На карте поездки с пересадками откройте «Участок на карте» и выберите день или отдельную дорогу. На день парома GPX содержит два дорожных участка и точки терминалов. На день выхода из Сьерпе в Корковадо выгружаются только ориентиры.
 

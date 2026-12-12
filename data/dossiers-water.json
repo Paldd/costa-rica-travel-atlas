@@ -960,6 +960,14 @@
           "sierpe-charter",
           "fishing-incopesca"
         ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
       }
     ],
     "contacts": [
@@ -982,6 +990,14 @@
         "name": "Sierpe Outfitters",
         "source": "sierpe-mangroves",
         "note": "Экскурсии с местным гидом в мангровых каналах."
+      },
+      {
+        "name": "SierpeXplorer · Hotel Sierpe River",
+        "source": "rio-dec12v-slodge",
+        "note": "Укажите число детей, возраст, нужные кровати, время отъезда и габариты машины с палаткой.",
+        "whatsapp": "https://wa.me/50662325199",
+        "email": "info@sierpexplorer.com",
+        "url": "https://sierpexplorer.com/es/booking/lodging-in-sierpe"
       }
     ],
     "nearby": [
@@ -990,7 +1006,16 @@
       "sierpe-fishing",
       "ganadito-roof",
       "osa-expedition-6",
-      "drake-without-car-3"
+      "drake-without-car-3",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-private-river-safari",
+      "sierpe-mangrove-evening-3h",
+      "sierpe-birding-photo-boat",
+      "sierpe-cano-snorkel-dive",
+      "sierpe-whale-combo",
+      "sierpe-diquis-manglares-esferas-6h",
+      "lindora-sierpe-finca6-family-3"
     ],
     "photos": [
       "sierpe-river"
@@ -998,7 +1023,12 @@
     "connectStops": false,
     "galleries": [
       "sierpe-tours-gallery",
-      "sierpe-tours-river-safari"
+      "sierpe-tours-river-safari",
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery"
+    ],
+    "videos": [
+      "rio-dec12v-piv"
     ]
   },
   "sierpe-fishing": {
@@ -1028,6 +1058,14 @@
           "fishing-incopesca",
           "fishing-sinac"
         ]
+      },
+      {
+        "title": "Частная лодка La Perla del Sur",
+        "text": "Можно выбрать полдня или день. Компания указывает снаряжение, наживку, фрукты, напитки и обед, разрешает взять собственные снасти. Спросите, что входит в короткий вариант, где ловят и какие разрешения требуются каждому участнику. Контакт офиса по WhatsApp +506 8825 3326.",
+        "sources": [
+          "rio-dec12v-rod",
+          "rio-dec12v-pcontact"
+        ]
       }
     ],
     "contacts": [
@@ -1042,12 +1080,31 @@
         "name": "SierpeXplorer",
         "source": "sierpe",
         "note": "Лодочные экскурсии, трансфер и адрес встречи в Сьерпе."
+      },
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
       }
     ],
     "nearby": [
       "sierpe-boat",
       "ganadito-roof",
-      "quepos-boat"
+      "quepos-boat",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-birding-photo-boat",
+      "sierpe-mangrove-evening-3h"
+    ],
+    "galleries": [
+      "rio-dec12v-pgallery",
+      "rio-dec12v-rod"
+    ],
+    "videos": [
+      "rio-dec12v-piv"
     ]
   },
   "quepos-boat": {
@@ -1379,6 +1436,14 @@
           "don-manuel-vamos-weekend",
           "don-manuel-report"
         ]
+      },
+      {
+        "title": "Большая палатка и тишина",
+        "text": "В отзыве за май 2025 года отмечают мало ровных площадок для большой палатки, пыль в сухую погоду и шум около дневных беседок по выходным. До брони запросите свежий кадр ровного места вдали от света и спросите, где собираются дневные группы.",
+        "sources": [
+          "rio-dec12v-camp28",
+          "don-manuel-owner"
+        ]
       }
     ],
     "contacts": [
@@ -1411,7 +1476,8 @@
     "galleries": [
       "don-manuel-owner",
       "don-manuel-report",
-      "don-manuel-vamos-weekend"
+      "don-manuel-vamos-weekend",
+      "rio-dec12v-camp28"
     ]
   },
   "finca-koki": {
@@ -1512,6 +1578,14 @@
           "koki",
           "koki-rules-camping-2026"
         ]
+      },
+      {
+        "title": "Что входит в стоимость",
+        "text": "В Camping.cr упоминается старое предложение ₡6 000 плюс налог с активностями, в том числе тюбингом и каяком. Не используйте его для оплаты. Сверьте с финкой отдельную цену ночёвки и доступные детям занятия. В июле 2023 года гость особо отметил приём и кухню.",
+        "sources": [
+          "rio-dec12v-camp16",
+          "koki"
+        ]
       }
     ],
     "contacts": [
@@ -1538,7 +1612,8 @@
       "koki",
       "koki-camp-site-map",
       "koki-costarider-camp-report",
-      "koki-teletica-visit-report"
+      "koki-teletica-visit-report",
+      "rio-dec12v-camp16"
     ],
     "connectStops": false,
     "videos": [

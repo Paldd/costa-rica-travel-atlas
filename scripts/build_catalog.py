@@ -806,6 +806,23 @@ def attach_camp_trips(records):
                 camp.setdefault("campTrips", []).append(trip["id"])
 
 
+def attach_trip_variants(records, sources):
+    """Make an editorial comparison reachable from every trip in its group."""
+    trips = {row["id"]: row for row in records if row["kind"] == "trip"}
+    groups = json.loads((DATA / "trip-variants.json").read_text(encoding="utf-8"))
+    for group in groups:
+        if not group["title"].strip() or len(group["options"]) < 2:
+            raise ValueError("Missing title or alternatives for trip comparison")
+        for option in group["options"]:
+            key = option["id"]
+            if (key not in trips or "variants" in trips[key]
+                    or not option["label"].strip() or not option["note"].strip()):
+                raise ValueError(f"Invalid or repeated trip alternative: {key}")
+            if "source" in group and (group["source"] not in sources or group["source"] not in trips[key]["sources"]):
+                raise ValueError(f"Missing shared source for {key}")
+            trips[key]["variants"] = group
+
+
 def read_closed_places(records, sources):
     """Keep permanent closures searchable but out of itineraries and camp filters."""
     rows = json.loads((DATA / "closed-places.json").read_text(encoding="utf-8"))
@@ -1051,6 +1068,7 @@ def main():
     attach_services(lines, sources_by_id,
                     read_table(DATA / "road-services.tsv", SERVICE_FIELDS),
                     read_table(DATA / "road-service-links.tsv", LINK_FIELDS))
+    attach_trip_variants(records, sources_by_id)
     attach_camp_trips(records)
     attach_camp_links(records, sources_by_id)
     attach_camp_links(records, sources_by_id, lodging=True)

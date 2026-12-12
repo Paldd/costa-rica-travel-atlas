@@ -1,0 +1,2108 @@
+{
+  "diquis-piedras-finca-6": {
+    "stops": [
+      {
+        "point": "diquis-finca-6-museum",
+        "role": "Пальмар-Сур · Finca 6",
+        "note": "Метка культурного справочника. С дороги на Сьерпе следуйте указателям к приёмной музея."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Задание детям",
+        "text": "Пусть дети поищут самый длинный ряд. Крайние сферы в первой группе разделяют 77 м, во второй расстояние всего 11 м. Спросите в зале, почему у некоторых камней видна лишь верхушка и как отличить находку на месте от возвращённого экспоната.",
+        "sources": [
+          "rio-dec12v-museum"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Я бы целился на утро со вторника по пятницу. В публикациях есть два времени закрытия, 14:00 и 16:00. Понедельник указан как выходной. Для выходных и праздников сначала узнайте у музея часы кассы и состояние троп.",
+        "sources": [
+          "rio-dec12v-mex",
+          "rio-dec12v-mcon",
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "Стоимость для семьи",
+        "text": "В таблице музея для категории Nacional указано ₡1 500, для детей младше 12 лет в этой категории вход бесплатный. Для иностранных взрослых приведено $7 и для иностранных студентов $5. На одной из страниц стоят цены 2022 года. Сверьте льготы, документы и оплату картой у кассы.",
+        "sources": [
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "С лодкой или на своей машине",
+        "text": "От музея до центра Сьерпе около 7 км. Для отдельной экскурсии к манграм можно приехать днём и остаться на ночь. Если берёте комбинированный тур Esferas, проверьте название археологической площадки и трансфер, чтобы не планировать одно и то же дважды.",
+        "sources": [
+          "rio-dec12v-museum",
+          "rio-dec12v-pserv",
+          "drive-osrm-fossgis"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Sitio Museo Finca 6 · Национальный музей",
+        "source": "rio-dec12v-mconnect",
+        "note": "Уточните открытие в выбранный день, последний вход и возможность экскурсии.",
+        "phone": "+506 2100 6000",
+        "email": "finca6@museocostarica.go.cr",
+        "url": "https://www.diquis.go.cr/es/visite-osa-sitio-museo-finca-6.html"
+      }
+    ],
+    "nearby": [
+      "sierpe-diquis-manglares-esferas-6h",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-mangrove-evening-3h",
+      "lindora-sierpe-finca6-family-3",
+      "lindora-casa-viva-sierpe-4",
+      "uvita-casa-viva-forest-camp"
+    ],
+    "galleries": [
+      "rio-dec12v-museum",
+      "rio-dec12v-mex"
+    ],
+    "videos": [
+      "rio-dec12v-mvid"
+    ],
+    "photos": [
+      "finca6-spheres-in-situ",
+      "finca6-stone-museum",
+      "finca6-metate"
+    ]
+  },
+  "sierpe-river-hotel-oleaje": {
+    "stops": [
+      {
+        "point": "sierpe-ferry",
+        "role": "Сьерпе · район причалов",
+        "note": "Сюда доводит карта. Частный причал Sierpe Tours и парковку найдите по точке из подтверждения."
+      },
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "За что платите",
+        "text": "Форма SierpeXplorer показывает $55 за одного гостя на одну ночь. Завтрак и парковка включены по описанию. Для семьи запросите итог по числу гостей с налогами. При выборе номера проверьте, не добавлена ли экскурсия вторым пунктом.",
+        "sources": [
+          "rio-dec12v-slodge",
+          "rio-dec12v-lodge2"
+        ]
+      },
+      {
+        "title": "Опыт путешественников",
+        "text": "В MotoRumbo есть рассказ о ночёвке перед выходом на воду и оставленном мотоцикле. Условия для пикапа с поднятым багажником лучше уточнить отдельно. Запросите фото места и время доступа к воротам.",
+        "sources": [
+          "rio-dec12v-piermotor"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "SierpeXplorer · Hotel Sierpe River",
+        "source": "rio-dec12v-slodge",
+        "note": "Укажите число детей, возраст, нужные кровати, время отъезда и габариты машины с палаткой.",
+        "whatsapp": "https://wa.me/50662325199",
+        "email": "info@sierpexplorer.com",
+        "url": "https://sierpexplorer.com/es/booking/lodging-in-sierpe"
+      },
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      }
+    ],
+    "nearby": [
+      "sierpe-boat",
+      "sierpe-pedrillo-river-hike",
+      "sierpe-mangrove-evening-3h",
+      "sierpe-perla-catamaran-3h",
+      "diquis-piedras-finca-6",
+      "sierpe-cano-snorkel-dive",
+      "sierpe-fishing",
+      "sierpe-sirena-overnight-2",
+      "lindora-sierpe-finca6-family-3",
+      "lindora-samy-roof-coasts-14"
+    ],
+    "galleries": [
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv"
+    ],
+    "videos": [
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "sierpe-river"
+    ]
+  },
+  "sierpe-perla-catamaran-3h": {
+    "stops": [
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что входит",
+        "text": "Местный двуязычный гид, капитан, около трёх часов на воде и напитки. Есть парковка. В описании пристани также упоминаются закуски, но в программе катамарана указаны только напитки. Сверьте питание до выезда.",
+        "sources": [
+          "rio-dec12v-day",
+          "rio-dec12v-pserv"
+        ]
+      },
+      {
+        "title": "Что взять на пристань",
+        "text": "Возьмите многоразовую флягу, защиту от солнца, репеллент и гермомешок для телефона. У La Perla del Sur есть ограничения на еду и одноразовый пластик. Предупредите о потребностях ребёнка. Уточните жилеты по весу, доступ к туалету и тень на борту.",
+        "sources": [
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Сколько стоит весь выход",
+        "text": "Запросите итог за группу на конкретную дату, язык гида, предоплату, условия отмены и парковку. Для частной лодки спросите, входит ли топливо. Сравнивайте предложения с одинаковым числом часов на воде.",
+        "sources": [
+          "rio-dec12v-pcontact",
+          "rio-dec12v-pier",
+          "rio-dec12v-pgd"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      }
+    ],
+    "nearby": [
+      "sierpe-mangrove-evening-3h",
+      "sierpe-private-river-safari",
+      "sierpe-birding-photo-boat",
+      "diquis-piedras-finca-6",
+      "sierpe-river-hotel-oleaje",
+      "lindora-sierpe-finca6-family-3",
+      "sierpe-boat"
+    ],
+    "galleries": [
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv",
+      "rio-dec12v-perlainsta"
+    ],
+    "videos": [
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "terraba-sierpe-wetland",
+      "sierpe-river"
+    ]
+  },
+  "sierpe-mangrove-evening-3h": {
+    "stops": [
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что пригодится вечером",
+        "text": "Оператор просит личный фонарь, длинные брюки и репеллент. Положите в сухой пакет тонкую накидку и запасную футболку ребёнку. Направление света и возможность съёмки согласуйте с гидом.",
+        "sources": [
+          "rio-dec12v-night"
+        ]
+      },
+      {
+        "title": "Что взять на пристань",
+        "text": "Возьмите многоразовую флягу, защиту от солнца, репеллент и гермомешок для телефона. У La Perla del Sur есть ограничения на еду и одноразовый пластик. Предупредите о потребностях ребёнка. Уточните жилеты по весу, доступ к туалету и тень на борту.",
+        "sources": [
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Сколько стоит весь выход",
+        "text": "Запросите итог за группу на конкретную дату, язык гида, предоплату, условия отмены и парковку. Для частной лодки спросите, входит ли топливо. Сравнивайте предложения с одинаковым числом часов на воде.",
+        "sources": [
+          "rio-dec12v-pcontact",
+          "rio-dec12v-pier",
+          "rio-dec12v-pgd"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      }
+    ],
+    "nearby": [
+      "sierpe-perla-catamaran-3h",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-birding-photo-boat",
+      "lindora-sierpe-finca6-family-3",
+      "sierpe-estero-azul-kayak"
+    ],
+    "galleries": [
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv",
+      "rio-dec12v-perlainsta"
+    ],
+    "videos": [
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "terraba-sierpe-wetland",
+      "sierpe-river"
+    ]
+  },
+  "sierpe-birding-photo-boat": {
+    "stops": [
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "На что смотреть при бронировании",
+        "text": "У орнитологического тура есть капитан и местный двуязычный гид, напитки, на дальних маршрутах фрукты. Фототур заказывают отдельно. Уточните, можно ли взять длинный объектив и как защитить технику от брызг.",
+        "sources": [
+          "rio-dec12v-bird",
+          "rio-dec12v-photo"
+        ]
+      },
+      {
+        "title": "Съёмка с лодки",
+        "text": "Возьмите свой бинокль, ремень камеры и сухую салфетку. На ходу оставайтесь на своём месте, жилет оставьте надетым. Манёвр для другого ракурса согласуйте с капитаном.",
+        "sources": [
+          "rio-dec12v-photo"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Сколько стоит весь выход",
+        "text": "Запросите итог за группу на конкретную дату, язык гида, предоплату, условия отмены и парковку. Для частной лодки спросите, входит ли топливо. Сравнивайте предложения с одинаковым числом часов на воде.",
+        "sources": [
+          "rio-dec12v-pcontact",
+          "rio-dec12v-pier",
+          "rio-dec12v-pgd"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      }
+    ],
+    "nearby": [
+      "sierpe-perla-catamaran-3h",
+      "sierpe-mangrove-evening-3h",
+      "sierpe-boat",
+      "sierpe-estero-azul-kayak",
+      "sierpe-river-hotel-oleaje"
+    ],
+    "galleries": [
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv",
+      "rio-dec12v-perlainsta"
+    ],
+    "videos": [
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "terraba-sierpe-wetland",
+      "sierpe-river"
+    ]
+  },
+  "sierpe-diquis-manglares-esferas-6h": {
+    "stops": [
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      },
+      {
+        "point": "diquis-finca-6-museum",
+        "role": "Finca 6 · вариант для самостоятельного визита",
+        "note": "Точку назвали для сравнения с программой гида. Уточните, в какой именно музей везут группу."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Что уже включено",
+        "text": "В программе заявлены гид, напитки, обед, пешая прогулка и лодка. Если хотите увидеть именно две линии сфер на месте раскопок, спросите про Finca 6 до внесения аванса.",
+        "sources": [
+          "rio-dec12v-spheres",
+          "rio-dec12v-museum"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Я бы целился на утро со вторника по пятницу. В публикациях есть два времени закрытия, 14:00 и 16:00. Понедельник указан как выходной. Для выходных и праздников сначала узнайте у музея часы кассы и состояние троп.",
+        "sources": [
+          "rio-dec12v-mex",
+          "rio-dec12v-mcon",
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Сколько стоит весь выход",
+        "text": "Запросите итог за группу на конкретную дату, язык гида, предоплату, условия отмены и парковку. Для частной лодки спросите, входит ли топливо. Сравнивайте предложения с одинаковым числом часов на воде.",
+        "sources": [
+          "rio-dec12v-pcontact",
+          "rio-dec12v-pier",
+          "rio-dec12v-pgd"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      },
+      {
+        "name": "Sitio Museo Finca 6 · Национальный музей",
+        "source": "rio-dec12v-mconnect",
+        "note": "Уточните открытие в выбранный день, последний вход и возможность экскурсии.",
+        "phone": "+506 2100 6000",
+        "email": "finca6@museocostarica.go.cr",
+        "url": "https://www.diquis.go.cr/es/visite-osa-sitio-museo-finca-6.html"
+      }
+    ],
+    "nearby": [
+      "diquis-piedras-finca-6",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-river-hotel-oleaje",
+      "lindora-sierpe-finca6-family-3",
+      "lindora-casa-viva-sierpe-4"
+    ],
+    "galleries": [
+      "rio-dec12v-museum",
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv",
+      "rio-dec12v-perlainsta"
+    ],
+    "videos": [
+      "rio-dec12v-mvid",
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "finca6-spheres-in-situ",
+      "terraba-sierpe-wetland"
+    ]
+  },
+  "sierpe-cano-snorkel-dive": {
+    "stops": [
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      },
+      {
+        "point": "cano-island-reserve-orientation",
+        "role": "Каньо · остров в биологическом резервате",
+        "note": "Метка показывает остров. Точки снорклинга и возможность высадки сверяйте с проводником."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Один катер, разные задачи",
+        "text": "При бронировании сразу разделите группу по программам. Попросите подтвердить разрешение на вход в резерват, зарегистрированного гида и точки для каждой группы. Высадку на берег не закладывайте в план.",
+        "sources": [
+          "cano-sinac-visit",
+          "rio-dec12v-sn"
+        ]
+      },
+      {
+        "title": "Вещи на день",
+        "text": "Возьмите многоразовую воду, быстросохнущую одежду, защиту от солнца и сухую смену на возвращение. Свою еду и одноразовый пластик оператор просит оставить на берегу.",
+        "sources": [
+          "rio-dec12v-sn"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Сколько стоит весь выход",
+        "text": "Запросите итог за группу на конкретную дату, язык гида, предоплату, условия отмены и парковку. Для частной лодки спросите, входит ли топливо. Сравнивайте предложения с одинаковым числом часов на воде.",
+        "sources": [
+          "rio-dec12v-pcontact",
+          "rio-dec12v-pier",
+          "rio-dec12v-pgd"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      }
+    ],
+    "nearby": [
+      "cano-island",
+      "drake-cano-guided-scuba",
+      "uvita-isla-cano-guide",
+      "sierpe-whale-combo",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-perla-catamaran-3h"
+    ],
+    "galleries": [
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv",
+      "rio-dec12v-perlainsta"
+    ],
+    "videos": [
+      "film-cano-snorkel-dive-and-surf",
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "isla-cano-shore-oconnor",
+      "sierpe-river"
+    ]
+  },
+  "sierpe-whale-combo": {
+    "stops": [
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Когда рассматривать",
+        "text": "Оператор приводит два сезонных окна, с января по март и со второй половины июля до конца октября. Спросите о недавних выходах и длительности поиска. Для ребёнка, которого укачивает, рассмотрите речной катамаран.",
+        "sources": [
+          "rio-dec12v-whale",
+          "rio-dec12v-day"
+        ]
+      },
+      {
+        "title": "До оплаты",
+        "text": "Получите название основного тура, подтверждение разрешений для посещаемого сектора и перечень включённых услуг. Отдельно уточните детские жилеты и где проходит обед.",
+        "sources": [
+          "rio-dec12v-whale",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Сколько стоит весь выход",
+        "text": "Запросите итог за группу на конкретную дату, язык гида, предоплату, условия отмены и парковку. Для частной лодки спросите, входит ли топливо. Сравнивайте предложения с одинаковым числом часов на воде.",
+        "sources": [
+          "rio-dec12v-pcontact",
+          "rio-dec12v-pier",
+          "rio-dec12v-pgd"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      }
+    ],
+    "nearby": [
+      "sierpe-perla-catamaran-3h",
+      "sierpe-cano-snorkel-dive",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-pedrillo-river-hike",
+      "marino-ballena"
+    ],
+    "galleries": [
+      "rio-dec12v-pgallery",
+      "rio-dec12v-pserv",
+      "rio-dec12v-perlainsta"
+    ],
+    "videos": [
+      "rio-dec12v-piv",
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "sierpe-river",
+      "terraba-sierpe-wetland"
+    ]
+  },
+  "sierpe-private-river-safari": {
+    "stops": [
+      {
+        "point": "sierpe-ferry",
+        "role": "Сьерпе · район причалов",
+        "note": "Сюда доводит карта. Частный причал Sierpe Tours и парковку найдите по точке из подтверждения."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Вместо длинной поездки в Корковадо",
+        "text": "Запросите итог за частную лодку, число мест и условия отмены. Предусмотрены бинокли и лёгкая закуска. Маршрут по реке позволяет обойтись без долгого пешего перехода. Встречи с конкретным видом животных не обещают.",
+        "sources": [
+          "sierpe-tours-river-safari",
+          "sierpe-tours-faq"
+        ]
+      },
+      {
+        "title": "Два разных причала",
+        "text": "Попросите у Angie точку парковки и посадки. На дневной катамаран La Perla del Sur пассажиры собираются в другом месте. Для сравнения запросите цены на один и тот же состав семьи.",
+        "sources": [
+          "sierpe-tours-pier",
+          "rio-dec12v-day",
+          "rio-dec12v-pcontact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Sierpe Tours · Angie",
+        "source": "sierpe-tours-pier",
+        "phone": "+506 8368 9927",
+        "whatsapp": "https://wa.me/50683689927",
+        "url": "https://sierpetourscr.com/contact/",
+        "note": "Укажите дату, возраст детей и название сектора. Запросите итоговую цену, наличие мест, координаты причала и время сбора."
+      }
+    ],
+    "nearby": [
+      "sierpe-pedrillo-river-hike",
+      "sierpe-boat",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-river-hotel-oleaje",
+      "lindora-samy-roof-coasts-14",
+      "lindora-sierpe-finca6-family-3",
+      "lindora-casa-viva-sierpe-4"
+    ],
+    "galleries": [
+      "sierpe-tours-gallery",
+      "sierpe-tours-river-safari"
+    ],
+    "videos": [
+      "rio-dec12v-pv"
+    ],
+    "photos": [
+      "sierpe-river",
+      "terraba-sierpe-wetland"
+    ]
+  },
+  "paquera-eddy-glow-paddle": {
+    "stops": [
+      {
+        "point": "paquera-eddy-waze-camp",
+        "role": "Въезд по навигации владельца",
+        "note": "Место установки палатки и точку спуска лодки показывает проводник."
+      },
+      {
+        "point": "paquera-port-point",
+        "role": "Терминал Пакеры",
+        "note": "Съезд с парома и через три ночи обратная погрузка машины."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Выход сразу после заката",
+        "text": "Discover Bioluminescence идёт с 18:20 до 19:30, достаточно одного участника. За каяк указано $40 с человека, за место в лодке $45. В описании указан начальный уровень для каяка. Спросите о двухместном варианте со взрослым и детском жилете.",
+        "sources": [
+          "eddy-camp-owner-coast-b"
+        ]
+      },
+      {
+        "title": "Более поздняя прогулка",
+        "text": "Night Safari проводят с 20:00 до 21:15, минимум два участника. Опубликовано $45 с человека на каяке и $50 в лодке. Эдди предупреждает, что в яркие лунные ночи свечение может быть слабее. На обе программы указана невозвратная предоплата 50%.",
+        "sources": [
+          "eddy-camp-owner-coast-b"
+        ]
+      },
+      {
+        "title": "Как посчитать ночёвку",
+        "text": "На сайте Эдди указана акция с одной бесплатной ночью для прямых бронирований. Сначала получите от хозяина подтверждение для вашей даты, машины и каждого гостя. В справочнике есть отдельный ориентир ₡5 000 с человека. Не вычитайте скидку до ответа.",
+        "sources": [
+          "eddy-camp-owner-coast-b",
+          "eddy-stay-guide-coast-b"
+        ]
+      },
+      {
+        "title": "Как избежать пересадки ночью",
+        "text": "На машине от порта около пяти минут. Заложите время на выгрузку с парома и установку палатки. Для однодневного визита согласуйте последнюю переправу и время регистрации машины ещё до покупки тура.",
+        "sources": [
+          "eddy-stay-guide-coast-b",
+          "paquera-ferry-live",
+          "drive-osrm-fossgis"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Eddy Wright",
+        "phone": "+506 6028 9315",
+        "whatsapp": "https://wa.me/50660289315",
+        "source": "eddy-camp-owner-coast-b",
+        "note": "Согласуйте место для палатки и тип вечернего выхода, расписание и условия для детей."
+      },
+      {
+        "name": "Naviera Tambor · автомобильный паром",
+        "source": "naviera-tambor-direct-contact",
+        "url": "https://navieratambor.com/horarios-y-tarifas",
+        "email": "info@navieratambor.com",
+        "phone": "+506 2661 2084",
+        "note": "Проверьте оба рейса, категорию машины с багажом, цену пассажиров и дедлайн регистрации."
+      }
+    ],
+    "nearby": [
+      "paquera-eddy-coastal-rooftent",
+      "paquera-bioluminescence-kayak",
+      "paquera-jesusita-family-day-pass",
+      "malpais-mar-azul-beach-camp",
+      "lindora-samy-roof-coasts-14",
+      "lindora-paquera-eddy-glow-2",
+      "lindora-eddy-mar-azul-surf-3"
+    ],
+    "galleries": [
+      "eddy-camp-owner-coast-b",
+      "rio-dec12v-edi",
+      "eddy-stay-guide-coast-b",
+      "eddy-visitors-coast-b"
+    ],
+    "videos": [
+      "rio-dec12v-edv",
+      "rio-dec12v-eday",
+      "paquera-ferry-mytanfeet-video"
+    ],
+    "photos": [
+      "paquera-port-mata-dawn"
+    ]
+  },
+  "punta-uva-olguitas-family-cabins": {
+    "stops": [
+      {
+        "point": "punta-uva-olguita-stay",
+        "role": "Домики у Пунта-Увы",
+        "note": "Показана точка местного справочника. Значок Camping.cr смещён примерно на 70 м. Запросите нужный въезд у Рейнальдо."
+      },
+      {
+        "point": "punta-uva-shore-area",
+        "role": "Punta Uva · береговой ориентир встречи",
+        "note": "Фактический пин проката и спуска на реку подтверждает оператор."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Цена и опыт гостей",
+        "text": "В Puerto Viejo Satellite средняя цена указана как $85 за ночь. Это ориентир без разбивки по домам. В отобранных семьёй отзывах хвалят чистоту, сад и общение с хозяином. Посмотрите видео дорожки и запросите фото именно вашего дома.",
+        "sources": [
+          "rio-dec12v-osat",
+          "rio-dec12v-orev",
+          "rio-dec12v-ovid"
+        ]
+      },
+      {
+        "title": "Без переезда через весь район",
+        "text": "По местному справочнику рядом есть прокат для прогулок и дайв-центр. Оставьте свободное утро для берега, а время с гидом согласуйте по погоде и условиям на воде.",
+        "sources": [
+          "rio-dec12v-osat",
+          "punta-uva-dive-owner"
+        ]
+      },
+      {
+        "title": "Если хочется именно с палаткой",
+        "text": "У Camping.cr есть старое предложение от ₡4 500 с человека за сутки со светом, водой и душем. На текущей странице размещения перечислены дома. Перед выездом спросите, принимают ли сейчас со своей палаткой и можно ли поставить рядом машину. Формат на крыше и костёр не подтверждены.",
+        "sources": [
+          "rio-dec12v-camp20",
+          "rio-dec12v-ostay"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Olguita’s Place · Reynaldo Matthews",
+        "source": "rio-dec12v-ores",
+        "note": "Укажите нужное число спален, кухню и парковку. Ещё один телефон +506 2759 9087.",
+        "phone": "+506 8301 4989",
+        "url": "https://olguitasplace.com/reservations/"
+      }
+    ],
+    "nearby": [
+      "punta-uva-arrecife-roof",
+      "alouatta-cahuita-roof",
+      "punta-uva",
+      "cocles-punta-uva-bike-kayak",
+      "lindora-alouatta-olguita-4",
+      "lindora-samy-family-coasts-14",
+      "samy-costa-rica-two-coasts-15"
+    ],
+    "galleries": [
+      "rio-dec12v-ostay",
+      "rio-dec12v-ovid",
+      "rio-dec12v-ofb",
+      "rio-dec12v-orev"
+    ],
+    "videos": [
+      "rio-dec12v-ovg",
+      "rio-dec12v-olv"
+    ],
+    "photos": [
+      "caribe-punta-uva"
+    ]
+  },
+  "lindora-samy-roof-coasts-14": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "arenal-laureles-camping-access",
+        "role": "Los Laureles · ориентир кемпинга",
+        "note": "Кемпинг расположен перед термальным комплексом. Точный въезд в зону палаток и время закрытия ворот подтвердите у хозяев."
+      },
+      {
+        "point": "mistico-park-entry",
+        "role": "Místico Park · касса и старт пешеходного круга",
+        "note": "На входе возьмите карту и уточните обходы открытых мостов."
+      },
+      {
+        "point": "puntarenas-terminal-point",
+        "role": "Паромный терминал Пунтаренаса",
+        "note": "Следуйте в очередь Naviera Tambor на Пакеру. Рейс на Плая-Наранхо другой."
+      },
+      {
+        "point": "paquera-port-point",
+        "role": "Терминал Пакеры",
+        "note": "Съезд с парома и через три ночи обратная погрузка машины."
+      },
+      {
+        "point": "paquera-eddy-waze-camp",
+        "role": "Въезд по навигации владельца",
+        "note": "Место установки палатки и точку спуска лодки показывает проводник."
+      },
+      {
+        "point": "malpais-mar-azul-camp-entry",
+        "role": "Въезд в Mar Azul",
+        "note": "Уточните место гостевой парковки и границу площадки."
+      },
+      {
+        "point": "nalu-carmen-area",
+        "role": "Плайя-Кармен · район обучения",
+        "note": "Конкретный выход на воду выбирает инструктор."
+      },
+      {
+        "point": "uvita-casa-viva-camp-entry",
+        "role": "Район частного кемпинга",
+        "note": "Позвоните или напишите хозяевам перед въездом."
+      },
+      {
+        "point": "marino-uvita-gate",
+        "role": "Sector Uvita · вход и точка встречи",
+        "note": "Место посадки на лодку подтвердите отдельно у капитана."
+      },
+      {
+        "point": "diquis-finca-6-museum",
+        "role": "Пальмар-Сур · Finca 6",
+        "note": "Метка культурного справочника. С дороги на Сьерпе следуйте указателям к приёмной музея."
+      },
+      {
+        "point": "sierpe-ferry",
+        "role": "Сьерпе · район причалов",
+        "note": "Сюда доводит карта. Частный причал Sierpe Tours и парковку найдите по точке из подтверждения."
+      },
+      {
+        "point": "osa-pedrillo-landing",
+        "role": "Корковадо · сектор Сан-Педрильо",
+        "note": "Место подхода определяет капитан. От берега идите только с зарегистрированным гидом."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Костанера · район Карары",
+        "note": "Промежуточный дорожный ориентир. Посещение парка в этот день в план не входит."
+      },
+      {
+        "point": "barcelo-city-area",
+        "role": "Сан-Хосе · район Ла-Урука",
+        "note": "Пример городской базы Barceló. Уточните, где заезд на стоянку."
+      },
+      {
+        "point": "alouatta-cahuita-lodge",
+        "role": "Лагерь и встреча с инструкторами · Alouatta",
+        "note": "Подъезд по Calle Río Suárez. Для крупной машины попросите схему разворота."
+      },
+      {
+        "point": "cahuita-kelly",
+        "role": "Вход Playa Blanca",
+        "note": "Kelly Creek на стороне посёлка Кауита."
+      },
+      {
+        "point": "caribeans-cocles-cafe",
+        "role": "Коклес · ориентир старта у кафе",
+        "note": ""
+      },
+      {
+        "point": "punta-uva-shore-area",
+        "role": "Punta Uva · береговой ориентир встречи",
+        "note": "Фактический пин проката и спуска на реку подтверждает оператор."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Календарь ночёвок",
+        "text": "Ночи 1–2 в Los Laureles, 3 у Эдди, 4–5 в Mar Azul, 6–7 в Casa Viva. Ночи 8–9 в Hotel Sierpe River, ночь 10 в Сан-Хосе. Ночи 11–13 в Alouatta. Резервируйте стоянки до въезда и уточняйте, можно ли возвращаться на то же место утром и вечером.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "rio-dec12v-slodge",
+          "barcelo-uruca-hotel",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Как изменён маршрут из ролика",
+        "text": "В списке Samy семь районов и 14 ночей. Здесь старт из Линдоры, из двух лесных районов оставлен Ареналь. Три ночи у Санта-Тересы разделены между заливом Никоя и Маль-Паисом. В Увите появилась вторая ночь, а длинный переезд между океанами разделён остановкой в столице.",
+        "sources": [
+          "ig-samyleaves-two-coasts",
+          "paquera-ferry-live",
+          "arena-blanca-ruta-32"
+        ]
+      },
+      {
+        "title": "Пять стоянок под автопалатку",
+        "text": "Путеводители прямо называют крышную палатку у Los Laureles, Eddy, Mar Azul, Casa Viva и Alouatta. Это основание для выбора мест. Свободную площадку и её размер должен подтвердить каждый хозяин. Отдельный очаг у машины на этих пяти стоянках не подтверждён.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Две переправы с машиной",
+        "text": "В расписании перевозчика есть дневные отправления на 09:00, 12:00 и 15:00 в обе стороны. На сайте по одному направлению указаны ₡11 400 плюс IVA за легковую машину, ₡17 200 плюс IVA за лёгкую грузовую, ₡810 за взрослого и ₡480 по детскому тарифу. Уточните категорию пикапа, размер машины с багажником, билет водителя и регистрацию заранее.",
+        "sources": [
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact"
+        ]
+      },
+      {
+        "title": "Как посчитать ночёвку",
+        "text": "На сайте Эдди указана акция с одной бесплатной ночью для прямых бронирований. Сначала получите от хозяина подтверждение для вашей даты, машины и каждого гостя. В справочнике есть отдельный ориентир ₡5 000 с человека. Не вычитайте скидку до ответа.",
+        "sources": [
+          "eddy-camp-owner-coast-b",
+          "eddy-stay-guide-coast-b"
+        ]
+      },
+      {
+        "title": "Почему отличаются цены",
+        "text": "В Camping.cr встречается ₡6 000 за человека за ночь, в Costa Rica Camping Guide ₡7 000. Во втором справочнике явно указан Rooftent. Уточните итог вместе с машиной и детьми. На участке освещение до 21:00, фонарь пригодится после ужина.",
+        "sources": [
+          "rio-dec12v-guide0",
+          "malpais-mar-azul-camp-guide"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Я бы целился на утро со вторника по пятницу. В публикациях есть два времени закрытия, 14:00 и 16:00. Понедельник указан как выходной. Для выходных и праздников сначала узнайте у музея часы кассы и состояние троп.",
+        "sources": [
+          "rio-dec12v-mex",
+          "rio-dec12v-mcon",
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "Две ночи в Сьерпе",
+        "text": "При заезде после 14:00 успеете узнать время завтрака и получить координаты утренней лодки. Провести две ночи в одном номере удобнее, чем выселяться с вещами до рассвета. Гостям включена стоянка. Если планируете уехать на ночь в парк, заранее решите, где останется машина.",
+        "sources": [
+          "rio-dec12v-slodge",
+          "rio-dec12v-park",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Если дети не готовы к океану",
+        "text": "У Sierpe Tours есть частный речной выход, у La Perla del Sur дневной катамаран. Обе поездки занимают примерно три часа без треккинга. Для них разные места встречи. Вечернюю прогулку в мангры лучше выбирать в день без раннего подъёма.",
+        "sources": [
+          "sierpe-tours-river-safari",
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "sierpe-tours-pier",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Место для кемпера и обычной палатки",
+        "text": "У Alouatta для camper указано $10 с человека с кухней, электричеством, душем и Wi-Fi. В Camping.cr цены ₡3 000 на открытом месте и ₡5 000 под навесом относятся к обычным палаткам. Для автопалатки запросите тариф с учётом возраста детей. Упоминание гриля не подтверждает личный очаг.",
+        "sources": [
+          "rio-dec12v-alpark",
+          "rio-dec12v-camp29",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Перед оплатой места",
+        "text": "Сообщите даты, число взрослых, возраст детей и габариты машины с разложенной лестницей. Попросите свежую фотографию площадки, подтвердите ровное основание, время въезда, доступ к душу, расстояние до общей зоны и полную цену. Уточните, какой очаг доступен и нет ли запрета на огонь в эти даты.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Как понимать карту",
+        "text": "Для автомобильных участков указано время движения без пробок, остановок и установки лагеря. На участках у воды нанесены береговые точки. За точной посадкой и временем вернитесь к подтверждению гида. Данные дорог © участники OpenStreetMap.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "rio-dec12v-pcontact",
+          "sierpe-tours-pier"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Naviera Tambor · автомобильный паром",
+        "source": "naviera-tambor-direct-contact",
+        "url": "https://navieratambor.com/horarios-y-tarifas",
+        "email": "info@navieratambor.com",
+        "phone": "+506 2661 2084",
+        "note": "Проверьте оба рейса, категорию машины с багажом, цену пассажиров и дедлайн регистрации."
+      },
+      {
+        "name": "Termales Los Laureles · кемпинг и термы",
+        "source": "arenal-laureles-host-dec11b",
+        "note": "Спросите про расположение места, раскрытие палатки на крыше, закрепление очага, санузел ночью и стоимость терм.",
+        "phone": "+506 4001 6262",
+        "whatsapp": "https://wa.me/50684917070",
+        "email": "experiencia@termaleslaureles.com",
+        "url": "https://www.termaleslaureles.com/"
+      },
+      {
+        "name": "Místico Park · самостоятельно или с гидом",
+        "source": "mistico-loop-guide",
+        "note": "Уточните доступ к короткому варианту, поддержку колясок и режим в грозу.",
+        "phone": "+506 2479 8282"
+      },
+      {
+        "name": "Eddy Wright",
+        "phone": "+506 6028 9315",
+        "whatsapp": "https://wa.me/50660289315",
+        "source": "eddy-camp-owner-coast-b",
+        "note": "Согласуйте место для палатки и тип вечернего выхода, расписание и условия для детей."
+      },
+      {
+        "name": "Camping Mar Azul",
+        "source": "malpais-mar-azul-camp-guide",
+        "note": "Площадка для машины, время заезда, семейное место и актуальная цена.",
+        "phone": "+506 8838 3948"
+      },
+      {
+        "name": "Santa Teresa Riders",
+        "source": "riders-santa-teresa-lesson",
+        "note": "Место урока, условия скидки, выдача и возврат.",
+        "phone": "+506 6268 1168",
+        "whatsapp": "https://wa.me/50662681168",
+        "url": "https://www.santateresariders.com/es/"
+      },
+      {
+        "name": "Camping Casa Viva",
+        "source": "uvita-casa-viva-camp-field",
+        "note": "Доступность, пин въезда, тип стоянки и условия под крышную палатку.",
+        "phone": "+506 8555 4223",
+        "url": "https://wa.me/50685554223"
+      },
+      {
+        "name": "Sitio Museo Finca 6 · Национальный музей",
+        "source": "rio-dec12v-mconnect",
+        "note": "Уточните открытие в выбранный день, последний вход и возможность экскурсии.",
+        "phone": "+506 2100 6000",
+        "email": "finca6@museocostarica.go.cr",
+        "url": "https://www.diquis.go.cr/es/visite-osa-sitio-museo-finca-6.html"
+      },
+      {
+        "name": "SierpeXplorer · Hotel Sierpe River",
+        "source": "rio-dec12v-slodge",
+        "note": "Укажите число детей, возраст, нужные кровати, время отъезда и габариты машины с палаткой.",
+        "whatsapp": "https://wa.me/50662325199",
+        "email": "info@sierpexplorer.com",
+        "url": "https://sierpexplorer.com/es/booking/lodging-in-sierpe"
+      },
+      {
+        "name": "Sierpe Tours · Angie",
+        "source": "sierpe-tours-pier",
+        "phone": "+506 8368 9927",
+        "whatsapp": "https://wa.me/50683689927",
+        "url": "https://sierpetourscr.com/contact/",
+        "note": "Укажите дату, возраст детей и название сектора. Запросите итоговую цену, наличие мест, координаты причала и время сбора."
+      },
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      },
+      {
+        "name": "Barceló San José",
+        "source": "barcelo-uruca-hotel",
+        "note": "Запросите трансфер, часы бассейна и условия семейного номера.",
+        "phone": "+506 2220 2034",
+        "email": "sanjose@barcelo.com",
+        "url": "https://www.barcelo.com/es-cr/barcelo-san-jose/"
+      },
+      {
+        "name": "Alouatta Lodge & Canopy",
+        "source": "alouatta-cahuita-contact-map",
+        "note": "Площадка для camper, подвод электричества и запись на лесную программу.",
+        "phone": "+506 8721 2991",
+        "url": "https://alouattalodgeandcanopy.com/contacto/",
+        "email": "alouattalodge.canopy@gmail.com"
+      },
+      {
+        "name": "SINAC · Parque Nacional Cahuita",
+        "source": "cahuita-map",
+        "note": "Секторы Playa Blanca и Puerto Vargas, проход, вода и доступ к тропе.",
+        "phone": "+506 2755 0302",
+        "email": "aclac.pncahuita@sinac.go.cr"
+      },
+      {
+        "name": "Aguas Claras · консьерж в Пунта-Коклес",
+        "source": "aguas-claras-cocles-punta-uva",
+        "note": "Уточните велосипед для гостя, детский размер, сторонний прокат и контакты гида на каяке.",
+        "url": "https://hotelaguasclaras.com/punta-uva/",
+        "phone": "+506 2750 0131"
+      }
+    ],
+    "nearby": [
+      "lindora-samy-family-coasts-14",
+      "samy-costa-rica-two-coasts-15",
+      "lindora-laureles-mistico-2",
+      "lindora-paquera-eddy-glow-2",
+      "lindora-eddy-mar-azul-surf-3",
+      "lindora-uvita-casa-viva-3",
+      "lindora-casa-viva-sierpe-4",
+      "lindora-sierpe-finca6-family-3",
+      "lindora-alouatta-olguita-4",
+      "lindora-overland-two-coasts-21"
+    ],
+    "galleries": [
+      "eddy-camp-owner-coast-b",
+      "rio-dec12v-edi",
+      "rio-dec12v-guide0",
+      "uvita-casa-viva-camp-field",
+      "rio-dec12v-museum",
+      "rio-dec12v-pgallery",
+      "rio-dec12v-slodge",
+      "rio-dec12v-alpark",
+      "alouatta-cahuita-roof-listed"
+    ],
+    "videos": [
+      "ig-samyleaves-two-coasts",
+      "rio-dec12v-edv",
+      "rio-dec12v-mvid",
+      "rio-dec12v-pv",
+      "mistico-arenal-operator-context-film",
+      "fb-mistico-birding-dec11e",
+      "fb-full-mistico-night",
+      "punta-uva-kayak-video",
+      "uva-cliff-field-video",
+      "rio-dec12v-trmv",
+      "paquera-ferry-mytanfeet-video",
+      "rio-dec12v-marv",
+      "rio-dec12v-walktail"
+    ],
+    "line": "lindora-samy-roof-coasts-14-road",
+    "photos": [
+      "paquera-ferry-approach-archive",
+      "santa-teresa-shore-archive",
+      "finca6-spheres-in-situ",
+      "terraba-sierpe-wetland",
+      "caribe-cahuita"
+    ]
+  },
+  "lindora-sierpe-finca6-family-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Костанера · район Карары",
+        "note": "Промежуточный дорожный ориентир. Посещение парка в этот день в план не входит."
+      },
+      {
+        "point": "sierpe-ferry",
+        "role": "Сьерпе · район причалов",
+        "note": "Сюда доводит карта. Частный причал Sierpe Tours и парковку найдите по точке из подтверждения."
+      },
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      },
+      {
+        "point": "diquis-finca-6-museum",
+        "role": "Пальмар-Сур · Finca 6",
+        "note": "Метка культурного справочника. С дороги на Сьерпе следуйте указателям к приёмной музея."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Две ночи в Сьерпе",
+        "text": "При заезде после 14:00 успеете узнать время завтрака и получить координаты утренней лодки. Провести две ночи в одном номере удобнее, чем выселяться с вещами до рассвета. Гостям включена стоянка. Если планируете уехать на ночь в парк, заранее решите, где останется машина.",
+        "sources": [
+          "rio-dec12v-slodge",
+          "rio-dec12v-park",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Если дети не готовы к океану",
+        "text": "У Sierpe Tours есть частный речной выход, у La Perla del Sur дневной катамаран. Обе поездки занимают примерно три часа без треккинга. Для них разные места встречи. Вечернюю прогулку в мангры лучше выбирать в день без раннего подъёма.",
+        "sources": [
+          "sierpe-tours-river-safari",
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "sierpe-tours-pier",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Сверьте причал",
+        "text": "La Perla del Sur использует базу Donde Jorge. У соседней компании Sierpe Tours собственный причал. Сравните название на ваучере с сообщением гида и сохраните его точку до выезда. Пассажирский рейс в Дрейк оплачивается отдельно.",
+        "sources": [
+          "rio-dec12v-pserv",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Я бы целился на утро со вторника по пятницу. В публикациях есть два времени закрытия, 14:00 и 16:00. Понедельник указан как выходной. Для выходных и праздников сначала узнайте у музея часы кассы и состояние троп.",
+        "sources": [
+          "rio-dec12v-mex",
+          "rio-dec12v-mcon",
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "Стоимость для семьи",
+        "text": "В таблице музея для категории Nacional указано ₡1 500, для детей младше 12 лет в этой категории вход бесплатный. Для иностранных взрослых приведено $7 и для иностранных студентов $5. На одной из страниц стоят цены 2022 года. Сверьте льготы, документы и оплату картой у кассы.",
+        "sources": [
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "Что взять на пристань",
+        "text": "Возьмите многоразовую флягу, защиту от солнца, репеллент и гермомешок для телефона. У La Perla del Sur есть ограничения на еду и одноразовый пластик. Предупредите о потребностях ребёнка. Уточните жилеты по весу, доступ к туалету и тень на борту.",
+        "sources": [
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Как понимать карту",
+        "text": "Для автомобильных участков указано время движения без пробок, остановок и установки лагеря. На участках у воды нанесены береговые точки. За точной посадкой и временем вернитесь к подтверждению гида. Данные дорог © участники OpenStreetMap.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "rio-dec12v-pcontact",
+          "sierpe-tours-pier"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "SierpeXplorer · Hotel Sierpe River",
+        "source": "rio-dec12v-slodge",
+        "note": "Укажите число детей, возраст, нужные кровати, время отъезда и габариты машины с палаткой.",
+        "whatsapp": "https://wa.me/50662325199",
+        "email": "info@sierpexplorer.com",
+        "url": "https://sierpexplorer.com/es/booking/lodging-in-sierpe"
+      },
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      },
+      {
+        "name": "Sierpe Tours · Angie",
+        "source": "sierpe-tours-pier",
+        "phone": "+506 8368 9927",
+        "whatsapp": "https://wa.me/50683689927",
+        "url": "https://sierpetourscr.com/contact/",
+        "note": "Укажите дату, возраст детей и название сектора. Запросите итоговую цену, наличие мест, координаты причала и время сбора."
+      },
+      {
+        "name": "Sitio Museo Finca 6 · Национальный музей",
+        "source": "rio-dec12v-mconnect",
+        "note": "Уточните открытие в выбранный день, последний вход и возможность экскурсии.",
+        "phone": "+506 2100 6000",
+        "email": "finca6@museocostarica.go.cr",
+        "url": "https://www.diquis.go.cr/es/visite-osa-sitio-museo-finca-6.html"
+      }
+    ],
+    "nearby": [
+      "lindora-casa-viva-sierpe-4",
+      "lindora-samy-roof-coasts-14",
+      "diquis-piedras-finca-6",
+      "sierpe-mangrove-evening-3h",
+      "sierpe-birding-photo-boat",
+      "sierpe-estero-azul-kayak",
+      "sierpe-river-hotel-oleaje"
+    ],
+    "galleries": [
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery",
+      "rio-dec12v-museum",
+      "rio-dec12v-mex"
+    ],
+    "videos": [
+      "rio-dec12v-mvid",
+      "rio-dec12v-pv",
+      "rio-dec12v-piv"
+    ],
+    "line": "lindora-sierpe-finca6-family-3-road",
+    "photos": [
+      "terraba-sierpe-wetland",
+      "finca6-spheres-in-situ",
+      "finca6-metate",
+      "sierpe-river"
+    ]
+  },
+  "lindora-paquera-eddy-glow-2": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "puntarenas-terminal-point",
+        "role": "Паромный терминал Пунтаренаса",
+        "note": "Следуйте в очередь Naviera Tambor на Пакеру. Рейс на Плая-Наранхо другой."
+      },
+      {
+        "point": "paquera-port-point",
+        "role": "Терминал Пакеры",
+        "note": "Съезд с парома и через три ночи обратная погрузка машины."
+      },
+      {
+        "point": "paquera-eddy-waze-camp",
+        "role": "Въезд по навигации владельца",
+        "note": "Место установки палатки и точку спуска лодки показывает проводник."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Две переправы с машиной",
+        "text": "В расписании перевозчика есть дневные отправления на 09:00, 12:00 и 15:00 в обе стороны. На сайте по одному направлению указаны ₡11 400 плюс IVA за легковую машину, ₡17 200 плюс IVA за лёгкую грузовую, ₡810 за взрослого и ₡480 по детскому тарифу. Уточните категорию пикапа, размер машины с багажником, билет водителя и регистрацию заранее.",
+        "sources": [
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact"
+        ]
+      },
+      {
+        "title": "Выход сразу после заката",
+        "text": "Discover Bioluminescence идёт с 18:20 до 19:30, достаточно одного участника. За каяк указано $40 с человека, за место в лодке $45. В описании указан начальный уровень для каяка. Спросите о двухместном варианте со взрослым и детском жилете.",
+        "sources": [
+          "eddy-camp-owner-coast-b"
+        ]
+      },
+      {
+        "title": "Более поздняя прогулка",
+        "text": "Night Safari проводят с 20:00 до 21:15, минимум два участника. Опубликовано $45 с человека на каяке и $50 в лодке. Эдди предупреждает, что в яркие лунные ночи свечение может быть слабее. На обе программы указана невозвратная предоплата 50%.",
+        "sources": [
+          "eddy-camp-owner-coast-b"
+        ]
+      },
+      {
+        "title": "Как посчитать ночёвку",
+        "text": "На сайте Эдди указана акция с одной бесплатной ночью для прямых бронирований. Сначала получите от хозяина подтверждение для вашей даты, машины и каждого гостя. В справочнике есть отдельный ориентир ₡5 000 с человека. Не вычитайте скидку до ответа.",
+        "sources": [
+          "eddy-camp-owner-coast-b",
+          "eddy-stay-guide-coast-b"
+        ]
+      },
+      {
+        "title": "Перед оплатой места",
+        "text": "Сообщите даты, число взрослых, возраст детей и габариты машины с разложенной лестницей. Попросите свежую фотографию площадки, подтвердите ровное основание, время въезда, доступ к душу, расстояние до общей зоны и полную цену. Уточните, какой очаг доступен и нет ли запрета на огонь в эти даты.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "alouatta-cahuita-roof-listed"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Eddy Wright",
+        "phone": "+506 6028 9315",
+        "whatsapp": "https://wa.me/50660289315",
+        "source": "eddy-camp-owner-coast-b",
+        "note": "Согласуйте место для палатки и тип вечернего выхода, расписание и условия для детей."
+      },
+      {
+        "name": "Naviera Tambor · автомобильный паром",
+        "source": "naviera-tambor-direct-contact",
+        "url": "https://navieratambor.com/horarios-y-tarifas",
+        "email": "info@navieratambor.com",
+        "phone": "+506 2661 2084",
+        "note": "Проверьте оба рейса, категорию машины с багажом, цену пассажиров и дедлайн регистрации."
+      }
+    ],
+    "nearby": [
+      "paquera-eddy-glow-paddle",
+      "paquera-eddy-coastal-rooftent",
+      "lindora-eddy-mar-azul-surf-3",
+      "lindora-samy-roof-coasts-14",
+      "paquera-paddle-sup"
+    ],
+    "galleries": [
+      "eddy-camp-owner-coast-b",
+      "eddy-stay-guide-coast-b",
+      "rio-dec12v-edi"
+    ],
+    "videos": [
+      "rio-dec12v-edv",
+      "paquera-ferry-mytanfeet-video",
+      "rio-dec12v-eday"
+    ],
+    "line": "lindora-paquera-eddy-glow-2-road",
+    "photos": [
+      "paquera-port-mata-dawn",
+      "paquera-ferry-approach-archive"
+    ]
+  },
+  "lindora-eddy-mar-azul-surf-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "puntarenas-terminal-point",
+        "role": "Паромный терминал Пунтаренаса",
+        "note": "Следуйте в очередь Naviera Tambor на Пакеру. Рейс на Плая-Наранхо другой."
+      },
+      {
+        "point": "paquera-port-point",
+        "role": "Терминал Пакеры",
+        "note": "Съезд с парома и через три ночи обратная погрузка машины."
+      },
+      {
+        "point": "paquera-eddy-waze-camp",
+        "role": "Въезд по навигации владельца",
+        "note": "Место установки палатки и точку спуска лодки показывает проводник."
+      },
+      {
+        "point": "malpais-mar-azul-camp-entry",
+        "role": "Въезд в Mar Azul",
+        "note": "Уточните место гостевой парковки и границу площадки."
+      },
+      {
+        "point": "nalu-carmen-area",
+        "role": "Плайя-Кармен · район обучения",
+        "note": "Конкретный выход на воду выбирает инструктор."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Две переправы с машиной",
+        "text": "В расписании перевозчика есть дневные отправления на 09:00, 12:00 и 15:00 в обе стороны. На сайте по одному направлению указаны ₡11 400 плюс IVA за легковую машину, ₡17 200 плюс IVA за лёгкую грузовую, ₡810 за взрослого и ₡480 по детскому тарифу. Уточните категорию пикапа, размер машины с багажником, билет водителя и регистрацию заранее.",
+        "sources": [
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact"
+        ]
+      },
+      {
+        "title": "Выход сразу после заката",
+        "text": "Discover Bioluminescence идёт с 18:20 до 19:30, достаточно одного участника. За каяк указано $40 с человека, за место в лодке $45. В описании указан начальный уровень для каяка. Спросите о двухместном варианте со взрослым и детском жилете.",
+        "sources": [
+          "eddy-camp-owner-coast-b"
+        ]
+      },
+      {
+        "title": "Как посчитать ночёвку",
+        "text": "На сайте Эдди указана акция с одной бесплатной ночью для прямых бронирований. Сначала получите от хозяина подтверждение для вашей даты, машины и каждого гостя. В справочнике есть отдельный ориентир ₡5 000 с человека. Не вычитайте скидку до ответа.",
+        "sources": [
+          "eddy-camp-owner-coast-b",
+          "eddy-stay-guide-coast-b"
+        ]
+      },
+      {
+        "title": "Почему отличаются цены",
+        "text": "В Camping.cr встречается ₡6 000 за человека за ночь, в Costa Rica Camping Guide ₡7 000. Во втором справочнике явно указан Rooftent. Уточните итог вместе с машиной и детьми. На участке освещение до 21:00, фонарь пригодится после ужина.",
+        "sources": [
+          "rio-dec12v-guide0",
+          "malpais-mar-azul-camp-guide"
+        ]
+      },
+      {
+        "title": "Перед оплатой места",
+        "text": "Сообщите даты, число взрослых, возраст детей и габариты машины с разложенной лестницей. Попросите свежую фотографию площадки, подтвердите ровное основание, время въезда, доступ к душу, расстояние до общей зоны и полную цену. Уточните, какой очаг доступен и нет ли запрета на огонь в эти даты.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "alouatta-cahuita-roof-listed"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Eddy Wright",
+        "phone": "+506 6028 9315",
+        "whatsapp": "https://wa.me/50660289315",
+        "source": "eddy-camp-owner-coast-b",
+        "note": "Согласуйте место для палатки и тип вечернего выхода, расписание и условия для детей."
+      },
+      {
+        "name": "Naviera Tambor · автомобильный паром",
+        "source": "naviera-tambor-direct-contact",
+        "url": "https://navieratambor.com/horarios-y-tarifas",
+        "email": "info@navieratambor.com",
+        "phone": "+506 2661 2084",
+        "note": "Проверьте оба рейса, категорию машины с багажом, цену пассажиров и дедлайн регистрации."
+      },
+      {
+        "name": "Camping Mar Azul",
+        "source": "malpais-mar-azul-camp-guide",
+        "note": "Площадка для машины, время заезда, семейное место и актуальная цена.",
+        "phone": "+506 8838 3948"
+      },
+      {
+        "name": "Santa Teresa Riders",
+        "source": "riders-santa-teresa-lesson",
+        "note": "Место урока, условия скидки, выдача и возврат.",
+        "phone": "+506 6268 1168",
+        "whatsapp": "https://wa.me/50662681168",
+        "url": "https://www.santateresariders.com/es/"
+      }
+    ],
+    "nearby": [
+      "paquera-eddy-glow-paddle",
+      "malpais-mar-azul-beach-camp",
+      "paquera-eddy-coastal-rooftent",
+      "lindora-paquera-eddy-glow-2",
+      "lindora-samy-roof-coasts-14",
+      "paquera-malpais-island-coast-3"
+    ],
+    "galleries": [
+      "eddy-camp-owner-coast-b",
+      "eddy-stay-guide-coast-b",
+      "rio-dec12v-edi",
+      "rio-dec12v-guide0",
+      "malpais-mar-azul-camp-guide"
+    ],
+    "videos": [
+      "rio-dec12v-edv",
+      "ig-santa-teresa-ideas-dec11g",
+      "rio-dec12v-marv",
+      "paquera-ferry-mytanfeet-video"
+    ],
+    "line": "lindora-eddy-mar-azul-surf-3-road",
+    "photos": [
+      "santa-teresa-shore-archive",
+      "paquera-ferry-approach-archive"
+    ]
+  },
+  "lindora-casa-viva-sierpe-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Костанера · район Карары",
+        "note": "Промежуточный дорожный ориентир. Посещение парка в этот день в план не входит."
+      },
+      {
+        "point": "uvita-casa-viva-camp-entry",
+        "role": "Район частного кемпинга",
+        "note": "Позвоните или напишите хозяевам перед въездом."
+      },
+      {
+        "point": "diquis-finca-6-museum",
+        "role": "Пальмар-Сур · Finca 6",
+        "note": "Метка культурного справочника. С дороги на Сьерпе следуйте указателям к приёмной музея."
+      },
+      {
+        "point": "sierpe-ferry",
+        "role": "Сьерпе · район причалов",
+        "note": "Сюда доводит карта. Частный причал Sierpe Tours и парковку найдите по точке из подтверждения."
+      },
+      {
+        "point": "sierpe-perla",
+        "role": "La Perla del Sur · ориентир пассажирской посадки",
+        "note": "Организатор отдельной экскурсии по манграм может назначить другой причал."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "С палаткой на машине",
+        "text": "Если планируете остановиться в Casa Viva, до выезда уточните время открытия ворот, тариф для детей и ровную стоянку под раскрытую крышную палатку. Цена в справочнике ₡6 000 с человека. Личный очаг не заявлен. В дождь спросите о дренаже участка.",
+        "sources": [
+          "uvita-casa-viva-camp-field"
+        ]
+      },
+      {
+        "title": "Когда приезжать",
+        "text": "Я бы целился на утро со вторника по пятницу. В публикациях есть два времени закрытия, 14:00 и 16:00. Понедельник указан как выходной. Для выходных и праздников сначала узнайте у музея часы кассы и состояние троп.",
+        "sources": [
+          "rio-dec12v-mex",
+          "rio-dec12v-mcon",
+          "rio-dec12v-hourses",
+          "rio-dec12v-mconnect"
+        ]
+      },
+      {
+        "title": "Две ночи в Сьерпе",
+        "text": "При заезде после 14:00 успеете узнать время завтрака и получить координаты утренней лодки. Провести две ночи в одном номере удобнее, чем выселяться с вещами до рассвета. Гостям включена стоянка. Если планируете уехать на ночь в парк, заранее решите, где останется машина.",
+        "sources": [
+          "rio-dec12v-slodge",
+          "rio-dec12v-park",
+          "sierpe-tours-pier"
+        ]
+      },
+      {
+        "title": "Если дети не готовы к океану",
+        "text": "У Sierpe Tours есть частный речной выход, у La Perla del Sur дневной катамаран. Обе поездки занимают примерно три часа без треккинга. Для них разные места встречи. Вечернюю прогулку в мангры лучше выбирать в день без раннего подъёма.",
+        "sources": [
+          "sierpe-tours-river-safari",
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "sierpe-tours-pier",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Что взять на пристань",
+        "text": "Возьмите многоразовую флягу, защиту от солнца, репеллент и гермомешок для телефона. У La Perla del Sur есть ограничения на еду и одноразовый пластик. Предупредите о потребностях ребёнка. Уточните жилеты по весу, доступ к туалету и тень на борту.",
+        "sources": [
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "rio-dec12v-pcontact"
+        ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
+      },
+      {
+        "title": "Как понимать карту",
+        "text": "Для автомобильных участков указано время движения без пробок, остановок и установки лагеря. На участках у воды нанесены береговые точки. За точной посадкой и временем вернитесь к подтверждению гида. Данные дорог © участники OpenStreetMap.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "rio-dec12v-pcontact",
+          "sierpe-tours-pier"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping Casa Viva",
+        "source": "uvita-casa-viva-camp-field",
+        "note": "Доступность, пин въезда, тип стоянки и условия под крышную палатку.",
+        "phone": "+506 8555 4223",
+        "url": "https://wa.me/50685554223"
+      },
+      {
+        "name": "Sitio Museo Finca 6 · Национальный музей",
+        "source": "rio-dec12v-mconnect",
+        "note": "Уточните открытие в выбранный день, последний вход и возможность экскурсии.",
+        "phone": "+506 2100 6000",
+        "email": "finca6@museocostarica.go.cr",
+        "url": "https://www.diquis.go.cr/es/visite-osa-sitio-museo-finca-6.html"
+      },
+      {
+        "name": "SierpeXplorer · Hotel Sierpe River",
+        "source": "rio-dec12v-slodge",
+        "note": "Укажите число детей, возраст, нужные кровати, время отъезда и габариты машины с палаткой.",
+        "whatsapp": "https://wa.me/50662325199",
+        "email": "info@sierpexplorer.com",
+        "url": "https://sierpexplorer.com/es/booking/lodging-in-sierpe"
+      },
+      {
+        "name": "La Perla del Sur · отправление из Сьерпе",
+        "source": "rio-dec12v-pcontact",
+        "note": "Попросите время сбора, координаты, цену всей группы и условия при непогоде. Второй WhatsApp +506 8380 8184.",
+        "phone": "+506 2788 1082",
+        "whatsapp": "https://wa.me/50688253326",
+        "email": "info@laperladelsur.cr",
+        "url": "https://www.laperladelsur.cr/contacto/"
+      },
+      {
+        "name": "Sierpe Tours · Angie",
+        "source": "sierpe-tours-pier",
+        "phone": "+506 8368 9927",
+        "whatsapp": "https://wa.me/50683689927",
+        "url": "https://sierpetourscr.com/contact/",
+        "note": "Укажите дату, возраст детей и название сектора. Запросите итоговую цену, наличие мест, координаты причала и время сбора."
+      }
+    ],
+    "nearby": [
+      "lindora-sierpe-finca6-family-3",
+      "lindora-uvita-casa-viva-3",
+      "lindora-samy-roof-coasts-14",
+      "diquis-piedras-finca-6",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-mangrove-evening-3h",
+      "sierpe-private-river-safari"
+    ],
+    "galleries": [
+      "uvita-casa-viva-camp-field",
+      "rio-dec12v-museum",
+      "rio-dec12v-pgallery",
+      "rio-dec12v-slodge"
+    ],
+    "videos": [
+      "rio-dec12v-mvid",
+      "rio-dec12v-pv",
+      "rio-dec12v-piv",
+      "rio-dec12v-walktail"
+    ],
+    "line": "lindora-casa-viva-sierpe-4-road",
+    "photos": [
+      "punta-uvita-commons",
+      "finca6-spheres-in-situ",
+      "terraba-sierpe-wetland"
+    ]
+  },
+  "lindora-uvita-casa-viva-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Костанера · район Карары",
+        "note": "Промежуточный дорожный ориентир. Посещение парка в этот день в план не входит."
+      },
+      {
+        "point": "uvita-casa-viva-camp-entry",
+        "role": "Район частного кемпинга",
+        "note": "Позвоните или напишите хозяевам перед въездом."
+      },
+      {
+        "point": "marino-uvita-gate",
+        "role": "Sector Uvita · вход и точка встречи",
+        "note": "Место посадки на лодку подтвердите отдельно у капитана."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "С палаткой на машине",
+        "text": "Если планируете остановиться в Casa Viva, до выезда уточните время открытия ворот, тариф для детей и ровную стоянку под раскрытую крышную палатку. Цена в справочнике ₡6 000 с человека. Личный очаг не заявлен. В дождь спросите о дренаже участка.",
+        "sources": [
+          "uvita-casa-viva-camp-field"
+        ]
+      },
+      {
+        "title": "Два разных въезда",
+        "text": "Ближний к лагерю берег в районе Чаман и вход Uvita различаются. Дорога второго дня рассчитана именно к Uvita. Ворота, часы кассы и условия билета на выбранный сектор сверяйте с парком.",
+        "sources": [
+          "marino",
+          "uvita-casa-viva-camp-field"
+        ]
+      },
+      {
+        "title": "Как понимать карту",
+        "text": "Для автомобильных участков указано время движения без пробок, остановок и установки лагеря. На участках у воды нанесены береговые точки. За точной посадкой и временем вернитесь к подтверждению гида. Данные дорог © участники OpenStreetMap.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "rio-dec12v-pcontact",
+          "sierpe-tours-pier"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping Casa Viva",
+        "source": "uvita-casa-viva-camp-field",
+        "note": "Доступность, пин въезда, тип стоянки и условия под крышную палатку.",
+        "phone": "+506 8555 4223",
+        "url": "https://wa.me/50685554223"
+      },
+      {
+        "name": "SINAC · Marino Ballena",
+        "source": "marino-ballena-sector-map",
+        "note": "Окно прохода к косе, входы с берега и режим парка.",
+        "phone": "+506 2786 5392"
+      }
+    ],
+    "nearby": [
+      "lindora-casa-viva-sierpe-4",
+      "lindora-samy-roof-coasts-14",
+      "uvita-casa-viva-forest-camp",
+      "marino-ballena",
+      "uvita-roof-atv-cano-3"
+    ],
+    "galleries": [
+      "uvita-casa-viva-camp-field",
+      "uvita360-chaman-lesson",
+      "south-water-bahia-aventuras-whale-day"
+    ],
+    "videos": [
+      "rio-dec12v-walktail",
+      "rio-dec12v-skytail"
+    ],
+    "line": "lindora-uvita-casa-viva-3-road",
+    "photos": [
+      "punta-uvita-commons"
+    ]
+  },
+  "lindora-laureles-mistico-2": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "arenal-laureles-camping-access",
+        "role": "Los Laureles · ориентир кемпинга",
+        "note": "Кемпинг расположен перед термальным комплексом. Точный въезд в зону палаток и время закрытия ворот подтвердите у хозяев."
+      },
+      {
+        "point": "mistico-park-entry",
+        "role": "Místico Park · касса и старт пешеходного круга",
+        "note": "На входе возьмите карту и уточните обходы открытых мостов."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Два счёта в Лос-Лаурелес",
+        "text": "Уточните, входит ли купание в выбранный тариф. Для ночёвки фигурирует ₡3 000 с человека. Запросите время въезда, участок с ровной поверхностью и правила общей зоны огня в этот день. Маршрут к Мистико требует сложить палатку и вернуться на тот же участок.",
+        "sources": [
+          "arenal-laureles-host-dec11b",
+          "pampacruz-rooftop-guide-dec11b",
+          "mistico"
+        ]
+      },
+      {
+        "title": "Перед оплатой места",
+        "text": "Сообщите даты, число взрослых, возраст детей и габариты машины с разложенной лестницей. Попросите свежую фотографию площадки, подтвердите ровное основание, время въезда, доступ к душу, расстояние до общей зоны и полную цену. Уточните, какой очаг доступен и нет ли запрета на огонь в эти даты.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "При сильном дожде",
+        "text": "Узнайте у парка об открытии мостов и возможности сменить время посещения. Утро можно оставить термам, предварительно уточнив дневной билет и срок выезда со стоянки.",
+        "sources": [
+          "mistico",
+          "arenal-laureles-host-dec11b"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Termales Los Laureles · кемпинг и термы",
+        "source": "arenal-laureles-host-dec11b",
+        "note": "Спросите про расположение места, раскрытие палатки на крыше, закрепление очага, санузел ночью и стоимость терм.",
+        "phone": "+506 4001 6262",
+        "whatsapp": "https://wa.me/50684917070",
+        "email": "experiencia@termaleslaureles.com",
+        "url": "https://www.termaleslaureles.com/"
+      },
+      {
+        "name": "Místico Park · самостоятельно или с гидом",
+        "source": "mistico-loop-guide",
+        "note": "Уточните доступ к короткому варианту, поддержку колясок и режим в грозу.",
+        "phone": "+506 2479 8282"
+      }
+    ],
+    "nearby": [
+      "lindora-samy-roof-coasts-14",
+      "arenal-laureles-rooftent-termales",
+      "mistico",
+      "arenal-lindora-thermal-rooftent-3"
+    ],
+    "galleries": [
+      "arenal-laureles-host-dec11b",
+      "fb-mistico-195-dec11i",
+      "mistico-official-twilight"
+    ],
+    "videos": [
+      "mistico-arenal-operator-context-film",
+      "fb-mistico-birding-dec11e",
+      "rio-dec12v-trmv"
+    ],
+    "line": "lindora-laureles-mistico-2-road",
+    "photos": [
+      "arenal",
+      "mistico-arenal-path"
+    ]
+  },
+  "lindora-alouatta-olguita-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Старт и финиш · Линдора",
+        "note": "Общедоступный ориентир у Terrazas Lindora."
+      },
+      {
+        "point": "alouatta-cahuita-lodge",
+        "role": "Лагерь и встреча с инструкторами · Alouatta",
+        "note": "Подъезд по Calle Río Suárez. Для крупной машины попросите схему разворота."
+      },
+      {
+        "point": "cahuita-kelly",
+        "role": "Вход Playa Blanca",
+        "note": "Kelly Creek на стороне посёлка Кауита."
+      },
+      {
+        "point": "punta-uva-olguita-stay",
+        "role": "Домики у Пунта-Увы",
+        "note": "Показана точка местного справочника. Значок Camping.cr смещён примерно на 70 м. Запросите нужный въезд у Рейнальдо."
+      },
+      {
+        "point": "punta-uva-shore-area",
+        "role": "Punta Uva · береговой ориентир встречи",
+        "note": "Фактический пин проката и спуска на реку подтверждает оператор."
+      }
+    ],
+    "connectStops": false,
+    "sections": [
+      {
+        "title": "Место для кемпера и обычной палатки",
+        "text": "У Alouatta для camper указано $10 с человека с кухней, электричеством, душем и Wi-Fi. В Camping.cr цены ₡3 000 на открытом месте и ₡5 000 под навесом относятся к обычным палаткам. Для автопалатки запросите тариф с учётом возраста детей. Упоминание гриля не подтверждает личный очаг.",
+        "sources": [
+          "rio-dec12v-alpark",
+          "rio-dec12v-camp29",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Если хочется именно с палаткой",
+        "text": "У Camping.cr есть старое предложение от ₡4 500 с человека за сутки со светом, водой и душем. На текущей странице размещения перечислены дома. Перед выездом спросите, принимают ли сейчас со своей палаткой и можно ли поставить рядом машину. Формат на крыше и костёр не подтверждены.",
+        "sources": [
+          "rio-dec12v-camp20",
+          "rio-dec12v-ostay"
+        ]
+      },
+      {
+        "title": "Если дети устали",
+        "text": "Сократите день в парке до открытого отрезка у Келли-Крик. Возвращайтесь тем же путём. Перед первым заселением уточните, есть ли возможность сменить палатку на кабину на территории Alouatta при сильном ливне.",
+        "sources": [
+          "cahuita-blanca-sinac",
+          "alouatta-cahuita-car-camper"
+        ]
+      },
+      {
+        "title": "Как понимать карту",
+        "text": "Для автомобильных участков указано время движения без пробок, остановок и установки лагеря. На участках у воды нанесены береговые точки. За точной посадкой и временем вернитесь к подтверждению гида. Данные дорог © участники OpenStreetMap.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "rio-dec12v-pcontact",
+          "sierpe-tours-pier"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Alouatta Lodge & Canopy",
+        "source": "alouatta-cahuita-contact-map",
+        "note": "Площадка для camper, подвод электричества и запись на лесную программу.",
+        "phone": "+506 8721 2991",
+        "url": "https://alouattalodgeandcanopy.com/contacto/",
+        "email": "alouattalodge.canopy@gmail.com"
+      },
+      {
+        "name": "SINAC · Parque Nacional Cahuita",
+        "source": "cahuita-map",
+        "note": "Секторы Playa Blanca и Puerto Vargas, проход, вода и доступ к тропе.",
+        "phone": "+506 2755 0302",
+        "email": "aclac.pncahuita@sinac.go.cr"
+      },
+      {
+        "name": "Olguita’s Place · Reynaldo Matthews",
+        "source": "rio-dec12v-ores",
+        "note": "Укажите нужное число спален, кухню и парковку. Ещё один телефон +506 2759 9087.",
+        "phone": "+506 8301 4989",
+        "url": "https://olguitasplace.com/reservations/"
+      }
+    ],
+    "nearby": [
+      "punta-uva-olguitas-family-cabins",
+      "alouatta-cahuita-roof",
+      "lindora-samy-roof-coasts-14",
+      "punta-uva-arrecife-roof",
+      "lindora-cahuita-chiquita-kayak-4"
+    ],
+    "galleries": [
+      "rio-dec12v-alpark",
+      "alouatta-cahuita-roof-listed",
+      "rio-dec12v-ostay",
+      "rio-dec12v-ovid"
+    ],
+    "videos": [
+      "rio-dec12v-olv",
+      "rio-dec12v-ovg",
+      "film-ict-cahuita-reef"
+    ],
+    "line": "lindora-alouatta-olguita-4-road",
+    "photos": [
+      "caribe-cahuita",
+      "caribe-punta-uva"
+    ]
+  }
+}

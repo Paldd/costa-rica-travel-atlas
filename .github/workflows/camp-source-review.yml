@@ -1,0 +1,42 @@
+name: Review camping indexes
+
+on:
+  schedule:
+    - cron: "12 16 * * 1,4"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/camp-source-review.yml
+      - scripts/review_camp_sources.py
+      - scripts/test_review_camp_sources.py
+      - data/camp-source-review.tsv
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-camp-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build the source list and check URL matching
+        run: |
+          python3 scripts/build_catalog.py
+          python3 scripts/test_review_camp_sources.py
+      - name: Compare public indexes with current sources
+        run: python3 scripts/review_camp_sources.py --out camp-source-review.tsv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: camp-source-review
+          path: camp-source-review.tsv
+          retention-days: 30
+          if-no-files-found: error

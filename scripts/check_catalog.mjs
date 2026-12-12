@@ -1119,9 +1119,21 @@ const joinedPosts = libraryPosts(atlas.social);
   assert(postCsv([samy], atlas, "https://example.org/atlas/").includes(samy.externalAuthor.url));
   const family = "lindora-samy-family-coasts-14";
   const full = "samy-costa-rica-two-coasts-15";
-  assert.deepEqual(samy.places, [family, full]);
-  assert.equal(find({ q: "samyleaves", region: "caribbean" }, "expeditions").length, 2);
-  for (const [id, count, marks, day, roadCount] of [[family, 14, 22, 9, 11], [full, 15, 26, 11, 14]]) {
+  const roof = "lindora-samy-roof-coasts-14";
+  assert.deepEqual(samy.places, [family, roof, full]);
+  assert.equal(find({ q: "samyleaves", region: "caribbean" }, "expeditions").length, 3);
+  const roofTrip = byId.get(roof);
+  assert.deepEqual(roofTrip.sleep, ["roof", "lodge"]);
+  const campDays = roofTrip.stages.slice(0, -1).map(stage =>
+    stage.stops.filter(id => byId.get(id).campsite?.pitches.some(p =>
+      p.sleep.includes("roof") && ["host", "guide"].includes(p.roofEvidence?.kind))));
+  assert.deepEqual(campDays.map(day => day.length), [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1]);
+  assert.equal(new Set(campDays.flat()).size, 5);
+  assert(roofTrip.stages.slice(7, 10).every(stage => stage.stops.some(id => byId.get(id).sleep.includes("lodge"))));
+  assert(roofTrip.stages[7].points.includes("diquis-finca-6-museum"));
+  for (const [id, count, marks, day, roadCount] of [
+    [family, 14, 22, 9, 11], [full, 15, 26, 11, 14], [roof, 14, 19, 9, 16]
+  ]) {
     const trip = byId.get(id);
     const route = atlas.lines[trip.dossier.line];
     assert.equal(trip.stages.length, count);
@@ -1133,7 +1145,14 @@ const joinedPosts = libraryPosts(atlas.social);
     assert.equal(route.stages.filter(k => atlas.lines[k].water).length, 2);
     const road = route.stages.filter(k => !atlas.lines[k].water);
     assert.equal(road.length, roadCount);
-    assert(road.every(k => atlas.lines[k].coords.every(([lat, lon]) => lat >= 8.79 && lon <= -82.72)));
+    const east = id === roof ? -82.68 : -82.72;
+    assert(road.every(k => atlas.lines[k].coords.every(([lat, lon]) => lat >= 8.79 && lon <= east)));
+    if (id === roof) {
+      const sections = route.stages.map(k => atlas.lines[k].points);
+      assert.equal(sections[0][0], "lindora-public-start");
+      assert.equal(sections.at(-1).at(-1), "lindora-public-start");
+      sections.slice(1).forEach((section, i) => assert.equal(sections[i].at(-1), section[0]));
+    }
     assert.equal(trip.stages[day].segments.length, id === full ? 2 : 1);
     const xml = createGpx(trip.title, [{ title: trip.title, line: route, stops: trip.dossier.stops }], atlas);
     assert.equal((xml.match(/<trkseg>/g) || []).length, roadCount);

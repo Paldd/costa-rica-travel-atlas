@@ -69,6 +69,14 @@
           "sierpe-tours-sirena-overnight",
           "osa-sirena-sinac"
         ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
       }
     ],
     "contacts": [
@@ -92,21 +100,35 @@
         "source": "sierpe-oleaje-booking",
         "url": "https://www.booking.com/hotel/cr/la-perla-del-sur.es.html",
         "note": "Пример ночлега в Сьерпе. Уточните вместимость, ранний выход и место для авто на вторую ночь."
+      },
+      {
+        "name": "SierpeXplorer · Hotel Sierpe River",
+        "source": "rio-dec12v-slodge",
+        "note": "Укажите число детей, возраст, нужные кровати, время отъезда и габариты машины с палаткой.",
+        "whatsapp": "https://wa.me/50662325199",
+        "email": "info@sierpexplorer.com",
+        "url": "https://sierpexplorer.com/es/booking/lodging-in-sierpe"
       }
     ],
     "nearby": [
       "sierpe-boat",
       "sierpe-sirena-overnight-2",
       "corcovado-san-pedrillo-boat-hike",
-      "sierpe-estero-azul-kayak"
+      "sierpe-estero-azul-kayak",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-private-river-safari",
+      "lindora-samy-roof-coasts-14"
     ],
     "galleries": [
       "sierpe-tours-san-pedrillo",
       "sierpe-tours-gallery",
-      "pedrillo-qbl-experience"
+      "pedrillo-qbl-experience",
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery"
     ],
     "videos": [
-      "film-dec12l-65"
+      "film-dec12l-65",
+      "rio-dec12v-piv"
     ]
   },
   "sierpe-sirena-overnight-2": {
@@ -168,6 +190,14 @@
           "sierpe-stay-options",
           "sierpe-oleaje-booking"
         ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
       }
     ],
     "contacts": [
@@ -195,15 +225,21 @@
     ],
     "galleries": [
       "sierpe-tours-sirena-overnight",
-      "sierpe-tours-gallery"
+      "sierpe-tours-gallery",
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery"
     ],
     "videos": [
-      "osa-sirena-hyer-field-video"
+      "osa-sirena-hyer-field-video",
+      "rio-dec12v-piv"
     ],
     "nearby": [
       "corcovado-sirena",
       "sierpe-pedrillo-river-hike",
-      "sierpe-boat"
+      "sierpe-boat",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-perla-catamaran-3h",
+      "diquis-piedras-finca-6"
     ]
   },
   "samy-costa-rica-two-coasts-15": {
@@ -466,6 +502,37 @@
           "mopt-el-castillo-bridge",
           "scdigital-puente-el-castillo"
         ]
+      },
+      {
+        "title": "Тот же замысел с палаткой на крыше",
+        "text": "Для 14 дней из Линдоры есть отдельный маршрут с пятью стоянками и двумя гостиницами. В Пакере добавлена прогулка к светящейся воде, в Маль-Паисе две ночи у прибоя, на пути из Увиты в Сьерпе остановка у каменных сфер Finca 6. В карточке «Два океана с палаткой на крыше» есть карта автомобильных участков и обеих переправ.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "rio-dec12v-museum",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
+      },
+      {
+        "title": "Если дети не готовы к океану",
+        "text": "У Sierpe Tours есть частный речной выход, у La Perla del Sur дневной катамаран. Обе поездки занимают примерно три часа без треккинга. Для них разные места встречи. Вечернюю прогулку в мангры лучше выбирать в день без раннего подъёма.",
+        "sources": [
+          "sierpe-tours-river-safari",
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "sierpe-tours-pier",
+          "rio-dec12v-pcontact"
+        ]
       }
     ],
     "contacts": [
@@ -574,6 +641,7 @@
       }
     ],
     "nearby": [
+      "lindora-samy-roof-coasts-14",
       "lindora-samy-family-coasts-14",
       "sierpe-sirena-overnight-2",
       "arenal-laureles-rooftent-termales",
@@ -592,21 +660,32 @@
       "arenal-fosforo-guided-shore",
       "arenal-fosforo-deck-sup",
       "lindora-arenal-monteverde-roof-8",
-      "arenal-monteverde-road-options"
+      "arenal-monteverde-road-options",
+      "diquis-piedras-finca-6",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-private-river-safari",
+      "paquera-eddy-glow-paddle",
+      "punta-uva-olguitas-family-cabins"
     ],
     "videos": [
       "ig-samyleaves-two-coasts",
       "mistico-arenal-operator-context-film",
       "film-dec12l-65",
       "film-ict-cahuita-reef",
-      "lake-dec12s-aw3"
+      "lake-dec12s-aw3",
+      "rio-dec12v-mvid",
+      "rio-dec12v-pv"
     ],
     "galleries": [
       "arenal-manoa-thermal-areas",
       "nantipa-nanku-details",
       "uvita-el-tecal-hotel",
       "sierpe-tours-gallery",
-      "publisher-cariblue-com"
+      "publisher-cariblue-com",
+      "rio-dec12v-museum",
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery"
     ],
     "photos": [
       "caribe-punta-uva",
@@ -849,6 +928,37 @@
           "lake-dec12s-local4",
           "lake-dec12s-arboard"
         ]
+      },
+      {
+        "title": "Тот же замысел с палаткой на крыше",
+        "text": "Для 14 дней из Линдоры есть отдельный маршрут с пятью стоянками и двумя гостиницами. В Пакере добавлена прогулка к светящейся воде, в Маль-Паисе две ночи у прибоя, на пути из Увиты в Сьерпе остановка у каменных сфер Finca 6. В карточке «Два океана с палаткой на крыше» есть карта автомобильных участков и обеих переправ.",
+        "sources": [
+          "pampacruz-rooftop-guide-dec11b",
+          "eddy-stay-guide-coast-b",
+          "rio-dec12v-guide0",
+          "uvita-casa-viva-camp-field",
+          "rio-dec12v-museum",
+          "alouatta-cahuita-roof-listed"
+        ]
+      },
+      {
+        "title": "Машина остаётся в посёлке",
+        "text": "При отдельной аренде стоянки SierpeXplorer указывает $8 за 24 часа. Гостям Hotel Sierpe River обещана включённая парковка. До оплаты уточните, можно ли оставить высокий пикап после выезда, и до какого часа действуют условия гостиницы.",
+        "sources": [
+          "rio-dec12v-park",
+          "rio-dec12v-slodge"
+        ]
+      },
+      {
+        "title": "Если дети не готовы к океану",
+        "text": "У Sierpe Tours есть частный речной выход, у La Perla del Sur дневной катамаран. Обе поездки занимают примерно три часа без треккинга. Для них разные места встречи. Вечернюю прогулку в мангры лучше выбирать в день без раннего подъёма.",
+        "sources": [
+          "sierpe-tours-river-safari",
+          "rio-dec12v-day",
+          "rio-dec12v-night",
+          "sierpe-tours-pier",
+          "rio-dec12v-pcontact"
+        ]
       }
     ],
     "contacts": [
@@ -941,6 +1051,7 @@
       }
     ],
     "nearby": [
+      "lindora-samy-roof-coasts-14",
       "samy-costa-rica-two-coasts-15",
       "sierpe-sirena-overnight-2",
       "arenal-laureles-rooftent-termales",
@@ -958,21 +1069,32 @@
       "punta-uva-arrecife-roof",
       "arenal-fosforo-guided-shore",
       "arenal-fosforo-deck-sup",
-      "lindora-arenal-monteverde-roof-8"
+      "lindora-arenal-monteverde-roof-8",
+      "diquis-piedras-finca-6",
+      "sierpe-river-hotel-oleaje",
+      "sierpe-perla-catamaran-3h",
+      "sierpe-private-river-safari",
+      "paquera-eddy-glow-paddle",
+      "punta-uva-olguitas-family-cabins"
     ],
     "videos": [
       "ig-samyleaves-two-coasts",
       "mistico-arenal-operator-context-film",
       "film-dec12l-65",
       "film-ict-cahuita-reef",
-      "lake-dec12s-aw3"
+      "lake-dec12s-aw3",
+      "rio-dec12v-mvid",
+      "rio-dec12v-pv"
     ],
     "galleries": [
       "arenal-manoa-thermal-areas",
       "nantipa-nanku-details",
       "uvita-el-tecal-hotel",
       "sierpe-tours-gallery",
-      "publisher-cariblue-com"
+      "publisher-cariblue-com",
+      "rio-dec12v-museum",
+      "rio-dec12v-slodge",
+      "rio-dec12v-pgallery"
     ],
     "photos": [
       "santa-teresa-shore-archive",

@@ -1,0 +1,1240 @@
+[
+  {
+    "id": "lindora-samy-roof-coasts-14",
+    "kind": "trip",
+    "title": "Два океана с палаткой на крыше · 14 дней из Линдоры",
+    "native": "@samyleaves · Autocamping · Los Laureles · Paquera · Malpaís · Uvita · Sierpe · Cahuita",
+    "level": "moderate",
+    "days": 14,
+    "region": "central",
+    "activities": [
+      "car",
+      "boat",
+      "multi",
+      "camping",
+      "rooftent",
+      "history",
+      "thermal",
+      "hanging-bridges",
+      "surf",
+      "kayak",
+      "hiking",
+      "forest",
+      "beach",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "arenal-laureles-host-dec11b",
+      "pampacruz-rooftop-guide-dec11b",
+      "ig-samyleaves-two-coasts",
+      "drive-osrm-fossgis",
+      "mistico",
+      "mistico-loop-guide",
+      "paquera-ferry-live",
+      "eddy-camp-owner-coast-b",
+      "naviera-tambor-direct-contact",
+      "eddy-stay-guide-coast-b",
+      "rio-dec12v-guide0",
+      "malpais-mar-azul-camp-guide",
+      "riders-santa-teresa-lesson",
+      "uvita-casa-viva-camp-field",
+      "marino",
+      "rio-dec12v-museum",
+      "rio-dec12v-slodge",
+      "rio-dec12v-mconnect",
+      "rio-dec12v-mex",
+      "sierpe-tours-pier",
+      "sierpe-tours-san-pedrillo",
+      "pedrillo-station-sinac",
+      "sierpe-tours-river-safari",
+      "barcelo-city-area-osm",
+      "barcelo-uruca-hotel",
+      "arena-blanca-ruta-32",
+      "rio-dec12v-alpark",
+      "alouatta-cahuita-roof-listed",
+      "cahuita-blanca-sinac",
+      "aguas-claras-cocles-punta-uva",
+      "ict-caribe"
+    ],
+    "summary": "Десять ночей с автопалаткой и три в номерах. От терм и мостов Ареналя через светящуюся бухту к прибою Санта-Тересы, дальше к каменным сферам Дикис и лесам Карибского моря.",
+    "plan": "Сначала выберите день выхода в Корковадо или на речную лодку, затем закрепите два парома с автомобилем. После этого запросите поимённое подтверждение пяти стоянок, времени заезда и места под лестницу.",
+    "conditions": "Кемпинги и заезды подобраны редакцией по мотивам маршрута Samy. Право ночевать на конкретной площадке нужно подтвердить у владельца. В Сьерпе и столице заложены комнаты. Для Сан-Педрильо нужны разрешение и местный зарегистрированный гид.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "К термам у Ареналя",
+        "note": "Из Линдоры до Los Laureles примерно 138 км. Отведите на приезд и обустройство первую половину дня. После обеда выберите термальные бассейны. Попросите хозяина оставить за вами эту площадку на время поездки к мостам.",
+        "stops": [
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-laureles-camping-access"
+        ],
+        "sources": [
+          "arenal-laureles-host-dec11b",
+          "pampacruz-rooftop-guide-dec11b",
+          "ig-samyleaves-two-coasts",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "rio-v-drive-lava"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Мосты Мистико и вторая ночь у терм",
+        "note": "Сложите лестницу и палатку перед выездом. Круг до входа в Místico и обратно около 31 км. Согласуйте утренний слот, вернитесь в лагерь после прогулки и заправьтесь перед выездом к парому.",
+        "stops": [
+          "mistico",
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "mistico-park-entry"
+        ],
+        "sources": [
+          "mistico",
+          "arenal-laureles-host-dec11b",
+          "mistico-loop-guide"
+        ],
+        "segments": [
+          "rio-v-drive-bridge"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Паром в Пакеру и вечер на воде",
+        "note": "До парома около 135 км. Выезжайте рано, ориентир на полуденный рейс при подтверждённом месте для машины. От Пакеры 2 км до Эдди. Сначала поставьте лагерь, затем идите на берег. Начало раннего тура в 18:20.",
+        "stops": [
+          "paquera-eddy-coastal-rooftent",
+          "paquera-eddy-glow-paddle"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "puntarenas-terminal-point",
+          "paquera-port-point",
+          "paquera-eddy-waze-camp"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "eddy-camp-owner-coast-b",
+          "naviera-tambor-direct-contact",
+          "eddy-stay-guide-coast-b"
+        ],
+        "segments": [
+          "rio-v-drive-sea",
+          "paquera-weekend-ferry",
+          "rio-v-drive-eddy"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Из бухты Никоя к океану",
+        "note": "После поздней лодки спешить некуда. От берега у Эдди примерно 50 км через район Кобано до Mar Azul. Спросите, где поставить машину, оставив проход для соседей. Закат встречайте на берегу без выезда на пляж.",
+        "stops": [
+          "malpais-mar-azul-beach-camp"
+        ],
+        "points": [
+          "paquera-eddy-waze-camp",
+          "malpais-mar-azul-camp-entry"
+        ],
+        "sources": [
+          "rio-dec12v-guide0",
+          "eddy-stay-guide-coast-b",
+          "malpais-mar-azul-camp-guide"
+        ],
+        "segments": [
+          "rio-v-drive-malpais"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Первый урок в районе Плая-Кармен",
+        "note": "До района Кармен и обратно около 6 км. Окончательный пляж, час и размер доски определит школа. Если договариваетесь о трансфере, оставьте палатку раскрытой с разрешения хозяина. После урока вторая ночь в Mar Azul.",
+        "stops": [
+          "malpais-mar-azul-beach-camp",
+          "santa-teresa-riders-surf-atv"
+        ],
+        "points": [
+          "malpais-mar-azul-camp-entry",
+          "nalu-carmen-area"
+        ],
+        "sources": [
+          "riders-santa-teresa-lesson",
+          "rio-dec12v-guide0"
+        ],
+        "segments": [
+          "rio-v-drive-surf"
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Обратно через залив и на юг в Увиту",
+        "note": "Сложите лагерь с рассветом. До Пакеры 48 км, закладывайте не меньше двух часов плюс время регистрации. Проверьте рейс 09:00. После парома ещё 199 км до Casa Viva. Уточните время закрытия ворот. При задержке согласуйте поздний приезд или промежуточную ночь.",
+        "stops": [
+          "uvita-casa-viva-forest-camp"
+        ],
+        "points": [
+          "malpais-mar-azul-camp-entry",
+          "paquera-port-point",
+          "puntarenas-terminal-point",
+          "uvita-casa-viva-camp-entry"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "uvita-casa-viva-camp-field",
+          "naviera-tambor-direct-contact",
+          "rio-dec12v-guide0"
+        ],
+        "segments": [
+          "rio-v-drive-puerto",
+          "nicoya-5-paquera-ferry",
+          "rio-v-drive-uvita"
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Увита в ритме отлива",
+        "note": "Уточните время доступа через сектор Uvita и отлив у рейнджеров. От лагеря и обратно около 7 км по дороге. Прогулку к песчаной косе планируйте только в доступное окно. Остаток дня оставьте для отдыха под деревьями Casa Viva.",
+        "stops": [
+          "uvita-casa-viva-forest-camp",
+          "marino-ballena"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "marino-uvita-gate"
+        ],
+        "sources": [
+          "marino",
+          "uvita-casa-viva-camp-field"
+        ],
+        "segments": [
+          "rio-v-drive-parque"
+        ]
+      },
+      {
+        "day": 8,
+        "title": "Каменные сферы перед заселением в Сьерпе",
+        "note": "От Увиты до музея 51 км. Запланируйте полтора-два часа на выставку и тропы. В день закрытия пропустите музей. До Сьерпе затем 7 км, в Hotel Sierpe River запланированы две ночи. До ужина получите координаты частного причала.",
+        "stops": [
+          "diquis-piedras-finca-6",
+          "sierpe-river-hotel-oleaje"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "diquis-finca-6-museum",
+          "sierpe-ferry"
+        ],
+        "sources": [
+          "rio-dec12v-museum",
+          "rio-dec12v-slodge",
+          "rio-dec12v-mconnect",
+          "rio-dec12v-mex",
+          "sierpe-tours-pier"
+        ],
+        "segments": [
+          "rio-v-drive-museo",
+          "rio-v-drive-muelle"
+        ]
+      },
+      {
+        "day": 9,
+        "title": "Корковадо или короткий речной выход",
+        "note": "При оформленном разрешении и подтверждении гида выезжайте из Сьерпе в Сан-Педрильо примерно в 06:30. На море, пешую часть и обед уйдёт 8–9 часов. Альтернатива с детьми — частная трёхчасовая лодка по реке. Вторая ночь в номере.",
+        "stops": [
+          "sierpe-pedrillo-river-hike",
+          "sierpe-private-river-safari",
+          "sierpe-river-hotel-oleaje"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "osa-pedrillo-landing"
+        ],
+        "sources": [
+          "sierpe-tours-san-pedrillo",
+          "pedrillo-station-sinac",
+          "sierpe-tours-river-safari",
+          "sierpe-tours-pier",
+          "rio-dec12v-slodge"
+        ],
+        "segments": []
+      },
+      {
+        "day": 10,
+        "title": "От Сьерпе до столицы",
+        "note": "Около 279 км через район Карары. Заложите 6–7 часов с перерывами. В районе Ла-Урука переночуйте в номере Barceló и уточните состояние трассы 32. Гараж и высоту проезда для пикапа согласуйте заранее.",
+        "stops": [
+          "sierpe-river-hotel-oleaje",
+          "san-jose-barcelo-uruca"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "carara-reception",
+          "barcelo-city-area"
+        ],
+        "sources": [
+          "barcelo-city-area-osm",
+          "barcelo-uruca-hotel",
+          "arena-blanca-ruta-32"
+        ],
+        "segments": [
+          "samy-drive-central"
+        ]
+      },
+      {
+        "day": 11,
+        "title": "На Карибы · лагерь в Кауите",
+        "note": "Из Ла-Уруки до лагеря около 204 км. Выезжайте утром с запасом на трафик и погоду. Перед последним съездом свяжитесь с Alouatta. Договоритесь о площадке на три ночи и о сохранении места при поездках на день.",
+        "stops": [
+          "alouatta-cahuita-roof"
+        ],
+        "points": [
+          "barcelo-city-area",
+          "alouatta-cahuita-lodge"
+        ],
+        "sources": [
+          "arena-blanca-ruta-32",
+          "rio-dec12v-alpark",
+          "alouatta-cahuita-roof-listed"
+        ],
+        "segments": [
+          "rio-v-drive-caribe"
+        ]
+      },
+      {
+        "day": 12,
+        "title": "Пешком у Келли-Крик",
+        "note": "До входа со стороны посёлка и обратно около 5 км. Уточните, какая часть тропы Кауиты открыта. С детьми развернитесь, пока все готовы идти назад. После обеда вернитесь в лесной лагерь.",
+        "stops": [
+          "alouatta-cahuita-roof",
+          "cahuita-trail"
+        ],
+        "points": [
+          "alouatta-cahuita-lodge",
+          "cahuita-kelly"
+        ],
+        "sources": [
+          "cahuita-blanca-sinac",
+          "alouatta-cahuita-roof-listed"
+        ],
+        "segments": [
+          "rio-v-drive-selva"
+        ]
+      },
+      {
+        "day": 13,
+        "title": "Утро в Коклесе и Пунта-Уве",
+        "note": "Около 49 км с возвратом. Стартуйте с кофе у Caribeans, продолжите до Пунта-Увы. Для каяка отдельно согласуйте с гидом место встречи, возраст детей и уровень воды. К вечеру вернитесь в Alouatta и соберите вещи для раннего старта.",
+        "stops": [
+          "alouatta-cahuita-roof",
+          "punta-uva",
+          "cocles-punta-uva-bike-kayak"
+        ],
+        "points": [
+          "alouatta-cahuita-lodge",
+          "caribeans-cocles-cafe",
+          "punta-uva-shore-area"
+        ],
+        "sources": [
+          "aguas-claras-cocles-punta-uva",
+          "ict-caribe",
+          "alouatta-cahuita-roof-listed"
+        ],
+        "segments": [
+          "rio-v-drive-lago"
+        ]
+      },
+      {
+        "day": 14,
+        "title": "Домой в Линдору",
+        "note": "Около 216 км до общей точки финиша. Оставьте день на дорогу, добавьте запас на район Сурки. Перед выездом проверьте ограничения на трассе 32 и высушите тент после возвращения.",
+        "stops": [
+          "alouatta-cahuita-roof"
+        ],
+        "points": [
+          "alouatta-cahuita-lodge",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arena-blanca-ruta-32",
+          "rio-dec12v-alpark"
+        ],
+        "segments": [
+          "rio-v-drive-finish"
+        ]
+      }
+    ],
+    "regions": [
+      "central",
+      "north",
+      "nicoya",
+      "centralpac",
+      "south",
+      "caribbean"
+    ]
+  },
+  {
+    "id": "lindora-sierpe-finca6-family-3",
+    "kind": "trip",
+    "title": "Сьерпе с детьми · катамаран и каменные сферы",
+    "native": "Lindora · Donde Jorge · Finca 6 · Palmar Sur",
+    "level": "moderate",
+    "days": 3,
+    "region": "south",
+    "activities": [
+      "car",
+      "multi",
+      "catamaran",
+      "boat",
+      "river",
+      "forest",
+      "wildlife",
+      "history",
+      "hiking"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "rio-dec12v-slodge",
+      "rio-dec12v-pcontact",
+      "rio-dec12v-day",
+      "sierpe-tours-river-safari",
+      "rio-dec12v-museum",
+      "rio-dec12v-mconnect",
+      "rio-dec12v-mex"
+    ],
+    "summary": "Три дня и две ночи у речной пристани. Один день целиком на месте, утренняя лодка с капитаном и короткая прогулка по музею уже на пути домой.",
+    "plan": "Удобно начать в четверг, если музей подтвердит субботние часы. При старте в пятницу проверьте воскресенье или оставьте для музея субботнее утро перед лодкой.",
+    "conditions": "Каждый из длинных переездов требует примерно пяти часов чистого движения. С детьми добавьте паузы. Перед оплатой согласуйте тип лодки, доступность посадки и жилеты по весу ребёнка.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "В Сьерпе к заселению",
+        "note": "Выезжайте утром, до посёлка около 270 км по тихоокеанскому побережью. Прибыв после 14:00, устройтесь в номере, посмотрите подход к Donde Jorge и уточните время выхода с капитаном.",
+        "stops": [
+          "sierpe-river-hotel-oleaje",
+          "sierpe-boat"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "sierpe-ferry",
+          "sierpe-perla"
+        ],
+        "sources": [
+          "rio-dec12v-slodge",
+          "rio-dec12v-pcontact"
+        ],
+        "segments": [
+          "rio-v-drive-rio"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Три часа у мангров",
+        "note": "Приходите в согласованное время на причал Donde Jorge. Дневной катамаран позволяет обойтись без пешего перехода. Если выбрали частную лодку, сверьте её отдельную пристань. После обеда вернитесь в тот же отель.",
+        "stops": [
+          "sierpe-perla-catamaran-3h",
+          "sierpe-private-river-safari",
+          "sierpe-river-hotel-oleaje"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "sierpe-perla"
+        ],
+        "sources": [
+          "rio-dec12v-day",
+          "sierpe-tours-river-safari",
+          "rio-dec12v-slodge"
+        ],
+        "segments": []
+      },
+      {
+        "day": 3,
+        "title": "Сферы Дикис по пути домой",
+        "note": "Выезжайте после завтрака. От Сьерпе до музея чуть больше 7 км. Запланируйте утро для экспозиции и троп, затем около 263 км до Линдоры. Если музей закрыт в день выезда, поменяйте его местами с утренней лодкой накануне, согласовав обеденный рейс.",
+        "stops": [
+          "sierpe-river-hotel-oleaje",
+          "diquis-piedras-finca-6"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "diquis-finca-6-museum",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "rio-dec12v-museum",
+          "rio-dec12v-mconnect",
+          "rio-dec12v-mex"
+        ],
+        "segments": [
+          "rio-v-drive-bolas",
+          "rio-v-drive-arroz"
+        ]
+      }
+    ],
+    "regions": [
+      "south",
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-paquera-eddy-glow-2",
+    "kind": "trip",
+    "title": "Пакера с ночёвкой · за свечением воды к Эдди",
+    "native": "Lindora · Ferry Tambor · Eddy’s Bioluminescence · Paquera",
+    "level": "moderate",
+    "days": 2,
+    "region": "nicoya",
+    "activities": [
+      "car",
+      "boat",
+      "camping",
+      "rooftent",
+      "kayak",
+      "beach",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof"
+    ],
+    "sources": [
+      "paquera-ferry-live",
+      "eddy-camp-owner-coast-b",
+      "eddy-stay-guide-coast-b",
+      "naviera-tambor-direct-contact"
+    ],
+    "summary": "Две короткие автомобильные части, две переправы и прогулка на закате. Оставьте машину на площадке у залива и идите к лодке пешком.",
+    "plan": "Проверьте лунную фазу, наличие места в туре и условия ночёвки. Затем забронируйте подходящие переправы туда и обратно и сверяйте время регистрации машины.",
+    "conditions": "Формат крышной палатки описан в Costa Rica Camping Guide. Подтверждение площадки, акция на ночь и доступность лодки для конкретного возраста запрашиваются у Эдди. Приватный очаг не указан.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Утренний паром и свечение после заката",
+        "note": "До Пунтаренаса 87 км. Удобен подтверждённый полуденный рейс с автомобилем. После выгрузки ещё 2 км к лагерю. Устройтесь при свете. В 18:20 стартует каяк или лодка, после выхода ночуйте на месте.",
+        "stops": [
+          "paquera-eddy-coastal-rooftent",
+          "paquera-eddy-glow-paddle"
+        ],
+        "points": [
+          "lindora-public-start",
+          "puntarenas-terminal-point",
+          "paquera-port-point",
+          "paquera-eddy-waze-camp"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "eddy-camp-owner-coast-b",
+          "eddy-stay-guide-coast-b",
+          "naviera-tambor-direct-contact"
+        ],
+        "segments": [
+          "rio-v-drive-lpunta",
+          "paquera-weekend-ferry",
+          "rio-v-drive-eddy"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Утро на берегу и паром домой",
+        "note": "Подтвердите место на обратном пароме ещё в пятницу. Сверните палатку и выезжайте к порту заранее. После переправы 87 км до Линдоры. Время финиша зависит от очереди и трафика на Ruta 27.",
+        "stops": [
+          "paquera-eddy-coastal-rooftent"
+        ],
+        "points": [
+          "paquera-eddy-waze-camp",
+          "paquera-port-point",
+          "puntarenas-terminal-point",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "eddy-stay-guide-coast-b",
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact"
+        ],
+        "segments": [
+          "rio-v-drive-bahia",
+          "nicoya-5-paquera-ferry",
+          "rio-v-drive-puerta"
+        ]
+      }
+    ],
+    "regions": [
+      "nicoya",
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-eddy-mar-azul-surf-3",
+    "kind": "trip",
+    "title": "Два берега Никои · каяк, прибой и две стоянки",
+    "native": "Lindora · Eddy en Paquera · Playa Carmen · Camping Mar Azul",
+    "level": "moderate",
+    "days": 3,
+    "region": "nicoya",
+    "activities": [
+      "car",
+      "boat",
+      "multi",
+      "camping",
+      "rooftent",
+      "kayak",
+      "surf",
+      "school",
+      "beach",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "paquera-ferry-live",
+      "eddy-camp-owner-coast-b",
+      "eddy-stay-guide-coast-b",
+      "naviera-tambor-direct-contact",
+      "rio-dec12v-guide0",
+      "riders-santa-teresa-lesson",
+      "malpais-mar-azul-camp-guide"
+    ],
+    "summary": "В пятницу вечером вода светится за веслом, в субботу можно взять первый урок у Тихого океана. Одна ночь в Пакере и вторая в бухте Маль-Паиса.",
+    "plan": "Сначала сверяйте условия со школой и часы парома. При позднем прибытии к Эдди спросите, есть ли место в Night Safari. В Mar Azul приезжайте днём, пока видно свободное пространство для лестницы.",
+    "conditions": "Оба лагеря перечислены в путеводителе с форматом Rooftent. До дороги подтвердите въезд, цены на даты поездки и удобства для детей. Ночёвку на самом пляже не планируйте.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Утренний паром и свечение после заката",
+        "note": "До Пунтаренаса 87 км. Удобен подтверждённый полуденный рейс с автомобилем. После выгрузки ещё 2 км к лагерю. Устройтесь при свете. В 18:20 стартует каяк или лодка, после выхода ночуйте на месте.",
+        "stops": [
+          "paquera-eddy-coastal-rooftent",
+          "paquera-eddy-glow-paddle"
+        ],
+        "points": [
+          "lindora-public-start",
+          "puntarenas-terminal-point",
+          "paquera-port-point",
+          "paquera-eddy-waze-camp"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "eddy-camp-owner-coast-b",
+          "eddy-stay-guide-coast-b",
+          "naviera-tambor-direct-contact"
+        ],
+        "segments": [
+          "rio-v-drive-lpunta",
+          "paquera-weekend-ferry",
+          "rio-v-drive-eddy"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "В Маль-Паис на ночь у океана",
+        "note": "Утром проедьте около 50 км в сторону Маль-Паиса. Сверьте состояние моря со школой. Оставьте вещи в лагере по согласованию, съездите на занятие к Кармену и только после возвращения разложите тент на ночь. Урок можно заменить закатом на берегу.",
+        "stops": [
+          "malpais-mar-azul-beach-camp",
+          "santa-teresa-riders-surf-atv"
+        ],
+        "points": [
+          "paquera-eddy-waze-camp",
+          "malpais-mar-azul-camp-entry",
+          "nalu-carmen-area"
+        ],
+        "sources": [
+          "rio-dec12v-guide0",
+          "riders-santa-teresa-lesson",
+          "malpais-mar-azul-camp-guide"
+        ],
+        "segments": [
+          "rio-v-drive-malpais",
+          "rio-v-drive-surf"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Из Маль-Паиса к парому",
+        "note": "До Пакеры 48 км. На полуденный рейс выезжайте с запасом времени на дорогу и регистрацию машины. После переправы остаётся 87 км. Отдельного утреннего урока в этот день нет.",
+        "stops": [
+          "malpais-mar-azul-beach-camp"
+        ],
+        "points": [
+          "malpais-mar-azul-camp-entry",
+          "paquera-port-point",
+          "puntarenas-terminal-point",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "paquera-ferry-live",
+          "naviera-tambor-direct-contact",
+          "rio-dec12v-guide0"
+        ],
+        "segments": [
+          "rio-v-drive-puerto",
+          "nicoya-5-paquera-ferry",
+          "rio-v-drive-puerta"
+        ]
+      }
+    ],
+    "regions": [
+      "nicoya",
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-casa-viva-sierpe-4",
+    "kind": "trip",
+    "title": "Из Увиты в Сьерпе · палатка, музей и две лодки",
+    "native": "Casa Viva · Finca 6 · La Perla del Sur · manglares de día y de noche",
+    "level": "moderate",
+    "days": 4,
+    "region": "south",
+    "activities": [
+      "car",
+      "boat",
+      "multi",
+      "catamaran",
+      "camping",
+      "rooftent",
+      "river",
+      "forest",
+      "history",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "uvita-casa-viva-camp-field",
+      "drive-osrm-fossgis",
+      "rio-dec12v-museum",
+      "rio-dec12v-slodge",
+      "rio-dec12v-night",
+      "rio-dec12v-pcontact",
+      "rio-dec12v-day",
+      "sierpe-tours-river-safari"
+    ],
+    "summary": "Одна ночь под деревьями в Увите и две в номере у реки. За одну поездку можно сравнить сумеречные протоки и дневной лес с катамарана.",
+    "plan": "Подберите второй день с открытым музеем. Первый день целиком под дорогу на юг. После обеда второго дня оставьте запас на заселение до лодки. На третье утро согласуйте выход без раннего подъёма.",
+    "conditions": "Два рейса заказывают отдельно. Поздний ужин и возвращение с причала организуйте заранее. Если ночные поездки семье не подходят, достаточно одного дневного выхода.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры через Карару в Casa Viva",
+        "note": "Около 214 км дорогой через район Карары. Прибудьте в Увиту до конца рабочего дня лагеря. Уточните состояние тропы у моря, время отлива и вход на следующий день.",
+        "stops": [
+          "uvita-casa-viva-forest-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "uvita-casa-viva-camp-entry"
+        ],
+        "sources": [
+          "uvita-casa-viva-camp-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "rio-v-drive-laguna"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Финка 6 и сумерки в манграх",
+        "note": "Утром выезжайте в сторону музея, около 51 км. Пройдите тропы до обеда. После короткой дороги в Сьерпе заселитесь в отель на две ночи. По желанию в 17:00 отправляйтесь на ночную прогулку. При позднем приезде оставьте только дневной катамаран завтра.",
+        "stops": [
+          "diquis-piedras-finca-6",
+          "sierpe-river-hotel-oleaje",
+          "sierpe-mangrove-evening-3h"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "diquis-finca-6-museum",
+          "sierpe-ferry",
+          "sierpe-perla"
+        ],
+        "sources": [
+          "rio-dec12v-museum",
+          "rio-dec12v-slodge",
+          "rio-dec12v-night",
+          "rio-dec12v-pcontact"
+        ],
+        "segments": [
+          "rio-v-drive-museo",
+          "rio-v-drive-muelle"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Три часа у мангров",
+        "note": "Приходите в согласованное время на причал Donde Jorge. Дневной катамаран позволяет обойтись без пешего перехода. Если выбрали частную лодку, сверьте её отдельную пристань. После обеда вернитесь в тот же отель.",
+        "stops": [
+          "sierpe-perla-catamaran-3h",
+          "sierpe-private-river-safari",
+          "sierpe-river-hotel-oleaje"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "sierpe-perla"
+        ],
+        "sources": [
+          "rio-dec12v-day",
+          "sierpe-tours-river-safari",
+          "rio-dec12v-slodge"
+        ],
+        "segments": []
+      },
+      {
+        "day": 4,
+        "title": "Возвращение из Сьерпе",
+        "note": "Сразу после завтрака сложите вещи в машину и освободите комнату. До общей точки финиша в Линдоре около 270 км. Заранее выберите перерывы на берегу, если дети устали.",
+        "stops": [
+          "sierpe-river-hotel-oleaje"
+        ],
+        "points": [
+          "sierpe-ferry",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "rio-dec12v-slodge",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "rio-v-drive-vuelta"
+        ]
+      }
+    ],
+    "regions": [
+      "south",
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-uvita-casa-viva-3",
+    "kind": "trip",
+    "title": "Увита на три дня · две ночи в Casa Viva",
+    "native": "Lindora · Camping Casa Viva · Parque Nacional Marino Ballena",
+    "level": "moderate",
+    "days": 3,
+    "region": "south",
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "beach",
+      "hiking",
+      "views",
+      "forest",
+      "multi"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof"
+    ],
+    "sources": [
+      "uvita-casa-viva-camp-field",
+      "drive-osrm-fossgis",
+      "marino"
+    ],
+    "summary": "Две ночи на одной стоянке. Переезды вынесены на первый и последний дни. Между ними можно выбрать удобный отлив у песчаной косы Увиты.",
+    "plan": "До выезда подтвердите часы приёма в лагере. Проверьте официальный вход в парк, условия на берегу и время обратной прогулки до того, как вода отрежет путь.",
+    "conditions": "Если доступ к косе закрыт, оставайтесь на открытом участке по указанию рейнджера. Путеводитель упоминает палатки на крыше. Стоянка в парке не предусмотрена этим планом.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры через Карару в Casa Viva",
+        "note": "Около 214 км дорогой через район Карары. Прибудьте в Увиту до конца рабочего дня лагеря. Уточните состояние тропы у моря, время отлива и вход на следующий день.",
+        "stops": [
+          "uvita-casa-viva-forest-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "carara-reception",
+          "uvita-casa-viva-camp-entry"
+        ],
+        "sources": [
+          "uvita-casa-viva-camp-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "rio-v-drive-laguna"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Увита в ритме отлива",
+        "note": "Уточните время доступа через сектор Uvita и отлив у рейнджеров. От лагеря и обратно около 7 км по дороге. Прогулку к песчаной косе планируйте только в доступное окно. Остаток дня оставьте для отдыха под деревьями Casa Viva.",
+        "stops": [
+          "uvita-casa-viva-forest-camp",
+          "marino-ballena"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "marino-uvita-gate"
+        ],
+        "sources": [
+          "marino",
+          "uvita-casa-viva-camp-field"
+        ],
+        "segments": [
+          "rio-v-drive-parque"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Через Карару в Линдору",
+        "note": "Отведите день на 214 км обратно. Пока тент сохнет, позавтракайте и уберите мусор, проверьте участок перед отъездом. Остановку на обед выбирайте по остаточному времени.",
+        "stops": [
+          "uvita-casa-viva-forest-camp"
+        ],
+        "points": [
+          "uvita-casa-viva-camp-entry",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "uvita-casa-viva-camp-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "rio-v-drive-ballena"
+        ]
+      }
+    ],
+    "regions": [
+      "south",
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-laureles-mistico-2",
+    "kind": "trip",
+    "title": "Лос-Лаурелес и Мистико · одна ночь у Ареналя",
+    "native": "Lindora · Termales Los Laureles · Místico Arenal Hanging Bridges",
+    "level": "moderate",
+    "days": 2,
+    "region": "north",
+    "activities": [
+      "car",
+      "thermal",
+      "camping",
+      "rooftent",
+      "forest",
+      "hanging-bridges",
+      "hiking",
+      "volcano"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "arenal-laureles-host-dec11b",
+      "pampacruz-rooftop-guide-dec11b",
+      "mistico",
+      "mistico-loop-guide"
+    ],
+    "summary": "Выходные с термальными бассейнами и мостами в кронах деревьев. Одна ночь на машине у Ла-Фортуны. Утром сверните палатку и отправляйтесь к лесу.",
+    "plan": "Забронируйте площадку и выберите утренний вход на мосты. Уточните, можно ли после прогулки вернуться на обед. В качестве альтернативы сразу отправляйтесь домой.",
+    "conditions": "Габариты и доступ к точке ночлега подтвердите накануне. Возьмите сухую смену, полотенца и нескользкую обувь. Условия костра меняются, частный очаг не подтверждён.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Палатка у терм",
+        "note": "Около 138 км до Лос-Лаурелес. Попросите хозяина показать место для раскрытой палатки, пройдите к бассейнам и узнайте порядок раннего выезда утром.",
+        "stops": [
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arenal-laureles-camping-access"
+        ],
+        "sources": [
+          "arenal-laureles-host-dec11b",
+          "pampacruz-rooftop-guide-dec11b"
+        ],
+        "segments": [
+          "rio-v-drive-lava"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Мосты и дорога домой",
+        "note": "Заложите 31 км на поездку к парку и обратно через зону терм. Пройдите доступный участок Místico с запасом на дождь. Далее около 135 км в Линдору.",
+        "stops": [
+          "mistico",
+          "arenal-laureles-rooftent-termales"
+        ],
+        "points": [
+          "arenal-laureles-camping-access",
+          "mistico-park-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "mistico",
+          "arenal-laureles-host-dec11b",
+          "mistico-loop-guide"
+        ],
+        "segments": [
+          "rio-v-drive-bridge",
+          "rio-v-drive-norte"
+        ]
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-alouatta-olguita-4",
+    "kind": "trip",
+    "title": "Две ночи у Кауиты и дом у моря в Пунта-Уве",
+    "native": "Lindora · Alouatta Lodge · Cahuita · Olguita’s Place · Punta Uva",
+    "level": "moderate",
+    "days": 4,
+    "region": "caribbean",
+    "activities": [
+      "car",
+      "multi",
+      "camping",
+      "rooftent",
+      "beach",
+      "forest",
+      "hiking",
+      "wildlife",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "alouatta-cahuita-roof-listed",
+      "arena-blanca-ruta-32",
+      "rio-dec12v-alpark",
+      "cahuita-blanca-sinac",
+      "rio-dec12v-osat",
+      "rio-dec12v-ores",
+      "punta-uva-dive-owner"
+    ],
+    "summary": "После двух ночей в лагере смените палатку на деревянную кабину. На карибском побережье будет целый день на тропы у Келли-Крик и ещё один у Пунта-Увы.",
+    "plan": "Согласуйте заезд в Alouatta и дом с кухней в Olguita’s Place на третью ночь. Если в первый день приехали до темноты, расспросите о покрытии и выезде после дождя.",
+    "conditions": "Палатку раскрывают только в Alouatta после подтверждения владельца. У Пунта-Увы предусмотрено жильё в доме. На обратном пути через Сурки возможны задержки.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Через Сурки на Карибы",
+        "note": "Около 217 км до Alouatta. Проверьте трассу 32 и подъезд по грунту. На вечер оставьте только заселение и ужин.",
+        "stops": [
+          "alouatta-cahuita-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "alouatta-cahuita-lodge"
+        ],
+        "sources": [
+          "alouatta-cahuita-roof-listed",
+          "arena-blanca-ruta-32",
+          "rio-dec12v-alpark"
+        ],
+        "segments": [
+          "rio-v-drive-reserva"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Пешком у Келли-Крик",
+        "note": "До входа со стороны посёлка и обратно около 5 км. Уточните, какая часть тропы Кауиты открыта. С детьми развернитесь, пока все готовы идти назад. После обеда вернитесь в лесной лагерь.",
+        "stops": [
+          "alouatta-cahuita-roof",
+          "cahuita-trail"
+        ],
+        "points": [
+          "alouatta-cahuita-lodge",
+          "cahuita-kelly"
+        ],
+        "sources": [
+          "cahuita-blanca-sinac",
+          "alouatta-cahuita-roof-listed"
+        ],
+        "segments": [
+          "rio-v-drive-selva"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Смена лагеря на домик",
+        "note": "Соберите палатку и отправляйтесь через Пуэрто-Вьехо к Пунта-Уве. До дома около 25 км. Получите ключи и дойдите до пляжа пешком. За отдельным занятием можно обратиться в местный дайв-центр.",
+        "stops": [
+          "punta-uva-olguitas-family-cabins",
+          "punta-uva"
+        ],
+        "points": [
+          "alouatta-cahuita-lodge",
+          "punta-uva-olguita-stay",
+          "punta-uva-shore-area"
+        ],
+        "sources": [
+          "rio-dec12v-osat",
+          "rio-dec12v-ores",
+          "punta-uva-dive-owner"
+        ],
+        "segments": [
+          "rio-v-drive-house"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Через Кауиту домой",
+        "note": "Выезжайте утром, от Пунта-Увы около 25 км до района Кауиты и ещё 216 км до финиша в Линдоре. Сверьте дорожные ограничения до выхода.",
+        "stops": [
+          "punta-uva-olguitas-family-cabins"
+        ],
+        "points": [
+          "punta-uva-olguita-stay",
+          "alouatta-cahuita-lodge",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "rio-dec12v-osat",
+          "arena-blanca-ruta-32"
+        ],
+        "segments": [
+          "rio-v-drive-exitp",
+          "rio-v-drive-finish"
+        ]
+      }
+    ],
+    "regions": [
+      "caribbean",
+      "central"
+    ]
+  }
+]

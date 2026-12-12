@@ -686,6 +686,29 @@ function TrailProfile({ profile, source }) {
   </section>;
 }
 
+function TripVariants({ row, byId, filters, sources }) {
+  const { title, source, options } = row.variants;
+  const query = new URLSearchParams(filters);
+  query.delete("campDay");
+  return <nav className="trip-variants" aria-label={title}>
+    <div>
+      <h2>{title}</h2>
+      {source && <External href={sources[source].url}>Смотреть ролик</External>}
+    </div>
+    <ul>{options.map(({ id, label, note }) => {
+      const current = id === row.id;
+      const content = <>
+        <small>{durationLabel(byId.get(id).days)}{current && " · Выбрано"}</small>
+        <strong>{label}{!current && <ArrowRight size={17} aria-hidden="true" />}</strong>
+        <span>{note}</span>
+      </>;
+      return <li key={id}>{current
+        ? <div aria-current="page">{content}</div>
+        : <a href={urlFor("place", query, id)}>{content}</a>}</li>;
+    })}</ul>
+  </nav>;
+}
+
 function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTemplate }) {
   const [failedPhoto, setFailedPhoto] = useState(null);
   const query = new URLSearchParams(route.filters);
@@ -732,6 +755,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         ? <RoutePhoto photo={photo} className="detail-photo" onError={() => setFailedPhoto(photo.file)} />
         : <RoutePreview row={row} lines={atlas.lines} />}
     </section>
+    {row.variants && <TripVariants row={row} byId={byId} filters={route.filters} sources={atlas.sources} />}
     <dl className="details-stats">
       {stats.map(([Icon, label, value]) => <div key={label}>
         <Icon size={26} strokeWidth={1.6} aria-hidden="true" />

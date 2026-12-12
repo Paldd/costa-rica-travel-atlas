@@ -250,6 +250,19 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 
 .back-link { display: inline-flex; gap: 8px; align-items: center; text-decoration: none; font: 1.12rem var(--serif); color: var(--warm); margin: 22px 0 14px; }
 .back-link:hover { text-decoration: underline; }
+.trip-variants { margin: 0 0 24px; }
+.trip-variants > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 10px; }
+.trip-variants h2 { font-size: 1.35rem; margin: 0; }
+.trip-variants > div a { font-size: .88rem; color: var(--warm); }
+.trip-variants ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.trip-variants li > * { display: grid; align-content: start; gap: 3px; height: 100%; padding: 13px 16px; border-radius: 11px; border: 1px solid var(--border); background: var(--white); color: var(--deep); text-decoration: none; }
+.trip-variants li a:hover { border-color: var(--forest); background: #edf3e9; }
+.trip-variants li small { color: var(--warm); font-weight: 650; }
+.trip-variants strong { display: flex; justify-content: space-between; align-items: center; gap: 8px; font: bold 1.18rem/1.25 var(--serif); }
+.trip-variants strong svg { flex-shrink: 0; }
+.trip-variants span { font-size: .91rem; line-height: 1.42; }
+.trip-variants [aria-current] { color: var(--white); background: var(--forest); border-color: var(--forest); }
+.trip-variants [aria-current] small { color: #ffd6a5; }
 .detail-hero { display: grid; grid-template-columns: minmax(0, .91fr) minmax(0, 1fr); gap: min(5vw, 56px); align-items: start; margin-bottom: 24px; }
 .detail-hero h1, .subpage-heading h1, .sources-page h1 { font-size: clamp(2.55rem, 4.9vw, 4.9rem); }
 .detail-hero h1 { overflow-wrap: anywhere; }

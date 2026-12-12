@@ -207,6 +207,15 @@ async function checkViewport(browser, width) {
     await familyRow.waitFor();
     await checkWidth();
     await open("place/lindora-samy-family-coasts-14?" + familySearch + "&campMinutes=30&campDay=2");
+    const variants = page.locator(".trip-variants");
+    await variants.getByText("С семьёй в отелях", { exact: true }).waitFor();
+    await variants.getByRole("link", { name: /С палаткой на крыше/ }).click();
+    await heading(records.get("lindora-samy-roof-coasts-14").title);
+    await variants.locator('[aria-current="page"]').getByText("С палаткой на крыше", { exact: true }).waitFor();
+    assert(page.url().includes("campGuests=4") && !page.url().includes("campDay="));
+    await capture("samy-variants", variants);
+    await checkWidth();
+    await open("place/lindora-samy-family-coasts-14?" + familySearch + "&campMinutes=30&campDay=2");
     const familyTripRow = page.locator(".trip-camping li").filter({ has: page.locator('a[href*="place/arenal-azucar-view-fire"]') });
     await familyTripRow.locator(".stay-estimate").filter({ hasText: /44\s*000 ₡/ }).waitFor();
     await checkWidth();
@@ -493,7 +502,8 @@ async function checkViewport(browser, width) {
     await placeBox.fill("https://www.instagram.com/reel/Dg2FkCoMGdm/?utm_source=test");
     await countPosts(1);
     assert.equal(await placeBox.inputValue(), "Dg2FkCoMGdm");
-    assert.equal(await resultList.locator('a[href*="place/"]').count(), 2);
+    assert.equal(await resultList.locator('a[href*="place/"]').count(), 3);
+    assert.equal(await resultList.locator('a[href*="place/lindora-samy-roof-coasts-14"]').count(), 1);
     await placeBox.fill("");
     const externalAuthor = library.getByRole("searchbox", { name: "Автор публикации" });
     await externalAuthor.fill("@samyleaves");
