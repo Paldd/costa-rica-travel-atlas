@@ -2,7 +2,7 @@ import React, { lazy, Suspense, useMemo, useState } from "react";
 import { ArrowDown, ArrowUp, CalendarDays, Download, Map as MapIcon, MapPin, Plus, X } from "lucide-react";
 import { appendTripDay, dateForDay, tripNavigation } from "./tripPlans.js";
 import { durationLabel } from "./catalog.js";
-import { departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
+import { bikeAccessLabels, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire, pitchPrice, pitchPrivacy, pitchSleep } from "./weekend.js";
 import { downloadFile, escapeMarkup as escapeHtml } from "./downloads.js";
 import { downloadGpx } from "./gpx.js";
 import AccessNotice from "./AccessNotice.jsx";
@@ -70,6 +70,8 @@ function renderStop(record, sources, visited = false) {
     + (record.distance ? " · " + escapeHtml(record.distance) + " км" : "") + (visited ? " · Посещено" : "") + "</p>"
     + (access ? "<h4>" + escapeHtml(access.title) + "</h4><p>" + escapeHtml(access.text)
       + "</p>" + sourceList(access.sources, sources) : "")
+    + (record.bikeAccess ? "<h4>" + escapeHtml(bikeAccessLabels[record.bikeAccess.kind]) + "</h4><p>"
+      + escapeHtml(record.bikeAccess.notes) + "</p>" + sourceList(record.bikeAccess.sources, sources) : "")
     + "<p>" + escapeHtml(record.plan) + "</p><p>" + escapeHtml(record.conditions) + "</p>"
     + renderDriveEstimates(record, sources) + renderCampPitches(record, sources)
     + (points ? "<h4>Точки и координаты</h4><ul>" + points + "</ul>" : "")
@@ -230,6 +232,8 @@ export default function TripPlanner({ atlas, plans, create, select, edit, remove
                 {record ? <a href={linkTo(record.id)}>{title}</a> : <span>{title}</span>}
                 {pin && <small><MapPin size={14} aria-hidden="true" /> {pin.name}</small>}
                 <AccessNotice notice={record?.dossier?.accessNotice} />
+                {record?.bikeAccess?.kind === "restricted" && <p className="bike-access restricted">
+                  <strong>{bikeAccessLabels.restricted}.</strong> {record.bikeAccess.notes}</p>}
               </div>
               <div className="trip-entry-actions">
                 <label className="trip-visited">

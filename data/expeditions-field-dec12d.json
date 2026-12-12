@@ -515,7 +515,7 @@
     "kind": "trip",
     "region": "guanacaste",
     "regions": [],
-    "title": "Потреро · купол, e-MTB и бухты Папагайо",
+    "title": "Потреро · купол, обычный MTB и бухты Папагайо",
     "native": "Lindora · Potrero Glamp · Las Catalinas · Playa Panamá · Lindora",
     "level": "moderate",
     "days": 3,
@@ -523,7 +523,6 @@
       "car",
       "glamping",
       "mtb",
-      "ebike",
       "boat",
       "snorkel",
       "beach"
@@ -546,7 +545,8 @@
       "local-potrero-glamp-cr",
       "drive-osrm-fossgis",
       "catalinas-ride",
-      "mangroove-azul-experience"
+      "mangroove-azul-experience",
+      "catalinas-danta-pass-trail-rules"
     ],
     "summary": "Глэмпинг для тех, кто хочет покататься по склонам у Плайя-Данта и выйти на лодке, оставив палатку дома. Между выездами можно вернуться в купол с кухней и джакузи.",
     "plan": "Заранее запросите велосипеды и первый утренний слот лодки. В день приезда отдыхайте в Потреро, затем посвятите утро тропам. На обратной дороге остановитесь у Плайя-Панама.",
@@ -574,8 +574,8 @@
       },
       {
         "day": 2,
-        "title": "Склоны над Плайя-Данта",
-        "note": "Дорога 13,2 км, около 0 ч 30 мин без пробок и остановок. Оставьте машину на разрешённой парковке и дойдите до Pura Vida Ride. Подберите петлю на 12 км по уровню группы или сократите её с гидом. Верните прокат, пообедайте и вернитесь в купол.",
+        "title": "На обычном MTB у Плайя-Данта",
+        "note": "Дорога 13,2 км, около 30 минут без пробок. От разрешённой парковки дойдите до Pura Vida Ride за Danta Pass и обычным MTB. Выберите короткий круг около 12 км. В сети запрещена электропомощь. После катания вернитесь в Потреро.",
         "stops": [
           "camp-potrero-glamp",
           "catalinas-emtb-12"
@@ -587,7 +587,8 @@
         "sources": [
           "local-potrero-glamp-cr",
           "catalinas-ride",
-          "drive-osrm-fossgis"
+          "drive-osrm-fossgis",
+          "catalinas-danta-pass-trail-rules"
         ],
         "segments": [
           "lindora-potrero-catalinas-azul-3-drive-2"

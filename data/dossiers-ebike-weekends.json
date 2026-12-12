@@ -201,19 +201,19 @@
     ],
     "sections": [
       {
-        "title": "Длинная программа",
-        "text": "В текущем каталоге Pura Vida Ride указан тур E-Bike Old School Waterfall на 6–8 часов. Перед бронированием запросите время движения, вид покрытия, сложность спусков, длину и высотный профиль.",
+        "title": "Какой маршрут выбрать",
+        "text": "В прежнем прайсе у Old School есть версия с обычным хардтейлом и шлемом. Фактический трек и сезонность водопада узнайте у гида. Если предлагают e-bike, до оплаты запросите полностью отдельную линию вне сети Las Catalinas.",
         "sources": [
-          "catalinas-emtb-rent",
-          "catalinas-pvr-tour-legacy"
+          "catalinas-pvr-tour-legacy",
+          "catalinas-danta-pass-trail-rules"
         ]
       },
       {
-        "title": "Комплектация и вода",
-        "text": "Согласуйте тип и размер e-MTB, защиту, заряд батареи, питьевую воду, обед и способ возвращения раньше. На жару, дождь и уровень воды попросите запасной вариант на велосети у Данты.",
+        "title": "Вода и снаряжение",
+        "text": "Обсудите запас воды, перекус, ремонтный комплект и возможность подбора машиной. Узнайте заранее, придётся ли переходить ручьи и есть ли сухой обход.",
         "sources": [
-          "catalinas-emtb-rent",
-          "catalinas-contact"
+          "catalinas-ride",
+          "catalinas-trail-operator-guide"
         ]
       },
       {
@@ -223,13 +223,22 @@
           "catalinas-forum-flow",
           "catalinas-ride"
         ]
+      },
+      {
+        "title": "Что разрешает Danta Pass",
+        "text": "За пропуском обратитесь в Pura Vida Ride. В сети Las Catalinas его нужно иметь при себе на видном месте. Детей младше 12 лет сопровождает взрослый с действительным пропуском. Пункт F запрещает MTB с электрической поддержкой. Если планируете выезд за пределы сети, запросите у гида отдельную схему.",
+        "sources": [
+          "catalinas-danta-pass-trail-rules",
+          "catalinas-bike-shop-electric",
+          "catalinas-trailforks-region-check"
+        ]
       }
     ],
     "contacts": [
       {
         "name": "Pura Vida Ride · Playa Danta",
         "source": "catalinas-contact",
-        "note": "Запросите Old School Waterfall, водопад, состояние троп и параметры батареи."
+        "note": "Спросите про обычный MTB, время на велосипеде, точный маршрут и наполненность водопада."
       }
     ],
     "nearby": [

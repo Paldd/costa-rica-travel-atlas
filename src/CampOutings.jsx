@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { ArrowUpRight, CarFront, ChevronDown, CalendarPlus } from "lucide-react";
 import { activities, chosenActivities, difficulty } from "./catalog.js";
 import { checkedOn, dayActivities, departurePoints, driveDuration, matchingOutings, matchingPitches,
-  outingCriteria, pitchFire, pitchPrice, pitchSleepLabel, scheduleLabel, scheduleStatus, weekendCriteria } from "./weekend.js";
+  bikeAccessLabels, rideLabels, outingCriteria, pitchFire, pitchPrice, pitchSleepLabel, scheduleLabel, scheduleStatus, weekendCriteria } from "./weekend.js";
 
 export function OutingFilters({ query, change, local = false }) {
   return <fieldset className="outing-filters">
@@ -16,6 +16,12 @@ export function OutingFilters({ query, change, local = false }) {
         <option value="">{local ? "До 1 часа" : "Время не задано"}</option>
         {[15, 30, 45, 60].map(value => <option key={value} value={value}>До {value} мин</option>)}
       </select></label>
+      {["ebike", "emtb"].includes(query.get("outing")) &&
+        <label className="outing-bike">Условия поездки<select aria-label="Условия поездки на e-bike" value={query.get("outingBike") || ""}
+          onChange={event => change("outingBike", event.target.value)}>
+          <option value="">Все варианты</option>
+          {Object.entries(rideLabels).map(([id, label]) => <option key={id} value={id}>{label}</option>)}
+        </select></label>}
       <label>Маршрут от, км<input type="number" min="0" step="any" placeholder="От" inputMode="decimal"
         value={query.get("outingMinKm") || ""} onChange={event => change("outingMinKm", event.target.value)} /></label>
       <label>Маршрут до, км<input type="number" min="0" step="any" placeholder="До" inputMode="decimal"
@@ -38,7 +44,7 @@ function directions(start, end) {
 
 function activityInfo(place, choice) {
   const activity = choice || place.activities.find(id => Object.hasOwn(dayActivities, id));
-  return [dayActivities[activity] || activities[activity], Number.isFinite(place.distance) ? kmLabel(place.distance) : "",
+  return [dayActivities[activity] || activities[activity], bikeAccessLabels[place.bikeAccess?.kind], Number.isFinite(place.distance) ? kmLabel(place.distance) : "",
     place.dossier.profile?.gain ? "↑ " + place.dossier.profile.gain + " м" : "", difficulty[place.level]].filter(Boolean).join(" · ");
 }
 
@@ -61,6 +67,7 @@ export function CampOutings({ camp, byId, query, sources, linkTo, create }) {
     const next = new URLSearchParams(filters);
     if (value) next.set(key, value);
     else next.delete(key);
+    if (key === "outing") next.delete("outingBike");
     setFilters(next);
     setMore(false);
   }
@@ -74,7 +81,7 @@ export function CampOutings({ camp, byId, query, sources, linkTo, create }) {
     ];
     const dayTwo = [
       "На машине ≈ " + roadLabel(link) + " в одну сторону.",
-      start.name + " → " + end.name + ".", end.note, activityInfo(place, criteria.activity),
+      start.name + " → " + end.name + ".", end.note, activityInfo(place, criteria.activity), place.bikeAccess?.notes,
       scheduleLabel(place, criteria.date), "Сверьте с хозяевами время выезда из лагеря и парковку у старта.",
     ];
     create({

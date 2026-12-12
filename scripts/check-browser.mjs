@@ -777,6 +777,31 @@ async function checkViewport(browser, width) {
     await page.locator(".detail-photo figcaption a").first().waitFor();
     await checkWidth();
 
+    await open("sources?posts=1&format=video");
+    const postFormat = library.getByRole("combobox", { name: "Формат публикации" });
+    await postFormat.waitFor();
+    for (const format of ["video", "carousel", "photo", "post"]) {
+      if (format !== "video") await postFormat.selectOption(format);
+      const count = atlas.social.postIndex.filter(post => post.format === format).length;
+      await library.getByText(`Найдено ${count} из ${atlas.social.postIndex.length}`, { exact: true }).waitFor();
+      assert.equal(await postFormat.inputValue(), format);
+      await checkWidth();
+    }
+    await open("catalog?activity=ebike&bikeAccess=park");
+    const bikeType = page.getByRole("combobox", { name: "Условия для e-bike", exact: true });
+    await page.locator('.route-card h3 a[href*="place/pinilla-arrugados"]').waitFor();
+    assert.equal(await bikeType.inputValue(), "park");
+    await bikeType.selectOption("tour");
+    await page.locator('.route-card h3 a[href*="place/pinilla-arrugados"]').waitFor({ state: "detached" });
+    await checkWidth();
+    await open("place/catalinas-emtb-12");
+    await page.locator(".bike-access.restricted").waitFor();
+    assert.match(await page.locator(".bike-access.restricted").innerText(), /Danta Pass/);
+    await checkWidth();
+    await open("place/la-angelina-roja-11-mtb");
+    await page.locator(".bike-access.park").waitFor();
+    await capture("bike-access", page.locator(".bike-access.park"));
+    await checkWidth();
     await open("place/jaco-best-western-day-pass");
     await page.getByText(/₡123 000 в будни/).first().waitFor();
     assert(await page.locator('a[href*="bestwesternjacobeach.com/es/offers/pase-diario"]').count());
@@ -784,6 +809,13 @@ async function checkViewport(browser, width) {
     await open("catalog?campSleep=roof&outing=emtb&outingMax=30");
     await page.locator(".outing-preview").first().waitFor();
     assert.equal(await page.locator(".outing-filters select").first().inputValue(), "emtb");
+    const outingBike = page.getByRole("combobox", { name: "Условия поездки на e-bike" });
+    await outingBike.selectOption("park");
+    await page.locator('.route-card h3 a[href*="place/avellanas-camp"]').waitFor();
+    await capture("bike-camps", page.locator(".outing-filters").first());
+    await page.locator(".outing-filters select").first().selectOption("hiking");
+    await outingBike.waitFor({ state: "detached" });
+    assert(!page.url().includes("outingBike="));
     await checkWidth();
 
     await open("catalog?campSleep=roof&campFire=allowed&driveMax=120&outing=hiking&outingMax=15&outingMinKm=7&outingMaxKm=8&date=2026-12-18");

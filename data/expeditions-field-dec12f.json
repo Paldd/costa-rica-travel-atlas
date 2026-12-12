@@ -1,0 +1,201 @@
+[
+  {
+    "id": "lindora-angelina-retos-prusia-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Из Линдоры на два дня · e-MTB, автопалатка у Ирасу и лес Прусии",
+    "native": "La Angelina · Retos del Irazú · Prusia",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "cycling",
+      "mtb",
+      "ebike",
+      "hiking",
+      "forest",
+      "volcano",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent",
+      "roof"
+    ],
+    "sources": [
+      "angelina-roja-trailforks-route",
+      "angelina-nov-posts",
+      "retos-camp-guide-f",
+      "angelina-waze-gate",
+      "drive-osrm-fossgis",
+      "irazu",
+      "irazu-map",
+      "retos",
+      "angelina-ruta-azul-trailforks"
+    ],
+    "summary": "Утром на велосипеде по Очомого, ночью в машине с палаткой на крыше на финке с видом на горы. На следующий день пешая петля в национальном парке.",
+    "plan": "Подтвердите проезд 4×4 и ночёвку в Retos, режим La Angelina, затем доступ в сектор Prusia на второй день. Автомобильный трек отделён от лесных маршрутов.",
+    "conditions": "Для компании или семьи с подготовленными подростками. После дождей уточните дорожные условия у финки. Правила огня на частной территории не относятся к национальному парку.",
+    "distance": 111.6,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Утро на e-MTB, вечер у Ирасу",
+        "note": "Дорога 55,7 км, около 1 ч 50 мин без пробок и остановок. Сначала регистрация в La Angelina, выбор красной петли 11 км или синей 7,4 км по погоде. Оставьте время на погрузку велосипедов. После обеда поднимайтесь на Retos по согласованному въезду 4×4. Выберите ровное место под машину до сумерек.",
+        "stops": [
+          "la-angelina-roja-11-mtb",
+          "retos-irazu"
+        ],
+        "points": [
+          "lindora-public-start",
+          "angelina-road-limit",
+          "retos-camp-entry",
+          "angelina-mtb-parking"
+        ],
+        "sources": [
+          "angelina-roja-trailforks-route",
+          "angelina-nov-posts",
+          "retos-camp-guide-f",
+          "angelina-waze-gate",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-angelina-retos-prusia-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Лес Прусии и обратная дорога",
+        "note": "Дорога 55,9 км, около 1 ч 33 мин без пробок и остановок. Сложите палатку и выезжайте к своему времени входа в сектор Prusia. Дальше пешком 7,5 км по петле El Roble через лес и Árbol Encantado. Сверяйтесь с разметкой. После прогулки возвращайтесь в Линдору.",
+        "stops": [
+          "retos-irazu",
+          "prusia-el-roble-loop-75"
+        ],
+        "points": [
+          "retos-camp-entry",
+          "prusia-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "irazu",
+          "irazu-map",
+          "retos-camp-guide-f",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-angelina-retos-prusia-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-sarchi-bus-kientzler-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Сарчи на выходные · мастерская повозок, автобус с кострищем и сад",
+    "native": "Sarchí · Carreta · Eloy Alfaro · Dreamcatcher Bus · Else Kientzler",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "car",
+      "glamping",
+      "swim",
+      "relax",
+      "history",
+      "cafe",
+      "forest"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "glamping"
+    ],
+    "sources": [
+      "sarchi-carreta-owner",
+      "sarchi-eloy-municipal-factory",
+      "sarchi-dreamcatcher-bus-gallery",
+      "drive-osrm-fossgis",
+      "sarchi-kientzler-owner",
+      "sarchi-bus-host-reviews",
+      "sarchi-dreamcatcher-host",
+      "sarchi-bus-booking",
+      "sarchi-eloy-teletica-waterwheel-report"
+    ],
+    "summary": "Семейный выезд из Линдоры на обычной машине. Ночёвка на пятерых в оборудованном автобусе, вечер у личного кострища и сад на следующий день.",
+    "plan": "Забронируйте именно автобус и согласуйте посещение мастерской. Оставьте свободное время для купания и вечернего гриля. Сад перенесите на утро, чтобы гулять без спешки.",
+    "conditions": "Сад и бассейн при жилье общие. Подтвердите время мастерской и кафе. Владельцы просят соблюдать тишину после 22:00. Для малышей уточните, где можно поставить детскую кроватку.",
+    "distance": 85.9,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Повозки Сарчи и свой дворик с грилем",
+        "note": "Дорога 42,3 км, около 0 ч 59 мин без пробок и остановок. Начните с большой карреты в центральном парке. В мастерской Eloy Alfaro найдите водяное колесо и сравните узоры на повозках. После обеда заезжайте в автобус, с 15:00. До ужина можно успеть в общий бассейн.",
+        "stops": [
+          "sarchi-carreta-central-park",
+          "sarchi-eloy-alfaro-factory",
+          "sarchi-dreamcatcher-bus"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sarchi-central-park",
+          "sarchi-eloy-public-street",
+          "sarchi-bus-dreamcatcher",
+          "sarchi-eloy-factory-building"
+        ],
+        "sources": [
+          "sarchi-carreta-owner",
+          "sarchi-eloy-municipal-factory",
+          "sarchi-dreamcatcher-bus-gallery",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarchi-bus-kientzler-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Прогулка по саду Else Kientzler",
+        "note": "Дорога 43,6 км, около 1 ч 07 мин без пробок и остановок. После завтрака заберите вещи и выезжайте в сад до полудня. Сначала выберите короткую прогулку с детьми, затем остановитесь в кафе, если оно открыто. Сад указывает посещение с 08:00 до 16:00. После обеда возвращайтесь в Линдору.",
+        "stops": [
+          "sarchi-dreamcatcher-bus",
+          "sarchi-else-kientzler-garden"
+        ],
+        "points": [
+          "sarchi-bus-dreamcatcher",
+          "sarchi-kientzler-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "sarchi-dreamcatcher-bus-gallery",
+          "sarchi-kientzler-owner",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-sarchi-bus-kientzler-2-drive-2"
+        ]
+      }
+    ]
+  }
+]

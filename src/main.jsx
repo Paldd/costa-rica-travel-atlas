@@ -10,7 +10,7 @@ import {
 } from "./catalog.js";
 import {
   checkedOn, departurePoints, driveDuration, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
-  upcomingFriday, weekendCriteria,
+  bikeAccessLabels, upcomingFriday, weekendCriteria,
 } from "./weekend.js";
 import { CampOutings, OutingFilters } from "./CampOutings.jsx";
 import { CampPitches, DepartureEstimates, RoutePlanningNotes } from "./RecordConditions.jsx";
@@ -186,6 +186,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     : weekend.kmMax !== null ? `До ${weekend.kmMax} км` : "Расстояние";
   const driveLimits = { 60: "До 1 часа", 120: "До 2 часов", 180: "До 3 часов" };
   const quickTrips = [
+    ["Где парк разрешает e-bike", { activity: "ebike", bikeAccess: "park", sort: "drive" }],
     ["Наземная палатка", { campSleep: "tent" }],
     ["Отдельная площадка для своей компании", { campSleep: "tent", campPrivacy: "private", sort: "drive" }],
     ["Палатка на крыше", { campSleep: "roof" }],
@@ -201,6 +202,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     const next = new URLSearchParams(query);
     if (value) next.set(key, value);
     else next.delete(key);
+    if (key === "outing") next.delete("outingBike");
     if (key === "date" && !value) next.delete("scheduled");
     if (key === "km") {
       next.delete("kmMin");
@@ -235,6 +237,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     const next = new URLSearchParams(query);
     const selected = picked.includes(id) ? picked.filter(item => item !== id) : [...picked, id];
     next.delete("activity");
+    if (!selected.some(item => ["ebike", "mtb"].includes(item))) next.delete("bikeAccess");
     for (const value of selected) next.append("activity", value);
     setQuery(next);
   }
@@ -256,6 +259,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     </div>
     {weekend.sleep === "roof" && !weekend.fire && <p className="weekend-hint">
       <a href="#expeditions?activity=rooftent">Поездки с палаткой на крыше</a>
+      {" · "}<a href="#place/lindora-angelina-retos-prusia-2">2 дня на e-MTB и пешком у Ирасу</a>
       {" · "}<a href="#place/lindora-pavona-boat-canoe-3">3 дня с лодкой и каноэ в Тортугеро</a>
       {" · "}<a href="#place/lindora-irazu-turrialba-roof-3">3 дня у Ирасу и Турриальбы</a>
       {" · "}<a href="#place/lindora-castillo-rio-chiquito-3">3 дня от Ареналя до Монтеверде</a>
@@ -334,6 +338,9 @@ function SearchFilters({ query, setQuery, active, nearby }) {
         {activities[id]}<X size={14} aria-hidden="true" />
       </button></li>)}
     </ul>}
+    {(picked.includes("ebike") || picked.includes("mtb") || weekend.bikeAccess) &&
+      <div className="bike-filter"><SelectFilter filter={{ key: "bikeAccess", label: "Условия для e-bike", options: bikeAccessLabels }}
+        query={query} change={change} /></div>}
     <details className="extra-filters camp-filters" open={weekend.strictCamp ? true : undefined}>
       <summary>Условия кемпинга <ChevronDown size={14} aria-hidden="true" /></summary>
       <div className="camp-filter-fields">
@@ -700,6 +707,14 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         <div><dt>{label}</dt><dd>{value}</dd></div>
       </div>)}
     </dl>
+    {row.bikeAccess && <section className={"bike-access " + row.bikeAccess.kind}>
+      <h2>{bikeAccessLabels[row.bikeAccess.kind]}</h2>
+      <p>{row.bikeAccess.notes}</p>
+      <div className="dossier-links">
+        {row.bikeAccess.sources.map(key => <External key={key} href={atlas.sources[key].url}>{atlas.sources[key].title}</External>)}
+      </div>
+      <small>Проверено {checkedOn(row.bikeAccess.checked)}</small>
+    </section>}
     {dossier?.profile && <TrailProfile profile={dossier.profile} source={atlas.sources[dossier.profile.source]} />}
     {Boolean(dossier?.stops.length) && <Suspense fallback={<p role="status">Загружаем карту…</p>}>
       <RouteMap key={row.id} record={row} stops={dossier.stops} track={atlas.sources[dossier.track]} line={line}
@@ -774,6 +789,8 @@ function ReadPublisherPages({ pages }) {
   </details>;
 }
 
+const formatLabels = { video: "Видео", photo: "Фото", carousel: "Карусели", post: "Формат не указан" };
+
 function PostLibrary({ atlas, params, setQuery }) {
   const [limit, setLimit] = useState(12);
   const library = useRef(null);
@@ -808,9 +825,11 @@ function PostLibrary({ atlas, params, setQuery }) {
   const linked = ["0", "1"].includes(params.get("linked")) ? params.get("linked") : "";
   const linkedItems = items.filter(item => item.places.length);
   const linkedCardCount = new Set(linkedItems.flatMap(item => item.places)).size;
-  const hasFilters = Boolean(topic || search || network || linked || place || textFilter);
+  const format = Object.hasOwn(formatLabels, params.get("format")) ? params.get("format") : "";
+  const hasFilters = Boolean(topic || search || network || linked || place || textFilter || format);
   const filtered = items.filter(item => (!topic || item.topics.includes(topic))
     && (!linked || Boolean(item.places.length) === (linked === "1"))
+    && (!format || item.format === format)
     && (!textFilter || item.hasText === (textFilter === "available"))
     && (!locationTerm || descriptions.get(item.url).includes(locationTerm))
     && item.profiles.some(url => (!network || authors.get(url).platform === network)
@@ -841,6 +860,12 @@ function PostLibrary({ atlas, params, setQuery }) {
       <label className="search-box"><MapPin size={18} aria-hidden="true" />
         <input aria-label="Место или маршрут в публикации" type="search" placeholder="Место или маршрут"
           value={place} onChange={e => change("place", e.target.value)} /></label>
+      <div className="profile-platform"><select aria-label="Формат публикации" value={format} onChange={e => change("format", e.target.value)}>
+        <option value="">Все форматы</option>
+        {Object.entries(formatLabels).map(([id, label]) => <option key={id} value={id}>
+          {label} · {items.filter(item => item.format === id).length}
+        </option>)}
+      </select></div>
       <div className="profile-platform caption-filter"><select aria-label="Подпись к публикации" value={textFilter} onChange={e => change("text", e.target.value)}>
         <option value="">Все публикации</option>
         <option value="available">С текстом ({overview.apifyWithText})</option>
@@ -869,7 +894,7 @@ function PostLibrary({ atlas, params, setQuery }) {
         const sites = item.hasText && item.places.length ? [] : [...new Set(item.profiles.map(url =>
           atlas.sources[authors.get(url).publisher?.site]?.url).filter(Boolean))];
         return <li key={item.url}>
-          <span>{authors.get(item.profiles[0]).platform} · <time dateTime={item.published}>{checkedOn(item.published)}</time></span>
+          <span>{authors.get(item.profiles[0]).platform} · <time dateTime={item.published}>{checkedOn(item.published)}</time> · {formatLabels[item.format]}</span>
           <External href={item.url}>{source?.title || item.profiles.map(url => authors.get(url).name).join(" · ")}</External>
           {item.coauthorOnly && <span>Совместная публикация</span>}
           {item.topics.length > 0 && <span>{item.topics.map(id => postTopics[id]).join(" · ")}</span>}

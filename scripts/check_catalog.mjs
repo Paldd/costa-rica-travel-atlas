@@ -543,6 +543,35 @@ for (const id of ["uvita-art-villas-coco-4x4", "cocles-le-cameleon-family-stay",
 }
 assert.equal(followingDay("2026-12-31"), "2027-01-01");
 assert.equal(followingDay("2027-02-29"), "");
+const parkRides = find({ activity: "ebike", bikeAccess: "park" });
+assert(parkRides.some(row => row.id === "pinilla-arrugados"));
+assert(parkRides.some(row => row.id === "la-angelina-roja-11-mtb"));
+assert(parkRides.every(row => row.bikeAccess.kind === "park"));
+assert(!parkRides.some(row => row.id === "pinilla-las-melinas"));
+assert.equal(byId.get("pinilla-las-melinas").distance, 1.2);
+assert.equal(byId.get("pinilla-afternoon-delight").dossier.profile.gain, 224);
+assert.equal(byId.get("catalinas-emtb-12").bikeAccess.kind, "restricted");
+assert(!byId.get("catalinas-emtb-12").activities.includes("ebike"));
+assert.equal(byId.get("liberia-catalinas-tropical-emtb-8").bikeAccess.stage, 6);
+for (const row of records) {
+  if (row.activities.includes("ebike")) assert(row.bikeAccess?.sources.length && row.bikeAccess.notes, row.id);
+  if (row.outings) assert(row.outings.every(link => byId.get(link.id).bikeAccess?.kind !== "service"), row.id);
+  const videos = new Set((row.dossier.videos || []).map(id => atlas.sources[id].url));
+  for (const id of row.dossier.galleries || []) {
+    assert(atlas.sources[id].postFormat !== "video" && !videos.has(atlas.sources[id].url), id);
+  }
+}
+for (const item of atlas.social.postIndex) {
+  assert(["video", "photo", "carousel", "post"].includes(item.format));
+  if (item.source && item.format !== "post") assert.equal(atlas.sources[item.source].postFormat, item.format);
+}
+const onlyParks = { campSleep: "roof", outing: "emtb", outingMax: 30, outingBike: "park" };
+assert(find(onlyParks).some(row => row.id === "avellanas-camp"));
+assert(!find(onlyParks).some(row => row.id === "retos-irazu"));
+assert(find({ ...onlyParks, outingMax: 60, outingMinKm: 10, outingMaxKm: 12 }).some(row => row.id === "retos-irazu"));
+assert(!find({ ...onlyParks, outingMinKm: 18 }).some(row => row.id === "avellanas-camp"));
+assert(!find({ campFire: "private", campSleep: "roof" }).some(row => row.id === "sarchi-dreamcatcher-bus"));
+assert.equal(byId.get("lindora-sarchi-bus-kientzler-2").stages.length, 2);
 const fromCamp = find({ campSleep: "roof", campFire: "allowed", driveMax: 120, outing: "ebike", outingMax: 30 });
 assert(fromCamp.some(row => row.id === "retos-irazu"));
 assert(!fromCamp.some(row => row.id === "poas-caprina-roof-camp"));

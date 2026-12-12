@@ -1,0 +1,2005 @@
+{
+  "catalinas-bike": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "В сети Las Catalinas запрещены горные велосипеды с электропомощью. Берите обычный MTB и Danta Pass. Прокат e-bike в посёлке не даёт права заезда на тропы.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules",
+        "catalinas-bike-shop-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "catalinas-emtb-12": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "В сети Las Catalinas запрещены горные велосипеды с электропомощью. Берите обычный MTB и Danta Pass. Прокат e-bike в посёлке не даёт права заезда на тропы.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules",
+        "catalinas-bike-shop-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "catalinas-mtb-25": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "В сети Las Catalinas запрещены горные велосипеды с электропомощью. Берите обычный MTB и Danta Pass. Прокат e-bike в посёлке не даёт права заезда на тропы.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules",
+        "catalinas-bike-shop-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "catalinas-old-school-waterfall-emtb": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "Трасса к водопаду требует уточнения. Внутри сети Las Catalinas действует запрет на горные электровелосипеды. Для поездки выбран обычный MTB.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules",
+        "catalinas-bike-shop-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-potrero-catalinas-azul-3": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "Этап 2 · В сети Las Catalinas запрещены горные велосипеды с электропомощью. Берите обычный MTB и Danta Pass. Прокат e-bike в посёлке не даёт права заезда на тропы.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules"
+      ],
+      "checked": "2026-12-12",
+      "stage": 2
+    }
+  },
+  "liberia-catalinas-tropical-emtb-8": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "Этап 6 · В сети Las Catalinas запрещены горные велосипеды с электропомощью. Берите обычный MTB и Danta Pass. Прокат e-bike в посёлке не даёт права заезда на тропы.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules"
+      ],
+      "checked": "2026-12-12",
+      "stage": 6
+    }
+  },
+  "week-4x4-mtb": {
+    "bikeAccess": {
+      "kind": "restricted",
+      "notes": "Этап 4 · В сети Las Catalinas запрещены горные велосипеды с электропомощью. Берите обычный MTB и Danta Pass. Прокат e-bike в посёлке не даёт права заезда на тропы.",
+      "sources": [
+        "catalinas-danta-pass-trail-rules"
+      ],
+      "checked": "2026-12-12",
+      "stage": 4
+    }
+  },
+  "guiones-samara-carrillo-27": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "guiones-carrillo-operator-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nosara-gravel-reina-69": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "nicoya-gravel-mya-dry"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "juan-vinas-infiernillo-pejibaye-ebike-64": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "infiernillo-segura-field-64"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "cahuita-playa-negra-vargas-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "caribe-bicycle-ict-corridors"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "puerto-viejo-cahuita-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "caribe-bicycle-ict-corridors"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "arenal-dam-el-castillo-mtb": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "У Bike Arenal есть электрические модели в прокате. Подтвердите их доступность именно для этого тура и можно ли взять свой велосипед.",
+      "sources": [
+        "bikearenal-castillo-map",
+        "ebike-fortuna-bikearenal-electric-rental"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "la-angelina-emtb-weekend": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "La Angelina открыто указывает, что принимает e-bike. На входе сверьте конкретную линию, класс велосипеда и закрытия после дождя.",
+      "sources": [
+        "angelina-nov-posts"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 58,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 41,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "turrialba-ebike-halfday": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Велосипед Turbo Levo входит в описание поездок с гидом. Уточните размер рамы, степень помощи и оставшийся пробег перед выездом.",
+      "sources": [
+        "ebiking-turrialba-day-tour"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "tamarindo-langosta-pedelec-6": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "ebike-tamarindo-langosta-guide"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "san-miguel-venecia-aguas-zarcas-ebike-24": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "ebike-north-ict-corridor"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "esparza-diablo-penas-blancas-ebike-42": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-esparza-diablo-community"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "hacienda-vieja-san-mateo-ebike-40": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-san-mateo-community"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "espiritu-santo-chayote-atenas-ebike-53": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-naranjo-atenas-community"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nosara-ostional-pachamama-guided-ebike": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Прокат e-bike есть в программе с гидом на несколько дней. Возможность купить только этот этап запросите у организатора.",
+      "sources": [
+        "ebike-nosara-bike-tour-schedule"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "puro-mtb-sabana-ebike-rental": {
+    "bikeAccess": {
+      "kind": "service",
+      "notes": "Здесь выдают велосипеды. Допуск на конкретные лесные тропы проверяйте у администрации парка.",
+      "sources": [
+        "puromtb-bike-rent"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "samara-carrillo-ebike-beaches": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "ebike-samara-explorers-rent"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nosara-samara-fukawee-ebike-24": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Оператор предлагает e-bike с сопровождением. Перед оплатой получите итоговый расчёт, включая велосипед и обратную машину.",
+      "sources": [
+        "ebike-fukawee-guiones-samara-24"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "coco-coastal-hills-electricbike": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Оператор организует поездки на электровелосипедах в холмах Коко. Подберите трассу, ростовку и время выезда с гидом.",
+      "sources": [
+        "ebike-coco-electricbike-catalog"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "coco-las-pilas-ebike-waterfall": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Водопад Las Pilas есть в предложении местного велогида. Уточните состояние проезда, сезонность каскада и возраст участников.",
+      "sources": [
+        "ebike-coco-las-pilas-guide"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "rincon-lower-slopes-coco-emtb-day": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Выезд с проводником по нижним склонам. Условия тура не дают самостоятельного допуска в национальный парк.",
+      "sources": [
+        "ebike-coco-rincon-operator"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "piedades-cerro-azahar-ebike-39": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-osvano-cerro-azahar-jun2026"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "sarchi-bajos-toro-ebike-rider-report": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Это отчёт об одном выезде с трансфером. Запросите у команды место финиша и обратную машину, прежде чем повторять.",
+      "sources": [
+        "ebike-osvano-sarchi-toro-dec2025"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "turrialba-pastor-capellades-ebike-40": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-wikiloc-turrialba-pastor-feb2026"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "fortuna-sonafluca-family-ebike-22": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "У Bike Arenal есть электрические модели в прокате. Подтвердите их доступность именно для этого тура и можно ли взять свой велосипед.",
+      "sources": [
+        "ebike-bikearenal-sonafluca-ride",
+        "ebike-fortuna-bikearenal-electric-rental"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "san-jose-expert-singletrack-emtb-private": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "В программу для опытных райдеров входят e-MTB, гид и транспорт. Трассу выбирают с гидом по подготовке и состоянию грунта.",
+      "sources": [
+        "ebike-costa-rica-mtb-expert"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "puerto-viejo-playa-negra-short-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pv-bike-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "papagayo-bike-share-resort-roads": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Станции и дороги обслуживают гостей курорта. Тип велосипеда и право доступа зависят от брони. Горные тропы сюда не входят.",
+      "sources": [
+        "ebike-papagayo-bike-share-andaz"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "buen-camino-san-mateo-emtb": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "У владельца опубликован билет для MTB. Перед поездкой получите разрешение на свой электровелосипед и узнайте, по каким линиям можно ехать.",
+      "sources": [
+        "buen-camino-owner-ride"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "jaco-pastor-diaz-ebike-4": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "jaco-bike-city-osm"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "jaco-electech-pedal-rental": {
+    "bikeAccess": {
+      "kind": "service",
+      "notes": "Пункт выдачи в Хако. Для поездки откройте отдельную карточку маршрута по Пастор-Диас.",
+      "sources": [
+        "jaco-pedal-rentals-list"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "la-suiza-atirro-pejibaye-pedelec-16": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "atirro-bike-corridor-osm"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "aserri-san-gabriel-dragon-emtb-56": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "aserri-dragon-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "puriscal-potenciana-grifo-alto-emtb-44": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "puriscal-potenciana-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "estanquillos-altos-naranjo-emtb-27": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "estanquillos-plancillo-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "pochotal-bijagual-emtb-41": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "pochotal-bijagual-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "upala-santa-clara-emtb-50": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "upala-santaclara-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "sardinal-santa-rita-emtb-39": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "sardinal-santarita-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "curubande-bijagua-emtb-62": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "curubande-bijagua-field-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "altagracia-santa-teresa-emtb": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Усадьба предлагает организованный выезд на электрическом горном велосипеде с 14 лет. Уточните доступ без ночёвки.",
+      "sources": [
+        "alta-emtb-programs"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "altagracia-entre-pueblos-emtb": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Маршрут через посёлки входит в программу Hacienda AltaGracia с гидом. С 14 лет, условия для гостей без проживания уточняйте отдельно.",
+      "sources": [
+        "alta-emtb-programs"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "barva-adventure-emtb-guided": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Ride Green предлагает двухподвес с электроприводом за доплату. Это предложение гида. Для самостоятельного катания уточните условия у Adventure Park.",
+      "sources": [
+        "barva-ride-green-emtb",
+        "adventure-bike"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "guachipelin-emtb-base": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В описании асьенды встречается электровелосипед, но текущая карточка проката не гарантирует его наличие и доступ на все синглтреки.",
+      "sources": [
+        "guachipelin-mtb-current",
+        "guachipelin-emtb-option"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "rincon-guachipelin-rider-emtb-53": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "guachipelin-ebike-rider"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "atenas-estanquillos-emtb-42": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "atenas-emtb-estanquillos-track"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "escazu-ventolera-salitral-emtb-15": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "escazu-ventolera-ebike-rider"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "cartago-orosi-ujarras-ebike-52": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "cartago-orosi-ebike-rider"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "orosi-tucurrique-emtb-42": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "orosi-tucurrique-ebike-rider"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "monteverde-ebike-sunrise": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-sunrise"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "monteverde-ebike-sunset": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-sunset"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "monteverde-ebike-cloud-forest": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-cloud"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "monteverde-ebike-tigre": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-tigre"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "monteverde-rio-chiquito-lake-emtb": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-lake"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "santa-elena-tronadora-ebike-50": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-tronadora-field"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "palmital-santa-elena-ebike-51": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-palmital-field"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "dota-cedral-san-marcos-ebike-39": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "dota-cedral-ebike-field"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "san-ramon-piedades-sur-ebike-49": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "ebike-san-ramon-2024-field"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "la-angelina-azul-ebike-7": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "Парк принимает e-bike, а для Ruta Azul есть отдельная отметка в Trailforks. Перед стартом проверьте направление движения, ограничения по классу и погоду.",
+      "sources": [
+        "angelina-nov-posts",
+        "angelina-ruta-azul-trailforks"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 58,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 41,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "santa-teresa-carmen-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "bimba-santa-teresa-ebike"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "arenal-private-ebike-2-6": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "В частной программе с гидом предусмотрен e-bike. Сверьте длительность и конкретный вариант по уровню всех участников.",
+      "sources": [
+        "quercus-arenal-ebike"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "santa-ana-eolicas-corralar-emtb-28": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Личная запись на e-bike за 2017 год. Некоторые проезды могли измениться. До выезда проверьте подъезд и частные ворота.",
+      "sources": [
+        "salitral-corralar-bike-report"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "brasil-mora-eolicas-bebedero-emtb-31": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Запись помечена как MTB. Сверьте допуск своего электровелосипеда на конкретные участки и текущий проезд у местного гида.",
+      "sources": [
+        "brasil-calle-mulas-ebike"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "papagayo-four-seasons-family": {
+    "bikeAccess": {
+      "kind": "service",
+      "notes": "Гостиница служит базой. Для катания в Пальмаресе откройте карточку отдельной экскурсии.",
+      "sources": [
+        "fs-papagayo-family-club"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "santa-ana-light-emtb": {
+    "bikeAccess": {
+      "kind": "service",
+      "notes": "Здесь сравнивают модели и варианты покупки. Выбирайте маршруты в отдельных карточках Санта-Аны.",
+      "sources": [
+        "light-scott-920"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "ciudad-colon-rodeo-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "mora-rodeo-road"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "guacima-puriscal-santa-ana-emtb-61": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Запись помечена как MTB. Сверьте допуск своего электровелосипеда на конкретные участки и текущий проезд у местного гида.",
+      "sources": [
+        "mora-puriscal-rider-61"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lagunillas-bajamar-gravel-21": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "orotina-bajamar-ebike-report"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "orotina-bajamar-trinidad-54": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "orotina-bajamar-ebike-report"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "ceiba-trinidad-cycling-18": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "orotina-routes-local-plan"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "coyote-alouatta-caletas-bike-8": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "coyote-short-bike-osm"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "coyote-san-miguel-caletas-gravel-27": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "coyote-long-bike-osm"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "guarco-piedra-luchita-mtb-59": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "У автора есть проезд на обычном MTB. Доступ на электровелосипеде и возможность проехать через частные ворота нужно проверить.",
+      "sources": [
+        "guarco-piedra-mtb-5912"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "pavones-punta-banco-coastal-bike-16": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pavones-local-rental-bikes"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "uvita-ballena-chaman-ebike-loop": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "uvita-wikiloc-chaman-ebe"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "punta-islita-resort-ebike": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Отель предлагает поездку на электровелосипеде. Трассу, включённые услуги и доступ без ночёвки уточните у консьержа.",
+      "sources": [
+        "islita-operator-guide-2026"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "papagayo-palmares-emtb-16": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "В заповеднике Palmares опубликованы выезды на e-MTB с местными гидами. Согласуйте номер отеля, время выезда и доступ к частной территории.",
+      "sources": [
+        "palmares-four-seasons-emtb",
+        "palmares-andaz-emtb"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "irazu-la-central-aquiares-emtb": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Организатор ведёт группу на e-MTB от вулкана в сторону Акьярес. Сверьте погоду, стартовый трансфер и технические требования.",
+      "sources": [
+        "ara-turrialba-emtb"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "puerto-viejo-bike-manzanillo": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pv-bike-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "orotina-ebike-55": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "orotina-bajamar-ebike-report"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "san-vito-fila-guinea-gravel": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "rural-fila-guinea-local-mtb-film"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "san-vito-agua-buena-cycling": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "rural-ict-pacific-south-guide"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "puerto-jimenez-playa-preciosa-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "rural-osa-jimenez-current-transport"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "tilaran-tronadora-ebike-road": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "north-tilaran-road-e-bike-map"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nosara-emtb-hills-halfday": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Nosara MTB предлагает поездку на электровелосипеде с гидом и шлемом. До бронирования проверьте минимальный возраст и размер.",
+      "sources": [
+        "nosara-mtb-electric-guided"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "pinilla-emtb": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "BikeCraft предлагает сопровождение на e-MTB по территории асьенды. Для самостоятельного въезда и отдельных троп запросите разрешение.",
+      "sources": [
+        "bikecraft-pinilla",
+        "ebike-pinilla-bikecraft-guided"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "boquete-soul-adventure-ebike-26": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Soul Planet Cycles предлагает e-bike с местным гидом. Дату, тип велосипеда, размер и точную протяжённость согласуйте при записи.",
+      "sources": [
+        "pa-boquete-soul-e-bike"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "boquete-soul-flavors-ebike-25": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Soul Planet Cycles предлагает e-bike с местным гидом. Дату, тип велосипеда, размер и точную протяжённость согласуйте при записи.",
+      "sources": [
+        "pa-boquete-soul-e-bike"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "boquete-palo-alto-ebike-road": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pa-boquete-library-park-map"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "volcan-janson-pedelec-12": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "chi-janson-visit"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "volcan-bambito-cerro-punta-road-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "chi-visit-tierras-altas"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "sjds-maderas-costanera-pedelec-20": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "ni-rivas-road-osm"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "bocas-colon-paunch-bluff-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "bocas-isla-colon-bicycle-guide"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "bocas-colon-drago-ebike": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "bocas-estrella-local-guide"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "la-angelina-trail-11": {
+    "drive": {
+      "lindora": {
+        "minutes": 58,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 41,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "sarchi-eloy-alfaro-factory": {
+    "drive": {
+      "lindora": {
+        "minutes": 52,
+        "point": "sarchi-eloy-public-street",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 59,
+        "point": "sarchi-eloy-public-street",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "sarchi-dreamcatcher-bus": {
+    "drive": {
+      "lindora": {
+        "minutes": 56,
+        "point": "sarchi-bus-dreamcatcher",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 63,
+        "point": "sarchi-bus-dreamcatcher",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "la-angelina-roja-11-mtb": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "Парк принимает электровелосипеды. На карте красной петли отдельно указан допуск e-bike. Позвоните в день поездки и уточните, какие участки открыты после дождя.",
+      "sources": [
+        "angelina-nov-posts",
+        "angelina-roja-trailforks-route"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 58,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 41,
+        "point": "angelina-road-limit",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-el-aguila": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "В описании El Águila BikeCraft рекомендует e-bike из-за участков с техническими подъёмами. Уточните класс личного велосипеда и открытие тропы на дату выезда.",
+      "sources": [
+        "bikecraft-hp-el-agula",
+        "pinilla-el-aguila-map"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-arrugados": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "BikeCraft выделяет Arrugados именно для e-bike. Тропа работает в сухой сезон. Уточните класс личного велосипеда и открытие тропы на дату выезда.",
+      "sources": [
+        "bikecraft-hp-arrugados",
+        "pinilla-arrugados-map"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-guiri-guiri-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-guiri-guiri-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-heartwood-trail": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "BikeCraft называет e-bike подходящим для Heartwood. Линия односторонняя и рассчитана на опытных райдеров. Уточните класс личного велосипеда и открытие тропы на дату выезда.",
+      "sources": [
+        "bikecraft-hp-heartwood-trail",
+        "pinilla-heartwood-trail-map"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-la-laguna-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-la-laguna-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-las-melinas": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-las-melinas-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-vistamar-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-vistamar-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-calbalgata-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Trailforks указывает допуск до Class 2. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-calbalgata-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-portrero-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "Trailforks указывает допуск до Class 1. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-portrero-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-slingshot": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-slingshot-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-arboleda-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-arboleda-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-fast-track": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-fast-track-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-jaguarundi": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-jaguarundi-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-vakas": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-vakas-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-perdido-trail": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-perdido-trail-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-afternoon-delight": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-afternoon-delight-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-hacienda-enduro-route": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-hacienda-enduro-route-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-pink-moon": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-pink-moon-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-green-and-serene": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "В MTB Project для этого трека стоит отметка о допуске e-bike. Перед выездом проверьте у BikeCraft, действует ли он для вашего велосипеда и выбранной даты.",
+      "sources": [
+        "pinilla-green-and-serene-map",
+        "pinilla-bikecraft-entry"
+      ],
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "lindora-angelina-retos-prusia-2": {
+    "bikeAccess": {
+      "kind": "park",
+      "notes": "День 1 в La Angelina. Парк принимает электровелосипеды. На карте красной петли отдельно указан допуск e-bike. Позвоните в день поездки и уточните, какие участки открыты после дождя. День 2 в секторе Prusia запланирован пешком.",
+      "sources": [
+        "angelina-nov-posts",
+        "angelina-roja-trailforks-route",
+        "irazu"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "giro-pio-50-2027": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "Спросите организаторов, есть ли отдельный зачёт e-bike для выбранной дистанции и какие требования действуют для батареи. Трек гонки не гарантирует свободного доступа в другие дни.",
+      "sources": [
+        "tambor-giro-program",
+        "tambor-giro-rules"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "giro-pio-100-2027": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "Спросите организаторов, есть ли отдельный зачёт e-bike для выбранной дистанции и какие требования действуют для батареи. Трек гонки не гарантирует свободного доступа в другие дни.",
+      "sources": [
+        "tambor-giro-program",
+        "tambor-giro-rules"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "giro-pio-160-2027": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "Спросите организаторов, есть ли отдельный зачёт e-bike для выбранной дистанции и какие требования действуют для батареи. Трек гонки не гарантирует свободного доступа в другие дни.",
+      "sources": [
+        "tambor-giro-program",
+        "tambor-giro-rules"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "ride-del-caribe-2027-ebike": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "Организатор объявил любительскую категорию e-bike. Перед регистрацией сверьте её условия, правила старта и наличие пунктов поддержки.",
+      "sources": [
+        "caribe-ride-del-caribe-2027",
+        "caribe-ride-2026-results-reports"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "arenal-epic-short-40-archive": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "Архив заезда. Сведения о категории e-bike относятся к прежнему выпуску. Новый старт и возможность самостоятельного проезда требуют проверки.",
+      "sources": [
+        "arenal-epic-archive-short",
+        "arenal-epic-2026-owner"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "arenal-epic-mid-90-archive": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "Архив заезда. Сведения о категории e-bike относятся к прежнему выпуску. Новый старт и возможность самостоятельного проезда требуют проверки.",
+      "sources": [
+        "arenal-epic-archive-mid",
+        "arenal-epic-2026-owner"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "vuelta-arenal-107": {
+    "bikeAccess": {
+      "kind": "event",
+      "notes": "В перечне организатора есть e-bike. Проверьте условия участия, зарядку и доступ к закрытым вне заезда участкам по регламенту события.",
+      "sources": [
+        "vuelta-arenal-event",
+        "vuelta-arenal-map",
+        "vuelta-arenal-faq"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nicoya-playa-sol-7": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Для прибрежных этапов Go Bike уточните электровелосипед по росту, перевозку и зарядку в каждой гостинице.",
+      "sources": [
+        "gobike-playa-sol",
+        "gobike-emtb-support"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nicoya-gravel-9-supported": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 5 · Носара — Остиональ — хребты · 69 км и +2 632 м. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "nicoya-gravel-mya-dry"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "turrialba-full-ebike-7": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "В программе три велодня с гидом. Сверьте модель e-MTB, размер, техническую поддержку и размещение в лодже.",
+      "sources": [
+        "ebiking-turrialba-full",
+        "ebiking-turrialba-full-pdf"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "coast-to-coast-ebike-6": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "У оператора четыре велоэтапа и трансферы. Согласуйте запас батареи на длинных участках и перевозку багажа.",
+      "sources": [
+        "ebiking-crossing-6-pdf",
+        "ebiking-turrialba-home"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "guanacaste-north-volcanoes-ebike-6": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Go Bike предоставляет электровелосипед по запросу. Зарезервируйте раму заранее и сверьте, какой транспорт идёт с группой.",
+      "sources": [
+        "gobike-volcanes-four-stage",
+        "gobike-emtb-support"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "monteverde-arenal-emtb-roof-3": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 1 · Монтеверде · 3,5 часа на e‑MTB по дорогам облачного леса. У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия. День 2 · Монтеверде — Рио-Чикито — Тронадора · 49,7 км на e‑bike. Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "montetours-ebike-cloud",
+        "ebike-tronadora-field"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "samara-carrillo-ebike-camp-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Самара — Каррильо · 8,3 км на e-bike к пляжу. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "ebike-samara-explorers-rent"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "samara-tamarindo-fukawee-ebike-94": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 1 · Самара — Каррильо · 8,3 км на e-bike к пляжу. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам. День 1 · Гионес — Самара · 24 км на e-bike с машиной поддержки. Оператор предлагает e-bike с сопровождением. Перед оплатой получите итоговый расчёт, включая велосипед и обратную машину.",
+      "sources": [
+        "ebike-samara-explorers-rent",
+        "ebike-fukawee-guiones-samara-24"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "garza-guiones-rooftent-ebike-2": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "День 2 · Носара · e-MTB на полдня по лесу и холмам. Nosara MTB предлагает поездку на электровелосипеде с гидом и шлемом. До бронирования проверьте минимальный возраст и размер.",
+      "sources": [
+        "nosara-mtb-electric-guided"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "sixaola-bocas-colon-bastimentos-family-5": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Колон → Панч → Блафф · береговая поездка на e-bike. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам. День 2 · Колон → Бока-дель-Драго · 35 км на e-bike или гравеле. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "bocas-isla-colon-bicycle-guide",
+        "bocas-estrella-local-guide"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "cahuita-rooftent-ebike-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 1 · Кауита · 12,5 км на e-bike между Плайя-Негра и Пуэрто-Варгас. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "caribe-bicycle-ict-corridors"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "paso-canoas-boquete-ebike-no-car-4": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Бокете · 26 км на e-bike с местным гидом и остановкой на кофе. Soul Planet Cycles предлагает e-bike с местным гидом. Дату, тип велосипеда, размер и точную протяжённость согласуйте при записи. День 2 · Бокете — Пало-Альто · 8 км на e-bike по дороге вдоль долины. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pa-boquete-soul-e-bike",
+        "pa-boquete-library-park-map"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "tres-equis-pacuare-ebike-3": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "День 3 · Турриальба · e-MTB с местным гидом на полдня или день. Велосипед Turbo Levo входит в описание поездок с гидом. Уточните размер рамы, степень помощи и оставшийся пробег перед выездом.",
+      "sources": [
+        "ebiking-turrialba-day-tour"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "los-santos-coffee-ebike-5": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "Электровелосипед для трёх этапов в кофейных горах подбирают по запросу. Подтвердите его стоимость для вашей даты.",
+      "sources": [
+        "ebike-gobike-los-santos",
+        "gobike-emtb-support"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "nosara-lagarta-ebike-five-rides-7": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "В программе с гидом есть обычные велосипеды и e-bike. Проверьте наличие подходящей модели на все пять дней катания.",
+      "sources": [
+        "ebike-nosara-bike-tour-schedule"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "guanacaste-arenal-tortuguero-supported-ebike-10": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "В сопровождаемом туре предусмотрен прокатный e-bike от партнёра. Проверьте стоимость, размер и порядок замены батарей.",
+      "sources": [
+        "ebike-lizard-pacific-tortuguero"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "sarapiqui-venecia-ebike-float-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 1 · Сан-Мигель — Венесия — Агуас-Саркас · 23,9 км на e-bike. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "ebike-north-ict-corridor"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "buen-camino-san-mateo-weekend-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 1 · Сан-Матео · 18 трасс велопарка Buen Camino. У владельца опубликован билет для MTB. Перед поездкой получите разрешение на свой электровелосипед и узнайте, по каким линиям можно ехать.",
+      "sources": [
+        "buen-camino-owner-ride"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "sardinal-sukka-ebike-weekend-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Сардиналь · 38,9 км на e-bike из Санта-Риты. Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки. День 2 · Плайяс-дель-Коко · короткий e-bike выезд по посёлку и холмам. Оператор организует поездки на электровелосипедах в холмах Коко. Подберите трассу, ростовку и время выезда с гидом.",
+      "sources": [
+        "sardinal-santarita-field-track",
+        "ebike-coco-electricbike-catalog"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "curubande-roof-wheels-canyon-3": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Гуачипелин · велобаза и синглтреки на склонах Ринкона. В описании асьенды встречается электровелосипед, но текущая карточка проката не гарантирует его наличие и доступ на все синглтреки.",
+      "sources": [
+        "guachipelin-mtb-current",
+        "guachipelin-emtb-option"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-grecia-miramar-monteverde-roof-5": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "День 4 · Монтеверде · 3,5 часа на e‑MTB по дорогам облачного леса. У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-cloud"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-sarapiqui-arrecife-ebike-5": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 3 · Пуэрто-Вьехо — Плайя-Негра · короткая поездка к чёрному песку. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pv-bike-electric"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-garza-roof-guiones-3": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "День 2 · Носара · e-MTB на полдня по лесу и холмам. Nosara MTB предлагает поездку на электровелосипеде с гидом и шлемом. До бронирования проверьте минимальный возраст и размер.",
+      "sources": [
+        "nosara-mtb-electric-guided"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-vientos-emtb-2": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "День 1 · Санта-Ана · два подъёма к ветрякам на e‑MTB. Личная запись на e-bike за 2017 год. Некоторые проезды могли измениться. До выезда проверьте подъезд и частные ворота.",
+      "sources": [
+        "salitral-corralar-bike-report"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-fortuna-sonafluca-bike-3": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Ла-Фортуна — Сонафлука · семейный веломаршрут на 22 км. У Bike Arenal есть электрические модели в прокате. Подтвердите их доступность именно для этого тура и можно ли взять свой велосипед.",
+      "sources": [
+        "ebike-bikearenal-sonafluca-ride",
+        "ebike-fortuna-bikearenal-electric-rental"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "las-mercedes-dota-roof-ebike-2": {
+    "bikeAccess": {
+      "kind": "rider",
+      "notes": "День 2 · Дота — Эль-Седраль — Бахо-Рейес — Сан-Маркос · 39 км на e‑MTB. Велосипедист опубликовал этот трек как поездку на электровелосипеде. Это опыт автора. Сверьте актуальный проезд, покрытие и частные участки.",
+      "sources": [
+        "dota-cedral-ebike-field"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "coyote-camp-surf-estuary-3": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Койоте · 8 км на MTB или e-bike до Пунта-Койоте. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам. День 2 · Нандайуре · 27,3 км gravel и e-bike между Сан-Мигелем и Койоте. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "coyote-short-bike-osm",
+        "coyote-long-bike-osm"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "guarco-roof-emtb-trout-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Эль-Гуарко · 59 км на MTB через Ла-Пьедру и Ла-Лучиту. У автора есть проезд на обычном MTB. Доступ на электровелосипеде и возможность проехать через частные ворота нужно проверить.",
+      "sources": [
+        "guarco-piedra-mtb-5912"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "pavones-zancudo-rooftent-kayak-3": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Павонес — Пунта-Банко · 16 км вдоль берега на велосипеде. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "pavones-local-rental-bikes"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "lindora-aquarius-monteverde-emtb-3": {
+    "bikeAccess": {
+      "kind": "tour",
+      "notes": "День 2 · Монтеверде · e‑MTB к водопадам Эль-Тигре и поход. У оператора есть поездка с гидом на e-bike. Выберите размер, подтвердите точку встречи и обратный трансфер. У самостоятельного доступа другие условия.",
+      "sources": [
+        "montetours-ebike-tigre"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "golfo-dulce-ferry-ebike-kayak-2": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 1 · Пуэрто-Хименес — Плайя-Пресьоса · 10,8 км на e-bike. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "rural-osa-jimenez-current-transport"
+      ],
+      "checked": "2026-12-12"
+    }
+  },
+  "arenal-roof-ebike-own-paddle-3": {
+    "bikeAccess": {
+      "kind": "check",
+      "notes": "День 2 · Тиларан — Тронадора · 16,9 км на e-bike к берегу Ареналя. Источник описывает веломаршрут или отдельную услугу. Перед поездкой уточните условия для электровелосипеда и доступ к частным участкам.",
+      "sources": [
+        "north-tilaran-road-e-bike-map"
+      ],
+      "checked": "2026-12-12"
+    }
+  }
+}

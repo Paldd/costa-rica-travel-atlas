@@ -321,23 +321,154 @@
           "bikecraft-pinilla",
           "ebike-pinilla-bikecraft-guided"
         ]
+      },
+      {
+        "title": "Пропуск, прокат и гид",
+        "text": "Парк указывает вход по 4 000 колонов с человека и часы 09:00–17:00 ежедневно. Заполните форму для въезда. Магазин работает с 08:00. Прокат, сопровождение на два часа и трансфер запросите отдельно. Подтвердите общую стоимость и подходящий размер велосипеда.",
+        "sources": [
+          "pinilla-bikecraft-entry",
+          "bikecraft-shop",
+          "ebike-pinilla-bikecraft-guided"
+        ]
+      },
+      {
+        "title": "С детьми и начинающими",
+        "text": "Начните с тенистого и почти плоского Las Melinas. На Pump Track отработайте повороты. В сухой сезон от мастерской по Flapjack можно выйти к Vistamar. Jade’s Trail соединяет базу с северной частью парка.",
+        "sources": [
+          "bikecraft-hp-las-melinas",
+          "bikecraft-hp-pump-track",
+          "bikecraft-hp-flapjack",
+          "bikecraft-hp-jades-trail"
+        ]
+      },
+      {
+        "title": "Вид на океан и наблюдение за птицами",
+        "text": "Vistamar выводит из леса на высоту над океаном, Surfside идёт у точки сёрфинга Little Hawaii. Для наблюдения за птицами выбирайте La Laguna, обычно с января по апрель. В El Perdido в сезон дождей разливается ручей. При закрытии участка измените план.",
+        "sources": [
+          "bikecraft-hp-vistamar",
+          "bikecraft-hp-surfside",
+          "bikecraft-hp-la-laguna",
+          "bikecraft-hp-el-perdido"
+        ]
+      },
+      {
+        "title": "Тренировка на два часа",
+        "text": "Для петли оператор предлагает подниматься по Cabalgata и возвращаться по Gúiri Gúiri. В сухом лесу есть корни, камни и наклонные повороты. На Arboleda описание частично повторяется, проверяйте именно карту Arboleda. На Slingshot встречаются ревуны. Portrero связывает север и юг через пастбища.",
+        "sources": [
+          "bikecraft-hp-cabalgata-trail",
+          "bikecraft-hp-guiri-guiri",
+          "bikecraft-hp-arboleda-trail",
+          "bikecraft-hp-slingshot",
+          "bikecraft-hp-portrero-trail"
+        ]
+      },
+      {
+        "title": "Где оператор отдельно упоминает e-bike",
+        "text": "El Águila петляет на подъёмах. На Arrugados едут с электропомощью только в сухой сезон. Heartwood рассчитан на уверенных райдеров. Для El Cedro у e-bike указаны оба направления, для XC только спуск. Карта на странице El Cedro совпадает с Cabalgata. До уточнения берите схему на базе.",
+        "sources": [
+          "bikecraft-hp-el-agula",
+          "bikecraft-hp-arrugados",
+          "bikecraft-hp-heartwood-trail",
+          "bikecraft-hp-elcedro"
+        ]
+      },
+      {
+        "title": "Короткие связки между секторами",
+        "text": "Bobito чередует лес и короткие подъёмы. Cornizuelo выводит в сторону карьера. Quiebra Patas соединяет центральную зону с севером. Проверяйте направления движения у развилок.",
+        "sources": [
+          "bikecraft-hp-bobito-trail",
+          "bikecraft-hp-cornizuelo",
+          "bikecraft-hp-quiebra-patas"
+        ]
+      },
+      {
+        "title": "Для тех, кто уверенно ездит вниз",
+        "text": "На Antena и Fast Track встречаются колеи и крутые повороты, на Golden Boy стартуют у резервуара. Jaguarundi сочетает сыпучий грунт с поперечным уклоном. На Vakas один из самых крутых участков сети. У Pun Ayayai и Uyuyui чередуются быстрые отрезки и повороты.",
+        "sources": [
+          "bikecraft-hp-antena-trail",
+          "bikecraft-hp-fast-track",
+          "bikecraft-hp-golden-boy",
+          "bikecraft-hp-jaguarundi",
+          "bikecraft-hp-vacas-trail",
+          "bikecraft-hp-pun-ayayai",
+          "bikecraft-hp-uyuyui-trail"
+        ]
+      },
+      {
+        "title": "Поездки на 18–20 км",
+        "text": "В зелёный сезон спросите о Green and Serene. Для сухого периода рассмотрите Afternoon Delight или более техническую Pink Moon. У последних двух есть риск закрытия участка El Perdido. Ориентируйтесь на актуальную схему открытых линий в день заезда.",
+        "sources": [
+          "pinilla-mtbproject-gallery",
+          "pinilla-bikecraft-entry",
+          "pinilla-green-and-serene-map",
+          "pinilla-afternoon-delight-map",
+          "pinilla-pink-moon-map"
+        ]
       }
     ],
     "contacts": [
       {
-        "name": "BikeCraft Costa Rica",
+        "name": "BikeCraft · прокат и мастерская",
         "source": "bikecraft-shop",
-        "note": "База у теннисных кортов, прокат e-MTB и сопровождение."
+        "note": "Назовите рост, уровень, дату и нужный тип велосипеда. Уточните состояние троп и допуск личного e-MTB.",
+        "phone": "+506 8918 6534",
+        "email": "info@bikecraftcr.com"
+      },
+      {
+        "name": "Регистрация на территории",
+        "source": "pinilla-bikecraft-entry",
+        "note": "Заполните заявку на нужное число велосипедистов и запросите подтверждение въезда."
+      },
+      {
+        "name": "Поездка с гидом",
+        "source": "ebike-pinilla-bikecraft-guided",
+        "note": "Спросите о двухчасовом сопровождении и трансфере из Тамариндо, Авельянас или Плая-Гранде."
+      },
+      {
+        "name": "BikeCraft · Instagram",
+        "source": "pinilla-bikecraft-instagram",
+        "note": "Свежие фотографии и новости парка."
+      },
+      {
+        "name": "BikeCraft · Facebook",
+        "source": "pinilla-bikecraft-facebook",
+        "note": "Объявления о работе базы."
       }
     ],
     "nearby": [
+      "pinilla-las-melinas",
+      "pinilla-el-aguila",
+      "pinilla-arrugados",
+      "pinilla-heartwood-trail",
+      "pinilla-guiri-guiri-trail",
+      "pinilla-calbalgata-trail",
+      "pinilla-afternoon-delight",
+      "pinilla-green-and-serene",
+      "pinilla-pink-moon",
+      "pinilla-hacienda-enduro-route",
+      "pinilla-la-laguna-trail",
+      "pinilla-vistamar-trail",
+      "pinilla-portrero-trail",
+      "pinilla-slingshot",
+      "pinilla-arboleda-trail",
+      "pinilla-fast-track",
+      "pinilla-jaguarundi",
+      "pinilla-vakas",
+      "pinilla-perdido-trail",
       "hacienda-pinilla-avellanas-club",
       "catalinas-bike",
       "catalinas-mtb-25",
       "vuelta-arenal-107"
     ],
     "galleries": [
+      "pinilla-mtbproject-gallery",
+      "pinilla-bikecraft-network",
+      "pinilla-bikecraft-visitors",
       "ebike-pinilla-bikecraft-guided"
+    ],
+    "videos": [
+      "pinilla-mtb-local-film",
+      "pinilla-shop-video"
     ]
   },
   "catalinas-bike": {
@@ -365,10 +496,19 @@
       },
       {
         "title": "Выходные на побережье",
-        "text": "Утром выделите время на MTB, после спуска можно добавить SUP или кофе у Плайя-Данта. В засушливый период тропы открыты солнцу, дождь меняет сцепление. Возьмите запас воды, уточните допуск e-MTB.",
+        "text": "Утром выделите время на обычный MTB, после спуска можно добавить SUP или кофе у Плайя-Данта. В сухой сезон тропы открыты солнцу, дождь меняет сцепление. Возьмите запас воды.",
         "sources": [
           "catalinas-ride",
           "catalinas-water"
+        ]
+      },
+      {
+        "title": "Что разрешает Danta Pass",
+        "text": "За пропуском обратитесь в Pura Vida Ride. В сети Las Catalinas его нужно иметь при себе на видном месте. Детей младше 12 лет сопровождает взрослый с действительным пропуском. Пункт F запрещает MTB с электрической поддержкой. Если планируете выезд за пределы сети, запросите у гида отдельную схему.",
+        "sources": [
+          "catalinas-danta-pass-trail-rules",
+          "catalinas-bike-shop-electric",
+          "catalinas-trailforks-region-check"
         ]
       }
     ],
@@ -418,13 +558,11 @@
         ]
       },
       {
-        "title": "Длинная петля с гидом на e-MTB",
-        "text": "Pura Vida Ride публикует Single Track Long Loop с электрическим MTB. Для формата с гидом указан ориентир 2,5 часа. Длина до 25 км относится к опубликованному длинному кругу сети. Попросите актуальную карту, открытые тропы, защиту и подходящий размер велосипеда.",
+        "title": "Сколько времени оставить",
+        "text": "В опубликованном прайсе проката на длинную петлю с гидом отведено около 2,5 часа. Сверьте набор высоты, сегодняшнюю длину, запас воды и возможность сократить круг до старта.",
         "sources": [
-          "catalinas-emtb-rent",
           "catalinas-pvr-tour-legacy",
-          "catalinas-ride",
-          "catalinas-forum-flow"
+          "catalinas-ride"
         ]
       },
       {
@@ -432,6 +570,15 @@
         "text": "Команда Pura Vida Ride описывает регулярные велопрогулки по сети Лас-Каталинас и прокат у Плайя-Данта для гребли в хорошую погоду. В ленте есть фотографии. Для своего велосипеда или спуска с воды уточните текущие местные правила.",
         "sources": [
           "catalinas-pvr-public-2026"
+        ]
+      },
+      {
+        "title": "Что разрешает Danta Pass",
+        "text": "За пропуском обратитесь в Pura Vida Ride. В сети Las Catalinas его нужно иметь при себе на видном месте. Детей младше 12 лет сопровождает взрослый с действительным пропуском. Пункт F запрещает MTB с электрической поддержкой. Если планируете выезд за пределы сети, запросите у гида отдельную схему.",
+        "sources": [
+          "catalinas-danta-pass-trail-rules",
+          "catalinas-bike-shop-electric",
+          "catalinas-trailforks-region-check"
         ]
       }
     ],

@@ -6,6 +6,11 @@
         "role": "Историческая мастерская",
         "note": "Пин фабрики. Место сбора и вход для экскурсии уточните по телефону.",
         "activity": "history"
+      },
+      {
+        "point": "sarchi-eloy-public-street",
+        "role": "Уличный подход",
+        "note": "Отсюда идите к входу мастерской. Место стоянки на улице уточните на месте."
       }
     ],
     "connectStops": false,
@@ -46,6 +51,8 @@
       }
     ],
     "nearby": [
+      "lindora-sarchi-bus-kientzler-2",
+      "sarchi-dreamcatcher-bus",
       "sarchi-carreta-central-park",
       "sarchi-square-factory-walk",
       "sarchi-else-kientzler-garden"

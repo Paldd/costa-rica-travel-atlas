@@ -616,3 +616,11 @@ footer > div { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); f
 .outing-preview { display: grid; gap: 3px; padding: 9px 12px; border-left: 3px solid var(--forest); background: #edf2e8; border-radius: 0 8px 8px 0; font-size: .9rem; }
 .outing-preview a { text-underline-offset: 2px; }
 .outing-preview small { color: var(--muted); }
+
+.bike-filter { max-width: 345px; margin: 10px 0; }
+.bike-access { margin: 18px 0; border-left: 4px solid var(--forest); border-radius: 8px; padding: 16px 20px; line-height: 1.55; background: #eff6ea; color: var(--deep); }
+.bike-access h2 { margin: 0; font-size: 1.2rem; }
+.bike-access p { margin: 6px 0; }
+.bike-access small { display: block; margin-top: 8px; }
+.bike-access.restricted { border-color: #b84a1e; background: #fff0df; color: #63351a; }
+.outing-filters .outing-bike { grid-column: span 2; }

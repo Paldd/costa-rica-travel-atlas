@@ -611,6 +611,11 @@
         "point": "angelina-mtb-parking",
         "role": "Ла-Анхелина · въезд, парковка и старт",
         "note": "Следуйте разметке синего маршрута и уточняйте у администратора, какие участки открыты."
+      },
+      {
+        "point": "angelina-road-limit",
+        "role": "Конец расчёта по дорогам",
+        "note": "Около 276 м до парковки по прямой. Сверьтесь с Waze и указателями парка. У этой расчётной точки парковка не подтверждена."
       }
     ],
     "sections": [
@@ -641,6 +646,8 @@
       }
     ],
     "nearby": [
+      "lindora-angelina-retos-prusia-2",
+      "la-angelina-roja-11-mtb",
       "la-angelina-emtb-weekend"
     ],
     "connectStops": false,

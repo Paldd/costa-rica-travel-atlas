@@ -115,6 +115,17 @@ export function followingDay(date) {
   return day.toISOString().slice(0, 10);
 }
 
+export const bikeAccessLabels = {
+  park: "Парк разрешает e-bike",
+  tour: "Тур на e-bike",
+  rider: "Трек велосипедиста на e-bike",
+  check: "Допуск нужно уточнить",
+  event: "Правила велозаезда",
+  service: "Прокат, отель или магазин",
+  restricted: "На тропах запрещены e-bike",
+};
+export const rideLabels = Object.fromEntries(["park", "tour", "rider", "check"].map(id => [id, bikeAccessLabels[id]]));
+
 export function outingCriteria(params) {
   const activity = option(params, "outing", dayActivities);
   const limit = limitValue(params, "outingMax");
@@ -125,6 +136,7 @@ export function outingCriteria(params) {
   return {
     active: Boolean(activity || minutes || from !== null || to !== null),
     activity, minutes, from, to, date,
+    bikeMode: ["ebike", "emtb"].includes(activity) ? option(params, "outingBike", rideLabels) : "",
     audience: params.get("audience"), scheduledOnly: Boolean(date && params.get("scheduled") === "1"),
   };
 }
@@ -135,6 +147,7 @@ export function matchingOutings(camp, byId, criteria) {
   return camp.outings.filter(link => {
     const place = byId.get(link.id);
     if (!place || place.dossier?.accessNotice || link.minutes > (criteria.minutes || 60)) return false;
+    if (place.bikeAccess?.kind === "service" || (criteria.bikeMode && place.bikeAccess?.kind !== criteria.bikeMode)) return false;
     if (criteria.activity === "emtb") {
       if (!place.activities.includes("mtb") || !place.activities.includes("ebike")) return false;
     } else if (criteria.activity && !place.activities.includes(criteria.activity)) return false;
@@ -165,6 +178,7 @@ export function weekendCriteria(params) {
     sleep, roofProof, fire, privacy, access, amenities, price, guests,
     outing,
     strictCamp: Boolean(outing.active || sleep || fire || privacy || access || amenities.length || price !== null || guests !== null),
+    bikeAccess: option(params, "bikeAccess", bikeAccessLabels),
     origin: option(params, "origin", departurePoints) || "lindora",
     driveMax: [60, 120, 180].includes(driveMax) ? driveMax : null,
     kmMin: limitValue(params, "kmMin"),
@@ -239,6 +253,7 @@ export function scheduleLabel(record, date, now = new Date()) {
 }
 
 export function matchesWeekend(record, criteria) {
+  if (criteria.bikeAccess && record.bikeAccess?.kind !== criteria.bikeAccess) return false;
   const { origin, driveMax, strictCamp, kmMin, kmMax, date } = criteria;
   const minutes = record.drive?.[origin]?.minutes;
   if (driveMax !== null && (!Number.isFinite(minutes) || minutes > driveMax)) return false;

@@ -4,6 +4,12 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Электровелосипеды и семейные выходные
+
+[Где парк разрешает e-bike](https://paldd.github.io/costa-rica-travel-atlas/#catalog?activity=ebike&bikeAccess=park) · [19 маршрутов Пинильи с внешними треками](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Pinilla&activity=mtb&detail=track) · [Видео в библиотеке публикаций](https://paldd.github.io/costa-rica-travel-atlas/#sources?posts=1&format=video)
+
+На два дня из Линдоры подойдут [La Angelina, ночёвка с машиной у Ирасу и лес Прусии](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-angelina-retos-prusia-2) или [Сарчи с детьми, автобус с кострищем и ботанический сад](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-sarchi-bus-kientzler-2).
+
 ## Поездки по дням и афиша
 
 [Маршруты с палаткой на крыше и линией на карте](https://paldd.github.io/costa-rica-travel-atlas/#catalog?kind=trip&sleep=roof&detail=line) можно отбирать по длительности, группе и транспорту. Для трёх дней из Линдоры сравните [Курубанде и сплав на Рио-Колорадо](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-curubande-roof-colorado-3) с [Гарсой, сёрфом и e-MTB в Гионес](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-garza-roof-guiones-3). В обоих случаях расчёт автомобильного пути заканчивается у дорожного ориентира перед частным участком. Въезд и правила огня подтвердите у хозяев.

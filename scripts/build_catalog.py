@@ -89,8 +89,13 @@ def read_outing_details(sources, points, record_ids):
         for key, entry in json.loads(path.read_text(encoding="utf-8")).items():
             if key not in record_ids or details.get(key, {}).keys() & entry.keys():
                 raise ValueError(f"Unknown record or duplicate outing details for {key}")
-            if not entry or entry.keys() - {"campsite", "drive", "schedule"}:
+            if not entry or entry.keys() - {"campsite", "drive", "schedule", "bikeAccess"}:
                 raise ValueError(f"Unknown outing detail field for {key}")
+            if "bikeAccess" in entry:
+                bike = entry["bikeAccess"]
+                if (bike.get("kind") not in {"park", "tour", "rider", "check", "restricted", "service", "event"}
+                        or not bike.get("notes", "").strip() or not evidence(bike, bike["sources"])):
+                    raise ValueError(f"Invalid e-bike access evidence for {key}")
             if campsite := entry.get("campsite"):
                 pitches = campsite["pitches"]
                 if not pitches or len({pitch["name"] for pitch in pitches}) != len(pitches):
@@ -182,7 +187,7 @@ def apify_key(url):
     return None
 
 
-def attach_post_index(social, records, sources):
+def attach_post_index(social, records, sources, formats):
     profiles = {p["url"]: p for p in social["profiles"]}
     source_keys = {key: source_id for source_id, source in sources.items()
                    if (key := apify_key(source["url"]))}
@@ -212,6 +217,7 @@ def attach_post_index(social, records, sources):
             raise ValueError(f"Invalid credits for {row['url']}")
         item = {"url": row["url"], "published": row["published"], "hasText": row["text"] == "1",
                 "profiles": feeds, "topics": topics, "places": sorted(cards.get(key, []))}
+        item["format"] = formats.get(key, "post")
         if row["profile"] == "-":
             item["coauthorOnly"] = True
         if key in source_keys:
@@ -224,6 +230,8 @@ def attach_post_index(social, records, sources):
                 raise ValueError(f"Post does not match the sampled profile: {url}")
             grouped.setdefault(url, []).append(item)
         index.append(item)
+    if formats.keys() - seen:
+        raise ValueError("Media entry missing from post index")
     for url, profile in profiles.items():
         sample = profile.get("apify")
         if not sample or sample["status"] != "sample":
@@ -480,7 +488,7 @@ def report_sources(record, sources_by_id):
 
 
 def video_source(source):
-    if source["kind"] == "video":
+    if source["kind"] == "video" or source.get("postFormat") == "video":
         return True
     url = urlsplit(source["url"])
     host = (url.hostname or "").removeprefix("www.").removeprefix("m.")
@@ -535,7 +543,7 @@ def reusable_media(record, sources, gallery_ids):
     ]
     additions = {
         "galleries": (ref for ref in references if ref in gallery_ids or sources[ref]["kind"] == "gallery"),
-        "videos": (ref for ref in references if video_source(sources[ref])),
+        "videos": (ref for ref in [*references, *dossier.get("galleries", [])] if video_source(sources[ref])),
     }
     for field, ids in additions.items():
         existing = dossier.get(field, [])
@@ -611,6 +619,7 @@ def attach_camp_outings(records, sources):
         camp, activity = (ids.get(item) for item in key)
         if (key in seen or not camp or not camp.get("campsite") or not activity
                 or activity["kind"] not in {"place", "trail"} or activity["days"] > 1
+                or activity.get("bikeAccess", {}).get("kind") == "service"
                 or activity.get("campsite") or key[0] == key[1]):
             raise ValueError(f"Invalid camp and day activity: {key}")
         seen.add(key)
@@ -637,6 +646,15 @@ def attach_camp_outings(records, sources):
 def main():
     sources = list(read_sources())
     sources_by_id = {source["id"]: source for source in sources}
+    formats = {}
+    for row in read_table(DATA / "apify-formats.tsv", ("url", "format")):
+        key = apify_key(row["url"])
+        if not key or key in formats or row["format"] not in {"video", "photo", "carousel"}:
+            raise ValueError(f"Invalid post media entry: {row['url']}")
+        formats[key] = row["format"]
+    for source in sources:
+        if media := formats.get(apify_key(source["url"])):
+            source["postFormat"] = media
     if len(sources_by_id) != len(sources):
         raise ValueError("Duplicate source ID")
     map_refs = json.loads((DATA / "route-map-sources.json").read_text(encoding="utf-8"))
@@ -757,6 +775,14 @@ def main():
         record["checked"] = checked_by_record.get(key, metadata["checked"])
         record["posts"] = social_matches.get(key, [])
         record.update(outing_details.get(key, {}))
+        if (bike := record.get("bikeAccess", {})).get("kind") == "restricted":
+            if "stage" in bike:
+                stages = {stage["day"]: stage for stage in record.get("stages", [])}
+                stage = stages.get(bike["stage"])
+                if not stage or not set(bike["sources"]).intersection(stage.get("sources", [])):
+                    raise ValueError(f"Missing stage-specific e-bike restriction: {key}")
+            elif "ebike" in record["activities"]:
+                raise ValueError(f"Restricted trail offered for e-bikes: {key}")
         if dossier := dossiers.get(key):
             if "nearby" in dossier:
                 dossier["nearby"] = [aliases.get(link, link) for link in dossier["nearby"]]
@@ -795,7 +821,7 @@ def main():
                 raise ValueError(f"Daily route segments out of order in {record['id']}")
     attach_camp_outings(records, sources_by_id)
     attach_stop_media(records, dossiers)
-    attach_post_index(social, records, sources_by_id)
+    attach_post_index(social, records, sources_by_id, formats)
     out = ROOT / "public" / "atlas.json"
     out.write_text(json.dumps({
         "checked": metadata["checked"], "records": records, "recordAliases": aliases,

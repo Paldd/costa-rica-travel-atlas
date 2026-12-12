@@ -1299,7 +1299,7 @@
       {
         "point": "pura-vida-ride",
         "role": "Pura Vida Ride · прокат, регистрация и начало",
-        "note": "Запросите электровелосипед, настройку подвески и открытый короткий контур."
+        "note": "Оформите пропуск и подберите обычный горный велосипед без электромотора."
       },
       {
         "point": "el-mangroove-panama-area",
@@ -1323,6 +1323,15 @@
           "catalinas-ride",
           "mangroove-azul-experience"
         ]
+      },
+      {
+        "title": "Что разрешает Danta Pass",
+        "text": "За пропуском обратитесь в Pura Vida Ride. В сети Las Catalinas его нужно иметь при себе на видном месте. Детей младше 12 лет сопровождает взрослый с действительным пропуском. Пункт F запрещает MTB с электрической поддержкой. Если планируете выезд за пределы сети, запросите у гида отдельную схему.",
+        "sources": [
+          "catalinas-danta-pass-trail-rules",
+          "catalinas-bike-shop-electric",
+          "catalinas-trailforks-region-check"
+        ]
       }
     ],
     "contacts": [
@@ -1336,7 +1345,7 @@
       {
         "name": "Pura Vida Ride · e-MTB, проводник и кафе",
         "source": "catalinas-contact",
-        "note": "Запросите короткую тропу, модель e-MTB, ограничения по росту и наличие гида."
+        "note": "Спросите про Danta Pass, прокат обычного MTB и гида."
       },
       {
         "name": "El Mangroove · Azul Ocean Adventures",

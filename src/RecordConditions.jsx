@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import {
-  checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
+  bikeAccessLabels, checkedOn, departurePoints, driveDuration, pitchAccess, pitchAmenities, pitchFire,
   pitchPrice, pitchPrivacy, pitchSleepLabel, pitchWhatsApp, scheduleLabel,
 } from "./weekend.js";
 
@@ -14,10 +14,11 @@ function SourceLinks({ ids, sources }) {
 export function RoutePlanningNotes({ record, origin, date, pitch }) {
   const drive = record.drive?.[origin];
   const schedule = scheduleLabel(record, date);
-  if (!drive && !schedule && !pitch) return null;
+  if (!drive && !schedule && !pitch && !record.bikeAccess) return null;
   return <ul className="card-planning-notes">
     {drive && <li>≈ {driveDuration(drive.minutes)} · {departurePoints[origin]}</li>}
     {schedule && <li>{schedule}</li>}
+    {record.bikeAccess && <li><strong>{bikeAccessLabels[record.bikeAccess.kind]}</strong></li>}
     {pitch && <li>
       <strong>{pitch.name}</strong>
       {pitch.minGuests && <> · от {pitch.minGuests} чел.</>}
