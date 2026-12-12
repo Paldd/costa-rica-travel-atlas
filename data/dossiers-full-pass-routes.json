@@ -256,7 +256,10 @@
     "photos": [
       "museum-bellavista-commons"
     ],
-    "connectStops": false
+    "connectStops": false,
+    "nearby": [
+      "san-jose-chepe-escalante-walk"
+    ]
   },
   "nosara-raiz-bodhi-cafe": {
     "stops": [
@@ -284,6 +287,14 @@
           "nosara-raiz-reservations",
           "nosara-raiz-guest"
         ]
+      },
+      {
+        "title": "Декабрьская выставка в Juice Bar",
+        "text": "На открытии 6 декабря представили акриловые работы Натана Миллера о дикой природе. По анонсу, их можно посмотреть в Juice Bar до конца декабря 2026 года. Вечер с музыкой уже прошёл.",
+        "sources": [
+          "ig-bodhi-nosara-223-dec12b",
+          "nosara-raiz-owner"
+        ]
       }
     ],
     "contacts": [
@@ -296,10 +307,16 @@
       }
     ],
     "nearby": [
+      "lindora-garza-roof-guiones-3",
+      "nosara-raiz-year-end-2026",
+      "nosara-raiz-christmas-2026",
+      "nosara-bodhi-studio-yoga",
+      "guiones-gilded-iguana-surf-family",
       "nosara-mtb-family-trails-6",
       "nosara-emtb-hills-halfday"
     ],
     "galleries": [
+      "ig-bodhi-nosara-223-dec12b",
       "nosara-raiz-owner",
       "nosara-raiz-guest"
     ],

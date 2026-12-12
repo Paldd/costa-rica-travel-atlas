@@ -227,6 +227,7 @@ for (const [id, days] of [
   ["lindora-caprina-alsacia-roof-2", 2], ["lindora-pura-calma-pozo-verde-2", 2],
   ["lindora-manantiales-tinamu-roof-3", 3], ["lindora-posada-savegre-ocean-3", 3],
   ["lindora-sarapiqui-arrecife-ebike-5", 5],
+  ["lindora-curubande-roof-colorado-3", 3], ["lindora-garza-roof-guiones-3", 3],
 ]) {
   const item = records.find(record => record.id === id);
   const line = atlas.lines[item.dossier.line];
@@ -239,6 +240,26 @@ for (const [id, days] of [
 assert(!find({ date: "2026-12-24" }).some(item => item.id === "sabana-villa-dos-pinos-2026"));
 assert(find({ date: "2026-12-25" }).some(item => item.id === "sabana-villa-dos-pinos-2026"));
 assert(!find({ date: "2026-12-25" }).some(item => item.id === "san-jose-museo-jade"));
+const chepe = records.find(row => row.id === "san-jose-chepe-escalante-walk");
+const fair = records.find(row => row.id === "sj-fiesta-del-rayon-dec-2026");
+const saturday = { date: "2026-12-12", scheduled: "1" };
+const sunday = { date: "2026-12-13", scheduled: "1" };
+assert(find(saturday).includes(fair) && find(sunday).includes(fair));
+assert(!find({ ...sunday, date: "2026-12-14" }).includes(fair));
+assert(find(saturday).some(row => row.id === "san-jose-madc-cenac"));
+assert(!find(sunday).some(row => row.id === "san-jose-madc-cenac"));
+assert(!find(saturday).includes(chepe) && find({ date: saturday.date }).includes(chepe));
+assert(find({ scheduled: "1" }).includes(chepe));
+assert(find({ date: "2026-99-99", scheduled: "1" }).includes(chepe));
+assert(!find({ date: "2026-12-24", scheduled: "1" }).some(row => row.id === "sabana-villa-dos-pinos-2026"));
+assert.equal(chepe.dossier.stops.length, 6);
+assert.match(scheduleLabel(fair, null, new Date("2026-12-14T05:59:59Z")), /12.12.2026 – 13.12.2026/);
+assert.match(scheduleLabel(fair, null, new Date("2026-12-14T06:00:00Z")), /завершилось/);
+assert.match(scheduleLabel(fair, "2026-12-14", new Date("2026-12-10T18:00:00Z")), /события нет/);
+const overland = find({ kind: "trip", sleep: "roof", detail: "line" });
+assert(overland.some(row => row.id === "lindora-curubande-roof-colorado-3"));
+assert(overland.some(row => row.id === "lindora-garza-roof-guiones-3"));
+assert(overland.every(row => row.stages?.length && row.dossier.line && row.sleep.includes("roof")));
 const decemberTrip = records.find(row => row.id === "camino-guapinol-villanueva-36");
 assert(find({ date: "2026-12-19" }).includes(decemberTrip));
 assert(!find({ date: "2026-12-20" }).includes(decemberTrip));

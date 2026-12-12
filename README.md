@@ -4,6 +4,12 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Поездки по дням и афиша
+
+[Маршруты с палаткой на крыше и линией на карте](https://paldd.github.io/costa-rica-travel-atlas/#catalog?kind=trip&sleep=roof&detail=line) можно отбирать по длительности, группе и транспорту. Для трёх дней из Линдоры сравните [Курубанде и сплав на Рио-Колорадо](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-curubande-roof-colorado-3) с [Гарсой, сёрфом и e-MTB в Гионес](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-garza-roof-guiones-3). В обоих случаях расчёт автомобильного пути заканчивается у дорожного ориентира перед частным участком. Въезд и правила огня подтвердите у хозяев.
+
+Для поиска по дате выберите день и включите «Только по опубликованному графику». Тогда в выдаче останутся карточки с расписанием на эту дату. Например, можно открыть [афишу Центральной долины на 13 декабря 2026 года](https://paldd.github.io/costa-rica-travel-atlas/#catalog?kind=event&region=central&date=2026-12-13&scheduled=1) и сменить дату. [Пеший маршрут через центр Сан-Хосе](https://paldd.github.io/costa-rica-travel-atlas/#place/san-jose-chepe-escalante-walk) доступен отдельно от афиши. Наличие билетов, свободных мест и временные изменения уточняйте у организаторов.
+
 ## Подобрать кемпинг
 
 В [таблице для выезда из Линдоры с автопалаткой и костром](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&campFire=allowed&driveMax=120&sort=drive&view=table) у каждой площадки указано, кто описал палатку на крыше. Для проверки формата ночёвки есть отдельная ссылка с датой. Её можно выгрузить вместе с картой, тарифами и контактами в CSV.

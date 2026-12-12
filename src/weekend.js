@@ -98,6 +98,7 @@ export function weekendCriteria(params) {
   const amenities = params.getAll("amenity").filter(value => Object.hasOwn(pitchAmenities, value));
   const price = limitValue(params, "campPriceMax");
   const driveMax = limitValue(params, "driveMax");
+  const date = calendarDay(params.get("date"));
   return {
     sleep, roofProof, fire, privacy, access, amenities, price,
     strictCamp: Boolean(sleep || fire || privacy || access || amenities.length || price !== null),
@@ -107,7 +108,8 @@ export function weekendCriteria(params) {
     kmMax: limitValue(params, "kmMax"),
     gainMin: limitValue(params, "gainMin"),
     gainMax: limitValue(params, "gainMax"),
-    date: calendarDay(params.get("date")),
+    date,
+    scheduledOnly: Boolean(date && params.get("scheduled") === "1"),
   };
 }
 
@@ -146,9 +148,21 @@ export function scheduleLabel(record, date, now = new Date()) {
   const { starts, ends } = record.schedule || {};
   if (starts && starts === ends && calendarDay(starts) && record.dossier?.accessNotice?.status !== "closed") {
     const when = checkedOn(starts);
+    if (record.kind === "event") {
+      if (ends < localCalendar.format(now)) return `Событие завершилось · ${when}`;
+      if (day && scheduleStatus(record, day) === "closed") return `На выбранную дату события нет · ${when}`;
+      return `Дата события · ${when}. Условия входа уточните у организатора`;
+    }
     if (starts < localCalendar.format(now)) return `Прошедший выезд · ${when}. Новую дату уточните у организатора`;
     if (day && scheduleStatus(record, day) === "closed") return `На выбранную дату выезд не объявлен. Старт · ${when}`;
     return `Старт · ${when} · наличие мест уточните у организатора`;
+  }
+  if (record.kind === "event" && calendarDay(starts) && calendarDay(ends)
+    && record.dossier?.accessNotice?.status !== "closed") {
+    const range = `${checkedOn(starts)} – ${checkedOn(ends)}`;
+    if (ends < localCalendar.format(now)) return `Событие завершилось · ${range}`;
+    if (!day) return `Даты проведения · ${range}. Сверьте часы по дням`;
+    if (scheduleStatus(record, day) === "closed") return `На выбранную дату события нет · ${range}`;
   }
   if (!day) return "";
   const label = `${weekdays[day.getUTCDay()]} · ${friendlyDate.format(day)}`;
@@ -168,7 +182,10 @@ export function matchesWeekend(record, criteria) {
   const gain = record.dossier?.profile?.gain;
   if (criteria.gainMin != null && (!Number.isFinite(gain) || gain < criteria.gainMin)) return false;
   if (criteria.gainMax != null && (!Number.isFinite(gain) || gain > criteria.gainMax)) return false;
-  if (date && scheduleStatus(record, date) === "closed") return false;
+  if (date) {
+    const status = scheduleStatus(record, date);
+    if (status === "closed" || (criteria.scheduledOnly && status !== "scheduled")) return false;
+  }
   return !strictCamp || matchingPitches(record, criteria).length > 0;
 }
 

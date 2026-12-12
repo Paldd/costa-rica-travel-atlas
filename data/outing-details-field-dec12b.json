@@ -1,0 +1,570 @@
+{
+  "escalante-luz-de-luna-breakfast": {
+    "drive": {
+      "lindora": {
+        "minutes": 25,
+        "point": "sjo-luz-de-luna",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 5,
+        "point": "sjo-luz-de-luna",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "san-jose-madc-cenac": {
+    "schedule": {
+      "weekdays": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": "cenac-madc-visitor",
+      "checked": "2026-12-12",
+      "notes": "Выставочные залы со вторника по субботу с 10:00 до 16:50. Праздники и монтаж выставок уточните у музея."
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 23,
+        "point": "sjo-cenac-madc",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 3,
+        "point": "sjo-cenac-madc",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "sj-las-arcadas-fusion-dec-2026": {
+    "schedule": {
+      "weekdays": [
+        6,
+        7
+      ],
+      "starts": "2026-12-12",
+      "ends": "2026-12-13",
+      "source": "ig-fusion-arcadas-dec12b",
+      "notes": "12 и 13 декабря с 10:00 до 17:00.",
+      "checked": "2026-12-12"
+    }
+  },
+  "sj-fiesta-del-rayon-dec-2026": {
+    "schedule": {
+      "weekdays": [
+        6,
+        7
+      ],
+      "starts": "2026-12-12",
+      "ends": "2026-12-13",
+      "source": "ig-rayon-cenac-dec12b",
+      "notes": "12 и 13 декабря с 12:00 до 19:00. Вход свободный.",
+      "checked": "2026-12-12"
+    }
+  },
+  "sj-casa-cuno-pitaya-dec-2026": {
+    "schedule": {
+      "weekdays": [
+        5,
+        6,
+        7
+      ],
+      "starts": "2026-12-11",
+      "ends": "2026-12-13",
+      "source": "ig-pitaya-cuno-dec12b",
+      "notes": "11 декабря с 14:00 до 20:00, 12 декабря с 10:00 до 20:00, 13 декабря с 10:00 до 19:00. Бесплатно.",
+      "checked": "2026-12-12"
+    }
+  },
+  "sj-safari-navideno-15-dec-2026": {
+    "schedule": {
+      "weekdays": [
+        2
+      ],
+      "starts": "2026-12-15",
+      "ends": "2026-12-15",
+      "source": "ig-navidad-safari-dec12b",
+      "notes": "Вторник, 15 декабря с 19:00 до 21:30. ₡5 000 с человека, расчёт в день прогулки.",
+      "checked": "2026-12-12"
+    }
+  },
+  "curubande-canyon-lodge-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "curubande-colorado-canyon-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 249,
+        "point": "curubande-colorado-canyon-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "curubande-rio-colorado-doki-3": {
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "curubande-colorado-canyon-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 249,
+        "point": "curubande-colorado-canyon-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "curubande-rio-colorado-tubing-25": {
+    "drive": {
+      "lindora": {
+        "minutes": 237,
+        "point": "curubande-colorado-canyon-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 249,
+        "point": "curubande-colorado-canyon-lodge",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "buena-vista-guanacaste-cultural-day": {
+    "drive": {
+      "lindora": {
+        "minutes": 278,
+        "point": "buena-vista-rincon-lodge-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 290,
+        "point": "buena-vista-rincon-lodge-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "guiones-gilded-iguana-surf-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 325,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 338,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "guiones-gilded-surf-club-lessons": {
+    "drive": {
+      "lindora": {
+        "minutes": 325,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 338,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "nosara-mtb-family-trails-6": {
+    "drive": {
+      "lindora": {
+        "minutes": 325,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 338,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "nosara-emtb-hills-halfday": {
+    "drive": {
+      "lindora": {
+        "minutes": 325,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 338,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "nosara-bodhi-studio-yoga": {
+    "drive": {
+      "lindora": {
+        "minutes": 323,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 335,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "nosara-raiz-bodhi-cafe": {
+    "drive": {
+      "lindora": {
+        "minutes": 323,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 335,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "hacienda-pinilla-avellanas-club": {
+    "drive": {
+      "lindora": {
+        "minutes": 320,
+        "point": "pinilla-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 332,
+        "point": "pinilla-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-emtb": {
+    "drive": {
+      "lindora": {
+        "minutes": 315,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 328,
+        "point": "bikecraft",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "guiones-iguana-nochebuena-2026": {
+    "schedule": {
+      "weekdays": [
+        4
+      ],
+      "starts": "2026-12-24",
+      "ends": "2026-12-24",
+      "source": "ig-gilded-174-dec12b",
+      "notes": "С 17:00 до 21:00 в ресторане отеля.",
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 325,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 338,
+        "point": "nosara-mtb-guiones-assembly",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "nosara-raiz-christmas-2026": {
+    "schedule": {
+      "weekdays": [
+        5
+      ],
+      "starts": "2026-12-25",
+      "ends": "2026-12-25",
+      "source": "ig-bodhi-nosara-156-dec12b",
+      "notes": "Посадки в 18:00 и 19:30.",
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 323,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 335,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "nosara-raiz-year-end-2026": {
+    "schedule": {
+      "weekdays": [
+        4
+      ],
+      "starts": "2026-12-31",
+      "ends": "2026-12-31",
+      "source": "ig-bodhi-nosara-156-dec12b",
+      "notes": "Посадки в 18:30 и 20:00.",
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 323,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 335,
+        "point": "nosara-raiz-bodhi-pin",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pinilla-avellanas-new-year-2026": {
+    "schedule": {
+      "weekdays": [
+        4
+      ],
+      "starts": "2026-12-31",
+      "ends": "2026-12-31",
+      "source": "fb-pinilla-food-119-dec12b",
+      "notes": "С 19:00 до 21:00 играет виолончелист, дальше до полуночи звучит латиноамериканская музыка, затем начинается праздничное шествие comparsa..",
+      "checked": "2026-12-12"
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 320,
+        "point": "pinilla-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 332,
+        "point": "pinilla-beach",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "tamarindo-diria-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 311,
+        "point": "tamarindo-diria-central",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 324,
+        "point": "tamarindo-diria-central",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "reserva-conchal-westin-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 308,
+        "point": "conchal-reserva-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 321,
+        "point": "conchal-reserva-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "papagayo-planet-star-kids": {
+    "drive": {
+      "lindora": {
+        "minutes": 287,
+        "point": "papagayo-planet-manzanillo-resort",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 300,
+        "point": "papagayo-planet-manzanillo-resort",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "papagayo-four-seasons-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 302,
+        "point": "papagayo-four-seasons-hotel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 314,
+        "point": "papagayo-four-seasons-hotel",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "playa-panama-el-mangroove-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 261,
+        "point": "el-mangroove-panama-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 274,
+        "point": "el-mangroove-panama-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "papagayo-andaz-cambi-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 288,
+        "point": "papagayo-andaz-hotel-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 301,
+        "point": "papagayo-andaz-hotel-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "papagayo-manzanillo-hobie-kayak-family": {
+    "drive": {
+      "lindora": {
+        "minutes": 287,
+        "point": "papagayo-planet-manzanillo-resort",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 300,
+        "point": "papagayo-planet-manzanillo-resort",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "panama-azul-ocean-boat": {
+    "drive": {
+      "lindora": {
+        "minutes": 261,
+        "point": "el-mangroove-panama-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 274,
+        "point": "el-mangroove-panama-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "panama-azul-sport-fishing": {
+    "drive": {
+      "lindora": {
+        "minutes": 261,
+        "point": "el-mangroove-panama-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 274,
+        "point": "el-mangroove-panama-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "andaz-nacascolo-outrigger-canoe": {
+    "drive": {
+      "lindora": {
+        "minutes": 288,
+        "point": "papagayo-andaz-hotel-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 301,
+        "point": "papagayo-andaz-hotel-entrance",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "conchal-reserva-five-trails": {
+    "drive": {
+      "lindora": {
+        "minutes": 308,
+        "point": "conchal-reserva-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 321,
+        "point": "conchal-reserva-area",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  }
+}

@@ -167,6 +167,30 @@ async function checkViewport(browser, width) {
       assert.deepEqual(times, [...times].sort((a, b) => a - b));
       await checkWidth();
     }
+    await open("catalog?kind=event&region=central&date=2026-12-13");
+    const bySchedule = page.getByRole("checkbox", { name: /Только по опубликованному графику/ });
+    await bySchedule.check();
+    const artFair = page.locator('.route-card h3 a[href*="place/sj-fiesta-del-rayon-dec-2026"]');
+    await artFair.waitFor();
+    assert.match(page.url(), /scheduled=1/);
+    await checkWidth();
+    await capture("schedule-filter", page.locator(".drive-filters"));
+    const dateField = page.getByLabel("Дата поездки", { exact: true });
+    await dateField.fill("2026-12-15");
+    await page.locator('.route-card h3 a[href*="place/sj-safari-navideno-15-dec-2026"]').waitFor();
+    assert.equal(await artFair.count(), 0);
+    await dateField.fill("");
+    await bySchedule.waitFor({ state: "hidden" });
+    assert.doesNotMatch(page.url(), /scheduled=1/);
+    await page.getByRole("button", { name: "Поездки по дням с палаткой на крыше", exact: true }).click();
+    await page.locator('.route-card h3 a[href*="sleep=roof"]').first().waitFor();
+    assert.match(page.url(), /kind=trip/);
+    await checkWidth();
+    const newDrive = records.get("lindora-garza-roof-guiones-3");
+    await open("place/" + newDrive.id);
+    await heading(newDrive);
+    await checkWidth();
+
     await open("catalog?activity=hiking&kmMin=15&kmMax=20&driveMax=60&date=2026-12-11");
     await page.locator('.route-card h3 a[href*="place/coronado-el-iral-cajon-15"]').waitFor();
     await page.getByText(/Пятница.*по опубликованному графику/).first().waitFor();

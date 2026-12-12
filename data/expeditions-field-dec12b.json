@@ -1,0 +1,241 @@
+[
+  {
+    "id": "lindora-curubande-roof-colorado-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "Из Линдоры в Курубанде · две ночи на крыше и спуск в каньоне",
+    "native": "Lindora · Finca Don Rafa · Río Colorado · Buena Vista del Rincón",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "rafting",
+      "tubing",
+      "river",
+      "forest",
+      "thermal",
+      "coffee"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "roof"
+    ],
+    "sources": [
+      "donrafa-stay-coast-b",
+      "donrafa-camp-guide-coast-b",
+      "drive-osrm-fossgis",
+      "canyon-lodge-colorado-options",
+      "canyon-lodge-colorado-adventure",
+      "buena-vista-essentials-visit",
+      "buena-vista-approach"
+    ],
+    "summary": "Базовый лагерь на две ночи у Курубанде. Средний день остаётся для спуска с проводником, а перед возвращением можно показать детям, как делают посуду и пекут местные сладости.",
+    "plan": "Перед выездом забронируйте площадку и одну водную программу. Каждый день складывайте палатку до старта. Запаситесь питьевой водой, фонарями и сухими комплектами на случай дождя.",
+    "conditions": "В километраж входит дорога до деревни. Сверьте с хозяевами финальный спуск, проходимость подъёма и состояние грунта. Решение об огне принимает хозяин на месте.",
+    "distance": 474.7,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Курубанде и заезд на финку",
+        "note": "Дорога 212,3 км, около 4 ч 13 мин без пробок и остановок. Выезжайте утром. В Курубанде свяжитесь с Don Rafa и проверьте, что успеваете до закрытия ворот. До темноты осмотрите уклон, ветки над крышей, место для лестницы и путь к душу.",
+        "stops": [
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "curubande-park",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "donrafa-stay-coast-b",
+          "donrafa-camp-guide-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-curubande-roof-colorado-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Рио-Колорадо и возвращение в тот же лагерь",
+        "note": "Дорога 16,5 км, около 0 ч 42 мин без пробок и остановок. Выберите один вариант на воде. Для спуска в паре с гидом берите Doki, для индивидуального круга спрашивайте тюбинг. Остальные могут отдельно купить вход к бассейну. После обеда вернитесь на финку засветло.",
+        "stops": [
+          "curubande-canyon-lodge-family",
+          "curubande-rio-colorado-doki-3",
+          "curubande-rio-colorado-tubing-25",
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "curubande-park",
+          "curubande-colorado-canyon-lodge",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "canyon-lodge-colorado-options",
+          "canyon-lodge-colorado-adventure",
+          "donrafa-stay-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-curubande-roof-colorado-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Буэна-Виста и дорога домой",
+        "note": "Дорога 246,0 км, около 5 ч 08 мин без пробок и остановок. Сложите лагерь до выезда на утреннюю программу. Время указано только для дороги, к нему прибавьте около четырёх часов на базе и остановки. Если выспаться важнее, пропустите этот крюк и езжайте из Курубанде домой.",
+        "stops": [
+          "buena-vista-guanacaste-cultural-day"
+        ],
+        "points": [
+          "curubande-park",
+          "buena-vista-rincon-lodge-pin",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "buena-vista-essentials-visit",
+          "buena-vista-approach",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-curubande-roof-colorado-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-garza-roof-guiones-3",
+    "kind": "trip",
+    "region": "nicoya",
+    "regions": [],
+    "title": "Линдора — Гарса · две ночи с палаткой, сёрф или e-MTB",
+    "native": "Lindora · Camping Mirella · Playa Garza · Guiones Norte · Bodhi Tree",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "beach",
+      "surf",
+      "school",
+      "mtb",
+      "ebike",
+      "cafe"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "roof"
+    ],
+    "sources": [
+      "garza-mirella-campcr",
+      "garza-mirella-nomad",
+      "drive-osrm-fossgis",
+      "gilded-surf-guiones-club",
+      "gilded-surf-guiones-family",
+      "nosara-mtb-electric-guided",
+      "nosara-raiz-owner",
+      "garza-mirella-road-map",
+      "bodhi-nosara-schedule"
+    ],
+    "summary": "Один лагерь у бухты и полноценный день в Носаре без переезда с вещами. Младшие могут начать с шести лет на учебной доске, а для опытных подростков есть отдельный выезд с велогидом.",
+    "plan": "Распределите взрослых между детскими занятиями. На второй день выбирайте между велосипедом и океаном по погоде. Доску и велосипед удобнее получить на месте.",
+    "conditions": "Маршрут рассчитан до поворота с дороги 160. Последние метры, правила лагеря и заезд после дождя согласуйте с хозяевами. На самостоятельную зарядку e-MTB в кемпинге не рассчитывайте без подтверждения.",
+    "distance": 479.7,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Бухта Гарса и лагерь",
+        "note": "Дорога 231,5 км, около 5 ч 15 мин без пробок и остановок. Начните с раннего выезда, добавьте к дороге обед и запас на покрытие. Уточните ворота, выберите ровную площадку и проверьте высоту веток, до того как раскладывать тент.",
+        "stops": [
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "garza-route160-approach",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "garza-mirella-campcr",
+          "garza-mirella-nomad",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-garza-roof-guiones-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Гионес и возвращение через Bodhi Tree",
+        "note": "Дорога 16,2 км, около 0 ч 24 мин без пробок и остановок. Сверните палатку и оставьте за собой участок у хозяев. Приедьте к назначенному часу на один урок или велотур. Соберитесь в Raíz, затем возвращайтесь к бухте до темноты.",
+        "stops": [
+          "guiones-gilded-surf-club-lessons",
+          "nosara-mtb-family-trails-6",
+          "nosara-emtb-hills-halfday",
+          "nosara-raiz-bodhi-cafe",
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "garza-route160-approach",
+          "nosara-mtb-guiones-assembly",
+          "nosara-raiz-bodhi-pin",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "gilded-surf-guiones-club",
+          "gilded-surf-guiones-family",
+          "nosara-mtb-electric-guided",
+          "nosara-raiz-owner",
+          "garza-mirella-campcr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-garza-roof-guiones-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Утро в Гарсе и дорога домой",
+        "note": "Дорога 232,0 км, около 4 ч 52 мин без пробок и остановок. Сделайте короткую прогулку у бухты. Просушите тент, соберите лагерь, проверьте крепления и выезжайте до обеда. Не ставьте дальнюю экскурсию перед обратным переездом.",
+        "stops": [
+          "garza-mirella-rooftent"
+        ],
+        "points": [
+          "garza-route160-approach",
+          "lindora-public-start",
+          "garza-mirella-property"
+        ],
+        "sources": [
+          "garza-mirella-road-map",
+          "garza-mirella-campcr",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-garza-roof-guiones-3-drive-3"
+        ]
+      }
+    ]
+  }
+]

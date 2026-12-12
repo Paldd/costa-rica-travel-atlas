@@ -187,6 +187,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
   const quickTrips = [
     ["Наземная палатка", { campSleep: "tent" }],
     ["Палатка на крыше", { campSleep: "roof" }],
+    ["Поездки по дням с палаткой на крыше", { kind: "trip", sleep: "roof", detail: "line" }],
     ["Автопалатка и костёр", { campSleep: "roof", campFire: "allowed", sort: "drive" }],
     ["Крышная палатка + личное кострище", { campSleep: "roof", campFire: "private" }],
     ["В пятницу · пешком 15–20 км · до часа от Линдоры", {
@@ -197,6 +198,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     const next = new URLSearchParams(query);
     if (value) next.set(key, value);
     else next.delete(key);
+    if (key === "date" && !value) next.delete("scheduled");
     if (key === "km") {
       next.delete("kmMin");
       next.delete("kmMax");
@@ -285,6 +287,16 @@ function SearchFilters({ query, setQuery, active, nearby }) {
           <option value="drive">{nearby ? "По времени от старта" : "Ближайшие"}</option>
         </select>
       </label>
+      {weekend.date && <div className="schedule-filter">
+        <label>
+          <input type="checkbox" checked={weekend.scheduledOnly}
+            onChange={event => change("scheduled", event.target.checked ? "1" : "")} />
+          Только по опубликованному графику на {checkedOn(query.get("date"))}
+        </label>
+        <p className="weekend-hint">{weekend.scheduledOnly
+          ? "Показаны места и выезды, у которых эта дата входит в график. Наличие мест уточните при записи."
+          : "В подборке есть места без расписания. Закрытые на эту дату исключены."}</p>
+      </div>}
       <p className="weekend-hint">Время до указанной точки без пробок, очередей и погранпереходов.
         {query.get("sort") === "drive" && !weekend.driveMax && " Места без расчёта показаны в конце."}</p>
     </div>

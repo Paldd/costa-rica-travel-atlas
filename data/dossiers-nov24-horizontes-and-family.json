@@ -267,6 +267,13 @@
         "source": "kioro-titoku-owner-hot-springs",
         "note": "Подтвердите время визита и условия для детей.",
         "phone": "+506 2479 1700"
+      },
+      {
+        "name": "Arenal Kioro · размещение",
+        "source": "fb-arenal-kioro-service-dec12b",
+        "note": "Спросите про трансфер из отеля к Titokú. Бронировать сам визит лучше по отдельному номеру купален.",
+        "phone": "+506 2479 1770",
+        "email": "info@hotelarenalkioro.com"
       }
     ],
     "sections": [
@@ -284,13 +291,24 @@
         "sources": [
           "kioro-titoku-owner-hot-springs"
         ]
+      },
+      {
+        "title": "Куда звонить",
+        "text": "Для визита в Titokú набирайте +506 2479 1700. Для номера в отеле Kioro в публикации указан +506 2479 1770. По данным отеля от него около шести километров до купален. Если хотите приехать после 18:00, сравните часы Paradise.",
+        "sources": [
+          "kioro-titoku-owner-hot-springs",
+          "fb-arenal-kioro-service-dec12b",
+          "paradise-day-pass-en"
+        ]
       }
     ],
     "galleries": [
+      "fb-arenal-kioro-service-dec12b",
       "titoku-local-guide-photo",
       "kioro-titoku-owner-hot-springs"
     ],
     "nearby": [
+      "arenal-paradise-hot-springs-day",
       "tabacon"
     ],
     "videos": [
@@ -338,6 +356,7 @@
       "mbccr-gold-permanent"
     ],
     "nearby": [
+      "san-jose-chepe-escalante-walk",
       "san-jose-teatro-plaza-cultura",
       "san-jose-museo-bellavista"
     ],
