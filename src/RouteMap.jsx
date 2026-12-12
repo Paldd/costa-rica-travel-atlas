@@ -19,12 +19,11 @@ export default function RouteMap({ record, stops, track, line, lines, sources, r
   const [selected, setSelected] = useState(null);
   const [stageId, setStageId] = useState("");
   const stages = useMemo(() => (line?.stages || []).map(id => ({ id, ...lines[id] })), [line, lines]);
-  // Mixed trips have rest days and days with more than one road or ferry.
-  // A day without a road must export only its own waypoints.
+  // A day can include meeting points off the road, even with just one driving leg.
+  // Keep day waypoints separate from the road geometry and the leg's own stops.
   const days = useMemo(() => {
     const itinerary = record.stages || [];
-    if (line && (!line.stages || !itinerary.some(stage => stage.segments?.length)
-      || itinerary.every(stage => stage.segments?.length === 1))) return [];
+    if (line && (!line.stages || !itinerary.some(stage => stage.segments?.length))) return [];
     return itinerary.filter(stage => stage.points?.length).map(stage => ({
       id: `day-${stage.day}`,
       title: `День ${stage.day} · ${stage.title}`,
