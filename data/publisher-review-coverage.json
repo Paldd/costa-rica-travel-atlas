@@ -49,25 +49,21 @@
       "pages": [
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Luxury Casitas & All-Inclusive Stays | Hacienda AltaGracia",
           "url": "https://auberge.com/altagracia/stay/"
         },
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Hotel Information",
           "url": "https://auberge.com/altagracia/hotel-policies/"
         },
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Ficus Tree Climbing",
           "url": "https://auberge.com/altagracia/experiences/ficus-tree-climbing/"
         },
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Costa Rican Dining & Culinary Experiences | Hacienda AltaGracia",
           "url": "https://auberge.com/altagracia/dine/"
         },
@@ -240,13 +236,11 @@
       "pages": [
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Pase del día – Baldi Hot Springs",
           "url": "https://www.baldihotsprings.cr/es/day-pass/"
         },
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Day Pass – Baldi Hot Springs",
           "url": "https://www.baldihotsprings.cr/day-pass/"
         }
@@ -296,14 +290,12 @@
         {
           "checked": "2026-12-12",
           "published": "2026-12-11",
-          "readThisRun": true,
           "title": "Money in Bocas del Toro: Cash, Cards, ATMs & Tipping Tips",
           "url": "https://go.bocasdeltoro.travel/blog/money-in-bocas-del-toro/"
         },
         {
           "checked": "2026-12-12",
           "published": "2026-12-11",
-          "readThisRun": true,
           "title": "Dinero en Bocas del Toro: efectivo, tarjetas, cajeros y propinas",
           "url": "https://go.bocasdeltoro.travel/es/blog-es/dinero-en-bocas-del-toro/"
         },
@@ -2054,43 +2046,67 @@
       "pages": [
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Visitor Information, Prices and Directions | La Vieja Adventures",
           "url": "https://www.laviejaadventures.com/en/info"
         },
         {
           "checked": "2026-12-12",
           "readThisRun": true,
+          "title": "Secret Waterfalls of La Vieja River | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/cascadas-secretas-rio-la-vieja"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "River Canyon Rappelling | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/rapel-canon-del-rio"
+        },
+        {
+          "checked": "2026-12-12",
           "title": "Rain in Nature | La Vieja Adventures",
           "url": "https://www.laviejaadventures.com/en/tour/lluvia-en-la-naturaleza"
         },
         {
           "checked": "2026-12-12",
           "readThisRun": true,
+          "title": "Local Gastronomic Tour | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/tour-gastronomico-local"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "La Vieja Adventures Night Tour",
+          "url": "https://www.laviejaadventures.com/en/tour/tour-nocturno-la-vieja"
+        },
+        {
+          "checked": "2026-12-12",
           "title": "Hike to Dormant Volcanoes | La Vieja Adventures",
           "url": "https://www.laviejaadventures.com/en/tour/caminata-volcanes-dormidos"
         },
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Ciudad Esmeralda Canyon & Waterfall Hike in San Carlos | La Vieja Adventures",
           "url": "https://www.laviejaadventures.com/en/tour/tour-ciudad-esmeralda"
         },
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Birdwatching Tour | La Vieja Adventures",
           "url": "https://www.laviejaadventures.com/en/tour/avistamiento-aves-norteno"
+        },
+        {
+          "checked": "2026-12-12",
+          "readThisRun": true,
+          "title": "ATV Adventure Tours | La Vieja Adventures",
+          "url": "https://www.laviejaadventures.com/en/tour/cuadra-tours-aventura"
         }
       ],
-      "read": 5
+      "read": 10
     },
     "lapaz-park-overview": {
       "indexed": 1,
       "pages": [
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "About the Park",
           "url": "https://waterfallgardens.com/la_paz_waterfall_gardens/"
         }
@@ -8022,7 +8038,6 @@
       "pages": [
         {
           "checked": "2026-12-12",
-          "readThisRun": true,
           "title": "Clases de Surf y Renta de Cuadras (ATV) en Santa Teresa, Costa Rica | Santa Teresa Riders",
           "url": "https://www.santateresariders.com/es/"
         }
@@ -9850,8 +9865,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 75,
-  "pagesRead": 15,
-  "pagesReadToDate": 1508,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48925384014"
+  "pagesChecked": 10,
+  "pagesRead": 5,
+  "pagesReadToDate": 1513,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/48945172913"
 }
