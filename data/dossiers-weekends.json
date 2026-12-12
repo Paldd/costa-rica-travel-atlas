@@ -866,6 +866,11 @@
   "cerro-pelado": {
     "stops": [
       {
+        "point": "pelado-qbl-trailhead",
+        "role": "Подход по Qué Buen Lugar",
+        "note": "Попросите актуальную точку ворот. Это начало подхода из отчёта, подъём к вершине идёт пешком."
+      },
+      {
         "point": "pelado-summit",
         "role": "Вершина",
         "note": "Ориентир самой горы, точка входа зависит от гида и finca."
@@ -888,9 +893,37 @@
           "pelado-report",
           "camp-tronadora"
         ]
+      },
+      {
+        "title": "От ворот до открытого гребня",
+        "text": "Авторы Qué Buen Lugar прошли первые 400 м в тени, затем вышли на крутой солнечный склон. Наверху около 2 км открытого гребня. Они отмечают сильный боковой ветер. Для разворота с группой заложите время на обратный спуск до темноты.",
+        "sources": [
+          "camp-ior3-dec12i"
+        ]
+      },
+      {
+        "title": "Формат с трансфером",
+        "text": "В анонсе Mochileando en CR на 11 и 12 декабря 2026 года указаны 5,3 км за весь выход, частный доступ, завтрак и транспорт из Сан-Хосе. Ориентир того выезда ₡27 000 на одного или ₡50 000 на двоих. Для следующей ночной прогулки ищите новое объявление.",
+        "sources": [
+          "ig-mochi-cerro-pelado-dec11d"
+        ]
+      },
+      {
+        "title": "Цена и доступ",
+        "text": "У Qué Buen Lugar парковка с добровольным взносом. В другом путеводителе приведены старые суммы отдельно за вход и машину. Уточните, через какую финку сейчас пускают и сколько платить за вашу группу.",
+        "sources": [
+          "camp-ior3-dec12i",
+          "camp-i-gp0-dec12i"
+        ]
       }
     ],
     "contacts": [
+      {
+        "name": "Cerro Pelado · телефон из походного отчёта",
+        "source": "camp-ior3-dec12i",
+        "note": "Уточните доступ через частную территорию до выезда.",
+        "phone": "+506 8838 3645"
+      },
       {
         "name": "Tenorio Adventure Company",
         "source": "pelado-guide",
@@ -901,12 +934,18 @@
       }
     ],
     "nearby": [
+      "lindora-pelado-girasoles-roof-2",
+      "canas-girasoles-roof-camp",
       "camp-zona-camping-el-amanecer",
       "tronadora-weekend-roof",
       "tronadora-roof"
     ],
     "videos": [
+      "media-cerro-pelado-wind",
       "pelado-local-field-video-roads"
+    ],
+    "galleries": [
+      "camp-ior3-dec12i"
     ]
   },
   "higueron-roof": {

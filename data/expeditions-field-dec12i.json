@@ -1,0 +1,514 @@
+[
+  {
+    "id": "lindora-playon-carara-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [
+      "centralpac"
+    ],
+    "title": "Из Линдоры · под навесом у Туррубареса и пешком по Караре",
+    "native": "Lagunas de Turrubares · El Playón · Parque Nacional Carara",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "river",
+      "hiking",
+      "forest",
+      "wildlife"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "campcr-playon-lagunas",
+      "yoko-playon-lagunas",
+      "drive-osrm-fossgis",
+      "carara-sinac-footpaths",
+      "carara-map"
+    ],
+    "summary": "Две короткие поездки с одной ночью под навесом. Вечер у ранчо, утром прогулка по тропе парка с возвращением в Линдору.",
+    "plan": "Согласуйте ночной заезд в Лагунасе и выберите время входа в Карару до выезда из дома. Выезжайте из лагеря с запасом на сбор мокрой палатки.",
+    "conditions": "Подходит для наземной палатки. В лагере уточните душ и правила приготовления еды. На маршруте нет брода и самостоятельного спуска к воде.",
+    "distance": 146.9,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры в Лагунас",
+        "note": "Дорога 52,4 км, около 1 ч 04 мин без пробок и остановок. Оставьте запас на трафик в пятницу. Попросите показать крышу и сток воды у места для тента. До темноты определите, где ужинать и как утром выехать с территории.",
+        "stops": [
+          "playon-lagunas-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "playon-lagunas-camp-locator"
+        ],
+        "sources": [
+          "campcr-playon-lagunas",
+          "yoko-playon-lagunas",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-playon-carara-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Универсальная тропа в Караре",
+        "note": "Дорога 94,5 км, около 1 ч 53 мин без пробок и остановок. На главном входе сверьте часы и доступность Sendero Universal. Для короткой прогулки возвращайтесь по схеме парка. Второй вход Laguna Meándrica в этот выезд не включён.",
+        "stops": [
+          "playon-lagunas-camp",
+          "carara"
+        ],
+        "points": [
+          "playon-lagunas-camp-locator",
+          "carara-reception",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "carara-sinac-footpaths",
+          "carara-map",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-playon-carara-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-trapiches-alsacia-2",
+    "kind": "trip",
+    "region": "central",
+    "regions": [],
+    "title": "Из Линдоры · семейная ночь в Гресии и кофе с видом на Поасе",
+    "native": "Hacienda Los Trapiches · Hacienda Alsacia",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "lake",
+      "mtb",
+      "coffee",
+      "cafe",
+      "waterfall",
+      "views"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "camp-trp-dec12i",
+      "camp-i-tr20-dec12i",
+      "drive-osrm-fossgis",
+      "alsacia-starbucks-coffee-farm-owner",
+      "campcr-grecia-trapiches"
+    ],
+    "summary": "Два дня с короткими переездами. В Гресии можно разделиться между прогулкой, дорожками для MTB и бассейнами. На следующий день поднимитесь к кофейной ферме.",
+    "plan": "До поездки согласуйте участок и возможность привезти велосипед. Под кафе и экскурсию в Альсасии выделяйте разное время.",
+    "conditions": "Палатка на земле. На парковке ночёвка в автомобиле не предусмотрена. Маршрут на карте показывает путь между хозяйствами, велосипедные дорожки находятся внутри первой финки.",
+    "distance": 66.4,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Бамбуковые участки и два пруда",
+        "note": "Дорога 24,4 км, около 0 ч 49 мин без пробок и остановок. Перенесите вещи с парковки, выберите сухое место и уточните работу бассейна. На MTB сначала пройдите с хозяином разрешённую часть. Вечером готовьте на оборудованном гриле.",
+        "stops": [
+          "grecia-trapiches-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "grecia-trapiches-camp-locator"
+        ],
+        "sources": [
+          "camp-trp-dec12i",
+          "camp-i-tr20-dec12i",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-trapiches-alsacia-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Подъём к Hacienda Alsacia",
+        "note": "Дорога 42,0 км, около 1 ч 08 мин без пробок и остановок. Сверните лагерь, загрузите велосипеды и отправляйтесь к центру для посетителей. Можно остановиться на кофе с видом или забронировать экскурсию. После обеда возвращайтесь в Линдору.",
+        "stops": [
+          "grecia-trapiches-camp",
+          "poas-hacienda-alsacia-coffee-and-view"
+        ],
+        "points": [
+          "grecia-trapiches-camp-locator",
+          "alsacia-coffee-visitor-center",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "alsacia-starbucks-coffee-farm-owner",
+          "camp-trp-dec12i",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-trapiches-alsacia-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-pelado-girasoles-roof-2",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [],
+    "title": "Серро-Пеладо · с палаткой на крыше к открытому гребню",
+    "native": "Rancho Los Girasoles · Cerro Pelado · Cañas",
+    "level": "hard",
+    "days": 2,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "hiking",
+      "savanna",
+      "views"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "camp-fg5-dec12i",
+      "camp-ior3-dec12i",
+      "drive-osrm-fossgis",
+      "camp-i-gp0-dec12i"
+    ],
+    "summary": "Одна ночь у горы и ранний подъём пешком. Поход рассчитан на подготовленных подростков и взрослых. Дорога из Линдоры заканчивается у ориентира начала тропы.",
+    "plan": "Сначала получите две точки от местных, ворота ранчо и разрешённый вход на тропу. Приезжайте засветло и оцените ветер ещё до раскрытия палатки.",
+    "conditions": "Ветер может изменить и ночёвку, и подъём. Автомобильный трек не ведёт на вершину. Последний участок до ранчо и допуск до рассвета требуют согласования.",
+    "distance": 301.4,
+    "stages": [
+      {
+        "day": 1,
+        "title": "В район горы до темноты",
+        "note": "Дорога 148,4 км, около 3 ч 19 мин без пробок и остановок. Ориентир поездки взят у Qué Buen Lugar. Остановитесь у согласованного с Рональдом въезда. Спросите про участок с защитой от ветра и время выхода через ворота утром.",
+        "stops": [
+          "canas-girasoles-roof-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "pelado-qbl-trailhead"
+        ],
+        "sources": [
+          "camp-fg5-dec12i",
+          "camp-ior3-dec12i",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-pelado-girasoles-roof-2-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Подъём налегке и возвращение",
+        "note": "Дорога 153,0 км, около 3 ч 01 мин без пробок и остановок. Согласуйте часы доступа и пройдите лесной участок. На выходе к открытому склону оцените порывы, видимость и силы группы. Вернитесь той же разрешённой тропой. Прежде чем ехать домой, осмотрите крепления палатки.",
+        "stops": [
+          "canas-girasoles-roof-camp",
+          "cerro-pelado"
+        ],
+        "points": [
+          "pelado-qbl-trailhead",
+          "lindora-public-start",
+          "pelado-summit"
+        ],
+        "sources": [
+          "camp-ior3-dec12i",
+          "camp-i-gp0-dec12i",
+          "camp-fg5-dec12i",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-pelado-girasoles-roof-2-drive-2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-mora-samara-surf-3",
+    "kind": "trip",
+    "region": "nicoya",
+    "regions": [],
+    "title": "Каррильо и Самара · два вечера в Camping Mora и первый сёрф",
+    "native": "Camping Mora Playa Carrillo · Pato’s Surf School",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "beach",
+      "surf",
+      "school",
+      "relax"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "campcr-mora-playa-carrillo",
+      "yoko-mora-playa-carrillo",
+      "drive-osrm-fossgis",
+      "pato-surf"
+    ],
+    "summary": "Едете к океану надолго в первый день, затем всего несколько километров от палатки до школы. Две ночи подряд в одном лагере у Каррильо.",
+    "plan": "Вечером устройтесь в тени пальм, утром поезжайте к инструктору. Для обратного пути сохраните отдельный день и возможность выехать пораньше.",
+    "conditions": "Стоимость ночёвки и занятий считают отдельно. Спросите о возрасте учеников, условиях в воде на выбранную дату и безопасном хранении вещей в лагере.",
+    "distance": 456.4,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры к Каррильо",
+        "note": "Дорога 223,9 км, около 4 ч 51 мин без пробок и остановок. Запланируйте остановки в пути. После размещения найдите душ и питьевую воду, уточните условия парковки и уведомите школу о приезде.",
+        "stops": [
+          "mora-playa-carrillo-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "mora-playa-carrillo-camp-locator"
+        ],
+        "sources": [
+          "campcr-mora-playa-carrillo",
+          "yoko-mora-playa-carrillo",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-mora-samara-surf-3-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Короткий выезд в Самару",
+        "note": "Дорога 8,0 км, около 0 ч 17 мин без пробок и остановок. К началу урока доберитесь до ориентира школы. Участок урока выбирает инструктор. После занятия оставьте время на обед и вернитесь в тот же лагерь до темноты.",
+        "stops": [
+          "mora-playa-carrillo-camp",
+          "pato-samara-school"
+        ],
+        "points": [
+          "mora-playa-carrillo-camp-locator",
+          "samara-pato"
+        ],
+        "sources": [
+          "pato-surf",
+          "campcr-mora-playa-carrillo",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-mora-samara-surf-3-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Сбор лагеря и обратная дорога",
+        "note": "Дорога 224,4 км, около 4 ч 28 мин без пробок и остановок. Замоченные в солёной воде вещи уберите отдельно от сухого спальника. Уточните время выезда, пополните воду и возвращайтесь с перерывами.",
+        "stops": [
+          "mora-playa-carrillo-camp"
+        ],
+        "points": [
+          "mora-playa-carrillo-camp-locator",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "campcr-mora-playa-carrillo",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-mora-samara-surf-3-drive-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lindora-azul-carara-casalta-kayak-4",
+    "kind": "trip",
+    "region": "centralpac",
+    "regions": [
+      "south"
+    ],
+    "title": "Тихоокеанское побережье · Карара, две стоянки и каяк у Увиты",
+    "native": "Playa Azul · Carara · Casalta · Parque Nacional Marino Ballena",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "forest",
+      "hiking",
+      "wildlife",
+      "beach",
+      "kayak"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "campcr-azul-don-juan",
+      "yoko-azul-don-juan",
+      "drive-osrm-fossgis",
+      "carara-sinac-footpaths",
+      "campcr-casalta-bahia",
+      "south-water-bahia-aventuras-kayak-owner",
+      "marino",
+      "yoko-grande-bohemia"
+    ],
+    "summary": "Четыре дня на машине с палаткой. Короткий первый переезд к Тарколесу, утренний лес и две ночи в Увите, чтобы выделить выходу на воду целый день.",
+    "plan": "Уточните минимум гостей у Don Juan и окно прилива у гида в Увите. Подтвердите три ночи и часы доступа в оба парка, затем планируйте выезд.",
+    "conditions": "Предназначен для семей со старшими детьми. Выход на каяке с оператором зависит от состояния моря. В GPX только автомобильные отрезки. Переезд к парку короткий, можно согласовать встречу у лагеря.",
+    "distance": 442.1,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из Линдоры в Плая-Асуль",
+        "note": "Дорога 71,8 км, около 1 ч 23 мин без пробок и остановок. Выберите место для палатки в Camping Don Juan и уточните часы бассейна. Вечером подготовьте сухой рюкзак, воду и билеты на утро.",
+        "stops": [
+          "azul-don-juan-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "azul-don-juan-camp-locator"
+        ],
+        "sources": [
+          "campcr-azul-don-juan",
+          "yoko-azul-don-juan",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-azul-carara-casalta-kayak-4-drive-1"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Карара и переезд в Увиту",
+        "note": "Дорога 156,3 км, около 3 ч 08 мин без пробок и остановок. Сложите лагерь до утренней прогулки. В Караре выберите короткую тропу из главного сектора. Сделайте остановку на обед по пути в Casalta. В Увите подтвердите время встречи с гидом.",
+        "stops": [
+          "azul-don-juan-camp",
+          "carara",
+          "casalta-bahia-camp"
+        ],
+        "points": [
+          "azul-don-juan-camp-locator",
+          "carara-reception",
+          "casalta-bahia-camp-locator"
+        ],
+        "sources": [
+          "carara-sinac-footpaths",
+          "campcr-casalta-bahia",
+          "campcr-azul-don-juan",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-azul-carara-casalta-kayak-4-drive-2"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "К сектору Увита и обратно",
+        "note": "Дорога 1,0 км, около 0 ч 04 мин без пробок и остановок. Линия ведёт к ориентиру сектора, точное место посадки назначает оператор. Отведите на каяк три-четыре часа. Если море закроют, останьтесь на суше. Ночуйте на том же участке в Casalta.",
+        "stops": [
+          "casalta-bahia-camp",
+          "uvita-whale-tail-reef-kayak"
+        ],
+        "points": [
+          "casalta-bahia-camp-locator",
+          "marino-uvita-gate"
+        ],
+        "sources": [
+          "south-water-bahia-aventuras-kayak-owner",
+          "marino",
+          "yoko-azul-don-juan",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-azul-carara-casalta-kayak-4-drive-3"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Домой по побережью",
+        "note": "Дорога 213,0 км, около 4 ч 01 мин без пробок и остановок. Высушите тент, проверьте, не осталось ли мокрых вещей на верёвках, и выезжайте на север. Распределите длительную дорогу на несколько отрезков с едой и отдыхом.",
+        "stops": [
+          "casalta-bahia-camp"
+        ],
+        "points": [
+          "casalta-bahia-camp-locator",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "campcr-casalta-bahia",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "lindora-azul-carara-casalta-kayak-4-drive-4"
+        ]
+      }
+    ]
+  }
+]

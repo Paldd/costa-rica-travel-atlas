@@ -148,6 +148,17 @@ export function fold(text = "") {
   return text.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "").replace(/[×]/g, "x");
 }
 
+export function matchingClosures(closedPlaces = [], text = "") {
+  const words = fold(text).match(/[\p{L}\p{N}]+/gu) || [];
+  // Generic terms such as "finca" should never trigger a closure warning.
+  return closedPlaces.filter(place => {
+    const names = fold(place.names.join(" "));
+    const keys = place.names.map(name => fold(name)).filter(name => !name.includes(" "));
+    return words.some(word => word.length >= 4 && keys.some(key => key.startsWith(word)))
+      && words.every(word => names.includes(word));
+  });
+}
+
 export function searchText(record) {
   return fold([
     record.title, record.native, record.summary, regions[record.region],

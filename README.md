@@ -18,6 +18,12 @@
 
 ## Подобрать кемпинг
 
+[Автопалатка и разрешённый огонь до двух часов от Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=roof&campFire=allowed&driveMax=120&sort=drive&view=table) · [Отдельная площадка для компании](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campSleep=tent&campPrivacy=private&sort=drive) · [Гресия и кофе на Поасе с детьми](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-trapiches-alsacia-2)
+
+Для поездки с ночёвкой под открытым небом посмотрите [Ранчо Лос-Хирасолес и гребень Серро-Пеладо](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-pelado-girasoles-roof-2). Перед поездкой получите координаты ворот у хозяина. Для выезда на четыре дня есть [две стоянки, лес Карары и каяк у Увиты](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-azul-carara-casalta-kayak-4).
+
+У постоянно закрытых мест в поиске появляется [объяснение со ссылками и вариантом поблизости](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=La+Cayetana). Проверить все такие сообщения можно в разделе «Источники».
+
 В разделе «Условия кемпинга» выберите «Поездки через кемпинг» и число дней. В [подборке на три дня с автопалаткой и костром](https://paldd.github.io/costa-rica-travel-atlas/#catalog?campTrip=three&campSleep=roof&campFire=allowed&sort=drive) откройте площадку и посмотрите варианты поездок под картой. В плане по дням нажмите «Взять за основу поездки», чтобы изменить остановки. До бронирования сверьте условия каждой ночёвки.
 
 Для [Ла-Коласа и короткого круга на MTB](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-colasa-barva-mtb-2) подойдёт одна ночь. Для [Луна-дель-Льяно с водопадом](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-bagaces-luna-llano-2) заложите два дня с дорогой. На [парусник и SUP](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-papagayo-sail-sup-3) или [Дон-Рафа, термы и водопад](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-don-rafa-thermals-4x4-3) удобно отвести три дня.

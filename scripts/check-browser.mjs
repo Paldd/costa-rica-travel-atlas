@@ -61,6 +61,27 @@ async function checkViewport(browser, width) {
   };
 
   try {
+    await open("catalog?region=central");
+    const nameSearch = page.locator("#route-search");
+    await nameSearch.fill("La Cayetana");
+    const closed = page.locator(".closed-place");
+    await closed.getByText(/Finca La Cayetana в Корисе закрыта/).waitFor();
+    assert.match(await page.title(), /Коста-Рики/);
+    assert(new URL(page.url()).hash.includes("Cayetana"));
+    assert.equal(await page.locator("vite-error-overlay").count(), 0);
+    assert.equal(await page.locator(".route-card").count(), 0);
+    assert.equal(await closed.locator(".dossier-links a").count(), 2);
+    await checkWidth();
+    await capture("closed-coris", closed);
+    await page.getByRole("button", { name: "Убрать название из поиска" }).click();
+    await page.locator(".route-card").first().waitFor();
+    assert(new URL(page.url()).hash.includes("region=central"));
+    assert.equal(await nameSearch.inputValue(), "");
+    await nameSearch.fill("Кайетана");
+    await closed.getByRole("link", { name: /Рио-Лоро/ }).click();
+    await page.getByRole("heading", { level: 1, name: /Рио-Лоро/ }).waitFor();
+    await checkWidth();
+
     await open("catalog?q=Cloudbridge&material=photo");
     const filtered = page.locator(".route-card").filter({
       has: page.locator('h3 a[href*="place/cloudbridge"]'),

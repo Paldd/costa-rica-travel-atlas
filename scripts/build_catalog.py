@@ -620,6 +620,27 @@ def attach_camp_trips(records):
                 camp.setdefault("campTrips", []).append(trip["id"])
 
 
+def read_closed_places(records, sources):
+    """Keep permanent closures searchable but out of itineraries and camp filters."""
+    rows = json.loads((DATA / "closed-places.json").read_text(encoding="utf-8"))
+    if not isinstance(rows, list):
+        raise ValueError("Expected a list of closed places")
+    active = {row["id"]: row for row in records}
+    seen = set()
+    for row in rows:
+        key, refs, names = row["id"], row["sources"], row["names"]
+        alternative = active.get(row["alternative"])
+        if (not key or key in seen or key in active or not row["title"].strip() or not row["text"].strip()
+                or not isinstance(names, list) or any(not name.strip() for name in names)
+                or not any(len(name) >= 4 and " " not in name for name in names)
+                or not isinstance(refs, list) or len(set(refs)) < 2 or set(refs) - sources.keys()
+                or not alternative or alternative.get("dossier", {}).get("accessNotice")):
+            raise ValueError(f"Invalid closure or alternative for {key}")
+        date.fromisoformat(row["checked"])
+        seen.add(key)
+    return rows
+
+
 def attach_camp_links(records, sources, *, lodging=False):
     """Use checked road estimates for outings and overnight alternatives separately."""
     filename, field_name, max_minutes = (
@@ -850,6 +871,7 @@ def main():
     out.write_text(json.dumps({
         "checked": metadata["checked"], "records": records, "recordAliases": aliases,
         "sources": sources_by_id, "social": social, "lines": lines, "guides": guides,
+        "closedPlaces": read_closed_places(records, sources_by_id),
     }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"{len(records)} records, {len(sources)} sources, {len(social.get('profiles', []))} social profiles")
 

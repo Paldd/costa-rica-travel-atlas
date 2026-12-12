@@ -1,0 +1,712 @@
+{
+  "grecia-trapiches-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Участок для одной компании",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "private",
+          "amenities": [
+            "toilet",
+            "electricity",
+            "kids"
+          ],
+          "notes": "В описании участку выделяют санузел. У ранчо есть вода, электричество, гриль и мусорная корзина. Уточните, сколько вещей придётся нести, действует ли разделение участков и разрешён ли огонь вне гриля.",
+          "sources": [
+            "camp-trp-dec12i",
+            "camp-i-tr20-dec12i",
+            "campcr-grecia-trapiches"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 7000,
+            "unit": "adult-night",
+            "note": "От 10 лет ₡7 000, с 3 до 9 лет ₡5 000, младше 3 лет бесплатно. За двух взрослых с детьми 2 и 7 лет получится ₡19 000, с детьми 7 и 11 лет ₡26 000. В старом объявлении есть установка шестиместной палатки за $10. Перепроверьте суммы и аренду."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 49,
+        "point": "grecia-trapiches-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 54,
+        "point": "grecia-trapiches-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "playon-lagunas-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Крытая площадка у ранчо",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "electricity"
+          ],
+          "notes": "Объявление описывает 5 000 м², освещение, парковку, оборудованные ранчо, охрану, пиццерию и мороженое. Уточните работу кухни к вечеру и расстояние от парковки до места под тент.",
+          "sources": [
+            "campcr-playon-lagunas",
+            "yoko-playon-lagunas"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "В справочниках ₡3 000 за человека за ночь. У YöKö пометка Nacional. Детскую цену, аренду ранчо и доплату за автомобиль запросите отдельно."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 64,
+        "point": "playon-lagunas-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 77,
+        "point": "playon-lagunas-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "paraiso-paz-lakes-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Выкуп территории у прудов",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "high"
+          ],
+          "privacy": "private",
+          "amenities": [
+            "toilet",
+            "kitchen",
+            "view"
+          ],
+          "notes": "В заявке укажите, что хотите всю территорию для одной группы. Есть кухня, санитарный блок, ресторан и смотровая. Переспросите, будут ли другие дневные посетители, где останутся машины и возможен ли костёр.",
+          "sources": [
+            "campcr-paraiso-paz-lakes",
+            "yoko-paraiso-paz-lakes"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 169,
+        "point": "paraiso-paz-lakes-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 176,
+        "point": "paraiso-paz-lakes-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "posadas-rio-chaval-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Лагерь между ранчо и бассейном",
+          "fire": "permitted",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "Есть кухня, душ, санузлы, электричество, гриль и ранчо. В объявлении костёр и гриль указаны отдельно. Доступ к реке через территорию, приватность самого участка не указана.",
+          "sources": [
+            "camp-ich0-dec12i",
+            "campcr-posadas-rio-chaval"
+          ],
+          "checked": "2026-12-12"
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 158,
+        "point": "posadas-rio-chaval-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 165,
+        "point": "posadas-rio-chaval-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "gloria-puerto-carrillo-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "На траве возле кухни",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen",
+            "drinking-water"
+          ],
+          "notes": "В объявлении указаны холодильник и морозилка, решётки, душ, питьевая вода, электричество и туалеты. Уточните, есть ли тень утром и допустимо ли пользоваться своим грилем.",
+          "sources": [
+            "campcr-gloria-puerto-carrillo",
+            "yoko-gloria-puerto-carrillo"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "В обеих карточках ₡3 000 за ночь с человека, дети до трёх лет бесплатно. YöKö относит тариф к категории Nacional. В объявлении парковка включена."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 286,
+        "point": "gloria-puerto-carrillo-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 299,
+        "point": "gloria-puerto-carrillo-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "mora-playa-carrillo-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Площадка у Плая-Каррильо",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "drinking-water"
+          ],
+          "notes": "Доступ для обычной машины, питьевая вода, свет, душ и санитарный блок. Уточните расстояние до розетки, тень днём и время закрытия ворот. Костёр вне лагеря в план не входит.",
+          "sources": [
+            "campcr-mora-playa-carrillo",
+            "yoko-mora-playa-carrillo"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "adult-night",
+            "note": "Nacional ₡3 000 с человека за ночь, ребёнок 3–10 лет ₡2 500. Двое взрослых и двое детей 5 и 9 лет обойдутся в ₡11 000 по этому тарифу. За ребёнка до трёх лет запросите цену."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 291,
+        "point": "mora-playa-carrillo-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 304,
+        "point": "mora-playa-carrillo-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "aloha-samara-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Место под навесом в Самаре",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "electricity"
+          ],
+          "notes": "Для лагеря перечислены вода, электричество, санузлы и парковка. У комнаты есть свой санузел, кровати и вентилятор. Уточните использование душа отдыхающими в палатках.",
+          "sources": [
+            "campcr-aloha-samara",
+            "yoko-aloha-samara"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "Палатка ₡5 000, домик ₡7 000 с человека за ночь. Для пары разница ₡4 000 в сутки. Второй опубликованный телефон +506 6039 3939."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 301,
+        "point": "aloha-samara-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 313,
+        "point": "aloha-samara-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "azul-don-juan-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палатка рядом с домиками",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "В карточках есть душ, электричество, кухня, туалеты и парковка. Спросите, можно ли пользоваться бассейном после заселения и есть ли зона для сушки вещей. Водные занятия в реке здесь не предлагаются.",
+          "sources": [
+            "campcr-azul-don-juan",
+            "yoko-azul-don-juan"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "₡5 000 с человека за ночь по опубликованному тарифу Nacional. Для пяти гостей это ₡25 000 до доплат. Цену домика и детские условия уточняйте отдельно."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 83,
+        "point": "azul-don-juan-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 96,
+        "point": "azul-don-juan-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "icaco-bananito-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палатка в аренду или своя под навесом",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "Парковка, кухня, душ, санузлы и розетки. В объявлении упомянуты рыбалка и водные занятия. Запросите место проведения, сопровождающего, условия по возрасту и снаряжению.",
+          "sources": [
+            "campcr-icaco-bananito",
+            "yoko-icaco-bananito"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3500,
+            "unit": "person-night",
+            "note": "Национальный тариф ₡3 500 с человека за ночь. Прокат указан отдельно за ₡3 500, в Camping.cr сумма привязана к гостю. Попросите расчёт за всю семью с матрасами и едой."
+          }
+        }
+      ]
+    }
+  },
+  "casalta-bahia-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Место в районе Баия-Бальена",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "Для палаток перечислены электричество, туалеты и душ. В Camping.cr указана кухня. Уточните, когда открывают ворота утром, можно ли оставить автомобиль до возвращения с прогулки и где прополоскать вещи.",
+          "sources": [
+            "campcr-casalta-bahia",
+            "yoko-casalta-bahia"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 4000,
+            "unit": "person-night",
+            "note": "За человека за ночь указано ₡4 000 для категории Nacional. Переспросите про детей, тариф для других гостей и возможность позднего выезда."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 243,
+        "point": "casalta-bahia-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 242,
+        "point": "casalta-bahia-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "grande-bohemia-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Палаточный сектор возле ранчо",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "kitchen"
+          ],
+          "notes": "Есть кухня, гриль, электричество, душ, санузлы, парковка и бассейн. На Страстную неделю, Рождество и Новый год хозяева просили резервировать места заранее. Переспросите об уровне шума на праздники.",
+          "sources": [
+            "campcr-grande-bohemia",
+            "yoko-grande-bohemia"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person-night",
+            "note": "₡5 000 за ночь с человека по тарифу Nacional, дети до трёх лет бесплатно. Домик, пользование ранчо и доплату за питомца уточните отдельно. Телефон администрации +506 2653 6992."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 314,
+        "point": "grande-bohemia-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 327,
+        "point": "grande-bohemia-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "brisas-bijagual-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "С палаткой у конной базы",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "car"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower"
+          ],
+          "notes": "Есть парковка, душ, вода и санузлы. В справочнике указаны тропы и возможность приехать с питомцем. Согласуйте дистанцию до лошадей, место для приготовления еды и правила лагеря.",
+          "sources": [
+            "campcr-brisas-bijagual",
+            "yoko-brisas-bijagual"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 3000,
+            "unit": "person-night",
+            "note": "Ночёвка ₡3 000 с человека, у YöKö это местный тариф. Прогулку верхом рассчитывают отдельно. Заранее запросите длительность, возрастные ограничения, наличие шлемов и условия отмены."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 207,
+        "point": "brisas-bijagual-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 206,
+        "point": "brisas-bijagual-camp-locator",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "pacuarito-la-cima-4x4-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Высотный лагерь с видом на долину",
+          "fire": "unknown",
+          "sleep": [
+            "tent"
+          ],
+          "access": [
+            "4x4"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity",
+            "view"
+          ],
+          "notes": "Путеводитель указывает душ, туалет, электричество и тропы. Разрешение на костёр, расстояние до машины и наличие питьевой воды уточните у владельца.",
+          "sources": [
+            "camp-fg10-dec12i",
+            "camp-lacima-dec12i"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "В путеводителе указана цена с человека. Длительность и расчёт за детей запросите по телефону."
+          }
+        }
+      ]
+    }
+  },
+  "quepos-miguel-el-cocal-tent": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Со своей палаткой у общей кухни",
+          "fire": "shared",
+          "sleep": [
+            "tent"
+          ],
+          "access": [],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "kitchen",
+            "shower"
+          ],
+          "notes": "В общей зоне указаны кухня и место для огня. В путеводителе также есть душ, туалет и гриль. Самостоятельный огонь у палатки с хозяином не согласован.",
+          "sources": [
+            "camp-msta-dec12i",
+            "camp-migueld-dec12i",
+            "camp-fg9-dec12i"
+          ],
+          "checked": "2026-12-12",
+          "price": {
+            "currency": "USD",
+            "amount": 10,
+            "unit": "person",
+            "note": "На странице Cabins & Tents. В разделе Contact Us указано $5. Подтвердите актуальную сумму и оплату детей."
+          }
+        }
+      ]
+    }
+  },
+  "quepos-miguel-surf-transfer": {
+    "drive": {
+      "lindora": {
+        "minutes": 176,
+        "point": "kamuk-quepos-lesson",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 174,
+        "point": "kamuk-quepos-lesson",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "canas-girasoles-roof-camp": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Машина с раскрытой палаткой у ранчо",
+          "fire": "unknown",
+          "sleep": [
+            "tent",
+            "roof"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "electricity"
+          ],
+          "notes": "Путеводитель перечисляет Rooftent, наземные палатки и караваны. Есть душ, электричество, общие столы и туалеты. Не указано, закрепляют ли за семьёй участок и место для огня.",
+          "sources": [
+            "camp-fg5-dec12i"
+          ],
+          "checked": "2026-12-12",
+          "roofEvidence": {
+            "kind": "guide",
+            "source": "camp-fg5-dec12i",
+            "checked": "2026-12-12"
+          },
+          "price": {
+            "currency": "CRC",
+            "amount": 5000,
+            "unit": "person",
+            "note": "Указаны ₡5 000 или $10 с человека. Переспросите, входит ли парковка и как считается следующая ночь."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 199,
+        "point": "pelado-qbl-trailhead",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 211,
+        "point": "pelado-qbl-trailhead",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  "cerro-pelado": {
+    "drive": {
+      "lindora": {
+        "minutes": 199,
+        "point": "pelado-qbl-trailhead",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      },
+      "sanJose": {
+        "minutes": 211,
+        "point": "pelado-qbl-trailhead",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-12"
+      }
+    }
+  }
+}

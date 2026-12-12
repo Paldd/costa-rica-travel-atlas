@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import {
   accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
-  lodging, mapsLink, nearbySearch, postTopics, publisherCards, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
+  lodging, mapsLink, matchingClosures, nearbySearch, postTopics, publisherCards, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
   campTripDays, checkedOn, departurePoints, driveDuration, lodgingLimits, matchingCampTrips, matchingLodging, matchingOutings, matchingPitches, pitchAccess, pitchAmenities, pitchFire, pitchPrivacy, pitchSleep,
@@ -963,6 +963,17 @@ function PublisherCardLinks({ cards, coverage, context }) {
   </details>;
 }
 
+function ClosedPlace({ place, atlas }) {
+  const alternative = atlas.records.find(row => row.id === place.alternative);
+  return <div className="closed-place">
+    <AccessNotice notice={place} sources={atlas.sources} />
+    <div className="closure-alternative">
+      <span>Проверено {checkedOn(place.checked)}</span>
+      {alternative && <a href={urlFor("place", new URLSearchParams(), alternative.id)}>{alternative.title} →</a>}
+    </div>
+  </div>;
+}
+
 function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
   const [query, setProfileSearch] = useState("");
   const [platform, setPlatform] = useState("");
@@ -1008,6 +1019,10 @@ function SourcesPage({ atlas, initialCoverage, params, setQuery }) {
   return <section className="sources-page">
     <h1>Источники</h1>
     <p className="page-lede">Проверки доступа, правила площадок и опыт путешественников.</p>
+    {!!atlas.closedPlaces?.length && <details className="closure-list">
+      <summary>Закрытые места и варианты поблизости · {atlas.closedPlaces.length}</summary>
+      {atlas.closedPlaces.map(place => <ClosedPlace key={place.id} place={place} atlas={atlas} />)}
+    </details>}
     <div className="source-summary">
       <article><strong>{overview.profiles || 0}</strong><span>профилей в реестре</span></article>
       <article><strong>{atlas.social.postIndex.length}</strong><span>публикаций в подборке Apify</span></article>
@@ -1186,6 +1201,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
     return visibleRecords(sorted, query, page, saved, nearby);
   }, [atlas, searchKey, saved, page, nearby]);
   const title = page === "expeditions" ? "Экспедиции" : page === "saved" ? "Сохранённое" : "Каталог маршрутов";
+  const closures = page === "catalog" ? matchingClosures(atlas.closedPlaces, query.get("q") || "") : [];
   const compare = weekend.strictCamp && query.get("view") === "table";
   const roofWithFire = weekend.sleep === "roof" && weekend.fire === "private";
   const otherPitches = roofWithFire && !records.length ? [
@@ -1220,7 +1236,14 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
         {weekend.strictCamp && <button type="button" aria-pressed={compare} onClick={() => switchView("table")}>Таблица</button>}
       </div>
     </div>
-    {records.length === 0 ? <div className="empty">
+    {closures.map(place => <ClosedPlace key={place.id} place={place} atlas={atlas} />)}
+    {records.length === 0 && closures.length ? <div className="empty-actions">
+      <button className="button secondary" type="button" onClick={() => {
+        const next = new URLSearchParams(query);
+        next.delete("q");
+        setQuery(next);
+      }}>Убрать название из поиска</button>
+    </div> : records.length === 0 ? <div className="empty">
       <Compass size={28} aria-hidden="true" />
       <h3>{page === "saved" && saved.size === 0 ? "Добавьте маршрут в сохранённое" : "Маршруты не найдены"}</h3>
       {roofWithFire && <p className="weekend-hint">С такими фильтрами пока нет площадок, где подтверждены и крышная палатка, и личное кострище.</p>}

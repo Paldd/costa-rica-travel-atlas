@@ -5,7 +5,7 @@ import {
   accessModes, activities, audiences, countries, difficulty, kinds, lodging, mapsLink, publisherCards, regions, resolveRecordId, sourceKinds, visibleRecords,
 } from "../src/catalog.js";
 import { createGpx } from "../src/gpx.js";
-import { distanceKm, nearbySearch, postTopics } from "../src/catalog.js";
+import { distanceKm, matchingClosures, nearbySearch, postTopics } from "../src/catalog.js";
 import { resolveTripRoutes, tripNavigation } from "../src/tripPlans.js";
 import { followingDay, matchingCampTrips, matchingLodging, matchingOutings, matchesWeekend, outingCriteria, pitchWhatsApp, scheduleLabel, upcomingFriday, weekendCriteria } from "../src/weekend.js";
 
@@ -461,6 +461,25 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+const closures = text => matchingClosures(atlas.closedPlaces, text).map(place => place.id);
+for (const name of ["La Cayetana", "Финка Кайетана", "Cayetana, Coris", "cayétana"]) {
+  assert.deepEqual(closures(name), ["cayetana-coris"]);
+}
+for (const name of ["", "finca", "финка", "La", "Coris", "Cayetana Tortuguero"]) assert.deepEqual(closures(name), []);
+assert(!find({ q: "Cayetana" }).length);
+assert(!byId.has("cayetana-coris"));
+assert(find({ campSleep: "roof" }).some(place => place.id === "canas-girasoles-roof-camp"));
+assert(!find({ campSleep: "roof", campFire: "private" }).some(place => place.id === "canas-girasoles-roof-camp"));
+assert(!find({ campSleep: "roof" }).some(place => place.id === "grecia-trapiches-camp"));
+assert(byId.get("grecia-trapiches-camp").campsite.pitches[0].privacy === "private");
+assert(!byId.get("pacuarito-la-cima-4x4-camp").drive);
+for (const [id, days] of [["lindora-playon-carara-2", 2], ["lindora-trapiches-alsacia-2", 2],
+  ["lindora-pelado-girasoles-roof-2", 2], ["lindora-mora-samara-surf-3", 3], ["lindora-azul-carara-casalta-kayak-4", 4]]) {
+  const route = byId.get(id);
+  assert.equal(route.stages.length, days);
+  assert.equal(atlas.lines[route.dossier.line].stages.length, days);
+  assert(route.stages.every(stage => stage.stops.length && stage.segments.length === 1));
+}
 const donRafaCamp = byId.get("curubande-don-rafa-rooftent");
 const threeDayRoof = { campTrip: "three", campSleep: "roof", campFire: "allowed" };
 assert(find(threeDayRoof).includes(donRafaCamp));
