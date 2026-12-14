@@ -2872,6 +2872,32 @@
           "carara-map",
           "fb-crocs-carara-dec11g"
         ]
+      },
+      {
+        "title": "Билеты даже для самых маленьких",
+        "text": "SINAC оформляет вход онлайн. Для детей до двух лет нужна бесплатная бронь. Для граждан и резидентов от 2 до 12 лет указано ₡500, старше 12 лет ₡1 000. Для нерезидентов тех же возрастов — $5 и $10. К платным билетам прибавляется IVA. В календаре проверьте дату и доступность сектора.",
+        "sources": [
+          "carara-sinac-footpaths",
+          "mount-dec12u-barks"
+        ]
+      },
+      {
+        "title": "Как попасть в Карару без машины",
+        "text": "Перевозчик отмечает Parque Nacional Carara среди промежуточных остановок. По правилам автобусы забирают пассажиров в пути лишь иногда. До покупки уточните направление, возможность высадки и обратной посадки, а также пеший доступ к входу со своей стороны шоссе. Проще заранее заказать доставку до главной станции и обратно.",
+        "sources": [
+          "jaco-655-stops",
+          "jaco-655-passengers",
+          "carara-jaco-daily-guided"
+        ]
+      },
+      {
+        "title": "Экскурсия из Хако и короткая прогулка",
+        "text": "Costa Rica Daily Tours забирает гостей в Хако примерно в 07:30 и возвращает к полудню. Программа включает трансфер, вход и около 2,5 часа с гидом. Цена за человека до налогов при двух участниках $140, трёх $120, четырёх $100. Для короткой тропы 1,2 км запросите сокращённый вариант и проверьте, кто оформит билеты на детей.",
+        "sources": [
+          "carara-jaco-daily-guided",
+          "carara-sinac-footpaths",
+          "mount-dec12u-barks"
+        ]
       }
     ],
     "contacts": [
@@ -2879,9 +2905,24 @@
         "name": "SINAC · Carara",
         "source": "carara-sinac-footpaths",
         "note": "Универсальная тропа, отдельный вход Laguna Meándrica и правила посещения."
+      },
+      {
+        "name": "Transportes Jacó · справочная",
+        "source": "jaco-655-contact",
+        "note": "По будням с 08:00 до 17:00. Уточните остановку, доступность рейса и перевозку багажа. Телефонный звонок не закрепляет место.",
+        "phone": "+506 2643 4553"
+      },
+      {
+        "name": "Costa Rica Daily Tours · выезд из Хако",
+        "source": "carara-jaco-daily-guided",
+        "note": "Согласуйте продолжительность прогулки, возраст участников и оформление входа на каждого.",
+        "phone": "+506 8820 3001",
+        "email": "info@jacomontecarlo.com"
       }
     ],
     "nearby": [
+      "san-jose-jaco-carara-without-car-4",
+      "san-jose-jaco-bus-655",
       "lindora-azul-carara-casalta-kayak-4",
       "lindora-playon-carara-2",
       "azul-don-juan-camp",
@@ -3008,6 +3049,16 @@
           "red-cross",
           "ict-puntarenas"
         ]
+      },
+      {
+        "title": "С детьми на южный участок",
+        "text": "Для детского урока от трёх лет есть отдельная школа Sunrise у Hotel South Beach. При приезде междугородним автобусом уточните у своего инструктора адрес и время. Терминал Plaza Jacó расположен на севере города.",
+        "sources": [
+          "sunrise-jaco-children",
+          "jaco-south-beach-address",
+          "jaco-655-stops",
+          "plaza-jaco-location"
+        ]
       }
     ],
     "contacts": [
@@ -3015,9 +3066,20 @@
         "name": "Tico Surf Lessons",
         "source": "jaco-tico-surf",
         "note": "Прокат, урок, уровень группы и место сбора."
+      },
+      {
+        "name": "Sunrise Surf School",
+        "source": "sunrise-jaco-children",
+        "note": "Укажите возраст, рост, опыт и желаемое число учеников у каждого тренера.",
+        "phone": "+506 8311 3290",
+        "whatsapp": "https://wa.me/50683113290",
+        "email": "sunrisesurfjaco@gmail.com"
       }
     ],
     "nearby": [
+      "jaco-sunrise-kids-surf",
+      "san-jose-jaco-carara-without-car-4",
+      "san-jose-jaco-bus-655",
       "jaco-best-western-day-pass",
       "hermosa-jaco",
       "vista-suenos",

@@ -1304,6 +1304,30 @@ const preciosa = find({ region: "south", activity: "ebike", detail: "line" })
 assert.equal(preciosa.distance, 10.8);
 assert.match(createGpx(preciosa.title, [{ title: preciosa.title, line: atlas.lines[preciosa.dossier.line],
   stops: preciosa.dossier.stops }], atlas), /<trkpt /);
+{
+  const familySurf = find({ activity: "surf", transport: "noCar", audience: "family-mid", duration: "five" }, "expeditions");
+  const jaco = familySurf.find(route => route.id === "san-jose-jaco-carara-without-car-4");
+  const samara = familySurf.find(route => route.id === "samara-hojancha-carrillo-without-car-5");
+  assert(jaco?.access.includes("public") && jaco.access.includes("transfer"));
+  assert(samara?.access.includes("transfer") && !samara.access.includes("public"));
+  for (const [route, length] of [[jaco, 4], [samara, 5]]) {
+    assert.equal(route.stages.length, length);
+    assert.equal(route.dossier.connectStops, false);
+    for (const day of route.stages) {
+      assert(day.sources.length && day.stops.length && day.points.length);
+      assert(day.points.every(point => route.dossier.stops.some(stop => stop.point === point)));
+    }
+  }
+  assert(jaco.stages[2].points.includes("carara-reception"));
+  assert(samara.stages[2].points.includes("hojancha-cafe-diria"));
+  const posts = atlas.social.postIndex;
+  const regionOnly = posts.find(post => post.source === "ig-central-pacific-families-dec14");
+  assert.equal(regionOnly.inspiration.id, jaco.id);
+  assert.equal(regionOnly.places.length, 0);
+  assert(posts.find(post => post.source === "fb-crocs-carara-dec11g").places.includes(jaco.id));
+  assert(jaco.dossier.sections.some(section => section.sources.includes("fb-tarcoles-road-feb26")
+    && section.sources.includes("mopt-tarcoles-reopening-sep26")));
+}
 const cativo = find({ region: "south", activity: "surf", transport: "noCar", detail: "line" }, "expeditions")
   .find(row => row.id === "playa-cativo-golfo-dulce-matapalo-4");
 assert.equal(cativo.stages.length, 4);

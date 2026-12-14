@@ -1,0 +1,280 @@
+[
+  {
+    "id": "san-jose-jaco-carara-without-car-4",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Без машины из Сан-Хосе · Хако и Карара за 4 дня",
+    "native": "Ruta 655 · Playa Jacó · Sendero de Acceso Universal · Parque Nacional Carara",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "beach",
+      "surf",
+      "school",
+      "forest",
+      "hiking",
+      "wildlife",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "jaco-655-timetable",
+      "jaco-655-stops",
+      "jaco-655-passengers",
+      "jaco-655-contact",
+      "jaco-655-seats",
+      "plaza-jaco-location",
+      "sunrise-jaco-children",
+      "sunrise-jaco-prices",
+      "jaco-south-beach-address",
+      "jaco-south-beach-rooms",
+      "carara-sinac-footpaths",
+      "mount-dec12u-barks",
+      "carara-jaco-daily-guided",
+      "fb-crocs-carara-dec11g",
+      "carara-qbl-field-report-nov23"
+    ],
+    "summary": "Три ночи на одном берегу. В первый полный день дети пробуют сёрфинг, во второй ищут птиц на короткой тропе. Между городами ходит автобус, к парку нужен отдельный заезд.",
+    "plan": "Берите жильё на юге Хако, чтобы утром дойти до школы. Закажите поездку в Карару в обе стороны. Если океан закрыт для урока, поменяйте дни местами только после согласования билетов и транспорта.",
+    "conditions": "Базовый план допускает отдых на берегу без сёрфинга. Для воды Sunrise указывает минимум три года. В стоимость автобуса не входят такси, отель, экскурсия или занятия.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "От терминала до южного берега",
+        "note": "Утром садитесь на автобус в Terminal Atlántico Norte. От Plaza Jacó возьмите такси с багажом. Оставьте вечер для прогулки у отеля.",
+        "stops": [
+          "san-jose-jaco-bus-655",
+          "jaco-sunrise-kids-surf"
+        ],
+        "points": [
+          "quesada-atlantico-norte-terminal",
+          "jaco-plaza-terminal",
+          "jaco-south-beach-sunrise"
+        ],
+        "sources": [
+          "jaco-655-timetable",
+          "jaco-655-stops",
+          "jaco-south-beach-address",
+          "jaco-south-beach-rooms"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Первый урок на пене",
+        "note": "Сверьте волны с Sunrise. При подходящих условиях выделите 90 минут на урок и отдохните в тени. Взрослый с младшими может остаться на берегу.",
+        "stops": [
+          "jaco-sunrise-kids-surf"
+        ],
+        "points": [
+          "jaco-south-beach-sunrise"
+        ],
+        "sources": [
+          "sunrise-jaco-children",
+          "sunrise-jaco-prices"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Лес и птицы в Караре",
+        "note": "Согласуйте трансфер к главной станции. Для короткой прогулки выберите Sendero de Acceso Universal с девятью площадками отдыха. После леса вернитесь в тот же отель. При закрытии парка оставьте день у отеля.",
+        "stops": [
+          "carara"
+        ],
+        "points": [
+          "jaco-south-beach-sunrise",
+          "carara-reception",
+          "carara-universal-mapped-start"
+        ],
+        "sources": [
+          "carara-sinac-footpaths",
+          "mount-dec12u-barks",
+          "carara-jaco-daily-guided",
+          "jaco-south-beach-rooms"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Свободное утро и автобус домой",
+        "note": "Соберите вещи после завтрака. Из южной части Хако заложите запас на дорогу до Plaza Jacó и сверяйте время со своим билетом.",
+        "stops": [
+          "san-jose-jaco-bus-655"
+        ],
+        "points": [
+          "jaco-south-beach-sunrise",
+          "jaco-plaza-terminal",
+          "quesada-atlantico-norte-terminal"
+        ],
+        "sources": [
+          "jaco-655-stops",
+          "jaco-655-timetable",
+          "jaco-655-seats"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "samara-hojancha-carrillo-without-car-5",
+    "kind": "trip",
+    "region": "nicoya",
+    "title": "Самара без машины за 5 дней · сёрф, кофе в Оханче и Каррильо",
+    "native": "SJO · Playa Sámara · Diriá Coffee Tour Hojancha · Playa Carrillo",
+    "level": "easy",
+    "days": 5,
+    "activities": [
+      "surf",
+      "school",
+      "beach",
+      "coffee",
+      "boat",
+      "wildlife",
+      "snorkel",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "access": [
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "samara-private-sjo",
+      "samara-shared-san-jose",
+      "samara-info-shuttles",
+      "samara-giada-host",
+      "samara-giada-map",
+      "ticos-samara-kids",
+      "ticos-samara-prices",
+      "ticos-samara-contacts",
+      "ticos-samara-location",
+      "diria-hojancha-cooperative",
+      "diria-hojancha-samara-transport",
+      "diria-hojancha-directory",
+      "diria-hojancha-map",
+      "diria-hojancha-guana-traveler",
+      "diria-hojancha-voz",
+      "hojancha-muni-nicoya",
+      "carrillotours-dolphin-snorkel-program",
+      "carrillo-hojancha-beach"
+    ],
+    "summary": "Четыре ночи в одном отеле в центре Самары. Между уроком сёрфинга и днём у океана — утро на кофейной ферме. В день лодки можно выбрать прогулку по берегу.",
+    "plan": "Заранее закажите два дальних переезда. Для Оханчи сравните прямую запись с отдельной машиной и организованную экскурсию из отеля. В день сёрфинга ориентируйтесь на прилив.",
+    "conditions": "Сёрфинг и лодка подходят при выполнении условий операторов. Для младших нужен сопровождающий на берегу. Если не набирается группа в Оханчу, согласуйте прямой визит и дорогу обратно до оплаты.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Из аэропорта к берегу",
+        "note": "Встречайтесь с водителем в согласованном месте у SJO. На дорогу выделите около пяти часов плюс запас. После заселения пройдитесь от центра Самары до песка.",
+        "stops": [
+          "samara-sjo-airport-transfer",
+          "samara"
+        ],
+        "points": [
+          "south-water-sjo-airport",
+          "samara-giada-hotel",
+          "samara-coffee"
+        ],
+        "sources": [
+          "samara-private-sjo",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Школа у пляжа",
+        "note": "Подтвердите окно прилива для Tico’s. Для умеющих плавать детей от трёх лет запланируйте один урок. Остальные могут провести это время в кафе или у отеля.",
+        "stops": [
+          "samara-ticos-family-surf",
+          "samara"
+        ],
+        "points": [
+          "samara-giada-hotel",
+          "samara-ticos-school",
+          "samara-coffee"
+        ],
+        "sources": [
+          "ticos-samara-kids",
+          "ticos-samara-prices",
+          "ticos-samara-contacts",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "В горы за кофе",
+        "note": "Встреча с организатором по подтверждённому адресу в Самаре. В Оханче расспросите гида о сборе и обработке зёрен. После возвращения оставьте свободную половину дня.",
+        "stops": [
+          "hojancha-diria-coffee-tour"
+        ],
+        "points": [
+          "samara-giada-hotel",
+          "hojancha-cafe-diria"
+        ],
+        "sources": [
+          "diria-hojancha-samara-transport",
+          "diria-hojancha-cooperative",
+          "diria-hojancha-voz"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "В море или к пальмам Каррильо",
+        "note": "Если позволяет море, у старших будет лодка с гидом и возможностью снорклинга. Уточните точку посадки в Самаре или Каррильо. Для берегового варианта закажите такси туда и обратно. Если поездку отменили, останьтесь у отеля.",
+        "stops": [
+          "samara-carrillo-dolphin-snorkel",
+          "carrillo"
+        ],
+        "points": [
+          "samara-giada-hotel",
+          "carrillo-shore-area"
+        ],
+        "sources": [
+          "carrillotours-dolphin-snorkel-program",
+          "carrillo-hojancha-beach",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Обратный переезд",
+        "note": "Выезжайте после раннего завтрака. Частный трансфер везёт к согласованному адресу у SJO. Если едете общим шаттлом в Сан-Хосе, перепроверьте свой адрес высадки и время отдельно.",
+        "stops": [
+          "samara-sjo-airport-transfer"
+        ],
+        "points": [
+          "samara-giada-hotel",
+          "south-water-sjo-airport"
+        ],
+        "sources": [
+          "samara-private-sjo",
+          "samara-shared-san-jose",
+          "samara-info-shuttles"
+        ]
+      }
+    ]
+  }
+]

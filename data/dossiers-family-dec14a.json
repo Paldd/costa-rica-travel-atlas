@@ -1,0 +1,612 @@
+{
+  "san-jose-jaco-bus-655": {
+    "stops": [
+      {
+        "point": "quesada-atlantico-norte-terminal",
+        "role": "Сан-Хосе · Terminal Atlántico Norte",
+        "note": "Calle 12, в 600 м к северу от церкви La Merced. Уточните платформу у кассы Transportes Jacó."
+      },
+      {
+        "point": "jaco-plaza-terminal",
+        "role": "Хако · Plaza Jacó",
+        "note": "Проверьте точку отправления обратного рейса. Для поездки с вещами до южной части пляжа заложите такси."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Утром к морю, после обеда обратно",
+        "text": "Из Сан-Хосе рейс в 07:00 указан ежедневно. Следующий со вторника по четверг идёт в 10:00, в остальные дни в 09:00. Обратно из Хако в эти три дня есть рейс в 13:30, в остальные дни в 13:00. Проверьте дату в продаже, особенно в праздники.",
+        "sources": [
+          "jaco-655-timetable",
+          "jaco-655-seats"
+        ]
+      },
+      {
+        "title": "С детьми и багажом",
+        "text": "С трёх лет билет обязателен. Для отдельного места ребёнку младше трёх лет также покупают билет. Спросите про коляску и багаж до оплаты. Перевозчик рекомендует покупать билеты хотя бы за день. Возьмите воду и зайдите в туалет до посадки.",
+        "sources": [
+          "jaco-655-passengers",
+          "jaco-655-contact"
+        ]
+      },
+      {
+        "title": "Как попасть в Карару без машины",
+        "text": "Перевозчик отмечает Parque Nacional Carara среди промежуточных остановок. По правилам автобусы забирают пассажиров в пути лишь иногда. До покупки уточните направление, возможность высадки и обратной посадки, а также пеший доступ к входу со своей стороны шоссе. Проще заранее заказать доставку до главной станции и обратно.",
+        "sources": [
+          "jaco-655-stops",
+          "jaco-655-passengers",
+          "carara-jaco-daily-guided"
+        ]
+      },
+      {
+        "title": "Мост через Тарколес на трассе 34",
+        "text": "Автобус идёт по трассам 27 и 34. Февральское предупреждение Costa Rica Guide о задержках относится к периоду ремонта. 28 сентября 2026 года MOPT сообщил о завершении усиления моста через Тарколес. Перед поездкой уточните текущую обстановку у перевозчика.",
+        "sources": [
+          "jaco-655-passengers",
+          "fb-tarcoles-road-feb26",
+          "mopt-tarcoles-reopening-sep26"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Transportes Jacó · справочная",
+        "source": "jaco-655-contact",
+        "note": "По будням с 08:00 до 17:00. Уточните остановку, доступность рейса и перевозку багажа. Телефонный звонок не закрепляет место.",
+        "phone": "+506 2643 4553"
+      }
+    ],
+    "nearby": [
+      "san-jose-jaco-carara-without-car-4",
+      "jaco-sunrise-kids-surf",
+      "carara",
+      "jaco-surf"
+    ],
+    "galleries": [
+      "plaza-jaco-location"
+    ],
+    "connectStops": false,
+    "photos": [
+      "atlas-jaco-shore"
+    ]
+  },
+  "jaco-sunrise-kids-surf": {
+    "stops": [
+      {
+        "point": "jaco-south-beach-sunrise",
+        "role": "Хако · южная часть пляжа",
+        "note": "Отель на Calle Pedro Mora служит ориентиром. Инструкторы ждут на песке со стороны океана."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Сколько стоит первый урок",
+        "text": "За 90 минут школа просит $60 один на один или $50 с человека в небольшой группе, обычно по два-три ученика. Для двоих есть отдельный тариф $50 за каждого с одним тренером. Включены доска, лиш, защитная футболка и вода.",
+        "sources": [
+          "sunrise-jaco-children",
+          "sunrise-jaco-prices"
+        ]
+      },
+      {
+        "title": "Как выбрать место встречи",
+        "text": "Попросите прислать точку на песке до выезда. Ориентир Sunrise находится на юге, у Hotel South Beach. Уроки Tico Surf Lessons на центральном участке Хако проводит другая школа.",
+        "sources": [
+          "sunrise-jaco-children",
+          "jaco-south-beach-address",
+          "jaco-tico-surf"
+        ]
+      },
+      {
+        "title": "План для сопровождающих",
+        "text": "Взрослый может смотреть урок с берега. Заранее договоритесь, что делать при отмене из-за волн, и кто остаётся с младшими. Если хотите остаться у бассейна или в ресторане отеля, заранее уточните условия для посетителей.",
+        "sources": [
+          "sunrise-jaco-children",
+          "sunrise-jaco-prices",
+          "jaco-south-beach-rooms"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Sunrise Surf School",
+        "source": "sunrise-jaco-children",
+        "note": "Укажите возраст, рост, опыт и желаемое число учеников у каждого тренера.",
+        "phone": "+506 8311 3290",
+        "whatsapp": "https://wa.me/50683113290",
+        "email": "sunrisesurfjaco@gmail.com"
+      }
+    ],
+    "nearby": [
+      "san-jose-jaco-carara-without-car-4",
+      "san-jose-jaco-bus-655",
+      "jaco-surf"
+    ],
+    "galleries": [
+      "sunrise-jaco-children"
+    ],
+    "connectStops": false,
+    "photos": [
+      "atlas-jaco-shore"
+    ]
+  },
+  "san-jose-jaco-carara-without-car-4": {
+    "stops": [
+      {
+        "point": "quesada-atlantico-norte-terminal",
+        "role": "Сан-Хосе · Terminal Atlántico Norte",
+        "note": "Calle 12, в 600 м к северу от церкви La Merced. Уточните платформу у кассы Transportes Jacó."
+      },
+      {
+        "point": "jaco-plaza-terminal",
+        "role": "Хако · Plaza Jacó",
+        "note": "Проверьте точку отправления обратного рейса. Для поездки с вещами до южной части пляжа заложите такси."
+      },
+      {
+        "point": "jaco-south-beach-sunrise",
+        "role": "Хако · южная часть пляжа",
+        "note": "Отель на Calle Pedro Mora служит ориентиром. Инструкторы ждут на песке со стороны океана."
+      },
+      {
+        "point": "carara-reception",
+        "role": "Карара · главная станция",
+        "note": "Начало визита со стороны приёмной парка. Для обратного трансфера согласуйте точку встречи с водителем."
+      },
+      {
+        "point": "carara-universal-mapped-start",
+        "role": "Sendero de Acceso Universal",
+        "note": "Подход к тропе от главной станции. Попросите сотрудника показать доступный сегодня участок."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Одна база у досок",
+        "text": "Hotel South Beach служит ориентиром для школы. В описании сьюта указаны кухня, большая и односпальная кровати и максимум три гостя. Для большей группы запросите соседние номера. Уточните, входят ли дети в лимит выбранной категории.",
+        "sources": [
+          "jaco-south-beach-rooms",
+          "jaco-south-beach-address",
+          "sunrise-jaco-children"
+        ]
+      },
+      {
+        "title": "Утром к морю, после обеда обратно",
+        "text": "Из Сан-Хосе рейс в 07:00 указан ежедневно. Следующий со вторника по четверг идёт в 10:00, в остальные дни в 09:00. Обратно из Хако в эти три дня есть рейс в 13:30, в остальные дни в 13:00. Проверьте дату в продаже, особенно в праздники.",
+        "sources": [
+          "jaco-655-timetable",
+          "jaco-655-seats"
+        ]
+      },
+      {
+        "title": "Мост через Тарколес на трассе 34",
+        "text": "Автобус идёт по трассам 27 и 34. Февральское предупреждение Costa Rica Guide о задержках относится к периоду ремонта. 28 сентября 2026 года MOPT сообщил о завершении усиления моста через Тарколес. Перед поездкой уточните текущую обстановку у перевозчика.",
+        "sources": [
+          "jaco-655-passengers",
+          "fb-tarcoles-road-feb26",
+          "mopt-tarcoles-reopening-sep26"
+        ]
+      },
+      {
+        "title": "Зачем разделить лес и океан",
+        "text": "Идею выезда из Хако за птицами подсказывает Croc’s. В полевом рассказе Qué Buen Lugar отмечают влажность в лесу. На основной тропе SINAC указывает воду и адаптированный туалет. Сектор Laguna Meándrica потребовал бы отдельного подъезда.",
+        "sources": [
+          "fb-crocs-carara-dec11g",
+          "carara-qbl-field-report-nov23",
+          "carara-sinac-footpaths"
+        ]
+      },
+      {
+        "title": "Как попасть в Карару без машины",
+        "text": "Перевозчик отмечает Parque Nacional Carara среди промежуточных остановок. По правилам автобусы забирают пассажиров в пути лишь иногда. До покупки уточните направление, возможность высадки и обратной посадки, а также пеший доступ к входу со своей стороны шоссе. Проще заранее заказать доставку до главной станции и обратно.",
+        "sources": [
+          "jaco-655-stops",
+          "jaco-655-passengers",
+          "carara-jaco-daily-guided"
+        ]
+      },
+      {
+        "title": "Билеты даже для самых маленьких",
+        "text": "SINAC оформляет вход онлайн. Для детей до двух лет нужна бесплатная бронь. Для граждан и резидентов от 2 до 12 лет указано ₡500, старше 12 лет ₡1 000. Для нерезидентов тех же возрастов — $5 и $10. К платным билетам прибавляется IVA. В календаре проверьте дату и доступность сектора.",
+        "sources": [
+          "carara-sinac-footpaths",
+          "mount-dec12u-barks"
+        ]
+      },
+      {
+        "title": "Экскурсия из Хако и короткая прогулка",
+        "text": "Costa Rica Daily Tours забирает гостей в Хако примерно в 07:30 и возвращает к полудню. Программа включает трансфер, вход и около 2,5 часа с гидом. Цена за человека до налогов при двух участниках $140, трёх $120, четырёх $100. Для короткой тропы 1,2 км запросите сокращённый вариант и проверьте, кто оформит билеты на детей.",
+        "sources": [
+          "carara-jaco-daily-guided",
+          "carara-sinac-footpaths",
+          "mount-dec12u-barks"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Transportes Jacó · справочная",
+        "source": "jaco-655-contact",
+        "note": "По будням с 08:00 до 17:00. Уточните остановку, доступность рейса и перевозку багажа. Телефонный звонок не закрепляет место.",
+        "phone": "+506 2643 4553"
+      },
+      {
+        "name": "Hotel South Beach Jacó",
+        "source": "jaco-south-beach-rooms",
+        "note": "Сверьте вместимость номера, этаж, детскую кроватку и хранение багажа.",
+        "phone": "+506 7074 0093",
+        "email": "info@southbeachjaco.com"
+      },
+      {
+        "name": "Sunrise Surf School",
+        "source": "sunrise-jaco-children",
+        "note": "Укажите возраст, рост, опыт и желаемое число учеников у каждого тренера.",
+        "phone": "+506 8311 3290",
+        "whatsapp": "https://wa.me/50683113290",
+        "email": "sunrisesurfjaco@gmail.com"
+      },
+      {
+        "name": "Costa Rica Daily Tours · выезд из Хако",
+        "source": "carara-jaco-daily-guided",
+        "note": "Согласуйте продолжительность прогулки, возраст участников и оформление входа на каждого.",
+        "phone": "+506 8820 3001",
+        "email": "info@jacomontecarlo.com"
+      }
+    ],
+    "nearby": [
+      "san-jose-jaco-bus-655",
+      "jaco-sunrise-kids-surf",
+      "carara",
+      "jaco-surf"
+    ],
+    "galleries": [
+      "jaco-south-beach-rooms",
+      "sunrise-jaco-children",
+      "carara-jaco-daily-guided"
+    ],
+    "connectStops": false,
+    "photos": [
+      "atlas-jaco-shore",
+      "carara-universal-trail",
+      "carara-universal-board"
+    ]
+  },
+  "samara-sjo-airport-transfer": {
+    "stops": [
+      {
+        "point": "south-water-sjo-airport",
+        "role": "SJO · аэропорт в Алахуэле",
+        "note": "Это ориентир аэропорта. Заранее получите точное место встречи в терминале или у согласованного отеля."
+      },
+      {
+        "point": "samara-giada-hotel",
+        "role": "Hotel Giada · пример базы в Самаре",
+        "note": "Отель есть в списках посадки на трансфер и на кофейную экскурсию. Каждую услугу согласуйте отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "За машину или за пассажира",
+        "text": "У Samara Adventures частный трансфер от SJO начинается с $283,19 плюс налог за малый микроавтобус. Категория Van 7 начинается с $300,88 плюс налог. Запросите расчёт на один переезд с учётом багажа и детских кресел. Hotel Giada есть в перечне адресов.",
+        "sources": [
+          "samara-private-sjo",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "title": "Одинаковое направление, разные часы",
+        "text": "В предложении Interbus из Самары в Сан-Хосе указаны 09:00, около пяти часов, от $61 для взрослого и $30,50 для ребёнка плюс налоги. Рекомендованный возраст 1–75 лет. Sámara Info Center указывает выезд из аэропорта в 07:00 и из Самары в 08:15. Проверьте именно свой рейс и конечный адрес.",
+        "sources": [
+          "samara-shared-san-jose",
+          "samara-info-shuttles"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Samara Adventures · трансферы",
+        "source": "samara-private-sjo",
+        "note": "Укажите направление, число мест, детские кресла и объём багажа. Запросите полную стоимость с налогами.",
+        "phone": "+506 2656 0920"
+      },
+      {
+        "name": "Hotel Giada · Самара",
+        "source": "samara-giada-host",
+        "note": "Уточните расположение номера, завтрак и возможность оставить багаж.",
+        "phone": "+506 2656 3232",
+        "whatsapp": "https://wa.me/50684447979"
+      }
+    ],
+    "nearby": [
+      "samara-hojancha-carrillo-without-car-5",
+      "samara",
+      "hojancha-diria-coffee-tour",
+      "samara-ticos-family-surf"
+    ],
+    "galleries": [
+      "samara-giada-host"
+    ],
+    "connectStops": false,
+    "photos": [
+      "samara-beach-commons"
+    ]
+  },
+  "samara-ticos-family-surf": {
+    "stops": [
+      {
+        "point": "samara-ticos-school",
+        "role": "Самара · школа Tico’s",
+        "note": "Сверьте пин школы с инструктором. Конкретный участок воды зависит от волн."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Один тренер на одного или двоих",
+        "text": "Обычно занятие длится 60–90 минут. Индивидуальный тариф $80, на двоих с одним инструктором $70 с каждого, в группе от трёх человек $60 с каждого. Уточните, какой формат подходит детям, прежде чем бронировать.",
+        "sources": [
+          "ticos-samara-kids",
+          "ticos-samara-prices"
+        ]
+      },
+      {
+        "title": "Время и оплата",
+        "text": "Фиксированного часа начала нет. Даже после брони на выбранный день согласуйте точное время со школой. На странице контактов указана доплата 13% при расчёте картой. Уточните итог до оплаты.",
+        "sources": [
+          "ticos-samara-contacts",
+          "ticos-samara-prices"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tico’s Surf School · Самара",
+        "source": "ticos-samara-contacts",
+        "note": "Опишите, как плавает каждый участник. Попросите подтвердить инструктора и окно по приливу.",
+        "phone": "+506 8457 0132",
+        "whatsapp": "https://wa.me/50684570132",
+        "email": "ticossurf@gmail.com"
+      }
+    ],
+    "nearby": [
+      "samara-hojancha-carrillo-without-car-5",
+      "samara",
+      "pato-samara-school",
+      "hojancha-diria-coffee-tour"
+    ],
+    "galleries": [
+      "ticos-samara-kids"
+    ],
+    "connectStops": false,
+    "photos": [
+      "samara-beach-commons"
+    ]
+  },
+  "hojancha-diria-coffee-tour": {
+    "stops": [
+      {
+        "point": "hojancha-cafe-diria",
+        "role": "Оханча · Café Diriá",
+        "note": "Ориентир у въезда в Hojancha. Перед самостоятельным приездом уточните вход в Beneficio de Café Matambú."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Если добираетесь сами",
+        "text": "В доступной копии страницы кооператива указаны около двух часов и цена от $40. Время в календаре показано в UTC. Перед оплатой подтвердите местный час, место встречи у Beneficio de Café Matambú и детский тариф через WhatsApp.",
+        "sources": [
+          "diria-hojancha-cooperative",
+          "diria-hojancha-directory",
+          "diria-hojancha-map"
+        ]
+      },
+      {
+        "title": "Из Самары с организатором",
+        "text": "Samara Adventures указывает сбор в 08:00, четыре часа на программу, минимум четыре участника и рекомендуемый возраст 2–80 лет. Взрослый билет от $132,74, детский от $97,35 плюс налоги. Hotel Giada и адреса в Каррильо есть в списке посадки. Уточните, кого засчитывают в минимум и включено ли всё необходимое.",
+        "sources": [
+          "diria-hojancha-samara-transport",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "title": "На что смотреть по дороге от растения до чашки",
+        "text": "В репортаже La Voz de Guanacaste хорошо видны проращивание, работа с зерном и знакомство с местными традициями. Спросите гида, какие этапы сегодня можно увидеть вживую. Старую программу Guanacaste Traveler используйте как иллюстрацию, актуальный состав экскурсии сверьте с кооперативом.",
+        "sources": [
+          "diria-hojancha-voz",
+          "diria-hojancha-guana-traveler",
+          "diria-hojancha-cooperative"
+        ]
+      },
+      {
+        "title": "Ограничение местного автобуса",
+        "text": "В опубликованном муниципалитетом расписании из Никои в Оханчу первый рейс по будням только в 11:30. В субботу он один, в воскресенье рейсов нет. На утреннюю программу такой вариант не закладывайте. Таблица от 30 октября 2024 года требует перепроверки.",
+        "sources": [
+          "hojancha-muni-nicoya",
+          "diria-hojancha-samara-transport"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Coopepilangosta · Diriá Coffee Tour",
+        "source": "diria-hojancha-cooperative",
+        "note": "Уточните время по Коста-Рике, цену для детей, язык гида и точку сбора.",
+        "phone": "+506 2659 9130",
+        "whatsapp": "https://wa.me/50686294020",
+        "email": "info@coopepilangosta.com"
+      },
+      {
+        "name": "Samara Adventures · выезд в Оханчу",
+        "source": "diria-hojancha-samara-transport",
+        "note": "Согласуйте минимальную группу, забор у отеля и обратную поездку.",
+        "phone": "+506 2656 0920"
+      }
+    ],
+    "nearby": [
+      "samara-hojancha-carrillo-without-car-5",
+      "samara-sjo-airport-transfer",
+      "samara",
+      "carrillo"
+    ],
+    "galleries": [
+      "diria-hojancha-voz",
+      "diria-hojancha-cooperative",
+      "diria-hojancha-guana-traveler"
+    ],
+    "connectStops": false
+  },
+  "samara-hojancha-carrillo-without-car-5": {
+    "stops": [
+      {
+        "point": "south-water-sjo-airport",
+        "role": "SJO · аэропорт в Алахуэле",
+        "note": "Это ориентир аэропорта. Заранее получите точное место встречи в терминале или у согласованного отеля."
+      },
+      {
+        "point": "samara-giada-hotel",
+        "role": "Hotel Giada · пример базы в Самаре",
+        "note": "Отель есть в списках посадки на трансфер и на кофейную экскурсию. Каждую услугу согласуйте отдельно."
+      },
+      {
+        "point": "samara-coffee",
+        "role": "Bohemia Cafe · центр Самары",
+        "note": "Ориентир для прогулки у берега. Проверьте, открыто ли кафе в выбранный час."
+      },
+      {
+        "point": "samara-ticos-school",
+        "role": "Самара · школа Tico’s",
+        "note": "Сверьте пин школы с инструктором. Конкретный участок воды зависит от волн."
+      },
+      {
+        "point": "hojancha-cafe-diria",
+        "role": "Оханча · Café Diriá",
+        "note": "Ориентир у въезда в Hojancha. Перед самостоятельным приездом уточните вход в Beneficio de Café Matambú."
+      },
+      {
+        "point": "carrillo-shore-area",
+        "role": "Плайя-Каррильо · береговой ориентир",
+        "note": "Для прогулки по песку. Лодка может отправиться и из Самары, точку посадки назначает капитан."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Четыре ночи у одного пляжа",
+        "text": "Hotel Giada указывает 200 м до пляжа, два бассейна, ресторан и номера с балконом или террасой. Согласуйте этаж, расположение относительно улицы и число гостей. Название отеля есть и в форме кофейной экскурсии.",
+        "sources": [
+          "samara-giada-host",
+          "samara-giada-map",
+          "diria-hojancha-samara-transport"
+        ]
+      },
+      {
+        "title": "За машину или за пассажира",
+        "text": "У Samara Adventures частный трансфер от SJO начинается с $283,19 плюс налог за малый микроавтобус. Категория Van 7 начинается с $300,88 плюс налог. Запросите расчёт на один переезд с учётом багажа и детских кресел. Hotel Giada есть в перечне адресов.",
+        "sources": [
+          "samara-private-sjo",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "title": "Один тренер на одного или двоих",
+        "text": "Обычно занятие длится 60–90 минут. Индивидуальный тариф $80, на двоих с одним инструктором $70 с каждого, в группе от трёх человек $60 с каждого. Уточните, какой формат подходит детям, прежде чем бронировать.",
+        "sources": [
+          "ticos-samara-kids",
+          "ticos-samara-prices"
+        ]
+      },
+      {
+        "title": "Из Самары с организатором",
+        "text": "Samara Adventures указывает сбор в 08:00, четыре часа на программу, минимум четыре участника и рекомендуемый возраст 2–80 лет. Взрослый билет от $132,74, детский от $97,35 плюс налоги. Hotel Giada и адреса в Каррильо есть в списке посадки. Уточните, кого засчитывают в минимум и включено ли всё необходимое.",
+        "sources": [
+          "diria-hojancha-samara-transport",
+          "samara-giada-host"
+        ]
+      },
+      {
+        "title": "Если добираетесь сами",
+        "text": "В доступной копии страницы кооператива указаны около двух часов и цена от $40. Время в календаре показано в UTC. Перед оплатой подтвердите местный час, место встречи у Beneficio de Café Matambú и детский тариф через WhatsApp.",
+        "sources": [
+          "diria-hojancha-cooperative",
+          "diria-hojancha-directory",
+          "diria-hojancha-map"
+        ]
+      },
+      {
+        "title": "Лодка или утро под пальмами",
+        "text": "Carrillo Tours указывает выезд от отеля в 08:00, четыре часа, минимум два участника и возраст от трёх лет. Тариф $66 за взрослого и $55 за ребёнка. Спросите про границы детского тарифа и жилеты. Встречи с животными зависят от природы. При отмене выхода договоритесь о поездке до пляжа и обратно.",
+        "sources": [
+          "carrillotours-dolphin-snorkel-program",
+          "carrillo-hojancha-beach"
+        ]
+      },
+      {
+        "title": "Одинаковое направление, разные часы",
+        "text": "В предложении Interbus из Самары в Сан-Хосе указаны 09:00, около пяти часов, от $61 для взрослого и $30,50 для ребёнка плюс налоги. Рекомендованный возраст 1–75 лет. Sámara Info Center указывает выезд из аэропорта в 07:00 и из Самары в 08:15. Проверьте именно свой рейс и конечный адрес.",
+        "sources": [
+          "samara-shared-san-jose",
+          "samara-info-shuttles"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hotel Giada · Самара",
+        "source": "samara-giada-host",
+        "note": "Уточните расположение номера, завтрак и возможность оставить багаж.",
+        "phone": "+506 2656 3232",
+        "whatsapp": "https://wa.me/50684447979"
+      },
+      {
+        "name": "Samara Adventures · трансферы",
+        "source": "samara-private-sjo",
+        "note": "Укажите направление, число мест, детские кресла и объём багажа. Запросите полную стоимость с налогами.",
+        "phone": "+506 2656 0920"
+      },
+      {
+        "name": "Tico’s Surf School · Самара",
+        "source": "ticos-samara-contacts",
+        "note": "Опишите, как плавает каждый участник. Попросите подтвердить инструктора и окно по приливу.",
+        "phone": "+506 8457 0132",
+        "whatsapp": "https://wa.me/50684570132",
+        "email": "ticossurf@gmail.com"
+      },
+      {
+        "name": "Samara Adventures · выезд в Оханчу",
+        "source": "diria-hojancha-samara-transport",
+        "note": "Согласуйте минимальную группу, забор у отеля и обратную поездку.",
+        "phone": "+506 2656 0920"
+      },
+      {
+        "name": "Coopepilangosta · Diriá Coffee Tour",
+        "source": "diria-hojancha-cooperative",
+        "note": "Уточните время по Коста-Рике, цену для детей, язык гида и точку сбора.",
+        "phone": "+506 2659 9130",
+        "whatsapp": "https://wa.me/50686294020",
+        "email": "info@coopepilangosta.com"
+      },
+      {
+        "name": "Carrillo Tours",
+        "source": "carrillotours-dolphin-snorkel-program",
+        "note": "Согласуйте пляж посадки, возраст и размер жилета для каждого ребёнка.",
+        "phone": "+506 2656 0584",
+        "whatsapp": "https://wa.me/50687467567",
+        "email": "info@carrillotours.com"
+      }
+    ],
+    "nearby": [
+      "samara-sjo-airport-transfer",
+      "samara-ticos-family-surf",
+      "hojancha-diria-coffee-tour",
+      "samara-carrillo-dolphin-snorkel",
+      "samara",
+      "carrillo"
+    ],
+    "galleries": [
+      "samara-giada-host",
+      "ticos-samara-kids",
+      "diria-hojancha-voz",
+      "carrillotours-dolphin-snorkel-program"
+    ],
+    "connectStops": false,
+    "photos": [
+      "samara-beach-commons",
+      "carrillo"
+    ]
+  }
+}
