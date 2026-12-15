@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 187,
+  "archivesRead": 184,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -497,7 +497,7 @@
       "read": 1
     },
     "caribe-publisher-almonds-articles": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -511,7 +511,7 @@
           "url": "https://almondsandcorals.com/the-hotel/"
         }
       ],
-      "read": 2
+      "read": null
     },
     "caribe-publisher-banana-routes": {
       "indexed": 2,
@@ -1265,7 +1265,7 @@
       "read": 2
     },
     "coyote-rancho-campervan": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -1273,7 +1273,7 @@
           "url": "https://www.costarider-campervan.com/rancho-victoria-coyote/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "danta-doorway-own-kayak": {
       "indexed": 1,
@@ -1857,35 +1857,30 @@
         {
           "checked": "2026-12-14",
           "published": "2018-06-16",
-          "readThisRun": true,
           "title": "Oropendola Waterfall and Río Negro Hot Springs Private Tour",
           "url": "https://guanatraveler.wordpress.com/2018/06/16/oropendola-waterfall-and-rio-negro-hot-springs/"
         },
         {
           "checked": "2026-12-14",
           "published": "2018-06-16",
-          "readThisRun": true,
           "title": "Diriá Coffee Private Tour",
           "url": "https://guanatraveler.wordpress.com/2018/06/16/diria-coffee-tour/"
         },
         {
           "checked": "2026-12-14",
           "published": "2018-06-16",
-          "readThisRun": true,
           "title": "ATV Private Tour",
           "url": "https://guanatraveler.wordpress.com/2018/06/16/atv-tour/"
         },
         {
           "checked": "2026-12-14",
           "published": "2017-09-16",
-          "readThisRun": true,
           "title": "White Water Rafting Class III-IV Tour",
           "url": "https://guanatraveler.wordpress.com/2017/09/16/white-water-rafting-class-iii-iv/"
         },
         {
           "checked": "2026-12-14",
           "published": "2017-04-28",
-          "readThisRun": true,
           "title": "Rincon de la Vieja Volcano National Park Hiking Private Tour",
           "url": "https://guanatraveler.wordpress.com/2017/04/28/rincon-de-la-vieja-volcano-national-park-hiking-tour/"
         },
@@ -2067,7 +2062,7 @@
       "read": 3
     },
     "general-raft-programs-library": {
-      "indexed": 4,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -2085,7 +2080,7 @@
           "url": "https://www.autenticoadventures.com/rio-general.php"
         }
       ],
-      "read": 3
+      "read": null
     },
     "gilded-surf-journal": {
       "indexed": 12,
@@ -6007,6 +6002,41 @@
       "indexed": 67,
       "pages": [
         {
+          "checked": "2026-12-15",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De las Brisas a Cimarrones",
+          "url": "https://ticosapata.com/2026/08/30/de-las-brisas-a-cimarrones/"
+        },
+        {
+          "checked": "2026-12-15",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De Tapantí a Humo de Pejibaye",
+          "url": "https://ticosapata.com/2026/08/30/de-tapanti-a-humo-de-pejibaye/"
+        },
+        {
+          "checked": "2026-12-15",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De San Pablo a Nápoles de Tarrazú",
+          "url": "https://ticosapata.com/2026/08/30/de-san-pablo-a-napoles-de-tarrazu/"
+        },
+        {
+          "checked": "2026-12-15",
+          "published": "2026-08-28",
+          "readThisRun": true,
+          "title": "De Tsini kisha a Tsiobata",
+          "url": "https://ticosapata.com/2026/08/28/de-tsini-kisha-a-tsiobata/"
+        },
+        {
+          "checked": "2026-12-15",
+          "published": "2026-08-28",
+          "readThisRun": true,
+          "title": "De Cimarrones a Muelle Goshen",
+          "url": "https://ticosapata.com/2026/08/27/de-cimarrones-a-muelle-goshen/"
+        },
+        {
           "checked": "2026-12-11",
           "published": "2026-08-31",
           "title": "El Camino del Inca",
@@ -6135,12 +6165,6 @@
         {
           "checked": "2026-11-23",
           "published": "2026-08-30",
-          "title": "De las Brisas a Cimarrones",
-          "url": "https://ticosapata.com/2026/08/30/de-las-brisas-a-cimarrones/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
           "title": "De la Suiza a Pejibaye",
           "url": "https://ticosapata.com/2026/08/30/de-la-suiza-a-pejibaye/"
         },
@@ -6149,18 +6173,6 @@
           "published": "2026-08-30",
           "title": "De Tres Equis a Pacayitas",
           "url": "https://ticosapata.com/2026/08/30/de-tres-equis-a-pacayitas/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
-          "title": "De Tapantí a Humo de Pejibaye",
-          "url": "https://ticosapata.com/2026/08/30/de-tapanti-a-humo-de-pejibaye/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
-          "title": "De San Pablo a Nápoles de Tarrazú",
-          "url": "https://ticosapata.com/2026/08/30/de-san-pablo-a-napoles-de-tarrazu/"
         },
         {
           "checked": "2026-11-23",
@@ -6221,18 +6233,6 @@
           "published": "2026-08-30",
           "title": "Comunidad Cabécar de Jameikari",
           "url": "https://ticosapata.com/2026/08/30/comunidad-cabecar-de-jameikari/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-28",
-          "title": "De Tsini kisha a Tsiobata",
-          "url": "https://ticosapata.com/2026/08/28/de-tsini-kisha-a-tsiobata/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-28",
-          "title": "De Cimarrones a Muelle Goshen",
-          "url": "https://ticosapata.com/2026/08/27/de-cimarrones-a-muelle-goshen/"
         },
         {
           "checked": "2026-11-23",
@@ -9408,7 +9408,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-14",
+  "dayUtc": "2026-12-15",
   "history": true,
   "nativeCandidates": [
     {
@@ -10091,8 +10091,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 17,
+  "pagesChecked": 68,
   "pagesRead": 5,
   "pagesReadToDate": 1547,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49217171945"
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49530072328"
 }
