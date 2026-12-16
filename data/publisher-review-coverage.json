@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 184,
+  "archivesRead": 188,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -497,7 +497,7 @@
       "read": 1
     },
     "caribe-publisher-almonds-articles": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -511,7 +511,7 @@
           "url": "https://almondsandcorals.com/the-hotel/"
         }
       ],
-      "read": null
+      "read": 2
     },
     "caribe-publisher-banana-routes": {
       "indexed": 2,
@@ -1265,7 +1265,7 @@
       "read": 2
     },
     "coyote-rancho-campervan": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -1273,7 +1273,7 @@
           "url": "https://www.costarider-campervan.com/rancho-victoria-coyote/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "danta-doorway-own-kayak": {
       "indexed": 1,
@@ -2062,7 +2062,7 @@
       "read": 3
     },
     "general-raft-programs-library": {
-      "indexed": null,
+      "indexed": 4,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -2080,7 +2080,7 @@
           "url": "https://www.autenticoadventures.com/rio-general.php"
         }
       ],
-      "read": null
+      "read": 3
     },
     "gilded-surf-journal": {
       "indexed": 12,
@@ -4288,7 +4288,7 @@
       "read": 6
     },
     "publisher-archive-arenalmanoa-com": {
-      "indexed": null,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -4381,7 +4381,7 @@
           "url": "https://arenalmanoa.com/blog/rainy-day-in-la-fortuna/"
         }
       ],
-      "read": null
+      "read": 15
     },
     "publisher-archive-artvillas-experiences": {
       "indexed": 2,
@@ -6002,37 +6002,67 @@
       "indexed": 67,
       "pages": [
         {
-          "checked": "2026-12-15",
+          "checked": "2026-12-16",
           "published": "2026-08-30",
           "readThisRun": true,
+          "title": "De la Suiza a Pejibaye",
+          "url": "https://ticosapata.com/2026/08/30/de-la-suiza-a-pejibaye/"
+        },
+        {
+          "checked": "2026-12-16",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De Tres Equis a Pacayitas",
+          "url": "https://ticosapata.com/2026/08/30/de-tres-equis-a-pacayitas/"
+        },
+        {
+          "checked": "2026-12-16",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De Purisil a Navarro de Muñeco",
+          "url": "https://ticosapata.com/2026/08/30/de-purisil-a-navarro-de-muneco/"
+        },
+        {
+          "checked": "2026-12-16",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De Palo Verde a Cerro Alto",
+          "url": "https://ticosapata.com/2026/08/30/de-palo-verde-a-cerro-alto/"
+        },
+        {
+          "checked": "2026-12-16",
+          "published": "2026-08-30",
+          "readThisRun": true,
+          "title": "De Navarro a Palo Verde",
+          "url": "https://ticosapata.com/2026/08/30/de-navarro-a-palo-verde/"
+        },
+        {
+          "checked": "2026-12-15",
+          "published": "2026-08-30",
           "title": "De las Brisas a Cimarrones",
           "url": "https://ticosapata.com/2026/08/30/de-las-brisas-a-cimarrones/"
         },
         {
           "checked": "2026-12-15",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Tapantí a Humo de Pejibaye",
           "url": "https://ticosapata.com/2026/08/30/de-tapanti-a-humo-de-pejibaye/"
         },
         {
           "checked": "2026-12-15",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De San Pablo a Nápoles de Tarrazú",
           "url": "https://ticosapata.com/2026/08/30/de-san-pablo-a-napoles-de-tarrazu/"
         },
         {
           "checked": "2026-12-15",
           "published": "2026-08-28",
-          "readThisRun": true,
           "title": "De Tsini kisha a Tsiobata",
           "url": "https://ticosapata.com/2026/08/28/de-tsini-kisha-a-tsiobata/"
         },
         {
           "checked": "2026-12-15",
           "published": "2026-08-28",
-          "readThisRun": true,
           "title": "De Cimarrones a Muelle Goshen",
           "url": "https://ticosapata.com/2026/08/27/de-cimarrones-a-muelle-goshen/"
         },
@@ -6165,32 +6195,8 @@
         {
           "checked": "2026-11-23",
           "published": "2026-08-30",
-          "title": "De la Suiza a Pejibaye",
-          "url": "https://ticosapata.com/2026/08/30/de-la-suiza-a-pejibaye/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
-          "title": "De Tres Equis a Pacayitas",
-          "url": "https://ticosapata.com/2026/08/30/de-tres-equis-a-pacayitas/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
-          "title": "De Purisil a Navarro de Muñeco",
-          "url": "https://ticosapata.com/2026/08/30/de-purisil-a-navarro-de-muneco/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
           "title": "De Piedras Negras al Rodeo",
           "url": "https://ticosapata.com/2026/08/30/de-piedras-negras-al-rodeo/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
-          "title": "De Palo Verde a Cerro Alto",
-          "url": "https://ticosapata.com/2026/08/30/de-palo-verde-a-cerro-alto/"
         },
         {
           "checked": "2026-11-23",
@@ -6203,12 +6209,6 @@
           "published": "2026-08-30",
           "title": "De Nápoles a Villa Nueva",
           "url": "https://ticosapata.com/2026/08/30/de-napoles-a-villa-nueva/"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2026-08-30",
-          "title": "De Navarro a Palo Verde",
-          "url": "https://ticosapata.com/2026/08/30/de-navarro-a-palo-verde/"
         },
         {
           "checked": "2026-11-23",
@@ -9408,7 +9408,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-15",
+  "dayUtc": "2026-12-16",
   "history": true,
   "nativeCandidates": [
     {
@@ -10091,8 +10091,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 68,
+  "pagesChecked": 16,
   "pagesRead": 5,
   "pagesReadToDate": 1547,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49530072328"
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49739936578"
 }
