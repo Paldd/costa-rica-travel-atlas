@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 188,
+  "archivesRead": 186,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -285,8 +285,15 @@
       "read": 1
     },
     "bocas-visit-classic-boat": {
-      "indexed": 16,
+      "indexed": 17,
       "pages": [
+        {
+          "checked": "2026-12-16",
+          "published": "2026-12-16",
+          "readThisRun": true,
+          "title": "Christmas and New Year's in Bocas del Toro: Parades, Dinners & Fireworks",
+          "url": "https://go.bocasdeltoro.travel/blog/christmas-and-new-years-in-bocas-del-toro/"
+        },
         {
           "checked": "2026-12-12",
           "published": "2026-12-11",
@@ -546,7 +553,7 @@
       "read": 2
     },
     "caribe-ride-del-caribe-2027": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -554,7 +561,7 @@
           "url": "https://ridedelcaribe.com/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "carrillotours-costa-rica-activities": {
       "indexed": 20,
@@ -928,7 +935,7 @@
       "read": 20
     },
     "caturcochi-perezzeledon-directory": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -936,7 +943,7 @@
           "url": "https://www.perezzeledon.cr/directorios/caturcochi/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "chameleon-lc-host": {
       "indexed": 3,
@@ -6004,35 +6011,30 @@
         {
           "checked": "2026-12-16",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De la Suiza a Pejibaye",
           "url": "https://ticosapata.com/2026/08/30/de-la-suiza-a-pejibaye/"
         },
         {
           "checked": "2026-12-16",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Tres Equis a Pacayitas",
           "url": "https://ticosapata.com/2026/08/30/de-tres-equis-a-pacayitas/"
         },
         {
           "checked": "2026-12-16",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Purisil a Navarro de Muñeco",
           "url": "https://ticosapata.com/2026/08/30/de-purisil-a-navarro-de-muneco/"
         },
         {
           "checked": "2026-12-16",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Palo Verde a Cerro Alto",
           "url": "https://ticosapata.com/2026/08/30/de-palo-verde-a-cerro-alto/"
         },
         {
           "checked": "2026-12-16",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Navarro a Palo Verde",
           "url": "https://ticosapata.com/2026/08/30/de-navarro-a-palo-verde/"
         },
@@ -10091,8 +10093,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 16,
-  "pagesRead": 5,
-  "pagesReadToDate": 1547,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49739936578"
+  "pagesChecked": 7,
+  "pagesRead": 1,
+  "pagesReadToDate": 1548,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49918282023"
 }
