@@ -371,15 +371,20 @@
         "email": "info@domosmirador.com"
       },
       {
-        "name": "Cerro El Encanto · местный проводник",
+        "name": "Серро-эль-Энканто · Сан-Буэнавентура",
+        "note": "Согласуйте с финкой расстояние, цену, парковку и сопровождение. Спросите про короткий подъём при закрытом спуске.",
         "source": "encanto-municipal",
-        "note": "Уточните короткий вариант, точку встречи, ворота хозяйства и вход.",
-        "phone": "+506 8729 2483",
-        "url": "https://wa.me/50687292483",
-        "email": "encantoventura@gmail.com"
+        "phone": "+506 8422 2310",
+        "whatsapp": "https://wa.me/50684222310",
+        "email": "encantoventura@gmail.com",
+        "url": "https://www.instagram.com/fincacerroelencanto/"
       }
     ],
     "nearby": [
+      "lindora-aranjuez-natuwa-2",
+      "lindora-aranjuez-pura-vista-3",
+      "miramar-rio-la-mina-05",
+      "natuwa-aranjuez-pitahaya",
       "encanto-summit-short",
       "aranjuez-encanto",
       "piedra-angel",
@@ -398,6 +403,11 @@
   },
   "encanto-summit-short": {
     "stops": [
+      {
+        "point": "arj-sb",
+        "role": "San Buenaventura · ориентир в посёлке",
+        "note": "В горах над Мирамаром. Приезжайте к указанной организатором парковке. Спуск к воде проходит пешком по частной земле."
+      },
       {
         "point": "encanto-muni-pin",
         "role": "Серро-эль-Энканто · ориентир маршрута",
@@ -420,29 +430,55 @@
           "encanto-municipal",
           "aranjuez-film"
         ]
+      },
+      {
+        "title": "Когда остановиться на гребне",
+        "text": "У Qué Buen Lugar есть фотографии тропы через пастбища и рассказ о сильном ветре на вершине. Группа ограничилась подъёмом. Уточните, можно ли развернуться до спуска к воде. В репортаже Teletica местные рассказывают о Dueño del Monte и истории этих гор.",
+        "sources": [
+          "arj-que",
+          "arj-tele",
+          "encanto-municipal"
+        ]
       }
     ],
     "contacts": [
       {
-        "name": "Cerro El Encanto · местный проводник",
+        "name": "Серро-эль-Энканто · Сан-Буэнавентура",
+        "note": "Согласуйте с финкой расстояние, цену, парковку и сопровождение. Спросите про короткий подъём при закрытом спуске.",
         "source": "encanto-municipal",
-        "note": "Уточните короткий вариант, точку встречи, ворота хозяйства и вход.",
-        "phone": "+506 8729 2483",
-        "url": "https://wa.me/50687292483",
-        "email": "encantoventura@gmail.com"
+        "phone": "+506 8422 2310",
+        "whatsapp": "https://wa.me/50684222310",
+        "email": "encantoventura@gmail.com",
+        "url": "https://www.instagram.com/fincacerroelencanto/"
       }
     ],
     "nearby": [
       "aranjuez-encanto",
+      "sardinal-aranjuez-guided-5",
+      "vistas-encanto-aranjuez-8",
+      "san-buena-cerro-buenaventura",
+      "lindora-aranjuez-pura-vista-3",
+      "lindora-aranjuez-natuwa-2",
       "domos-tajo-alto"
     ],
     "videos": [
       "aranjuez-film"
     ],
-    "track": "encanto-municipal"
+    "track": "encanto-municipal",
+    "connectStops": false,
+    "galleries": [
+      "arj-que",
+      "encanto-municipal",
+      "arj-vamo"
+    ]
   },
   "aranjuez-encanto": {
     "stops": [
+      {
+        "point": "arj-sb",
+        "role": "San Buenaventura · ориентир в посёлке",
+        "note": "В горах над Мирамаром. Приезжайте к указанной организатором парковке. Спуск к воде проходит пешком по частной земле."
+      },
       {
         "point": "encanto-muni-pin",
         "role": "Серро-эль-Энканто · ориентир маршрута",
@@ -462,6 +498,42 @@
           "encanto-municipal",
           "aranjuez-municipal",
           "aranjuez-valhalla"
+        ]
+      },
+      {
+        "title": "Как выбрать сторону и длину",
+        "text": "Из Сан-Буэнавентуры заказывайте mirador Cerro El Encanto + cañón. Если нужна только панорама, выбирайте 3 км. Другие входы ведут к реке из Сардиналя на 5 км или от Vistas del Encanto на 8 км. Короткий путь к воде тоже предполагает мокрые камни и переходы. Запрашивайте место встречи именно для своей программы.",
+        "sources": [
+          "encanto-municipal",
+          "ig-hikingtiquicia-aranjuez-two-dec11d",
+          "arj-v8",
+          "arj-vamo"
+        ]
+      },
+      {
+        "title": "Выезд с трансфером или местный гид",
+        "text": "У Sitios Ticos на 23 января 2027 года заявлены 12 км и около 600 м в русле, завтрак и обед за ₡39 500 плюс IVA. У Valhalla опубликовано ₡32 000, но год ближайшего выезда нужно уточнить. Если едете на своей машине, свяжитесь с финкой в Сан-Буэнавентуре и запросите тариф за вход и гида без автобуса.",
+        "sources": [
+          "arj-sit",
+          "aranjuez-valhalla",
+          "encanto-municipal",
+          "arj-vamo"
+        ]
+      },
+      {
+        "title": "Афиша Panamá Travel Agency × R2trips",
+        "text": "В анонсе @panama_travel_agency_ из Панамы совмещены Cañón Aranjuez и Mirador Cerro El Encanto. На афише указаны 27–28 февраля без года. Ссылка ведёт на профиль организатора. Год, набор группы, возможность присоединиться в Коста-Рике и формат ночёвки пока не подтверждены.",
+        "sources": [
+          "arj-pan"
+        ]
+      },
+      {
+        "title": "Как читать трек и оценить время",
+        "text": "Ссылка на Wikiloc открывает отдельную запись LuisChacón на 8,97 км с набором 815 м. С остановками у автора вышло 8 ч 13 мин. Расстояние и старт могут отличаться от муниципальных 11 км. Второй рассказ о подъёме от воды помогает оценить обратный путь. Оба трека служат для знакомства с рельефом. Вход на частную территорию согласуйте заранее.",
+        "sources": [
+          "arj-wiki",
+          "arj-wk2",
+          "encanto-municipal"
         ]
       },
       {
@@ -509,20 +581,22 @@
         "email": "canondelaranjuezcr@gmail.com"
       },
       {
-        "name": "Cerro El Encanto · местный проводник",
+        "name": "Серро-эль-Энканто · Сан-Буэнавентура",
+        "note": "Согласуйте с финкой расстояние, цену, парковку и сопровождение. Спросите про короткий подъём при закрытом спуске.",
         "source": "encanto-municipal",
-        "note": "Уточните короткий вариант, точку встречи, ворота хозяйства и вход.",
-        "phone": "+506 8729 2483",
-        "url": "https://wa.me/50687292483",
-        "email": "encantoventura@gmail.com"
+        "phone": "+506 8422 2310",
+        "whatsapp": "https://wa.me/50684222310",
+        "email": "encantoventura@gmail.com",
+        "url": "https://www.instagram.com/fincacerroelencanto/"
       },
       {
-        "name": "Valhalla Mountains Tours · выезд с трансфером",
+        "name": "Valhalla Mountains Tours",
+        "note": "Вариант на 12 км с трансфером и двумя приёмами пищи. Попросите актуальную дату с годом и условия отмены.",
         "source": "aranjuez-valhalla",
-        "note": "Организованная программа на 12 км. Уточните ближайший набор, место посадки, допуск подростков и условия отмены.",
         "phone": "+506 8959 3676",
-        "url": "https://wa.me/50689593676",
-        "email": "reservaciones@valhallamodotapir.com"
+        "whatsapp": "https://wa.me/50689593676",
+        "email": "reservaciones@valhallamodotapir.com",
+        "url": "https://valhallamodotapir.com/tours/canon-aranjuez/"
       },
       {
         "name": "Hiking Tiquicia · вариант из Сардиналя",
@@ -531,18 +605,44 @@
         "phone": "+506 8348 6493",
         "whatsapp": "https://wa.me/50683486493",
         "url": "https://www.instagram.com/hikingtiquicia/"
+      },
+      {
+        "name": "Sitios Ticos · выезд на 12 км",
+        "note": "Запросите места на Cerro El Encanto + Cañón de Aranjuez, стоимость с IVA, точку посадки и условия изменения программы.",
+        "source": "arj-sit",
+        "phone": "+506 8871 3401",
+        "whatsapp": "https://wa.me/50688713401",
+        "email": "info@SitiosTicos.cr",
+        "url": "https://sitiosticos.cr/tours/cerro-el-encanto"
       }
     ],
     "nearby": [
       "encanto-summit-short",
+      "sardinal-aranjuez-guided-5",
+      "vistas-encanto-aranjuez-8",
+      "aranjuez-sitios-2027-01-23",
+      "lindora-aranjuez-pura-vista-3",
+      "aranjuez-vistas-canyon-camp-2",
+      "lindora-aranjuez-natuwa-2",
+      "san-buena-cerro-buenaventura",
+      "bajo-caliente-boquerones-9",
+      "miramar-rio-la-mina-05",
       "domos-tajo-alto",
-      "piedra-angel",
-      "sardinal-aranjuez-guided-5"
+      "piedra-angel"
     ],
     "videos": [
       "aranjuez-film"
     ],
-    "track": "encanto-municipal"
+    "track": "arj-wiki",
+    "connectStops": false,
+    "galleries": [
+      "encanto-municipal",
+      "aranjuez-municipal",
+      "arj-vamo",
+      "arj-que",
+      "arj-wiki",
+      "arj-wk2"
+    ]
   },
   "bajos-toro-weekend": {
     "stops": [

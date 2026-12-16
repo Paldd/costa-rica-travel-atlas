@@ -162,6 +162,7 @@ export function matchingClosures(closedPlaces = [], text = "") {
 export function searchText(record) {
   return fold([
     record.title, record.native, record.summary, regions[record.region],
+    record.area?.title, record.area?.native, record.area?.query,
     ...(record.countries || []).map(country => countries[country]),
     ...record.activities.map(activity => activities[activity]),
     ...record.sleep.map(value => lodging[value]),
@@ -214,6 +215,13 @@ export function nearbySearch(records, filters) {
   return { base, center, km, radius: searchRadii.includes(radius) ? radius : 10 };
 }
 
+export function isAreaSearch(records, filters) {
+  const q = fold(filters.get("q") || "").trim();
+  const area = records[0]?.area;
+  return Boolean(q && area && !filters.has("near") && fold([area.title, area.native].join(" ")).includes(q)
+    && records.every(row => row.area?.query === area.query));
+}
+
 export function visibleRecords(records, filters, scope, saves, nearby = nearbySearch(records, filters)) {
   const tokens = fold(filters.get("q") || "").trim().split(/\s+/).filter(Boolean);
   const region = filters.get("region");
@@ -263,6 +271,7 @@ export function visibleRecords(records, filters, scope, saves, nearby = nearbySe
     return tokens.every(token => searchable.includes(token));
   });
   if (nearby && filters.get("sort") !== "drive") results.sort((a, b) => nearby.km.get(a.id) - nearby.km.get(b.id));
+  else if (!filters.has("sort") && isAreaSearch(results, filters)) results.sort((a, b) => a.area.order - b.area.order);
   return results;
 }
 

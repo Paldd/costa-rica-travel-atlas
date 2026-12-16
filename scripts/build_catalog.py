@@ -806,21 +806,42 @@ def attach_camp_trips(records):
                 camp.setdefault("campTrips", []).append(trip["id"])
 
 
+def attach_route_areas(records):
+    """Index local activities together with tours that start outside their destination."""
+    by_id = {row["id"]: row for row in records}
+    for area in json.loads((DATA / "route-areas.json").read_text(encoding="utf-8")):
+        members = area.pop("members")
+        pins = area.pop("pins", {})
+        if pins.keys() - set(members):
+            raise ValueError("Area pins must refer to members of the same area")
+        if not members or not all(area[field].strip() for field in ("title", "query", "native")):
+            raise ValueError("Incomplete route area")
+        for order, key in enumerate(members):
+            if key not in by_id or "area" in by_id[key]:
+                raise ValueError(f"Unknown or repeated route area member: {key}")
+            if key in pins and pins[key] not in {stop["point"] for stop in by_id[key]["dossier"]["stops"]}:
+                raise ValueError(f"Area pin is not a stop on {key}")
+            by_id[key]["area"] = {**area, "order": order, "point": pins.get(key)}
+
+
 def attach_trip_variants(records, sources):
-    """Make an editorial comparison reachable from every trip in its group."""
-    trips = {row["id"]: row for row in records if row["kind"] == "trip"}
+    """Compare trips or different approaches to the same destination."""
+    by_id = {row["id"]: row for row in records}
     groups = json.loads((DATA / "trip-variants.json").read_text(encoding="utf-8"))
     for group in groups:
+        kinds = set(group.get("kinds", ["trip"]))
+        if not kinds or not kinds <= {"trip", "trail", "event"}:
+            raise ValueError(f"Invalid route comparison kinds: {kinds}")
         if not group["title"].strip() or len(group["options"]) < 2:
             raise ValueError("Missing title or alternatives for trip comparison")
         for option in group["options"]:
             key = option["id"]
-            if (key not in trips or "variants" in trips[key]
+            if (key not in by_id or by_id[key]["kind"] not in kinds or "variants" in by_id[key]
                     or not option["label"].strip() or not option["note"].strip()):
                 raise ValueError(f"Invalid or repeated trip alternative: {key}")
-            if "source" in group and (group["source"] not in sources or group["source"] not in trips[key]["sources"]):
+            if "source" in group and (group["source"] not in sources or group["source"] not in by_id[key]["sources"]):
                 raise ValueError(f"Missing shared source for {key}")
-            trips[key]["variants"] = group
+            by_id[key]["variants"] = group
 
 
 def read_closed_places(records, sources):
@@ -1068,6 +1089,7 @@ def main():
     attach_services(lines, sources_by_id,
                     read_table(DATA / "road-services.tsv", SERVICE_FIELDS),
                     read_table(DATA / "road-service-links.tsv", LINK_FIELDS))
+    attach_route_areas(records)
     attach_trip_variants(records, sources_by_id)
     attach_camp_trips(records)
     attach_camp_links(records, sources_by_id)

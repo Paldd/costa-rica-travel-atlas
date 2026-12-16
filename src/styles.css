@@ -251,6 +251,7 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .back-link { display: inline-flex; gap: 8px; align-items: center; text-decoration: none; font: 1.12rem var(--serif); color: var(--warm); margin: 22px 0 14px; }
 .back-link:hover { text-decoration: underline; }
 .trip-variants { margin: 0 0 24px; }
+.trip-variants ul:has(> li:nth-child(5):last-child) { grid-template-columns: repeat(auto-fit, minmax(min(222px, 100%), 1fr)); }
 .trip-variants > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 10px; }
 .trip-variants h2 { font-size: 1.35rem; margin: 0; }
 .trip-variants > div a { font-size: .88rem; color: var(--warm); }
@@ -380,6 +381,8 @@ h2 { font-size: clamp(1.75rem, 3vw, 3rem); }
 .dossier-links { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 3px 12px; font-size: .82rem; color: var(--forest); overflow-wrap: anywhere; }
 .dossier-links a { display: inline-flex; align-items: center; gap: 3px; }
 .dossier-links svg { flex-shrink: 0; }
+.dossier-links.area-links { gap: 4px 18px; margin: 12px 0 20px; font-size: .95rem; font-weight: 600; }
+.area-links a { min-height: 36px; text-decoration: underline; text-underline-offset: 4px; }
 .departure { border-top: 2px solid #bf793e; margin: 28px 0 0; display: grid; grid-template-columns: 220px 1fr; gap: 20px; padding-top: 15px; }
 .departure h2 { color: var(--warm); font-size: 1.85rem; }
 

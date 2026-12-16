@@ -1,0 +1,429 @@
+[
+  {
+    "id": "lindora-aranjuez-pura-vista-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Аранхуэс и Эль-Энканто · три дня с палаткой на крыше",
+    "native": "Lindora · Pura Vista · San Buenaventura · Cañón del Río Aranjuez · Mirador Cerro El Encanto · Río La Mina",
+    "level": "hard",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "hiking",
+      "river",
+      "summit",
+      "views"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "pura-vista-campsites",
+      "pura-vista-visitor-report",
+      "encanto-municipal",
+      "aranjuez-municipal",
+      "arj-sbuena",
+      "arj-sit",
+      "arj-vamo",
+      "arj-mina",
+      "miramar-mina-qbl"
+    ],
+    "summary": "Две ночи на одной поляне над заливом Никоя. Между ними целый день на гребень Эль-Энканто и оранжевые стены каньона. На обратном пути короткая прогулка в Ла-Мине при низкой воде.",
+    "plan": "Сначала забронируйте местного гида на второй день, затем две ночи в Pura Vista. Если машина служит спальней, договоритесь о трансфере или будьте готовы утром сложить крышу.",
+    "conditions": "Программа для подготовленных взрослых. Для поездки с малышом выберите отдельный маршрут через NATUWA. Личный очаг и открытие русла на конкретную дату не подтверждены.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Засветло в Тахо-Альто",
+        "note": "Из Линдоры через Мирамар за водой и продуктами. Ориентир у Mirador помогает распознать поворот на Calle Pavones. Согласуйте место для лестницы и вечерние правила. На закат оставайтесь в лагере.",
+        "stops": [
+          "miramar-mirador-lodge",
+          "pura-vista-tajo-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "domos-tajo-pin",
+          "pura-vista-calle-pavones-road"
+        ],
+        "sources": [
+          "pura-vista-campsites",
+          "pura-vista-visitor-report",
+          "pac-dec12t-lodg",
+          "pac-dec12t-center"
+        ],
+        "segments": [
+          "pacific-t-drive-domo",
+          "pacific-t-drive-pavones"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Через гребень к каньону и назад",
+        "note": "На машине до района сбора от лагеря около 8,5 км и 21 минуты без задержек. Заложите не меньше 40 минут и следуйте пину гида. На пеший выход оставьте 5–6 часов и запас на обед и обратный подъём. Если у реки небезопасно, запросите только гребень на 3 км.",
+        "stops": [
+          "pura-vista-tajo-rooftent",
+          "aranjuez-encanto",
+          "encanto-summit-short"
+        ],
+        "points": [
+          "pura-vista-calle-pavones-road",
+          "arj-sb",
+          "encanto-muni-pin",
+          "aranjuez-muni-pin"
+        ],
+        "sources": [
+          "arj-sbuena",
+          "encanto-municipal",
+          "arj-vamo",
+          "arj-sit",
+          "pura-vista-campsites"
+        ],
+        "segments": [
+          "arj-pv-sb",
+          "arj-sb-pv"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Короткая Ла-Мина или сразу домой",
+        "note": "До сборов лагеря уточните состояние воды. По желанию съездите к мосту и обратно с запасом на прогулку. Уточните время выезда из кемпинга. При дожде пропустите оба отрезка до реки и начните обратный путь сразу от Pura Vista.",
+        "stops": [
+          "pura-vista-tajo-rooftent",
+          "miramar-rio-la-mina-05"
+        ],
+        "points": [
+          "pura-vista-calle-pavones-road",
+          "arj-mi",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "pura-vista-campsites",
+          "arj-mina",
+          "miramar-mina-qbl"
+        ],
+        "segments": [
+          "arj-pv-mi",
+          "arj-mi-pv",
+          "pacific-t-drive-vista"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-aranjuez-natuwa-2",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Аранхуэс без спуска в каньон · семейные выходные с NATUWA",
+    "native": "Lindora · NATUWA Aranjuez · Finca El Mirador · Loma Linda · Miramar",
+    "level": "easy",
+    "days": 2,
+    "activities": [
+      "car",
+      "hiking",
+      "wildlife",
+      "forest",
+      "views",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "arj-nati",
+      "arj-nat",
+      "pac-dec12t-lodg",
+      "pac-dec12t-center",
+      "arj-loma",
+      "piedra-angel-municipal-point"
+    ],
+    "summary": "Спокойная поездка на субботу и воскресенье с одной ночёвкой в горах. Утром посещение центра спасения животных, на следующий день короткая прогулка на частной финке.",
+    "plan": "Для группы с малышом выбирайте жильё с отдельными спальными местами, уточните кроватку, доступ без лестниц и возможность позднего завтрака. Один взрослый может пропустить прогулку и встретить группу у машины.",
+    "conditions": "На тропах нет подтверждения безбарьерного прохода. При переносе на будни исключите Loma Linda. Посещение вольеров и прогулки по ферме согласуйте до выезда.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Попугаи в Аранхуэсе и вечер над заливом",
+        "note": "Выезд из Линдоры около 07:30, с запасом на остановки к экскурсии в 11:00. Примерно 80 минут с гидом, затем перерыв на пикник. Расчётный переезд к апартаментам занимает около 40 минут. Остаток дня посвятите отдыху.",
+        "stops": [
+          "natuwa-aranjuez-pitahaya",
+          "miramar-mirador-lodge"
+        ],
+        "points": [
+          "lindora-public-start",
+          "arj-na",
+          "domos-tajo-pin"
+        ],
+        "sources": [
+          "arj-nati",
+          "arj-nat",
+          "pac-dec12t-lodg"
+        ],
+        "segments": [
+          "arj-lin-na",
+          "arj-na-apt"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Прогулка в Сан-Исидро",
+        "note": "Подтвердите воскресный приём до отъезда из апартаментов. До района Loma Linda около 20 минут на машине. Закажите короткий круг по состоянию группы. В дождь замените его ранним обедом и возвращайтесь по свету.",
+        "stops": [
+          "miramar-mirador-lodge",
+          "miramar-loma-linda"
+        ],
+        "points": [
+          "domos-tajo-pin",
+          "arj-ll",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arj-loma",
+          "piedra-angel-municipal-point",
+          "pac-dec12t-lodg"
+        ],
+        "segments": [
+          "arj-apt-ll",
+          "arj-ll-lin"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-boquerones-sassenberg-3",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "Бокеронес и кофе Загала · три дня с базой на асьенде",
+    "native": "Lindora · Hacienda Sassenberg · Boquerones · Bajo Caliente · Zagala Nueva · Miramar",
+    "level": "hard",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "hiking",
+      "forest",
+      "views",
+      "coffee"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "sassenberg-hacienda-senderos",
+      "sassenberg-instalaciones-map",
+      "sassenberg-hacienda-miramar",
+      "arj-boquerones",
+      "arj-bwik",
+      "arj-zaga",
+      "piedra-angel-municipal-point"
+    ],
+    "summary": "Два вечера на одной асьенде в горах. Главный день отведён тропе Бокеронес с большим набором высоты. На обратном пути можно познакомиться с местным кофе.",
+    "plan": "Сначала согласуйте выход в Бокеронес и две ночи в Sassenberg. Спросите, можно ли совместить стоянку автопалатки с арендой домика. На утро третьего дня отдельно забронируйте экскурсию по кофейной ферме.",
+    "conditions": "Сложный пеший день для подготовленной группы. Погода и состояние дорог могут изменить время. Доступ к огню и приватный сектор на асьенде не подтверждены.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Подъём из Мирамара к Sassenberg",
+        "note": "Приезжайте в первой половине дня, разберитесь с ночёвкой. Если хозяева разрешили пеший выход, выберите одну короткую тропу к панораме или старым рудникам. Не перегружайте день перед походом.",
+        "stops": [
+          "miramar-sassenberg-rooftent",
+          "sassenberg-mines-zamora"
+        ],
+        "points": [
+          "lindora-public-start",
+          "sassenberg-municipal-pin"
+        ],
+        "sources": [
+          "sassenberg-hacienda-senderos",
+          "sassenberg-instalaciones-map"
+        ],
+        "segments": [
+          "arj-lin-ss"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "День с проводником в Бахо-Кальенте",
+        "note": "Сложите крышу или заранее закажите машину до старта. От асьенды около 12 км в одну сторону, в расчёте 30 минут. Завтрак, примерно 9 км пешком и обед. На дорогу назад оставьте запас до темноты.",
+        "stops": [
+          "miramar-sassenberg-rooftent",
+          "bajo-caliente-boquerones-9"
+        ],
+        "points": [
+          "sassenberg-municipal-pin",
+          "arj-boq"
+        ],
+        "sources": [
+          "arj-boquerones",
+          "arj-bwik",
+          "sassenberg-instalaciones-map"
+        ],
+        "segments": [
+          "arj-ss-boq",
+          "arj-boq-ss"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Зерно и панорамы",
+        "note": "Освободите стоянку. До района Zagala Nueva около 5 км. Попросите время у местного производителя и уточните точку встречи. После дегустации вернитесь через Мирамар. Если визита нет, уезжайте прямо от асьенды.",
+        "stops": [
+          "miramar-sassenberg-rooftent",
+          "miramar-zagala-nueva"
+        ],
+        "points": [
+          "sassenberg-municipal-pin",
+          "arj-zag",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "arj-zaga",
+          "piedra-angel-municipal-point",
+          "sassenberg-hacienda-senderos"
+        ],
+        "segments": [
+          "arj-ss-zag",
+          "arj-zag-lin"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac",
+      "central"
+    ]
+  },
+  {
+    "id": "aranjuez-vistas-canyon-camp-2",
+    "kind": "trip",
+    "region": "centralpac",
+    "title": "На одной финке · ночь в палатке и 8 км по Аранхуэсу",
+    "native": "Vistas del Encanto · camping · Cañón del Río Aranjuez · 4×4",
+    "level": "moderate",
+    "days": 2,
+    "activities": [
+      "camping",
+      "hiking",
+      "forest",
+      "river",
+      "wildlife",
+      "views"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "arj-vcamp",
+      "arj-vnight",
+      "arj-v8",
+      "arj-vfaq",
+      "arj-vcond",
+      "arj-vfauna"
+    ],
+    "summary": "Два дня в районе Vistas del Encanto. В первый день короткое наблюдение за животными или вечерний выход. Утром поход к каньону в сопровождении местного проводника.",
+    "plan": "Предложение для самостоятельной сборки из нескольких услуг финки. Получите у владельца единый расчёт за ночлег, прогулку и поход. Проверьте, можно ли оставить лагерь до возвращения группы.",
+    "conditions": "Подтверждена программа для наземных палаток. Автопалатка на месте и огонь не гарантированы. Маркер показывает район, маршрут через ворота хозяйства согласуют лично.",
+    "distance": null,
+    "stages": [
+      {
+        "day": 1,
+        "title": "Приезд засветло и выбор прогулки",
+        "note": "Установить палатки и обсудить решение по уровню воды на утро. Выбрать либо часовой выход к местам наблюдения за животными, либо прогулку с фонарями с 17:30 до 19:30. Ужин закажите минимум за двое суток.",
+        "stops": [
+          "vistas-encanto-camp",
+          "vistas-encanto-wildlife",
+          "vistas-encanto-night"
+        ],
+        "points": [
+          "arj-ve"
+        ],
+        "sources": [
+          "arj-vcamp",
+          "arj-vnight",
+          "arj-vfauna"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Каньон с местным гидом",
+        "note": "Завтрак по согласованию. Выход в 08:00, ориентир возврата в 11:00, обед в 12:00. Согласуйте время сборов. Если выход к воде отменён, запросите пасеку или другой вариант без реки.",
+        "stops": [
+          "vistas-encanto-camp",
+          "vistas-encanto-aranjuez-8",
+          "vistas-encanto-honey"
+        ],
+        "points": [
+          "arj-ve"
+        ],
+        "sources": [
+          "arj-v8",
+          "arj-vfaq",
+          "arj-vhoney"
+        ]
+      }
+    ],
+    "regions": [
+      "centralpac"
+    ]
+  }
+]

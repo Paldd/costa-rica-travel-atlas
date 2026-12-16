@@ -5,7 +5,7 @@ import {
   Map as MapIcon, MapPin, Mountain, Plus, Search, Users, CarFront, ChevronDown, Camera, CirclePlay, X,
 } from "lucide-react";
 import {
-  accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, kinds,
+  accessModes, activities, audiences, chosenActivities, countries, difficulty, durationLabel, filters, fold, isAreaSearch, kinds,
   lodging, mapsLink, matchingClosures, nearbySearch, postTopics, publisherCards, regions, resolveRecordId, routeShapes, searchRadii, secondaryFilters, sourceKinds, visibleRecords,
 } from "./catalog.js";
 import {
@@ -189,6 +189,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     : weekend.kmMin !== null ? `От ${weekend.kmMin} км`
     : weekend.kmMax !== null ? `До ${weekend.kmMax} км` : "Расстояние";
   const quickTrips = [
+    ["Аранхуэс · каньоны и походы", { q: "Аранхуэс" }],
     ["Где парк разрешает e-bike", { activity: "ebike", bikeAccess: "park", sort: "drive" }],
     ["Наземная палатка", { campSleep: "tent" }],
     ["Отдельная площадка для своей компании", { campSleep: "tent", campPrivacy: "private", sort: "drive" }],
@@ -720,6 +721,7 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
   const byId = new Map(atlas.records.map(r => [r.id, r]));
   const dossier = row.dossier;
   const criteria = weekendCriteria(query);
+  const areaQuery = row.area && new URLSearchParams({ q: row.area.query });
   const campTrips = matchingCampTrips(row, byId, criteria);
   const lodgingOptions = matchingLodging(row, byId, criteria);
   const line = atlas.lines?.[dossier?.line];
@@ -755,6 +757,10 @@ function Detail({ row, atlas, route, saved, toggle, activePlan, addRoute, useTem
         ? <RoutePhoto photo={photo} className="detail-photo" onError={() => setFailedPhoto(photo.file)} />
         : <RoutePreview row={row} lines={atlas.lines} />}
     </section>
+    {areaQuery && <nav className="dossier-links area-links" aria-label="Поездки по району">
+      <a href={urlFor("catalog", areaQuery)}>{row.area.title} · все варианты</a>
+      <a href={urlFor("catalog", new URLSearchParams({ q: row.area.query, view: "map" }))}>Карта района</a>
+    </nav>}
     {row.variants && <TripVariants row={row} byId={byId} filters={route.filters} sources={atlas.sources} />}
     <dl className="details-stats">
       {stats.map(([Icon, label, value]) => <div key={label}>
@@ -1370,6 +1376,7 @@ function CatalogPage({ atlas, route, setQuery, saved, toggle }) {
     </Suspense> : <>
       {map && <Suspense fallback={<p className="loading" role="status">Загружаем карту…</p>}>
         <AtlasMap records={records} lines={atlas.lines} sources={atlas.sources} linkTo={linkTo} nearby={nearby}
+          focusArea={isAreaSearch(records, query)}
           current={query.get("region")} onSelect={region => {
             const next = new URLSearchParams(query);
             if (region && region !== query.get("region")) next.set("region", region);

@@ -489,6 +489,39 @@ const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
 {
+  const area = find({ q: "Aranjuez" });
+  const main = byId.get("aranjuez-encanto");
+  assert.equal(area[0], main);
+  assert.deepEqual(area, find({ q: "Аранхуэс" }));
+  const approaches = main.variants.options.map(({ id }) => byId.get(id));
+  assert.deepEqual(approaches.map(row => row.distance), [3, 5, 8, 11, 12]);
+  assert(approaches.every(row => area.includes(row) && row.dossier.connectStops === false));
+  const tour = byId.get("aranjuez-sitios-2027-01-23");
+  assert.equal(tour.area.point, "arj-sb");
+  assert.equal(tour.dossier.stops[0].point, "san-jose-teatro-nacional-building");
+  for (const date of ["2027-01-16", "2027-01-23", "2027-01-30"]) {
+    assert.equal(find({ date, scheduled: "1" }).includes(tour), date === "2027-01-23");
+  }
+  const farm = byId.get("vistas-encanto-camp");
+  assert(find({ campSleep: "tent" }).includes(farm));
+  assert(!find({ campSleep: "roof" }).includes(farm));
+  assert(!find({ campFire: "allowed" }).includes(farm));
+  const trips = byId.get("lindora-aranjuez-pura-vista-3").variants.options.map(({ id }) => byId.get(id));
+  assert.equal(trips.length, 4);
+  for (const row of trips) {
+    assert(area.includes(row));
+    const { stops, line } = row.dossier;
+    const segments = row.stages.flatMap(stage => stage.segments || []);
+    assert.deepEqual(segments, atlas.lines[line]?.stages || []);
+    for (let i = 1; i < segments.length; i++) {
+      assert.deepEqual(atlas.lines[segments[i - 1]].coords.at(-1), atlas.lines[segments[i]].coords[0], row.id);
+    }
+    const file = createGpx(row.title, [{ title: row.title, line: atlas.lines[line], stops }], atlas);
+    assert.equal((file.match(/<trk>/g) || []).length, segments.length, row.id);
+    assert.equal((file.match(/<wpt /g) || []).length, stops.length, row.id);
+  }
+}
+{
   const trip = byId.get("lindora-samy-family-coasts-14");
   const approaches = campApproaches(trip, byId);
   const select = qs => tripPitchRows(approaches, new URLSearchParams(qs), atlas.sources);

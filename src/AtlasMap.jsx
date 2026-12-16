@@ -8,10 +8,11 @@ const cellSize = 45;
 const groupUntilZoom = 15;
 const outlineUrl = import.meta.env.BASE_URL + "maps/costa-rica.json";
 
-function pointGroups(records) {
+function pointGroups(records, focusArea) {
   const byCoordinates = new Map();
   for (const record of records) {
-    const stop = record.dossier?.stops[0];
+    const pin = focusArea && record.area?.point;
+    const stop = pin ? record.dossier.stops.find(item => item.point === pin) : record.dossier?.stops[0];
     if (!stop) continue;
     const key = stop.coords.join(",");
     const group = byCoordinates.get(key) ?? { coords: stop.coords, entries: [] };
@@ -65,13 +66,13 @@ function markerPopup(entries, linkTo, selectRoute) {
   return popup;
 }
 
-export default function AtlasMap({ records, lines, sources, current, onSelect, linkTo, nearby }) {
+export default function AtlasMap({ records, lines, sources, current, onSelect, linkTo, nearby, focusArea }) {
   const container = useRef(null);
   const view = useRef(null);
   const previewLink = useRef(null);
   const [selection, setSelection] = useState(null);
   const selected = selection?.records === records ? selection.record : null;
-  const points = useMemo(() => pointGroups(records), [records]);
+  const points = useMemo(() => pointGroups(records, focusArea), [records, focusArea]);
   const route = lines[selected?.dossier.line];
 
   useEffect(() => {
@@ -173,7 +174,8 @@ export default function AtlasMap({ records, lines, sources, current, onSelect, l
         <a ref={previewLink} href={linkTo(selected.id)}>Открыть карточку</a>
         <button type="button" onClick={() => setSelection(null)}>Убрать с карты</button>
       </div>}
-      <h3>Районы</h3>
+      <h3>{focusArea ? records[0].area.title : "Районы"}</h3>
+      {focusArea && <p>У выездных туров здесь отмечена цель поездки. Откройте маршрут, чтобы увидеть все остановки и место старта.</p>}
       <p>{points.length ? "Приблизьте карту или выберите точку, чтобы открыть карточку." : "В этой подборке пока нет точек на карте."}</p>
       {Object.entries(regions).map(([key, label]) => <button key={key} type="button"
         onClick={() => onSelect(key)} aria-pressed={current === key}><span>{label}</span><strong>{counts[key]}</strong></button>)}
