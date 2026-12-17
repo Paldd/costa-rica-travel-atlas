@@ -290,7 +290,6 @@
         {
           "checked": "2026-12-16",
           "published": "2026-12-16",
-          "readThisRun": true,
           "title": "Christmas and New Year's in Bocas del Toro: Parades, Dinners & Fireworks",
           "url": "https://go.bocasdeltoro.travel/blog/christmas-and-new-years-in-bocas-del-toro/"
         },
@@ -5676,6 +5675,12 @@
       "indexed": 26,
       "pages": [
         {
+          "checked": "2026-12-17",
+          "readThisRun": true,
+          "title": "Casa Nankú Coyote · Qué Buen Lugar",
+          "url": "https://www.quebuenlugar.com/es/lugares/nanku-coyote/"
+        },
+        {
           "checked": "2026-11-23",
           "title": "Talamanca Nature Reserve: 1600 hectáreas de pura aventura en San Gerardo de Rivas · Qué Buen Lugar",
           "url": "https://www.quebuenlugar.com/es/lugares/talamanca-nature-reserve-1600-hectreas-de-pura-aventura-en-san-gerardo-de-rivas/"
@@ -9410,7 +9415,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-16",
+  "dayUtc": "2026-12-17",
   "history": true,
   "nativeCandidates": [
     {
@@ -10093,8 +10098,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 7,
+  "pagesChecked": 13,
   "pagesRead": 1,
-  "pagesReadToDate": 1548,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/49918282023"
+  "pagesReadToDate": 1549,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/50133994643"
 }
