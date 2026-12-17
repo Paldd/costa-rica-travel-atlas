@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Гуанакасте · семейные поездки и спортивные маршруты
+
+[Данта и Кончаль на карте](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Данта+и+Кончаль&view=map) · [Курубанде и Буэна-Виста](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Курубанде+и+Буэна-Виста) · [Стартовый календарь XTERRA](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=XTERRA)
+
+Из аэропорта Либерии можно спланировать [три дня у Данты](https://paldd.github.io/costa-rica-travel-atlas/#place/lir-danta-family-transfer-3), [четыре дня в Буэна-Виста](https://paldd.github.io/costa-rica-travel-atlas/#place/lir-buena-vista-family-transfer-4) или [шесть дней на двух пляжах](https://paldd.github.io/costa-rica-travel-atlas/#place/lir-danta-conchal-transfer-6). Для всех трёх вариантов заказывают транспорт заранее.
+
+В [пятидневном маршруте из Линдоры](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-don-rafa-danta-mtb-5) две ночи на Finca Don Rafa и две у моря. GPX содержит пять дорожных отрезков. Участок на частной земле нужно согласовать с хозяином. Для стоянки с палаткой на крыше есть описание в справочнике, личный очаг пока не подтверждён.
+
 ## Аранхуэс и Монтес-де-Оро
 
 [Подборка района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Aranjuez) · [Карта](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Aranjuez&view=map) · [Сравнить пять походов](https://paldd.github.io/costa-rica-travel-atlas/#place/aranjuez-encanto) · [Сравнить четыре поездки с ночёвкой](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-aranjuez-pura-vista-3)

@@ -1,0 +1,549 @@
+[
+  {
+    "id": "lir-danta-family-transfer-3",
+    "kind": "trip",
+    "region": "guanacaste",
+    "title": "Данта за три дня · без машины с детьми",
+    "native": "LIR · Las Catalinas · Punta Penca · Playa Danta",
+    "level": "easy",
+    "days": 3,
+    "activities": [
+      "beach",
+      "hiking",
+      "views",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "transfer"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "g17-lir",
+      "g17-lirt",
+      "g17-lct",
+      "g17-lccont",
+      "207-las-catalinas-sp",
+      "g17-blog",
+      "catalinas-danta-pass-trail-rules",
+      "g17-lcwalk",
+      "puravidaride-danta-direct-contact",
+      "g17-lcloc"
+    ],
+    "summary": "Две ночи в пешем центре у пляжа. Утром полчаса над бухтой, затем кухня, клуб и дневной сон. Подойдёт для первого знакомства с Лас-Каталинас.",
+    "plan": "Закажите поездку от аэропорта Либерии и обратно. Выбирайте жильё у площади, чтобы старшие могли уйти на прогулку, а взрослый с малышом остаться в апартаментах.",
+    "conditions": "Трансфер оплачивается отдельно. Запросите детские кресла и кроватку. На тропе нужен пропуск. Если грунт размыт, оставьте пляж и клуб.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "LIR → Лас-Каталинас",
+        "note": "Встреча в аэропорту. Заселение в 207 Plaza Pienza или аналогичные апартаменты. До заката дойдите до магазина у пляжа, выясните правила и открытие K1 на утро.",
+        "stops": [
+          "las-catalinas-207-plaza-pienza",
+          "danta-punta-penca"
+        ],
+        "points": [
+          "guanacaste-airport-lir",
+          "207-pienza-locator",
+          "pura-vida-ride"
+        ],
+        "sources": [
+          "g17-lirt",
+          "g17-lcloc",
+          "207-las-catalinas-sp",
+          "puravidaride-danta-direct-contact"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Скамья над бухтой",
+        "note": "С пропуском пройдите от K1 до K2 и обратно за полчаса без долгих остановок. После перерыва на завтрак отведите вторую часть дня на пляж и клуб. Более длинный выход по J выбирайте вместо короткого.",
+        "stops": [
+          "danta-punta-penca",
+          "danta-lollipop",
+          "las-catalinas-207-plaza-pienza"
+        ],
+        "points": [
+          "pura-vida-ride",
+          "playa-danta",
+          "207-pienza-locator"
+        ],
+        "sources": [
+          "g17-blog",
+          "catalinas-danta-pass-trail-rules",
+          "207-las-catalinas-sp"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Пляж до выезда",
+        "note": "Утренняя прогулка по берегу. Уточните сдачу ключей, хранение вещей и запас до вылета. Езжайте на заказанной машине прямо к терминалу.",
+        "stops": [
+          "las-catalinas-207-plaza-pienza"
+        ],
+        "points": [
+          "207-pienza-locator",
+          "guanacaste-airport-lir"
+        ],
+        "sources": [
+          "207-las-catalinas-sp",
+          "g17-lcloc",
+          "g17-lirt"
+        ],
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "lir-buena-vista-family-transfer-4",
+    "kind": "trip",
+    "region": "guanacaste",
+    "title": "Четыре дня в Буэна-Виста без машины",
+    "native": "LIR · Buena Vista del Rincón · Pacayas · Cañas Dulces",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "forest",
+      "thermal",
+      "coffee",
+      "hiking",
+      "hanging-bridges",
+      "relax"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "transfer"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "g17-lir",
+      "g17-lirt",
+      "g17-bvroom",
+      "g17-bvr",
+      "buena-vista-approach",
+      "g17-bve",
+      "g17-bpdf",
+      "g17-bvsp",
+      "g17-bvmt"
+    ],
+    "summary": "Три ночи в одном лодже. Ферма и ремёсла для младших, мосты по возрасту, термы и прогулка для взрослых. От аэропорта нужен заранее заказанный транспорт.",
+    "plan": "Закажите доставку в обе стороны через отель или перевозчика. Дневную программу согласуйте для постояльцев с учётом включённых терм. Прогулка на 3 км по желанию.",
+    "conditions": "Детский билет не открывает все активности. Для младших оставьте ферму с сопровождающим. В программу для малыша не входят термы, водопады и мосты.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Аэропорт → Каньяс-Дульсес",
+        "note": "Подтвердите подъезд к стойке отеля и заселитесь на три ночи. Пройдите от номеров до ресторана и уточните время групп на завтра.",
+        "stops": [
+          "buena-vista-mountain-rooms"
+        ],
+        "points": [
+          "guanacaste-airport-lir",
+          "buena-vista-rincon-lodge-pin"
+        ],
+        "sources": [
+          "g17-bvmt",
+          "buena-vista-approach",
+          "g17-lirt"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Мастерские и ферма",
+        "note": "Взрослый с малышом идёт на ферму, старшие смотрят сахарный пресс и работу с глиной. Совместный обед. На мосты допускает персонал, запасная программа для младших остаётся на базе.",
+        "stops": [
+          "buena-vista-guanacaste-cultural-day",
+          "buena-vista-mountain-rooms"
+        ],
+        "points": [
+          "buena-vista-rincon-lodge-pin"
+        ],
+        "sources": [
+          "g17-bve",
+          "g17-bpdf"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Лес и Пакаяс",
+        "note": "Взрослые могут сменять друг друга. Одна группа идёт пешком 3 км до терм и возвращается трактором. Другая отдыхает на базе. Согласуйте часы до выхода и вариант поездки в обе стороны.",
+        "stops": [
+          "buena-vista-pacayas-3",
+          "buena-vista-mountain-rooms"
+        ],
+        "points": [
+          "buena-vista-rincon-lodge-pin"
+        ],
+        "sources": [
+          "g17-bvsp",
+          "g17-bpdf"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Утро без экскурсий",
+        "note": "Позавтракайте, закройте счёт и выезжайте по согласованному с водителем графику. До вылета оставьте запас на гравийный участок.",
+        "stops": [
+          "buena-vista-mountain-rooms"
+        ],
+        "points": [
+          "buena-vista-rincon-lodge-pin",
+          "guanacaste-airport-lir"
+        ],
+        "sources": [
+          "buena-vista-approach",
+          "g17-lirt"
+        ],
+        "day": 4
+      }
+    ]
+  },
+  {
+    "id": "lir-danta-conchal-transfer-6",
+    "kind": "trip",
+    "region": "guanacaste",
+    "title": "Данта и Кончаль · шесть дней без машины",
+    "native": "LIR · Las Catalinas · Reserva Conchal · LIR",
+    "level": "easy",
+    "days": 6,
+    "activities": [
+      "beach",
+      "white-sand",
+      "hiking",
+      "kayak",
+      "snorkel",
+      "relax",
+      "forest"
+    ],
+    "audience": [
+      "family-small",
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "solo"
+    ],
+    "access": [
+      "transfer"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "g17-lir",
+      "g17-lirt",
+      "conchal-essence-faq",
+      "conchal-essence-stays",
+      "conchal-reserva-trail-pdf",
+      "catalinas-danta-pass-trail-rules",
+      "g17-lcloc",
+      "g17-lct",
+      "g17-lccont",
+      "g17-blog",
+      "puravidaride-danta-direct-contact",
+      "conchal-reserva-concierge",
+      "207-las-catalinas-sp",
+      "g17-pvrk",
+      "conchal-reserva-beach-club"
+    ],
+    "summary": "Две ночи у Данты и три в Reserva Conchal. Один переезд между базами. У берега чередуются обзорная тропа, светлый пляж и прогулка по сухому лесу.",
+    "plan": "Заранее закажите три поездки для всей семьи. На Данта выберите видовую прогулку или тур с гидом для взрослых, у Кончаль возьмите схему пяти троп и пропуска в клуб.",
+    "conditions": "Подтвердите у Conchal Essence машину между двумя курортами, транспорт внутри комплекса и доступ в клуб на даты проживания. Для малышей планируйте отдых на суше. Водная часть только по допуску и погоде.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из аэропорта к Данта",
+        "note": "После трансфера оставьте багаж, пройдитесь по пешеходному центру и подберите время встречи в Pura Vida Ride.",
+        "stops": [
+          "las-catalinas-207-plaza-pienza",
+          "danta-guided-reef-kayak"
+        ],
+        "points": [
+          "guanacaste-airport-lir",
+          "207-pienza-locator",
+          "pura-vida-ride"
+        ],
+        "sources": [
+          "g17-lcloc",
+          "g17-lirt",
+          "207-las-catalinas-sp",
+          "puravidaride-danta-direct-contact"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Вид на бухту или риф",
+        "note": "Всем вместе пройдите от K1 до K2, если позволяет тропа. Альтернатива для части взрослых с опытом плавания — двухчасовой тур с гидом. Вторая группа дожидается на берегу.",
+        "stops": [
+          "danta-punta-penca",
+          "danta-guided-reef-kayak"
+        ],
+        "points": [
+          "pura-vida-ride",
+          "playa-danta"
+        ],
+        "sources": [
+          "g17-blog",
+          "catalinas-danta-pass-trail-rules",
+          "g17-pvrk"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Лас-Каталинас → Кончаль",
+        "note": "Передайте ключи и встретьте водителя в согласованной точке. По прибытии получите пропуска. Сделайте пробный круг на внутреннем шаттле, проверьте время последнего рейса.",
+        "stops": [
+          "las-catalinas-207-plaza-pienza",
+          "conchal-essence-family-kayak"
+        ],
+        "points": [
+          "207-pienza-locator",
+          "conchal-reserva-area"
+        ],
+        "sources": [
+          "207-las-catalinas-sp",
+          "conchal-essence-faq",
+          "conchal-essence-stays"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Тропа Venado или Congo",
+        "note": "Выберите одну линию по схеме. Venado около 1,19 км, Congo около 1,06 км. Добавьте подход от жилья и дорогу обратно. После дождя спросите про грунт и доступ для детей.",
+        "stops": [
+          "conchal-reserva-five-trails"
+        ],
+        "points": [
+          "conchal-reserva-area"
+        ],
+        "sources": [
+          "conchal-reserva-trail-pdf",
+          "conchal-reserva-concierge"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Пляжный день",
+        "note": "До выхода на пляж уточните условия моря и наличие подходящих жилетов. Если прокат доступен, взрослые берут каяк по очереди. На ветру оставайтесь у бассейна.",
+        "stops": [
+          "conchal-essence-family-kayak",
+          "conchal"
+        ],
+        "points": [
+          "conchal-reserva-area"
+        ],
+        "sources": [
+          "conchal-essence-faq",
+          "conchal-reserva-beach-club"
+        ],
+        "day": 5
+      },
+      {
+        "title": "Кончаль → аэропорт",
+        "note": "Все вещи заберите с собой до сдачи ключей. Подтвердите подачу машины именно у корпуса или организуйте подвоз к проходной.",
+        "stops": [
+          "conchal-essence-family-kayak"
+        ],
+        "points": [
+          "conchal-reserva-area",
+          "guanacaste-airport-lir"
+        ],
+        "sources": [
+          "conchal-essence-faq",
+          "g17-lirt"
+        ],
+        "day": 6
+      }
+    ]
+  },
+  {
+    "id": "lindora-don-rafa-danta-mtb-5",
+    "kind": "trip",
+    "region": "guanacaste",
+    "regions": [
+      "guanacaste",
+      "central"
+    ],
+    "title": "Из Линдоры к Данта · две ночи на крыше и две у моря",
+    "native": "Lindora · Finca Don Rafa · Rincón Trails · Las Catalinas · Lindora",
+    "level": "moderate",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "campfire",
+      "mtb",
+      "hiking",
+      "beach",
+      "kayak"
+    ],
+    "audience": [
+      "family-teen",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "access": [
+      "4x4"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "drive-osrm-fossgis",
+      "donrafa-stay-coast-b",
+      "g17-dong",
+      "donrafa-camp-guide-coast-b",
+      "rincon-bike",
+      "rincon-trails-route",
+      "207-las-catalinas-sp",
+      "g17-blog",
+      "g17-pvrk",
+      "puravidaride-danta-direct-contact",
+      "catalinas-danta-pass-trail-rules",
+      "pac-dec12t-rn1",
+      "g17-lcloc"
+    ],
+    "summary": "Пять дней на 4×4. Поставьте лагерь у Курубанде, покатайтесь в предгорьях, затем смените палатку на две ночи в апартаментах у пляжа Данта.",
+    "plan": "Забронируйте площадку, подтвердите доступ в велопарк и возможность оставить снаряжение в лагере. На побережье выберите короткую прогулку или каяк. Горный велосипед берите с собой, если прокат не подтверждён.",
+    "conditions": "Около 603 км по расчётным дорогам без въездов на территорию. Костровая зона есть в описании лагеря. Отдельный очаг и место под три палатки запросите письменно. Условия брони жилья и морского тура проверяются отдельно.",
+    "distance": 603.1,
+    "stages": [
+      {
+        "title": "Из Линдоры к палаткам",
+        "note": "Выезжайте утром. До посёлка около 218 км и 4 ч 15 мин без остановок. Сверьте ремонт дорог у Барранки. У офиса напротив Mixcuac запросите пин и разрешение на ночёвку. Поставьте лагерь до темноты.",
+        "stops": [
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "curubande-park",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "donrafa-stay-coast-b",
+          "donrafa-camp-guide-coast-b",
+          "pac-dec12t-rn1",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "g17-drive-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Утро на MTB, вечер у лагеря",
+        "note": "Сложите крышную палатку. От ориентира финки до трасс около 6 км и 15 минут по прямому расчёту. На карте отдельно показан вариант от центра посёлка. Выберите один сектор или все 12 км. После возвращения поставьте лагерь на прежнем месте. Пользуйтесь только разрешённым очагом.",
+        "stops": [
+          "rincon-mtb",
+          "curubande-don-rafa-rooftent"
+        ],
+        "points": [
+          "curubande-park",
+          "rincon-trails-base",
+          "curubande-don-rafa-property-orientation"
+        ],
+        "sources": [
+          "rincon-bike",
+          "rincon-trails-route",
+          "donrafa-camp-guide-coast-b",
+          "donrafa-stay-coast-b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "g17-drive-2",
+          "g17-drive-3"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Снять лагерь и переехать к океану",
+        "note": "Просушите снаряжение. Езжайте через Либерию, Уакас и Брасилито. От посёлка около 96 км и 2 ч 20 мин без остановок. Подтвердите парковку для высокой машины до въезда в пешеходный центр.",
+        "stops": [
+          "curubande-don-rafa-rooftent",
+          "las-catalinas-207-plaza-pienza"
+        ],
+        "points": [
+          "curubande-park",
+          "gravel-huacas-playa-area",
+          "brasilito-village",
+          "las-catalinas",
+          "207-pienza-locator"
+        ],
+        "sources": [
+          "donrafa-stay-coast-b",
+          "207-las-catalinas-sp",
+          "g17-lcloc",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "g17-drive-4"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Над бухтой или у рифа",
+        "note": "Оставьте машину на парковке. Пройдите к K2 и обратно. При спокойном море и по записи выйдите с гидом на каяке. Вариант на суше подольше — петля Lollipop вместо воды.",
+        "stops": [
+          "danta-punta-penca",
+          "danta-guided-reef-kayak",
+          "danta-lollipop"
+        ],
+        "points": [
+          "pura-vida-ride",
+          "playa-danta"
+        ],
+        "sources": [
+          "g17-pvrk",
+          "g17-blog",
+          "catalinas-danta-pass-trail-rules"
+        ],
+        "day": 4,
+        "segments": []
+      },
+      {
+        "title": "Вернуться в Линдору",
+        "note": "Отправляйтесь до полудня. Путь через Брасилито, Уакас и Либерию занимает около 278 км, 5 ч 20 мин без пробок. Отведите дополнительное время на еду, заправку и дорожные работы.",
+        "stops": [
+          "las-catalinas-207-plaza-pienza"
+        ],
+        "points": [
+          "las-catalinas",
+          "brasilito-village",
+          "gravel-huacas-playa-area",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "g17-lcloc",
+          "pac-dec12t-rn1",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "g17-drive-5"
+        ],
+        "day": 5
+      }
+    ]
+  }
+]

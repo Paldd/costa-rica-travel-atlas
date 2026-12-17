@@ -489,6 +489,69 @@ const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
 {
+  // A map of the network is a reference, not a surveyed GPX track.
+  const coast = find({ q: "Данта и Кончаль" });
+  const foothills = find({ q: "Курубанде и Буэна-Виста" });
+  const family = find({ region: "guanacaste", transport: "noCar", audience: "family-mid" }, "expeditions");
+  for (const [id, days] of [["lir-danta-family-transfer-3", 3], ["lir-buena-vista-family-transfer-4", 4], ["lir-danta-conchal-transfer-6", 6]]) {
+    const trip = byId.get(id);
+    assert(family.includes(trip));
+    assert.deepEqual(trip.access, ["transfer"]);
+    assert.equal(trip.stages.length, days);
+    assert(trip.stages.every(stage => stage.stops.length && stage.points.length && stage.sources.length));
+    assert.notEqual(trip.area.point, "guanacaste-airport-lir");
+    assert(trip.area.point && trip.dossier.connectStops === false);
+  }
+  assert(coast.includes(byId.get("lir-danta-family-transfer-3")));
+  assert(foothills.includes(byId.get("lir-buena-vista-family-transfer-4")));
+  for (const [id, km] of [["danta-punta-penca", 1.3], ["danta-dantita-forest-23", 2.3], ["danta-guachipelines-38", 3.8],
+    ["danta-cresta-full-43", 4.3], ["danta-mchenry-windy", 4.1], ["danta-el-cielo-full-125", 12.5]]) {
+    const row = byId.get(id);
+    assert(coast.includes(row));
+    assert.equal(row.distance, km);
+    assert.equal(atlas.sources[row.dossier.track].kind, "map");
+    assert(!row.dossier.line && row.dossier.connectStops === false);
+  }
+  assert.equal(byId.get("danta-el-cielo").distance, null);
+  for (const id of ["danta-mtb-carrot-16", "danta-little-loop-mtb"]) {
+    assert.equal(byId.get(id).bikeAccess.kind, "restricted");
+    assert(!find({ activity: "ebike" }).includes(byId.get(id)));
+  }
+  const eventIds = (q, date) => find({ q, date, kind: "event", scheduled: "1" }).map(row => row.id);
+  assert.deepEqual(eventIds("XTERRA", "2027-08-20"), []);
+  assert.deepEqual(eventIds("XTERRA", "2027-08-21").sort(),
+    ["11", "239", "36", "55", "kids"].map(s => "xterra-danta-" + s + "-2027"));
+  assert.deepEqual(eventIds("XTERRA", "2027-08-22").sort(),
+    ["full", "sprint", "swim"].map(s => "xterra-danta-" + s + "-2027"));
+  assert.deepEqual(eventIds("XTERRA", "2027-08-23"), []);
+  assert.deepEqual(eventIds("The Pacific Race", "2027-04-30"), ["pacific-race-leyenda-172-2027"]);
+  const cycling = eventIds("The Pacific Race", "2027-05-01").map(id => byId.get(id));
+  assert.deepEqual(cycling.map(row => row.distance).sort((a,b) => a - b), [51,87,172]);
+  assert(cycling.every(row => row.bikeAccess.kind === "event"));
+  assert.deepEqual(eventIds("The Pacific Race", "2027-05-02"), []);
+  assert(eventIds("Ареналя", "2027-05-29").includes("vuelta-arenal-107"));
+  assert(!eventIds("Ареналя", "2027-05-30").includes("vuelta-arenal-107"));
+  const camp = byId.get("curubande-don-rafa-rooftent");
+  assert(find({ campSleep: "roof", campFire: "designated" }).includes(camp));
+  assert(!find({ campSleep: "roof", campFire: "private" }).includes(camp));
+  const road = byId.get("lindora-don-rafa-danta-mtb-5");
+  const outgoing = campApproaches(road, byId);
+  assert(outgoing.some(item => item.camp === camp && item.place.id === "rincon-mtb" && item.days.includes(2)));
+  const line = atlas.lines[road.dossier.line];
+  assert.deepEqual(road.stages.flatMap(day => day.segments), line.stages);
+  assert.deepEqual(road.stages[3].segments, []);
+  const gpx = createGpx(road.title, [{ title: road.title, stops: road.dossier.stops, line }], atlas);
+  assert.equal((gpx.match(/<trkseg>/g) || []).length, 5);
+  for (const id of ["buena-vista-three-falls-hike", "buena-vista-three-falls-horse"]) {
+    const row = byId.get(id);
+    assert(!row.audience.includes("family-mid"));
+    assert.match(row.conditions, /с 11 лет/);
+    assert.match(row.conditions, /запрещено/);
+    assert(row.sources.some(key => atlas.sources[key].url.includes("general-rules-for-activities")));
+  }
+}
+
+{
   const area = find({ q: "Aranjuez" });
   const main = byId.get("aranjuez-encanto");
   assert.equal(area[0], main);

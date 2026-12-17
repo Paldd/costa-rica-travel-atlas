@@ -122,6 +122,7 @@ async function checkViewport(browser, width) {
     assert.equal(await lodging.locator('a[href*="/maps/dir/"]').count(), await lodging.locator("li").count());
     await checkWidth();
     await lodging.getByRole("button", { name: "Свернуть список" }).click();
+    await lodging.locator("li").nth(2).waitFor({ state: "detached" });
     assert.equal(await lodging.locator("li").count(), 2);
     await open("place/higueron-roof?campSleep=roof&lodgingMax=15");
     await lodging.locator('a[href*="monteverde-belmar-birds"]').waitFor();

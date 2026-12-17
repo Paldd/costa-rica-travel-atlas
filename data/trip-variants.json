@@ -118,5 +118,214 @@
         "note": "Две ночи на Hacienda Sassenberg. Тропа Бокеронес на 9 км и кофейная ферма Загала."
       }
     ]
+  },
+  {
+    "title": "Гуанакасте · выбрать базу и транспорт",
+    "options": [
+      {
+        "id": "lir-danta-family-transfer-3",
+        "label": "3 дня у Данты",
+        "note": "Из LIR на трансфере, две ночи у бухты и короткая тропа."
+      },
+      {
+        "id": "lir-buena-vista-family-transfer-4",
+        "label": "4 дня в горах",
+        "note": "Из LIR на трансфере, один лодж, ферма и термы."
+      },
+      {
+        "id": "lindora-don-rafa-danta-mtb-5",
+        "label": "5 дней на 4×4",
+        "note": "Из Линдоры со своим лагерем, MTB и две ночи в апартаментах."
+      },
+      {
+        "id": "lir-danta-conchal-transfer-6",
+        "label": "6 дней у моря",
+        "note": "Из LIR на трансфере, две базы, тихие прогулки и каяк для взрослых."
+      }
+    ]
+  },
+  {
+    "title": "XTERRA · бег 21 августа 2027",
+    "options": [
+      {
+        "id": "xterra-danta-36-2027",
+        "label": "36 км",
+        "note": "04:30, набор 972 м."
+      },
+      {
+        "id": "xterra-danta-239-2027",
+        "label": "23,9 км",
+        "note": "06:00, набор 654 м."
+      },
+      {
+        "id": "xterra-danta-11-2027",
+        "label": "11 км",
+        "note": "07:30, набор 339 м."
+      },
+      {
+        "id": "xterra-danta-55-2027",
+        "label": "5,5 км",
+        "note": "08:00, разрешена ходьба."
+      },
+      {
+        "id": "xterra-danta-kids-2027",
+        "label": "Kids Run",
+        "note": "16:00, категории по возрасту уточняются."
+      }
+    ],
+    "kinds": [
+      "event"
+    ]
+  },
+  {
+    "title": "XTERRA · в воде и на суше 22 августа 2027",
+    "options": [
+      {
+        "id": "xterra-danta-full-2027",
+        "label": "Полный",
+        "note": "Заплыв, MTB и трейл. Есть эстафета."
+      },
+      {
+        "id": "xterra-danta-sprint-2027",
+        "label": "Спринт",
+        "note": "Сокращённые три этапа с 06:30."
+      },
+      {
+        "id": "xterra-danta-swim-2027",
+        "label": "Только море",
+        "note": "Четыре варианта дистанции от 400 до 3200 м."
+      }
+    ],
+    "kinds": [
+      "event"
+    ]
+  },
+  {
+    "title": "The Pacific Race · на один или два дня",
+    "options": [
+      {
+        "id": "pacific-race-huella-51-2027",
+        "label": "51 км",
+        "note": "1 мая, набор 975 м."
+      },
+      {
+        "id": "pacific-race-legado-87-2027",
+        "label": "87 км",
+        "note": "1 мая, набор 2150 м."
+      },
+      {
+        "id": "pacific-race-leyenda-172-2027",
+        "label": "172 км",
+        "note": "30 апреля и 1 мая, набор 3150 м."
+      }
+    ],
+    "kinds": [
+      "event"
+    ]
+  },
+  {
+    "title": "Эль-Сьело · выбрать длину",
+    "options": [
+      {
+        "id": "danta-el-cielo",
+        "label": "Около часа",
+        "note": "Малая петля у F1 с возвратом к H5."
+      },
+      {
+        "id": "danta-el-cielo-full-125",
+        "label": "12,5 км",
+        "note": "Полное красное кольцо через южный сектор F."
+      }
+    ],
+    "kinds": [
+      "trail"
+    ]
+  },
+  {
+    "title": "Ла-Креста · две части гребня",
+    "options": [
+      {
+        "id": "las-catalinas-la-cresta-23",
+        "label": "Северные 2,3 км",
+        "note": "Короткая тренировка с линией по открытой карте."
+      },
+      {
+        "id": "danta-cresta-full-43",
+        "label": "Полный круг 4,3 км",
+        "note": "Зелёная линия на схеме Las Catalinas."
+      }
+    ],
+    "kinds": [
+      "trail"
+    ]
+  },
+  {
+    "title": "Дантита · проход у воды или по лесу",
+    "options": [
+      {
+        "id": "dantita-shore-walk",
+        "label": "По берегу",
+        "note": "Переход 800 м с проверкой прилива."
+      },
+      {
+        "id": "danta-dantita-forest-23",
+        "label": "В лесу",
+        "note": "Петля над бухтой 2,3 км."
+      },
+      {
+        "id": "danta-guachipelines-38",
+        "label": "К мысу",
+        "note": "Внешняя петля 3,8 км с обзорами."
+      }
+    ],
+    "kinds": [
+      "trail"
+    ]
+  },
+  {
+    "title": "Обычный MTB в Las Catalinas",
+    "options": [
+      {
+        "id": "danta-little-loop-mtb",
+        "label": "Little Loop",
+        "note": "45–60 минут, выбор развилки на B3."
+      },
+      {
+        "id": "catalinas-emtb-12",
+        "label": "12 км",
+        "note": "Короткий формат у проката."
+      },
+      {
+        "id": "danta-mtb-carrot-16",
+        "label": "16 км",
+        "note": "Большая петля El Secreto с участком пешком."
+      },
+      {
+        "id": "catalinas-mtb-25",
+        "label": "До 25 км",
+        "note": "Длинный вариант с гидом."
+      }
+    ],
+    "kinds": [
+      "trail"
+    ]
+  },
+  {
+    "title": "Каяк в бухте Данта",
+    "options": [
+      {
+        "id": "danta-dantita-own-kayak",
+        "label": "Своя лодка",
+        "note": "Самостоятельная подготовка и согласование выхода."
+      },
+      {
+        "id": "danta-guided-reef-kayak",
+        "label": "С гидом",
+        "note": "Два часа на каяке с остановкой у рифа по условиям моря."
+      }
+    ],
+    "kinds": [
+      "trail"
+    ]
   }
 ]
