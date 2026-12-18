@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 186,
+  "archivesRead": 187,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -934,7 +934,7 @@
       "read": 20
     },
     "caturcochi-perezzeledon-directory": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -942,7 +942,7 @@
           "url": "https://www.perezzeledon.cr/directorios/caturcochi/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "chameleon-lc-host": {
       "indexed": 3,
@@ -4480,6 +4480,18 @@
       "indexed": 5,
       "pages": [
         {
+          "checked": "2026-12-18",
+          "readThisRun": true,
+          "title": "Nature Experiences in Guanacaste | Buena Vista del Rincón",
+          "url": "https://www.buenavistadelrincon.com/experiences/nature"
+        },
+        {
+          "checked": "2026-12-18",
+          "readThisRun": true,
+          "title": "Adventure Tours in Guanacaste, Costa Rica | Adventure Park",
+          "url": "https://www.buenavistadelrincon.com/experiences/adventure"
+        },
+        {
           "checked": "2026-11-23",
           "title": "One day Experience | Buena Vista Lodge Costa Rica",
           "url": "https://www.buenavistadelrincon.com/day-pass"
@@ -4495,7 +4507,7 @@
           "url": "https://www.buenavistadelrincon.com/experiences/culture"
         }
       ],
-      "read": 3
+      "read": 5
     },
     "publisher-archive-cariblue-activities": {
       "indexed": 5,
@@ -5450,7 +5462,7 @@
       "read": 33
     },
     "publisher-archive-museocr-family-events": {
-      "indexed": 14,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-12-11",
@@ -5676,7 +5688,6 @@
       "pages": [
         {
           "checked": "2026-12-17",
-          "readThisRun": true,
           "title": "Casa Nankú Coyote · Qué Buen Lugar",
           "url": "https://www.quebuenlugar.com/es/lugares/nanku-coyote/"
         },
@@ -9415,7 +9426,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-17",
+  "dayUtc": "2026-12-18",
   "history": true,
   "nativeCandidates": [
     {
@@ -10098,8 +10109,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 13,
-  "pagesRead": 1,
-  "pagesReadToDate": 1549,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/50133994643"
+  "pagesChecked": 63,
+  "pagesRead": 2,
+  "pagesReadToDate": 1551,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/50366395592"
 }
