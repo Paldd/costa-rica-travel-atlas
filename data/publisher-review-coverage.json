@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 172,
+  "archivesRead": 188,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -134,7 +134,7 @@
       "read": 2
     },
     "arenal-balsa-atv-owner": {
-      "indexed": null,
+      "indexed": 2,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -147,7 +147,7 @@
           "url": "https://arenalrafting.com/es/preguntas-frecuentes/"
         }
       ],
-      "read": null
+      "read": 2
     },
     "arenal-manoa-thermal-areas": {
       "indexed": 3,
@@ -232,7 +232,7 @@
       "read": 9
     },
     "baldi-daily-2027": {
-      "indexed": null,
+      "indexed": 2,
       "pages": [
         {
           "checked": "2026-12-12",
@@ -245,7 +245,7 @@
           "url": "https://www.baldihotsprings.cr/day-pass/"
         }
       ],
-      "read": null
+      "read": 2
     },
     "bike-outlet-electric-collection": {
       "indexed": 4,
@@ -1033,7 +1033,7 @@
       "read": 2
     },
     "colina-secreta-host-stay": {
-      "indexed": null,
+      "indexed": 15,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -1113,7 +1113,7 @@
           "url": "https://colinasecreta.com/es/stay/belvedere-house/"
         }
       ],
-      "read": null
+      "read": 15
     },
     "conchal-reserva-program": {
       "indexed": 4,
@@ -1271,7 +1271,7 @@
       "read": 2
     },
     "coyote-rancho-campervan": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -1279,7 +1279,7 @@
           "url": "https://www.costarider-campervan.com/rancho-victoria-coyote/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "danta-doorway-own-kayak": {
       "indexed": 1,
@@ -1311,7 +1311,7 @@
       "read": 2
     },
     "divine-dolphin-public-field-blog": {
-      "indexed": null,
+      "indexed": 83,
       "pages": [
         {
           "checked": "2026-11-29",
@@ -1719,10 +1719,10 @@
           "url": "https://divinedolphin.com/blog/2023/06/28/dolphin-mothers-use-baby-talk-with-their-calves-recordings-show/"
         }
       ],
-      "read": null
+      "read": 81
     },
     "ebike-coco-electricbike-catalog": {
-      "indexed": null,
+      "indexed": 6,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -1750,7 +1750,7 @@
           "url": "https://www.electricbikecostarica.com/guided-tours"
         }
       ],
-      "read": null
+      "read": 5
     },
     "ebike-costaricamtb-guide-trips": {
       "indexed": 3,
@@ -2068,7 +2068,7 @@
       "read": 3
     },
     "general-raft-programs-library": {
-      "indexed": null,
+      "indexed": 4,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -2086,7 +2086,7 @@
           "url": "https://www.autenticoadventures.com/rio-general.php"
         }
       ],
-      "read": null
+      "read": 3
     },
     "gilded-surf-journal": {
       "indexed": 12,
@@ -2512,7 +2512,7 @@
       "read": 2
     },
     "nov24-los-congos-owner": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -2520,7 +2520,7 @@
           "url": "https://www.lomasdelvolcan.com/es/congos.html"
         }
       ],
-      "read": null
+      "read": 1
     },
     "nov24-poc-pacuare-sections": {
       "indexed": 1,
@@ -2857,7 +2857,6 @@
       "pages": [
         {
           "checked": "2026-12-19",
-          "readThisRun": true,
           "title": "Aventura en los Canales de Tortuguero — 3 días / 2 noches",
           "url": "https://liriolodge.com/paquete/?toursys_package_id=60127"
         },
@@ -4263,7 +4262,7 @@
       "read": 3
     },
     "publisher-archive-arenal-rafting": {
-      "indexed": null,
+      "indexed": 6,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -4297,7 +4296,7 @@
           "url": "https://arenalrafting.com/arenal-rafting-tours-la-fortuna/balsa-river-white-water-rafting-class-3-4-la-fortuna/"
         }
       ],
-      "read": null
+      "read": 6
     },
     "publisher-archive-arenalmanoa-com": {
       "indexed": 15,
@@ -4764,7 +4763,6 @@
       "pages": [
         {
           "checked": "2026-12-19",
-          "readThisRun": true,
           "title": "A Decade of Adventure: Diamante Eco Adventure Park’s Journey of Innovation, Sustainability & Fun",
           "url": "https://diamanteecoadventurepark.com/blog/a-decade-of-adventure-diamante-10-years/"
         },
@@ -4846,7 +4844,6 @@
       "pages": [
         {
           "checked": "2026-12-19",
-          "readThisRun": true,
           "title": "Canyon Night Flight",
           "url": "https://www.guachipelin.com/blog/en/canyon-night-flight/"
         },
@@ -5116,8 +5113,29 @@
       "read": 4
     },
     "publisher-archive-misticopark-com": {
-      "indexed": 0,
+      "indexed": 15,
       "pages": [
+        {
+          "checked": "2026-12-20",
+          "published": "2026-11-04",
+          "readThisRun": true,
+          "title": "Are Mistico Hanging Bridges Less Crowded in the Afternoon?",
+          "url": "https://misticopark.com/blog/blog/are-mistico-hanging-bridges-less-crowded-in-the-afternoon/"
+        },
+        {
+          "checked": "2026-12-20",
+          "published": "2026-11-03",
+          "readThisRun": true,
+          "title": "Why Should I Visit La Fortuna at Night?",
+          "url": "https://misticopark.com/blog/blog/why-should-i-visit-la-fortuna-at-night/"
+        },
+        {
+          "checked": "2026-12-20",
+          "published": "2026-11-02",
+          "readThisRun": true,
+          "title": "Is La Fortuna Cooler in the Evening? A Practical Guide",
+          "url": "https://misticopark.com/blog/blog/is-la-fortuna-cooler-in-the-evening/"
+        },
         {
           "checked": "2026-12-01",
           "published": "2026-10-13",
@@ -5274,7 +5292,7 @@
           "url": "https://misticopark.com/tours/birding-guided-tour/"
         }
       ],
-      "read": 0
+      "read": 15
     },
     "publisher-archive-museo-exhibitions": {
       "indexed": 33,
@@ -5603,7 +5621,7 @@
       "read": 10
     },
     "publisher-archive-ponderosa": {
-      "indexed": null,
+      "indexed": 9,
       "pages": [
         {
           "checked": "2026-11-22",
@@ -5651,7 +5669,7 @@
           "url": "https://ponderosacostarica.com/tienda-en-linea/paquetes/day-pass/"
         }
       ],
-      "read": null
+      "read": 9
     },
     "publisher-archive-puntaleona-magazine": {
       "indexed": 8,
@@ -7884,7 +7902,7 @@
       "read": 13
     },
     "publisher-site-archive-senderos-toro": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7917,7 +7935,7 @@
           "url": "https://senderosdeltoro.com/pozo-azul-waterfall-and-rio-seco-waterfall/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "publisher-site-archive-specialplaces": {
       "indexed": 24,
@@ -8715,7 +8733,7 @@
       "read": 3
     },
     "south-coto-visitor-index": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8723,7 +8741,7 @@
           "url": "https://www.visitacotobrus.com/turismo/atractivos/parque-la-amistad-pittier"
         }
       ],
-      "read": null
+      "read": 1
     },
     "south-water-dona-tere-catamaran-owner": {
       "indexed": 2,
@@ -8800,7 +8818,7 @@
       "read": 3
     },
     "south-water-sea-kayaking-8-day-owner": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8819,10 +8837,10 @@
           "url": "https://seakayakingcostarica.com/8-day-lodge-to-lodge-golfo-dulce-sea-kayaking-trip-november-may/"
         }
       ],
-      "read": null
+      "read": 3
     },
     "supherr-operator-water-herradura": {
-      "indexed": null,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8843,7 +8861,7 @@
           "url": "https://www.supherr.com/contacto/"
         }
       ],
-      "read": null
+      "read": 3
     },
     "tabacon-fortuna-journal": {
       "indexed": 12,
@@ -8912,7 +8930,7 @@
       "read": 12
     },
     "toro-ecotours-adventures": {
-      "indexed": null,
+      "indexed": 19,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -9029,7 +9047,7 @@
           "url": "https://crecotours.com/adventure-tours-costa-rica/atv-tour-costa-rica/"
         }
       ],
-      "read": null
+      "read": 19
     },
     "trophy-fly-maverick": {
       "indexed": 3,
@@ -9420,7 +9438,7 @@
       "read": 35
     },
     "zancudo-pavones-tours-kayak": {
-      "indexed": null,
+      "indexed": 2,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -9428,7 +9446,7 @@
           "url": "https://pavonestours.com/tour-de-kayak/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "zancudo-sol-mar-owner": {
       "indexed": 1,
@@ -9442,7 +9460,7 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-19",
+  "dayUtc": "2026-12-20",
   "history": true,
   "nativeCandidates": [
     {
@@ -10125,8 +10143,8 @@
       "url": "https://www.instagram.com/p/DAwcj_5yq_r/"
     }
   ],
-  "pagesChecked": 15,
+  "pagesChecked": 16,
   "pagesRead": 3,
-  "pagesReadToDate": 1554,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/50524175985"
+  "pagesReadToDate": 1557,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/50663880547"
 }
