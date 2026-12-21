@@ -4,6 +4,12 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Финки и поездки из Линдоры · 20 декабря 2026
+
+[40 мест на карте](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Финки+на+выходные&view=map) · [С палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Финки+на+выходные&campSleep=roof) · [Пять поездок на 3–5 дней](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Автотуры+по+финкам)
+
+В подборке есть стоянки, домики и дневные экскурсии. Фильтр крышной палатки учитывает прямое указание владельца или путеводителя. Для отдельного очага проверьте условия именно вашей площадки. На маршрутах отмечены автомобильные переезды и остановки. Уточняйте последние метры подъезда и доступ на частные земли у владельцев.
+
 ## Гуанакасте · семейные поездки и спортивные маршруты
 
 [Данта и Кончаль на карте](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Данта+и+Кончаль&view=map) · [Курубанде и Буэна-Виста](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Курубанде+и+Буэна-Виста) · [Стартовый календарь XTERRA](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=XTERRA)

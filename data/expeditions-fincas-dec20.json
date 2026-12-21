@@ -1,0 +1,615 @@
+[
+  {
+    "id": "poas-caprina-victoria-5",
+    "kind": "trip",
+    "title": "Поас · две ночи на крыше и две в Cabaña Victoria",
+    "native": "Lindora · Finca Koki · Caprina Land · Cabaña Victoria",
+    "region": "central",
+    "level": "easy",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "rooftent",
+      "campfire",
+      "views",
+      "lake",
+      "relax"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "koki",
+      "poas-caprina-host",
+      "drive-osrm-fossgis",
+      "poas-caprina-nomad-trip",
+      "f20-vic",
+      "f20-vicb",
+      "f20-vicc"
+    ],
+    "summary": "Пять дней с одним сбором лагеря. Сначала ферма у озера, затем две ночи в Caprina Land. На вторую половину поездки — дом с двумя спальнями, кухней и двором.",
+    "plan": "Сначала согласуйте участок с местом для машины, лестницы и наземных палаток. На третий день до соседней базы около 6,4 км по дорогам. Экскурсию на ферму оставьте на четвёртый день.",
+    "conditions": "В Caprina Land есть выделенная зона огня, личный очаг требует согласования. У Victoria отдельно подтвердите ворота и детские спальные места.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Koki и первая ночь на Поасе",
+        "note": "Из Линдоры около 42 минут до Koki. Возьмите дневной вход, выберите одну короткую прогулку и пообедайте. Заложите ещё 22 минуты до Calle El Tigre и запас для въезда на финку засветло.",
+        "stops": [
+          "finca-koki",
+          "poas-caprina-roof-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "finca-koki",
+          "poas-caprina-calle-tigre-road"
+        ],
+        "sources": [
+          "koki",
+          "poas-caprina-host",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-poas-caprina-victoria-5-1",
+          "f20-poas-caprina-victoria-5-2"
+        ],
+        "day": 1
+      },
+      {
+        "title": "День у палаток",
+        "note": "Оставьте машину развёрнутой. Прогуляйтесь в пределах разрешённого участка, проверьте дрова и разрешение на огонь. Ветер или ливень — повод перенести ужин под навес. Вторая ночь на том же месте.",
+        "stops": [
+          "poas-caprina-roof-camp"
+        ],
+        "points": [
+          "poas-caprina-calle-tigre-road"
+        ],
+        "sources": [
+          "poas-caprina-nomad-trip",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Переезд в домик",
+        "note": "Проветрите палатки и сложите мокрый тент отдельно. От дорожного ориентира около 14 минут до базы. Сад доступен с 12:30, дом с 14:00. Если уехали раньше, пообедайте по пути.",
+        "stops": [
+          "poas-caprina-roof-camp",
+          "caba-victoria-poas"
+        ],
+        "points": [
+          "poas-caprina-calle-tigre-road",
+          "victoria-poas-base"
+        ],
+        "sources": [
+          "f20-vic",
+          "f20-vicb",
+          "poas-caprina-host",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-poas-caprina-victoria-5-3"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Ферма или сад",
+        "note": "Взрослые могут выбрать двухчасовую экскурсию на квадроциклах с пешим участком и визитом на молочную ферму. На сбор нужен ещё получасовой запас. Остальные отдыхают в доме. Вторую ночь проведите здесь же.",
+        "stops": [
+          "caba-victoria-poas",
+          "victoria-dairy-atv-2h"
+        ],
+        "points": [
+          "victoria-poas-base"
+        ],
+        "sources": [
+          "f20-vicb",
+          "f20-vic",
+          "drive-osrm-fossgis"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Утренний выезд",
+        "note": "Сдать дом до 11:00. От базы до Линдоры около часа по расчёту. Если в горах дождь, вернитесь без заезда на вулкан.",
+        "stops": [
+          "caba-victoria-poas"
+        ],
+        "points": [
+          "victoria-poas-base",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "f20-vic",
+          "f20-vicc",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-poas-caprina-victoria-5-4"
+        ],
+        "day": 5
+      }
+    ]
+  },
+  {
+    "id": "los-santos-mercedes-laguna-3",
+    "kind": "trip",
+    "title": "Лос-Сантос · две ночи среди кофе и день у лагуны",
+    "native": "Lindora · Las Mercedes Coffee Farm · Laguna Don Manuel",
+    "region": "mountains",
+    "level": "easy",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "coffee",
+      "views",
+      "rooftent",
+      "lake"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "tent",
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "las-mercedes-farm-owner",
+      "las-mercedes-roof-guide",
+      "drive-osrm-fossgis",
+      "las-mercedes-coffee-grounds",
+      "don-manuel-owner"
+    ],
+    "summary": "Три дня с одной базой на кофейной ферме. У лагуны только дневная остановка, чтобы не собирать лагерь дважды.",
+    "plan": "Выберите две ночи на поле Las Mercedes или номер на ферме. На второй день — производство кофе, на третий — пикник в прохладном лесу у воды.",
+    "conditions": "Ночёвка на крыше относится только к Las Mercedes. До поездки подтвердите ровный участок, доступ к душу, время кофейного тура и дневной вход к лагуне.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из Линдоры в Сан-Пабло",
+        "note": "Около 58 км и 1 ч 37 мин. Уточните въезд у принимающей семьи. Выберите площадку без колеи, поставьте лагерь или заселитесь в дом.",
+        "stops": [
+          "san-pablo-las-mercedes-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "las-mercedes-farm"
+        ],
+        "sources": [
+          "las-mercedes-farm-owner",
+          "las-mercedes-roof-guide",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-los-santos-mercedes-laguna-3-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Кофе от ягоды до чашки",
+        "note": "По предварительной записи пройдите с хозяевами по ферме и узнайте, какой этап обработки можно увидеть по сезону. После обеда отдыхайте на месте. На ночь оставайтесь на той же базе.",
+        "stops": [
+          "san-pablo-las-mercedes-roof"
+        ],
+        "points": [
+          "las-mercedes-farm"
+        ],
+        "sources": [
+          "las-mercedes-farm-owner",
+          "las-mercedes-coffee-grounds",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Лагуна по дороге домой",
+        "note": "После сбора около 31 минуты до Laguna Don Manuel. Возьмите именно дневной билет. На месте выберите короткую прогулку, пикник и возвращение с запасом минимум на два часа.",
+        "stops": [
+          "san-pablo-las-mercedes-roof",
+          "laguna-don-manuel-camp"
+        ],
+        "points": [
+          "las-mercedes-farm",
+          "don-manuel",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "don-manuel-owner",
+          "las-mercedes-roof-guide",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-los-santos-mercedes-laguna-3-2",
+          "f20-los-santos-mercedes-laguna-3-3"
+        ],
+        "day": 3
+      }
+    ],
+    "regions": [
+      "mountains",
+      "central"
+    ]
+  },
+  {
+    "id": "orosi-monte-sky-la-marta-4",
+    "kind": "trip",
+    "title": "Ороси и Пехибайе · горный дом и две ночи в La Marta",
+    "native": "Monte Sky · Purisil · Refugio de Vida Silvestre La Marta",
+    "region": "central",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "forest",
+      "waterfall",
+      "river",
+      "campfire"
+    ],
+    "access": [
+      "high",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "monte-sky-qbl-visit",
+      "monte-sky-dutch-field-2026",
+      "drive-osrm-fossgis",
+      "lamarta",
+      "lamarta-manual"
+    ],
+    "summary": "Четыре дня с одной ночью в доме над Ороси и двумя в палатке под навесом в La Marta. У первого жилья пеший подход, в лагере машина остаётся рядом с ранчо.",
+    "plan": "В Monte Sky несите только рюкзаки на первую ночь. Лагерь в La Marta разворачивайте на вторую и третью. Гриль возле палаток и общее место костра находятся отдельно.",
+    "conditions": "Маршрут рассчитан на наземную палатку. Уточните перенос вещей от парковки, дождевой прогноз и доступность троп. В La Marta нет электричества.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Дом в лесу",
+        "note": "Около 63 км от Линдоры. Последний подъём сверьте с хозяевами. От парковки до дома рассчитайте силы на 620 м с вещами. При плохой дороге запросите местный трансфер.",
+        "stops": [
+          "monte-sky-camping-orosi"
+        ],
+        "points": [
+          "lindora-public-start",
+          "monte-sky-parking-trailhead"
+        ],
+        "sources": [
+          "monte-sky-qbl-visit",
+          "monte-sky-dutch-field-2026",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-orosi-monte-sky-la-marta-4-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Водопады и переезд",
+        "note": "Для взрослых при открытых тропах возможна прогулка к водопадам. Остальным оставьте спокойное утро у дома. Около 44 км до La Marta. С 13:00 разместитесь в лагере.",
+        "stops": [
+          "monte-sky-camping-orosi",
+          "monte-sky-waterfalls-3",
+          "la-marta"
+        ],
+        "points": [
+          "monte-sky-parking-trailhead",
+          "la-marta-entry"
+        ],
+        "sources": [
+          "lamarta",
+          "monte-sky-qbl-visit",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-orosi-monte-sky-la-marta-4-2"
+        ],
+        "day": 2
+      },
+      {
+        "title": "История заповедника",
+        "note": "Сначала спросите об открытых тропах. Выберите короткий исторический участок. Ветку La Mina добавляйте только по состоянию грунта. После обеда отдых под навесом. Вторая ночь у того же ранчо.",
+        "stops": [
+          "la-marta",
+          "la-marta-mina"
+        ],
+        "points": [
+          "la-marta-entry"
+        ],
+        "sources": [
+          "lamarta",
+          "lamarta-manual",
+          "drive-osrm-fossgis"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Уехать до полудня",
+        "note": "Соберите вещи, сдайте арендованное снаряжение и освободите место до 12:00. Возвращение из Пехибайе около 83 км без дополнительных экскурсий.",
+        "stops": [
+          "la-marta"
+        ],
+        "points": [
+          "la-marta-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "lamarta",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-orosi-monte-sky-la-marta-4-3"
+        ],
+        "day": 4
+      }
+    ]
+  },
+  {
+    "id": "caricias-barva-hike-3",
+    "kind": "trip",
+    "title": "Эредия · Bosque Caricias и день в Adventure Park",
+    "native": "San Isidro de Heredia · Bosque Caricias · Barva Adventure Park",
+    "region": "central",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "forest",
+      "views",
+      "campfire",
+      "mtb"
+    ],
+    "access": [
+      "car",
+      "high",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "tent"
+    ],
+    "sources": [
+      "f20-caru",
+      "f20-cala",
+      "drive-osrm-fossgis",
+      "barva-ap-faq",
+      "barva-ap-mtb-loop-report"
+    ],
+    "summary": "Лесной выезд на три дня с двумя ночами под одним навесом. Два варианта прогулки в резервате и отдельное утро для велосипеда в Барве.",
+    "plan": "Согласуйте ночёвку накануне выходных. Будний въезд в Caricias требует отдельного подтверждения. Перед выездом сверьте часы следующего парка.",
+    "conditions": "В Caricias нужна наземная палатка. В Барве катание заказывайте отдельно и проверьте, разрешён ли въезд выбранной машины до офиса.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Заезд в Los Leones",
+        "note": "Из Линдоры до района въезда около 28 км. Уточните расположение ранчо и разгрузитесь. К ручью идите только при достаточном запасе света, иначе перенесите прогулку на утро.",
+        "stops": [
+          "bosque-caricias-ranchos",
+          "caricias-quebrada-walk"
+        ],
+        "points": [
+          "lindora-public-start",
+          "caricias-los-leones"
+        ],
+        "sources": [
+          "f20-caru",
+          "f20-cala",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-caricias-barva-hike-3-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Два варианта одной прогулки",
+        "note": "С детьми выберите ветку к ручью. Подготовленные участники могут пройти Dantas с видом на Туруру. Заранее назначьте встречу у ранчо и согласуйте с хозяевами место для костра.",
+        "stops": [
+          "bosque-caricias-ranchos",
+          "caricias-quebrada-walk",
+          "caricias-dantas-tururu"
+        ],
+        "points": [
+          "caricias-los-leones"
+        ],
+        "sources": [
+          "f20-caru",
+          "f20-cala",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Барва и возвращение",
+        "note": "После сбора проехать около 24 км до Adventure Park. Выберите короткую прогулку или один согласованный заезд на MTB. Перед отъездом дайте время на переодевание. До Линдоры ещё около 24 км.",
+        "stops": [
+          "bosque-caricias-ranchos",
+          "barva-adventure-4x4-camp",
+          "barva-adventure-mtb-5"
+        ],
+        "points": [
+          "caricias-los-leones",
+          "adventure-park-entry",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "barva-ap-faq",
+          "barva-ap-mtb-loop-report",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-caricias-barva-hike-3-2",
+          "f20-caricias-barva-hike-3-3"
+        ],
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "turin-san-luis-farms-4",
+    "kind": "trip",
+    "title": "Монтеверде · две ночи в Turín и одна в Сан-Луисе",
+    "native": "Camping Turín · Finca Aquarius · San Luis de Monteverde",
+    "region": "centralpac",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "rooftent",
+      "campfire",
+      "forest",
+      "views"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "turin-camp-cr",
+      "turin-costarider",
+      "drive-osrm-fossgis",
+      "turin-guide",
+      "aquarius-camp-host"
+    ],
+    "summary": "Четыре дня между двумя финками для автомобиля 4×4 с палаткой на крыше. На второй день машина остаётся у ресторана. На третью ночь можно сменить палатку на апартаменты.",
+    "plan": "Сначала подтвердите две ночи в Turín, затем получите у Aquarius рекомендуемую дорогу. Спуск к новой базе планируйте засветло.",
+    "conditions": "Финка Aquarius требует полный привод. При плохом прогнозе лучше продлить первую стоянку по согласованию с Turín. Не полагайтесь на короткие горные объезды навигатора.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Подъём к Turín",
+        "note": "Выезжайте утром. По модели около 141 км и 3,5 часа, без пробок и остановок. Перепроверьте объезды на трассе 1. Закажите ужин, покажите машину администрации и уточните место костра.",
+        "stops": [
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "turin-camp-606"
+        ],
+        "sources": [
+          "turin-camp-cr",
+          "turin-costarider",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-turin-san-luis-farms-4-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Без сбора палатки",
+        "note": "Оставьте утро на прогулку по территории и игры. Спросите об открытых участках у ручья, обеде и времени работы ресторана. Повторно согласуйте огонь с учётом ветра.",
+        "stops": [
+          "monteverde-turin-roof-camp"
+        ],
+        "points": [
+          "turin-camp-606"
+        ],
+        "sources": [
+          "turin-camp-cr",
+          "turin-guide",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Из Turín в Сан-Луис",
+        "note": "По расчёту 12 км, примерно полчаса. Оставьте запас на грунтовку. До спуска получите точный путь от хозяина Aquarius. Днём познакомьтесь с автономным хозяйством и выберите место с видом на долину.",
+        "stops": [
+          "monteverde-turin-roof-camp",
+          "monteverde-aquarius-rooftent"
+        ],
+        "points": [
+          "turin-camp-606",
+          "aquarius-monteverde-farm"
+        ],
+        "sources": [
+          "aquarius-camp-host",
+          "turin-guide",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-turin-san-luis-farms-4-2"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Утро на террасе",
+        "note": "Соберите вещи и уточните состояние выезда. На дорогу до Линдоры около 128 км. Запланируйте обед после спуска с гор и запас времени на трассу 27.",
+        "stops": [
+          "monteverde-aquarius-rooftent"
+        ],
+        "points": [
+          "aquarius-monteverde-farm",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "aquarius-camp-host",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "f20-turin-san-luis-farms-4-3"
+        ],
+        "day": 4
+      }
+    ],
+    "regions": [
+      "centralpac",
+      "central"
+    ]
+  }
+]

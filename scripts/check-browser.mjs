@@ -62,6 +62,13 @@ async function checkViewport(browser, width) {
 
   try {
     await open("catalog?region=central");
+    for (const [name, id] of [["Финки на выходные", "finca-koki"], ["Автотуры по финкам", "poas-caprina-victoria-5"]]) {
+      await page.getByRole("button", { name, exact: true }).click();
+      await page.locator('.route-card a[href*="' + id + '"]').first().waitFor();
+      assert.equal(await page.locator("#route-search").inputValue(), name);
+      await checkWidth();
+    }
+    await open("catalog?region=central");
     const nameSearch = page.locator("#route-search");
     await nameSearch.fill("La Cayetana");
     const closed = page.locator(".closed-place");

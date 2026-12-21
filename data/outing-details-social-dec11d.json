@@ -25,17 +25,17 @@
           ],
           "privacy": "unknown",
           "fire": "unknown",
-          "checked": "2026-12-11",
+          "checked": "2026-12-20",
           "price": {
             "amount": 7500,
             "currency": "CRC",
-            "unit": "person",
-            "note": "У хозяев также указаны $15 за человека. Сверьте цену за две ночи и детский тариф."
+            "unit": "person-night",
+            "note": "Тариф за ночь на сайте фермы. Для детских мест уточните отдельный расчёт."
           },
           "roofEvidence": {
             "kind": "host",
             "source": "aquarius-camp-host",
-            "checked": "2026-12-12"
+            "checked": "2026-12-20"
           }
         }
       ]

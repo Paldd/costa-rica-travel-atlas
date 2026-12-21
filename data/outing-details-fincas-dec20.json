@@ -1,0 +1,103 @@
+{
+  "bosque-caricias-ranchos": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Bosque Caricias · палатка у ранчо",
+          "requestName": "Rancho cerca del parqueo",
+          "sleep": [
+            "tent"
+          ],
+          "fire": "permitted",
+          "privacy": "unknown",
+          "access": [],
+          "amenities": [
+            "toilet",
+            "shower",
+            "view"
+          ],
+          "sources": [
+            "f20-cala",
+            "f20-caru"
+          ],
+          "checked": "2026-12-20",
+          "notes": "Для короткой разгрузки запросите ранчо №1 и условия пользования огнём. Место для машины у самой палатки не гарантировано.",
+          "price": {
+            "currency": "CRC",
+            "amount": 8000,
+            "unit": "person-night",
+            "note": "Уточнить оплату за детей, использование ранчо и дрова."
+          }
+        }
+      ]
+    },
+    "drive": {
+      "lindora": {
+        "minutes": 41,
+        "point": "caricias-los-leones",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-20"
+      }
+    }
+  },
+  "el-peregrino-santa-ana": {
+    "bikeAccess": {
+      "kind": "check",
+      "checked": "2026-12-20",
+      "notes": "У отеля заявлены электровелосипеды для прогулок. Модели, размер, шлем, маршруты и доступность для гостей уточнить заранее.",
+      "sources": [
+        "f20-pere"
+      ]
+    }
+  },
+  "caricias-quebrada-walk": {
+    "drive": {
+      "lindora": {
+        "minutes": 41,
+        "point": "caricias-los-leones",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-20"
+      }
+    }
+  },
+  "caricias-dantas-tururu": {
+    "drive": {
+      "lindora": {
+        "minutes": 41,
+        "point": "caricias-los-leones",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-20"
+      }
+    }
+  },
+  "el-patio-escazu": {
+    "drive": {
+      "lindora": {
+        "minutes": 26,
+        "point": "patio-escazu-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-20"
+      }
+    }
+  },
+  "caba-victoria-poas": {
+    "drive": {
+      "lindora": {
+        "minutes": 56,
+        "point": "victoria-poas-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-20"
+      }
+    }
+  },
+  "victoria-dairy-atv-2h": {
+    "drive": {
+      "lindora": {
+        "minutes": 56,
+        "point": "victoria-poas-base",
+        "source": "drive-osrm-fossgis",
+        "checked": "2026-12-20"
+      }
+    }
+  }
+}

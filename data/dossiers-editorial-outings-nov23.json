@@ -219,6 +219,14 @@
     "connectStops": false,
     "sections": [
       {
+        "title": "Что именно выбирают в форме",
+        "text": "Сначала уточните место на поле для палатки на крыше, затем пакет дневных занятий. Попросите разъяснить, что входит в выбранную цену для детей, включая горки и питание. Для водопада и для ночёвки могут действовать разные часы регистрации.",
+        "sources": [
+          "tesoro-reservas-owner",
+          "tesoro-rooftent-camp-guide"
+        ]
+      },
+      {
         "title": "Место для машины и палатки",
         "text": "Camping Guide описывает открытое поле и три формата лагеря, включая крышные палатки. Через официальный контакт согласуйте въезд, уклон площадки, габариты и возможность поставить машину у отведённого участка.",
         "sources": [
@@ -262,6 +270,9 @@
       "tesoro-qbl-film"
     ],
     "nearby": [
+      "bajos-el-silencio-villas",
+      "bajos-silencio-las-gemelas-guided-7",
+      "rio-cuarto-manantiales-camp",
       "bajos-tesoro-escondido-hike-3",
       "dinoland-pura-vida-dry-slide",
       "bajos-tesoro-dinoland-roof-2"

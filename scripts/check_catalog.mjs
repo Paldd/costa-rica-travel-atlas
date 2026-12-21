@@ -488,6 +488,30 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+const fincaSearch = { q: "Финки на выходные" };
+const fincaResults = find(fincaSearch);
+assert(fincaResults.length >= 40 && fincaResults.every(row => row.area?.query === fincaSearch.q));
+const fincaRoof = find({ ...fincaSearch, campSleep: "roof" }).map(row => row.id);
+for (const id of ["poas-caprina-roof-camp", "monteverde-turin-roof-camp", "monteverde-aquarius-rooftent"]) {
+  assert(fincaRoof.includes(id), id);
+}
+for (const id of ["el-peregrino-santa-ana", "el-patio-escazu", "caba-victoria-poas", "bosque-caricias-ranchos",
+  "monte-sky-camping-orosi", "la-marta", "finca-koki", "finca-colasa-view-campfire"]) {
+  assert(fincaResults.some(row => row.id === id) && !fincaRoof.includes(id), id);
+}
+assert(byId.get("la-marta").campsite.pitches.every(pitch => pitch.fire === "shared"));
+assert(byId.get("poas-caprina-roof-camp").nearbyLodging.some(site => site.id === "caba-victoria-poas"));
+assert(byId.get("poas-caprina-roof-camp").outings.some(site => site.id === "victoria-dairy-atv-2h"));
+const fincaDrives = find({ q: "Автотуры по финкам" });
+assert(fincaDrives.length >= 5 && fincaDrives.every(row => row.kind === "trip"));
+for (const trip of fincaDrives) {
+  assert(trip.stages.length === trip.days && trip.stages.every(s => s.stops.length && s.points.length));
+  const segments = trip.stages.flatMap(s => s.segments || []);
+  assert.deepEqual(segments, atlas.lines[trip.dossier.line].stages);
+  assert.equal(atlas.lines[segments[0]].points[0], "lindora-public-start");
+  assert.equal(atlas.lines[segments.at(-1)].points.at(-1), "lindora-public-start");
+}
+
 {
   // A map of the network is a reference, not a surveyed GPX track.
   const coast = find({ q: "Данта и Кончаль" });

@@ -189,6 +189,8 @@ function SearchFilters({ query, setQuery, active, nearby }) {
     : weekend.kmMin !== null ? `От ${weekend.kmMin} км`
     : weekend.kmMax !== null ? `До ${weekend.kmMax} км` : "Расстояние";
   const quickTrips = [
+    ["Финки на выходные", { q: "Финки на выходные" }],
+    ["Автотуры по финкам", { q: "Автотуры по финкам" }],
     ["Аранхуэс · каньоны и походы", { q: "Аранхуэс" }],
     ["Где парк разрешает e-bike", { activity: "ebike", bikeAccess: "park", sort: "drive" }],
     ["Наземная палатка", { campSleep: "tent" }],

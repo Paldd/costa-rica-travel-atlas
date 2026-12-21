@@ -58,8 +58,8 @@ pack-arenal	operator	Packraft Costa Rica · Ареналь	https://packraftcosta
 pacuare-pack	operator	Pacuare Outdoor Center · пакрафт	https://pacuareoutdoorcenter.com/es/actividades/pack-rafting/	Гид, оборудование и маршрут по Пехибайе
 pacuare-sup	operator	Pacuare Outdoor Center · SUP	https://pacuareoutdoorcenter.com/activities/sup/	Стоячая гребля и инвентарь
 arenal-raft	operator	Arenal Rafting Company	https://www.arenalrafting.com/	Предложения по рекам и уровни сложности
-sarapiqui-raft	operator	Sarapiquí Outdoor Center · сплавы	https://www.costaricaraft.com/rafting	Групповые сплавы и спокойные участки
-pacuare-1	operator	Sarapiquí Outdoor Center · Пакуаре на день	https://costaricaraft.com/rafting/pacuare-rafting-tour-1-day	Конкретная программа однодневного сплава
+sarapiqui-raft	operator	Sarapiquí Outdoor Center · сплавы	https://costaricaraft.com/tours	Групповые сплавы и спокойные участки
+pacuare-1	operator	Sarapiquí Outdoor Center · Пакуаре на день	https://costaricaraft.com/tour/pacuare-rafting-tour-1-day	Конкретная программа однодневного сплава
 avesol	operator	Ave Sol River Sanctuary	https://www.avesol.org/	Домики и организация отдыха на берегу Пакуаре
 acg	official	Área de Conservación Guanacaste · секторы	https://www.acguanacaste.ac.cr/turismo/	Вход, кемпинги, тропы и особенности сухого леса
 naranjo	official	ACG · правила и резервация Playa Naranjo	https://reservaciones.acguanacaste.ac.cr/es/naranjo/	Подъезд, предварительная резервация, вода и местные правила
@@ -206,7 +206,7 @@ poc-drive	operator	Pacuare Outdoor Center · точки встреч	https://pac
 coopejitur	operator	Tu Riqueza · Coopejitur	https://tu-riqueza.com/miembros-del-consorcio/coopejitur/	Местный кооператив, сплавы и велопрогулки Пехибайе
 ina-rafting	official	INA · учебное пособие речных гидов	https://www.ina-pidte.ac.cr/pluginfile.php/67096/mod_resource/content/1/MD%20ATENCION%20Y%20GUIADO%20RAFTING.pdf	Профессиональные рекомендации и классы воды на коммерческих участках
 rios-pura-jungle	operator	Ríos Pura Vida · The Jungle Experience	https://riospuravida.com/tour/the-jungle-experience	Коммерческий участок II–III, ориентир 11 км, начало у моста Ла-Вирхен
-soc-about	operator	Sarapiquí Outdoor Center · школа каяка	https://www.costaricaraft.com/about	База местного центра, обучение и гиды
+soc-about	operator	Sarapiquí Outdoor Center · школа каяка	https://costaricaraft.com/about	База местного центра, обучение и гиды
 pacuare-whitewater	experience	GoRafting · карта Нижнего Пакуаре	https://gorafting.com/costa-rica/pacuare-river/	Речной путеводитель, точки посадки, выхода и варианты по участкам
 rioslodge-map	operator	Rios Lodge · карта порогов Пакуаре	https://rioslodge.com/wp-content/uploads/Pacuare-River-Map.pdf	Точки пересечения, ночёвки и выход около Сикирреса
 pacuare-guide-report	experience	Costa Rica Travel Blog · Пакуаре глазами бывшего гида	https://costaricatravelblog.com/pacuare-river-rafting-tour/	Сравнение логистики перевозчиков и ограничения нижнего участка
@@ -481,7 +481,7 @@ baldi-tel	operator	Baldi · контакты посещения	https://www.bald
 balsa-operator-program	operator	Arenal Rafting · Бальса, класс II–III	https://arenalrafting.com/es/arenal-rafting-tours-la-fortuna/rafting-en-el-rio-balsa-clase-ii-y-iii/	Сбор в Ла-Фортуне, сопровождение и транспорт до реки
 balsa-operator-faq	operator	Arenal Rafting · возраст и подготовка	https://arenalrafting.com/es/preguntas-frecuentes/	Различия в возрасте, уровне сложности и нужном снаряжении
 balsa-meeting-office	operator	Arenal Rafting Company · адрес встречи и связь	https://arenalrafting.com/contact-us/	Адрес офиса, бронь и телефон для вопросов о посадке
-sarapiqui-safari-float	operator	Sarapiquí Outdoor Center · Wildlife Safari Float	https://costaricaraft.com/rafting/safari-float-in-family	Сплав с гидом класса I–II, 12 км и около 3 часов с программой
+sarapiqui-safari-float	operator	Sarapiquí Outdoor Center · Wildlife Safari Float	https://costaricaraft.com/tour/safari-float-sarapiqui-river-wildlife	Сплав с гидом класса I–II, 12 км и около 3 часов с программой
 monteverde-road-visit	experience	Two Weeks in Costa Rica · дороги к Монте-Верде	https://www.twoweeksincostarica.com/driving-monteverde/	Участки покрытия на дорожном объезде озера через Tilarán
 arenal-monteverde-drive-report	experience	Paradise Catchers · отчёт о переезде через Тиларан	https://www.paradisecatchers.com/driving-from-la-fortuna-to-monteverde/	Фактический опыт проезда, узкие грунтовые участки и остановки
 palo-verde-guide-map	official	SINAC / ICT · карта и связь Parque Nacional Palo Verde	https://www.sinac.go.cr/ES/turismo/Brochure%20ICT/Parque%20Nacional%20Palo%20Verde.pdf	Схема троп, правила на реке, въезд и телефоны
@@ -541,8 +541,8 @@ rios-kayak-faq	operator	Ríos Lodge · правила для каякеров	ht
 rios-river-location	operator	Ríos Lodge · расположение на реке	https://rioslodge.com/pacuare-costa-rica-location/	Координаты лоджа в каньоне, трансфер и доступ с реки
 rios-kayak-contact	operator	Ríos Lodge · связь с организатором	https://rioslodge.com/contact-us/	Публичный номер, запрос программы со своей лодкой и размещение
 file-pacuare-lodge-gps	operator	Pacuare Lodge · координаты и отдельный подъезд	https://www.pacuarelodge.com/how-to-get-there/	Официальные координаты Pacuare Lodge. Для этого объекта действуют собственные заезды и бронирования
-soc-jungle-kayak	operator	Sarapiquí Outdoor Center · Jungle Kayak Adventure	https://costaricaraft.com/kayaking	Класс I–II, ориентир 10 км, организация лодки, гида и трансфера
-soc-kayak-clinic	operator	Trivium Academy · занятия на каяке	https://costaricaraft.com/academy/customized-clinic	Групповые и индивидуальные варианты занятий, подбор уровня, бронь
+soc-jungle-kayak	operator	Sarapiquí Outdoor Center · Jungle Kayak Adventure	https://costaricaraft.com/tour/jungle-kayak-adventure-in-sarapiqui	Класс I–II, ориентир 10 км, организация лодки, гида и трансфера
+soc-kayak-clinic	operator	Trivium Academy · занятия на каяке	https://costaricaraft.com/workshop/customized-clinic-17	Групповые и индивидуальные варианты занятий, подбор уровня, бронь
 packraft-turrialba-report	experience	GoRafting · опыт поездки с пакрафтом в долину Турриальбы	https://gorafting.com/simple-packraft-itinerary-for-costa-rica/	Авторский отчёт о нескольких реках, сезонности, трансфере и базе
 poc-pejibaye-local	operator	Pacuare Outdoor Center · местный проводник о Пехибайе	https://pacuareoutdoorcenter.com/es/2025/04/05/nuestro-patio-trasero-corre-el-rio-pejibaye/	Местный отчёт группы, зависимость от воды и организация катания
 poc-upper-pacuare-local	operator	Pacuare Outdoor Center · Upper Upper Pacuare	https://pacuareoutdoorcenter.com/es/2025/03/22/explorando-el-alto-pacuare-superior/	Отчёт проводника о техническом участке, условиях воды и индивидуальных выездах
@@ -640,7 +640,6 @@ asoprotur-tortuguero-canoe-tour	operator	ASOPROTUR · каноэ с местно
 asoprotur-tortuguero-direct	operator	ASOPROTUR · связь с местными гидами	https://asoprotur.com/es/contact.html	Прямой контакт и расположение ассоциации в посёлке
 acto-tortuguero-canal-map	official	ACTO · схема водных троп Tortuguero	https://www.acto.go.cr/wp-content/uploads/2023/01/BrochPNTEng.pdf	Официальная схематическая карта сектора Cuatro Esquinas и каналов
 soc-trivium-river-kayaking-classes	operator	Sarapiquí Outdoor Center · уровни школы каяка	https://costaricaraft.com/workshops	Длительность, учебные уровни и формат воды
-soc-whitewater-boat-rental	operator	Sarapiquí Outdoor Center · прокат каяков	https://www.costaricaraft.com/rafting/kayak-rentals	Прокат и условия подбора лодки на базе
 soc-sarapiqui-guest-experiences	experience	Tripadvisor · гости Sarapiquí Outdoor Center	https://www.tripadvisor.co.uk/Attraction_Review-g1993207-d2414364-Reviews-Sarapiqui_Outdoor_Center-La_Virgen_Sarapiqui_Province_of_Heredia.html	Опыт семей и взрослых на сплавах и в занятиях с инструктором
 tolomuco-glamping-host-listing	operator	Tolomuco Glamping · размещение при Sarapiquí Outdoor Center	https://www.pitchup.com/es/campsites/costa_rica/heredia/sarapiqui/la-virgen/costa_rica_camping_lodge/	Условия хозяев, типы бунгало, удобства, карта и отзывы гостей
 soda-el-kora-guest-notes	experience	Tripadvisor · Soda El Kora в La Virgen	https://www.tripadvisor.co.uk/Restaurant_Review-g1993207-d12149604-Reviews-Soda_El_Kora-La_Virgen_Sarapiqui_Province_of_Heredia.html	Местное семейное кафе и практические отзывы о еде
@@ -1360,7 +1359,7 @@ tamarindo-estuary-osm-reference	map	OpenStreetMap · ориентир Soda Buffe
 sierpe-xplorer-estero-azul-kayak	operator	SierpeXplorer · каяк в Estero Azul	https://sierpexplorer.com/en/booking/sierpe-mangrove-kayak-tour	Три часа с гидом, частный причал, парковка, прилив и выбор каяка. Галерея с воды.
 sierpe-net-paddle	operator	Sierpe.net · альтернативный местный каяк по манграм	https://sierpe.net/sierpe-mangrove-kayak-tour/	Вторая программа и фотографии по району Сьерпе.
 sierpe-estero-azul-gazette	map	La Gaceta · сектор Estero Azul	https://www.imprentanacional.go.cr/pub/2015/01/09/COMP_09_01_2015.pdf	Картографический ориентир сектора, координаты в государственных материалах.
-soc-kayak-rental-doki	operator	Sarapiquí Outdoor Center · прокат каяка и Doki	https://costaricaraft.com/rafting/kayak-rentals	Шесть часов, комплектация, стартовые часы, прайс и контакты речной базы.
+soc-kayak-rental-doki	operator	Sarapiquí Outdoor Center · прокат каяка и Doki	https://costaricaraft.com/tour/kayak-rentals-in-sarapiqui-costa-rica	Шесть часов, комплектация, стартовые часы, прайс и контакты речной базы.
 ina-sarapiqui-rafting-reaches	official	INA · учебник по работе на реке Сарапики	https://www.ina-pidte.ac.cr/pluginfile.php/67096/mod_resource/content/1/MD%20ATENCION%20Y%20GUIADO%20RAFTING.pdf	Названы участки реки, классы и ориентировочные расстояния, включая 12 км La Virgen – Chilamate.
 ict-sarapiqui-basin	official	ICT · путеводитель по долине Сарапики	https://www.visitcostarica.com/sites/default/files/2024-10/Sarapiqui_ingles.pdf	Местные ориентиры, река и транспорт по региону.
 h2o-chorro-iv-v	operator	H2O Adventures · каньон El Chorro IV–V	https://www.h2ocr.com/rafting/chorro-whitewater-rafting-class-4	Сезон верхнего Наранхо, двенадцать порогов, три километра, минимальный возраст, прайс и галерея.

@@ -1,0 +1,806 @@
+{
+  "el-peregrino-santa-ana": {
+    "stops": [
+      {
+        "point": "peregrino-pabellon",
+        "role": "У школы Pabellón",
+        "note": "Сверьте шлагбаум и подъезд к домикам с администратором. Это ориентир по карте."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Если едете с детьми",
+        "text": "Заезд оформляет взрослый от 18 лет. Несовершеннолетним нужен родитель или законный представитель. Сначала получите письменное распределение по типи. Для семьи, которой нужен дом целиком, есть вариант в Поасе.",
+        "sources": [
+          "f20-pert"
+        ]
+      },
+      {
+        "title": "Планы на вечер",
+        "text": "Хозяева упоминают кино под открытым небом и купели со льдом. Запросите расписание на вечер. По велосипедам уточните рост, шлем и маршрут. Доступ на спортивные трассы не заявлен.",
+        "sources": [
+          "f20-pere"
+        ]
+      },
+      {
+        "title": "Перед оплатой",
+        "text": "Для тарифа с возвратом указан срок отмены минимум за 72 часа. При поздней отмене предусмотрена стоимость ночи и налог. Для невозвратной брони действуют другие условия.",
+        "sources": [
+          "f20-pert"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Peregrino · размещение",
+        "source": "f20-pere",
+        "note": "Уточнить возраст каждого гостя, условия заезда и наличие велосипедов. Второй телефон +506 7105 3737.",
+        "url": "https://elperegrinoglamping.com/",
+        "phone": "+506 6006 8112",
+        "email": "glampingelperegrino@gmail.com"
+      }
+    ],
+    "nearby": [
+      "eolicos-santa-ana-campfire",
+      "camp-finca-los-vientos",
+      "el-patio-escazu",
+      "caba-victoria-poas"
+    ],
+    "galleries": [
+      "f20-pere",
+      "f20-peregig",
+      "f20-peregfb"
+    ],
+    "connectStops": false
+  },
+  "el-patio-escazu": {
+    "stops": [
+      {
+        "point": "patio-escazu-base",
+        "role": "El Patio · встреча с гидом",
+        "note": "Городская метка рядом с Calle Campo Base. Встречу и парковку подтвердите до подъёма."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как выбрать тропу",
+        "text": "Согласуйте километры, набор, минимальный возраст и крайнее время возвращения. Уточните, входит ли вершина Пико-Бланко. Муниципальная сеть показывает несколько подходов и развилок. Публичная схема не даёт права переходить частные земли.",
+        "sources": [
+          "f20-patio",
+          "escazu-municipal-trails"
+        ]
+      },
+      {
+        "title": "Вопрос гиду",
+        "text": "¿Tienen una caminata corta con desayuno y regreso al mismo parqueo? ¿Cuántos kilómetros y metros de subida son? ¿Cuál es la edad mínima y qué pasa si llueve?",
+        "sources": [
+          "f20-patio"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Patio Senderismo",
+        "source": "f20-patio",
+        "note": "Попросите название маршрута, высоту, длину, число участников и тариф.",
+        "url": "https://escazu.go.cr/turismo/?p=326",
+        "phone": "+506 8811 5166",
+        "email": "elpatiocampobase@gmail.com"
+      }
+    ],
+    "nearby": [
+      "escazu-network-municipal",
+      "escazu-san-antonio-ventolera-14",
+      "bebedero-ventolera-pico-blanco-16",
+      "el-peregrino-santa-ana"
+    ],
+    "galleries": [
+      "f20-patio",
+      "f20-patig",
+      "f20-patfb"
+    ],
+    "connectStops": false
+  },
+  "caba-victoria-poas": {
+    "stops": [
+      {
+        "point": "victoria-poas-base",
+        "role": "Ориентир ATV Tours Victoria",
+        "note": "На картах домика и тура разные центры. Этот ориентир взят со страницы экскурсии. Попросите владельца прислать ворота для заезда."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Где спать",
+        "text": "В двух спальнях четыре основных места, ещё два на диване. Уточните, есть ли кроватка, бельё и тёплые одеяла. Дом целиком удобен в дождь после двух ночей в палатке.",
+        "sources": [
+          "f20-vic"
+        ]
+      },
+      {
+        "title": "Огонь и машина",
+        "text": "На участке выделено место для костра. Спросите, разрешат ли его в конкретный вечер и кто привозит дрова. Возможность спать на крыше или разбивать палатки во дворе не заявлена.",
+        "sources": [
+          "f20-vic"
+        ]
+      },
+      {
+        "title": "Одна бронь или две",
+        "text": "Дневная аренда сада оплачивается по отдельному тарифу. Перед предоплатой уточните, что вы бронируете именно hospedaje, и запросите точную геометку ворот.",
+        "sources": [
+          "f20-vic",
+          "f20-vicb",
+          "f20-vicc"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "ATV Tours Victoria · домик и туры",
+        "source": "f20-vicc",
+        "note": "Сверить даты, спальные места, правила огня и въезд. Экскурсию заказать отдельно.",
+        "url": "https://atvtoursvictoria.com/atv-tour-victoria-contactenos/",
+        "phone": "+506 6034 9774",
+        "email": "info@atvtoursvictoria.com"
+      }
+    ],
+    "nearby": [
+      "victoria-dairy-atv-2h",
+      "poas-caprina-roof-camp",
+      "finca-koki",
+      "poas-ecoturistica-family-finca",
+      "poas-caprina-victoria-5"
+    ],
+    "galleries": [
+      "f20-vic",
+      "f20-vicig"
+    ],
+    "connectStops": false
+  },
+  "victoria-dairy-atv-2h": {
+    "stops": [
+      {
+        "point": "victoria-poas-base",
+        "role": "Ориентир ATV Tours Victoria",
+        "note": "На картах домика и тура разные центры. Этот ориентир взят со страницы экскурсии. Попросите владельца прислать ворота для заезда."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что входит и что взять",
+        "text": "Оператор указывает гида, защитную экипировку и питьё. Понадобятся закрытая обувь, ветровка, защита от солнца и сухой комплект. Вместе со сбором заложите минимум два с половиной часа.",
+        "sources": [
+          "f20-vicb"
+        ]
+      },
+      {
+        "title": "Если группа разделяется",
+        "text": "Пребывание в доме или саду для остальных участников нужно согласовать заранее. Самостоятельный въезд по маршруту на внедорожнике не предусмотрен описанием тура.",
+        "sources": [
+          "f20-vic",
+          "f20-vicb"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "ATV Tours Victoria · домик и туры",
+        "source": "f20-vicc",
+        "note": "Сверить даты, спальные места, правила огня и въезд. Экскурсию заказать отдельно.",
+        "url": "https://atvtoursvictoria.com/atv-tour-victoria-contactenos/",
+        "phone": "+506 6034 9774",
+        "email": "info@atvtoursvictoria.com"
+      }
+    ],
+    "nearby": [
+      "caba-victoria-poas",
+      "finca-koki",
+      "poas-caprina-roof-camp",
+      "poas-caprina-victoria-5"
+    ],
+    "galleries": [
+      "f20-vicb",
+      "f20-vicati"
+    ],
+    "connectStops": false
+  },
+  "bosque-caricias-ranchos": {
+    "stops": [
+      {
+        "point": "caricias-los-leones",
+        "role": "Los Leones · район встречи",
+        "note": "Ищите Bosque Caricias Los Leones в Concepción de San Isidro, примерно в 3 км к северу от стадиона. Запросите точку ворот. Маркер относится к территории, тропы начинаются у администрации."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как выбрать место",
+        "text": "У первого ранчо короче перенос вещей от парковки. Ко второму рассчитывайте пройти примерно 50 м. Спросите о расстоянии до общего санузла, горячем душе и возможности зарядить телефон. Питание и сухие дрова предусмотрите сами.",
+        "sources": [
+          "f20-cala",
+          "f20-caru"
+        ]
+      },
+      {
+        "title": "Перед бронированием",
+        "text": "Уточните, где разрешат огонь и будет ли очаг только для вашей компании. Если предполагаете ночёвку на автомобиле, попросите фотографию места с машиной и разложенной лестницей. Парковка отдельно от палаток возможна.",
+        "sources": [
+          "f20-caru",
+          "f20-cala"
+        ]
+      },
+      {
+        "title": "Ручей или склон",
+        "text": "Для короткой прогулки с детьми начните с тропы к ручью. Dantas с видом на гору Туруру оставьте подготовленной части группы. При дожде можно ограничиться пикником под навесом.",
+        "sources": [
+          "f20-caru",
+          "f20-cala"
+        ]
+      },
+      {
+        "title": "Разные цифры на схемах",
+        "text": "В интервью управляющая описывает прогулку около 4 км за 1 ч 40 мин. Посетители оценили всю сеть примерно в 5 км. Длина каждого ответвления по отдельности не указана. На входе попросите актуальную схему с красными камнями разметки.",
+        "sources": [
+          "f20-cala",
+          "f20-caru"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bosque Caricias · Los Leones",
+        "source": "f20-caru",
+        "note": "Спросить, какое ранчо свободно, где разгружаться и когда закрывают ворота.",
+        "url": "https://www.uniclidroid.com/bosque-caricias/",
+        "phone": "+506 8830 3377",
+        "email": "bosquecaricias76@gmail.com"
+      }
+    ],
+    "nearby": [
+      "caricias-quebrada-walk",
+      "caricias-dantas-tururu",
+      "caricias-barva-hike-3",
+      "barva-adventure-4x4-camp"
+    ],
+    "galleries": [
+      "f20-caru",
+      "f20-cala",
+      "f20-carfb"
+    ],
+    "connectStops": false
+  },
+  "caricias-quebrada-walk": {
+    "stops": [
+      {
+        "point": "caricias-los-leones",
+        "role": "Los Leones · район встречи",
+        "note": "Ищите Bosque Caricias Los Leones в Concepción de San Isidro, примерно в 3 км к северу от стадиона. Запросите точку ворот. Маркер относится к территории, тропы начинаются у администрации."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Разные цифры на схемах",
+        "text": "В интервью управляющая описывает прогулку около 4 км за 1 ч 40 мин. Посетители оценили всю сеть примерно в 5 км. Длина каждого ответвления по отдельности не указана. На входе попросите актуальную схему с красными камнями разметки.",
+        "sources": [
+          "f20-cala",
+          "f20-caru"
+        ]
+      },
+      {
+        "title": "Ручей или склон",
+        "text": "Для короткой прогулки с детьми начните с тропы к ручью. Dantas с видом на гору Туруру оставьте подготовленной части группы. При дожде можно ограничиться пикником под навесом.",
+        "sources": [
+          "f20-caru",
+          "f20-cala"
+        ]
+      },
+      {
+        "title": "Как распределить время",
+        "text": "При дневном визите спросите о последнем времени входа и закрытии парковки. Для ночной прогулки нужна отдельная договорённость с хозяевами.",
+        "sources": [
+          "f20-cala",
+          "f20-caru"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bosque Caricias · Los Leones",
+        "source": "f20-caru",
+        "note": "Спросить, какое ранчо свободно, где разгружаться и когда закрывают ворота.",
+        "url": "https://www.uniclidroid.com/bosque-caricias/",
+        "phone": "+506 8830 3377",
+        "email": "bosquecaricias76@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bosque-caricias-ranchos",
+      "caricias-dantas-tururu",
+      "caricias-barva-hike-3"
+    ],
+    "galleries": [
+      "f20-caru",
+      "f20-cala"
+    ],
+    "connectStops": false
+  },
+  "caricias-dantas-tururu": {
+    "stops": [
+      {
+        "point": "caricias-los-leones",
+        "role": "Los Leones · район встречи",
+        "note": "Ищите Bosque Caricias Los Leones в Concepción de San Isidro, примерно в 3 км к северу от стадиона. Запросите точку ворот. Маркер относится к территории, тропы начинаются у администрации."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Разные цифры на схемах",
+        "text": "В интервью управляющая описывает прогулку около 4 км за 1 ч 40 мин. Посетители оценили всю сеть примерно в 5 км. Длина каждого ответвления по отдельности не указана. На входе попросите актуальную схему с красными камнями разметки.",
+        "sources": [
+          "f20-cala",
+          "f20-caru"
+        ]
+      },
+      {
+        "title": "Ручей или склон",
+        "text": "Для короткой прогулки с детьми начните с тропы к ручью. Dantas с видом на гору Туруру оставьте подготовленной части группы. При дожде можно ограничиться пикником под навесом.",
+        "sources": [
+          "f20-caru",
+          "f20-cala"
+        ]
+      },
+      {
+        "title": "Как распределить время",
+        "text": "При дневном визите спросите о последнем времени входа и закрытии парковки. Для ночной прогулки нужна отдельная договорённость с хозяевами.",
+        "sources": [
+          "f20-cala",
+          "f20-caru"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bosque Caricias · Los Leones",
+        "source": "f20-caru",
+        "note": "Спросить, какое ранчо свободно, где разгружаться и когда закрывают ворота.",
+        "url": "https://www.uniclidroid.com/bosque-caricias/",
+        "phone": "+506 8830 3377",
+        "email": "bosquecaricias76@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bosque-caricias-ranchos",
+      "caricias-quebrada-walk",
+      "caricias-barva-hike-3"
+    ],
+    "galleries": [
+      "f20-caru",
+      "f20-cala"
+    ],
+    "connectStops": false
+  },
+  "bajos-silencio-las-gemelas-guided-7": {
+    "stops": [
+      {
+        "point": "silencio-bajos-onsite-base",
+        "role": "El Silencio · уточнить место сбора",
+        "note": "Метка относится к отелю. До места старта и обратно может потребоваться отдельный транспорт."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как избежать путаницы",
+        "text": "При записи назовите отель и экскурсию к четырём водопадам длиной около 7 км. В окрестностях есть программы разной протяжённости с похожим названием. Не используйте чужой трек на 10 км для выхода от отеля.",
+        "sources": [
+          "f20-lsgem"
+        ]
+      },
+      {
+        "title": "Перед стартом",
+        "text": "Спросите про лестницы и переходы через воду, время возврата и отмену из-за осадков. Возьмите закрытую обувь с протектором, лёгкий дождевик, воду и сухую одежду для обратной дороги.",
+        "sources": [
+          "f20-lsgem"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "El Silencio · Guest Service",
+        "source": "f20-lsgem",
+        "note": "Получить программу, допуск по возрасту и стоимость для гостей и посетителей.",
+        "url": "https://www.elsilenciolodge.com/experiences/las-gemelas-waterfall",
+        "phone": "+506 4070 1100",
+        "email": "guestservice@elsilenciolodge.com"
+      }
+    ],
+    "nearby": [
+      "bajos-el-silencio-villas",
+      "bajos-tesoro-rooftent-camp",
+      "toro-gemelas-fantasticas-10"
+    ],
+    "galleries": [
+      "f20-lsgem"
+    ],
+    "connectStops": false
+  },
+  "osa-rancho-quemado-las-minas": {
+    "stops": [
+      {
+        "point": "osa-rancho-quemado-town",
+        "role": "Посёлок Rancho Quemado",
+        "note": "Точка в посёлке, у гида запросите въезд на Finca Las Minas."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как записаться",
+        "text": "Попросите именно Tour de Oro Artesanal на Finca Las Minas. Назовите размер группы, язык и время приезда. В стоимость программы включён перекус, есть парковка для автомобилей и микроавтобусов.",
+        "sources": [
+          "f20-gold"
+        ]
+      },
+      {
+        "title": "Как продолжить день",
+        "text": "Оставьте время на обед в посёлке. Если погода и время позволяют, запросите у местного проводника короткую прогулку по Sendero Osa. Оба визита согласуются отдельно.",
+        "sources": [
+          "f20-gold",
+          "rancho-quemado-sendero-osa-local"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca Las Minas · гид",
+        "source": "f20-gold",
+        "note": "Экскурсия по хозяйству и условия у реки.",
+        "url": "https://www.visitranchoquemado.com/es/tours/tour-de-oro-artesanal",
+        "phone": "+506 8621 6531"
+      },
+      {
+        "name": "Rancho Quemado · запись",
+        "source": "f20-gold",
+        "note": "Время, перевод и место встречи.",
+        "url": "https://www.visitranchoquemado.com/es/tours/tour-de-oro-artesanal",
+        "phone": "+506 8667 2535"
+      }
+    ],
+    "nearby": [
+      "rancho-quemado-sendero-osa-23",
+      "rancho-quemado-laguna-chocuaco"
+    ],
+    "galleries": [
+      "f20-gold"
+    ],
+    "connectStops": false
+  },
+  "poas-caprina-victoria-5": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора",
+        "note": "Общий ориентир для старта и возвращения у Terrazas Lindora."
+      },
+      {
+        "point": "finca-koki",
+        "role": "Finca Koki",
+        "note": "Остановка на один день. Уточнить доступ к озеру."
+      },
+      {
+        "point": "poas-caprina-calle-tigre-road",
+        "role": "Calle El Tigre",
+        "note": "Последняя дорожная метка, до въезда Caprina Land около 390 м по прямой. Следуйте инструкции владельца."
+      },
+      {
+        "point": "victoria-poas-base",
+        "role": "Cabaña Victoria",
+        "note": "На картах домика и тура разные центры. Этот ориентир взят со страницы экскурсии. Попросите владельца прислать ворота для заезда."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Пробег и время в пути",
+        "text": "Около 74,3 км из Линдоры и обратно. Дневные отрезки рассчитаны без пробок, обеда и времени на сбор палаток. От Calle El Tigre до площадки Caprina Land путь подскажет хозяин. Для Victoria отмечен ориентир со страницы тура. Карта не отражает временные перекрытия. Сохраните въезды и контакты до выезда.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "koki"
+        ]
+      },
+      {
+        "title": "Что согласовать до оплаты",
+        "text": "В Caprina Land есть выделенная зона огня, личный очаг требует согласования. У Victoria отдельно подтвердите ворота и детские спальные места. Запросите точку ворот, итоговую сумму за всех гостей, крайний заезд и условия переноса при ливне.",
+        "sources": [
+          "koki",
+          "f20-vic"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Caprina Land",
+        "source": "poas-caprina-host",
+        "note": "Пин лагеря, стоянка с крышной палаткой, шум и услуги.",
+        "phone": "+506 7114 0678",
+        "url": "https://wa.me/50671140678"
+      },
+      {
+        "name": "ATV Tours Victoria · домик и туры",
+        "source": "f20-vicc",
+        "note": "Сверить даты, спальные места, правила огня и въезд. Экскурсию заказать отдельно.",
+        "url": "https://atvtoursvictoria.com/atv-tour-victoria-contactenos/",
+        "phone": "+506 6034 9774",
+        "email": "info@atvtoursvictoria.com"
+      }
+    ],
+    "nearby": [
+      "finca-koki",
+      "poas-caprina-roof-camp",
+      "caba-victoria-poas",
+      "victoria-dairy-atv-2h"
+    ],
+    "galleries": [
+      "koki",
+      "f20-vic"
+    ],
+    "connectStops": false,
+    "line": "f20-poas-caprina-victoria-5"
+  },
+  "los-santos-mercedes-laguna-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора",
+        "note": "Общий ориентир для старта и возвращения у Terrazas Lindora."
+      },
+      {
+        "point": "las-mercedes-farm",
+        "role": "Finca Las Mercedes",
+        "note": "Уточните съезд на поле и точку встречи для кофейной прогулки."
+      },
+      {
+        "point": "don-manuel",
+        "role": "Laguna Don Manuel",
+        "note": "Ориентир у лагуны. Въезд по билету и указателям."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Пробег и время в пути",
+        "text": "Около 147,2 км из Линдоры и обратно. Дневные отрезки рассчитаны без пробок, обеда и времени на сбор палаток. Заезд на поле и парковку у воды уточняйте у владельцев. Карта не отражает временные перекрытия. Сохраните въезды и контакты до выезда.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "las-mercedes-farm-owner"
+        ]
+      },
+      {
+        "title": "Что согласовать до оплаты",
+        "text": "Ночёвка на крыше относится только к Las Mercedes. До поездки подтвердите ровный участок, доступ к душу, время кофейного тура и дневной вход к лагуне. Запросите точку ворот, итоговую сумму за всех гостей, крайний заезд и условия переноса при ливне.",
+        "sources": [
+          "las-mercedes-farm-owner",
+          "don-manuel-owner"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Las Mercedes Coffee Farm",
+        "source": "las-mercedes-farm-owner",
+        "note": "Запросите площадку для rooftop tent, подъезд, воду, туалет и часы кофейного тура.",
+        "phone": "+506 6086 2030",
+        "whatsapp": "https://wa.me/50660862030"
+      },
+      {
+        "name": "Laguna Don Manuel",
+        "source": "don-manuel-owner",
+        "note": "Запись, палатки и режим площадок.",
+        "phone": "+506 6080 0501",
+        "url": "https://wa.me/50660800501"
+      }
+    ],
+    "nearby": [
+      "san-pablo-las-mercedes-roof",
+      "laguna-don-manuel-camp"
+    ],
+    "galleries": [
+      "las-mercedes-farm-owner",
+      "don-manuel-owner"
+    ],
+    "connectStops": false,
+    "line": "f20-los-santos-mercedes-laguna-3"
+  },
+  "orosi-monte-sky-la-marta-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора",
+        "note": "Общий ориентир для старта и возвращения у Terrazas Lindora."
+      },
+      {
+        "point": "monte-sky-parking-trailhead",
+        "role": "Monte Sky",
+        "note": "Оставьте автомобиль на стоянке. Перенос вещей до домика пешком."
+      },
+      {
+        "point": "la-marta-entry",
+        "role": "La Marta",
+        "note": "Въезд в резерват. Спросите расположение ранчо и общей зоны костра."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Пробег и время в пути",
+        "text": "Около 189,3 км из Линдоры и обратно. Дневные отрезки рассчитаны без пробок, обеда и времени на сбор палаток. Последние метры от парковок до жилья в расчёт не входят. Карта не отражает временные перекрытия. Сохраните въезды и контакты до выезда.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "monte-sky-qbl-visit"
+        ]
+      },
+      {
+        "title": "Что согласовать до оплаты",
+        "text": "Маршрут рассчитан на наземную палатку. Уточните перенос вещей от парковки, дождевой прогноз и доступность троп. В La Marta нет электричества. Запросите точку ворот, итоговую сумму за всех гостей, крайний заезд и условия переноса при ливне.",
+        "sources": [
+          "monte-sky-qbl-visit",
+          "lamarta"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Monte Sky · хозяева заповедника",
+        "source": "monte-sky-qbl-visit",
+        "note": "Уточняйте парковку, ночёвку и проводника. В отчёте опубликован второй номер +506 2228 0010.",
+        "phone": "+506 8382 7502",
+        "url": "https://www.quebuenlugar.com/es/lugares/monte-sky-cataratas-escondidas-en-oros/"
+      },
+      {
+        "name": "Refugio La Marta",
+        "source": "lamarta-trails",
+        "note": "Вход, палатки, карта и возможность местного проводника.",
+        "phone": "+506 8743 9822",
+        "url": "https://wa.me/50687439822"
+      }
+    ],
+    "nearby": [
+      "monte-sky-camping-orosi",
+      "monte-sky-waterfalls-3",
+      "la-marta",
+      "la-marta-mina"
+    ],
+    "galleries": [
+      "monte-sky-qbl-visit",
+      "lamarta"
+    ],
+    "connectStops": false,
+    "line": "f20-orosi-monte-sky-la-marta-4"
+  },
+  "caricias-barva-hike-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора",
+        "note": "Общий ориентир для старта и возвращения у Terrazas Lindora."
+      },
+      {
+        "point": "caricias-los-leones",
+        "role": "Bosque Caricias",
+        "note": "Ищите Bosque Caricias Los Leones в Concepción de San Isidro, примерно в 3 км к северу от стадиона. Запросите точку ворот. Маркер относится к территории, тропы начинаются у администрации."
+      },
+      {
+        "point": "adventure-park-entry",
+        "role": "Adventure Park",
+        "note": "Офис парка. Для въезда к лагерю уточните сектор."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Пробег и время в пути",
+        "text": "Около 75,4 км из Линдоры и обратно. Дневные отрезки рассчитаны без пробок, обеда и времени на сбор палаток. Точка в Los Leones обозначает район встречи. Для лагеря в Барве действуют дополнительные требования к машине. Карта не отражает временные перекрытия. Сохраните въезды и контакты до выезда.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "f20-caru"
+        ]
+      },
+      {
+        "title": "Что согласовать до оплаты",
+        "text": "В Caricias нужна наземная палатка. В Барве катание заказывайте отдельно и проверьте, разрешён ли въезд выбранной машины до офиса. Запросите точку ворот, итоговую сумму за всех гостей, крайний заезд и условия переноса при ливне.",
+        "sources": [
+          "f20-caru",
+          "barva-ap-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bosque Caricias · Los Leones",
+        "source": "f20-caru",
+        "note": "Спросить, какое ранчо свободно, где разгружаться и когда закрывают ворота.",
+        "url": "https://www.uniclidroid.com/bosque-caricias/",
+        "phone": "+506 8830 3377",
+        "email": "bosquecaricias76@gmail.com"
+      },
+      {
+        "name": "Adventure Park · 4×4, кемпинг и MTB",
+        "source": "barva-ap-camp-official",
+        "note": "Скажите, что палатка закреплена на машине. Уточните сектор, ровное место, семейный очаг и наличие душа.",
+        "url": "https://wa.me/50688443102",
+        "phone": "+506 8844 3102"
+      }
+    ],
+    "nearby": [
+      "bosque-caricias-ranchos",
+      "caricias-quebrada-walk",
+      "caricias-dantas-tururu",
+      "barva-adventure-4x4-camp",
+      "barva-adventure-mtb-5"
+    ],
+    "galleries": [
+      "f20-caru",
+      "barva-ap-faq"
+    ],
+    "connectStops": false,
+    "line": "f20-caricias-barva-hike-3"
+  },
+  "turin-san-luis-farms-4": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Линдора",
+        "note": "Общий ориентир для старта и возвращения у Terrazas Lindora."
+      },
+      {
+        "point": "turin-camp-606",
+        "role": "Camping Turín",
+        "note": "Поворот с дороги 606 к ресторану и лагерю."
+      },
+      {
+        "point": "aquarius-monteverde-farm",
+        "role": "Finca Aquarius",
+        "note": "Общий ориентир хозяйства. Последний участок только по инструкции финки на 4×4."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Пробег и время в пути",
+        "text": "Около 280,7 км из Линдоры и обратно. Дневные отрезки рассчитаны без пробок, обеда и времени на сбор палаток. На подъёме модель включает дорогу 604. В приоритете официальные объезды и инструкция хозяина по последнему участку. Карта не отражает временные перекрытия. Сохраните въезды и контакты до выезда.",
+        "sources": [
+          "drive-osrm-fossgis",
+          "turin-camp-cr"
+        ]
+      },
+      {
+        "title": "Что согласовать до оплаты",
+        "text": "Финка Aquarius требует полный привод. При плохом прогнозе лучше продлить первую стоянку по согласованию с Turín. Не полагайтесь на короткие горные объезды навигатора. Запросите точку ворот, итоговую сумму за всех гостей, крайний заезд и условия переноса при ливне.",
+        "sources": [
+          "turin-camp-cr",
+          "aquarius-camp-host"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Camping Turín · лагерь на Ruta 606",
+        "source": "turin-camp-cr",
+        "note": "Назовите тип машины и формат палатки. Уточните душ, очаг, часы кухни и контакт при позднем заезде.",
+        "url": "https://wa.me/50683197994",
+        "phone": "+506 8319 7994"
+      },
+      {
+        "name": "Jan · Finca Aquarius",
+        "source": "aquarius-camp-host",
+        "note": "Запросите актуальный подъезд из Санта-Элены, фото ровной стоянки, условия огня и время ужина.",
+        "whatsapp": "https://wa.me/50685833526",
+        "phone": "+506 8583 3526",
+        "url": "https://www.fincaaquarius.com/camping"
+      }
+    ],
+    "nearby": [
+      "monteverde-turin-roof-camp",
+      "monteverde-aquarius-rooftent"
+    ],
+    "galleries": [
+      "turin-camp-cr",
+      "aquarius-camp-host"
+    ],
+    "connectStops": false,
+    "line": "f20-turin-san-luis-farms-4"
+  }
+}
