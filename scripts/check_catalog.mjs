@@ -488,6 +488,37 @@ assert(nights.every(id => roofOptions.some(record => record.id === id)));
 const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
+{
+  const area = { q: "Сан-Вито и Кото-Брус" };
+  const local = find(area);
+  assert(local.length >= 37 && local.every(row => row.area?.query === area.q));
+  const bus = byId.get("san-jose-san-vito-tracopa-4");
+  assert(bus.access.includes("public") && bus.access.includes("transfer") && !bus.access.includes("car"));
+  assert.equal(bus.stages.length, 4);
+  for (const { id } of bus.variants.options) {
+    const trip = local.find(item => item.id === id);
+    assert(trip && trip.stages.length === trip.days && trip.stages.every(day => day.points.length));
+    if (trip.dossier.line) {
+      assert.deepEqual(trip.stages.flatMap(day => day.segments || []), atlas.lines[trip.dossier.line].stages);
+    }
+  }
+  const tents = find({ ...area, campSleep: "tent" });
+  for (const [site, itinerary] of [
+    ["los-chocuacos-potrero-grande-camping", "lindora-chocuacos-cantaros-5"],
+    ["finca-palo-hueco-coto-brus", "sabalito-mellizas-palo-hueco-4"],
+  ]) {
+    const camp = tents.find(row => row.id === site);
+    assert(camp?.campTrips.includes(itinerary), site);
+    assert(!find({ ...area, campSleep: "roof" }).some(row => row.id === site), site);
+    assert(camp.campsite.pitches.every(pitch => pitch.fire === "unknown"));
+  }
+  const legs = byId.get("sabalito-mellizas-palo-hueco-4").stages.flatMap(day => day.segments || []);
+  assert(!legs.some(id => atlas.lines[id].points.includes("palo-hueco-turismo")));
+  const falls = byId.get("san-vito-cataratas-coto-brus-6");
+  assert(falls.level === "hard" && !falls.audience.includes("family-mid"));
+  const related = atlas.social.postIndex.find(post => post.url.includes("/DePeZO_u9hH/"));
+  assert(related?.places.length === 0 && related.inspiration.id === falls.id);
+}
 const fincaSearch = { q: "Финки на выходные" };
 const fincaResults = find(fincaSearch);
 assert(fincaResults.length >= 40 && fincaResults.every(row => row.area?.query === fincaSearch.q));

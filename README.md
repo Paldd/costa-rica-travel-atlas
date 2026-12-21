@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Сан-Вито и Кото-Брус · 21 декабря 2026
+
+[Открыть карту района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Вито+и+Кото-Брус&view=map) · [Поездки по дням](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Вито+и+Кото-Брус&kind=trip) · [Палаточные площадки](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Вито+и+Кото-Брус&campSleep=tent)
+
+Из Линдоры можно поехать [на пять дней к лагуне и саду Уилсона](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-chocuacos-cantaros-5). Из Сан-Хосе есть [вариант без своей машины](https://paldd.github.io/costa-rica-travel-atlas/#place/san-jose-san-vito-tracopa-4) с автобусом и заказными поездками на месте. В самом Сан-Вито начинаются [три дня с детьми](https://paldd.github.io/costa-rica-travel-atlas/#place/san-vito-granjas-3), [четыре дня с палаткой](https://paldd.github.io/costa-rica-travel-atlas/#place/sabalito-mellizas-palo-hueco-4) и [шесть дней с походами к водопадам](https://paldd.github.io/costa-rica-travel-atlas/#place/san-vito-cataratas-coto-brus-6).
+
+В Лос-Чокуакос и на Пало-Уэко подтверждены наземные палатки. Разрешение на ночь с палаткой на крыше и личный очаг уточняйте у хозяев. На карте к Пало-Уэко линия дороги заканчивается у посёлка. Дальше следуйте инструкциям финки. Для экскурсии в лес Лас-Таблас можно заказать 4×4 с гидом.
+
 ## Финки и поездки из Линдоры · 20 декабря 2026
 
 [40 мест на карте](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Финки+на+выходные&view=map) · [С палаткой на крыше](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Финки+на+выходные&campSleep=roof) · [Пять поездок на 3–5 дней](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Автотуры+по+финкам)

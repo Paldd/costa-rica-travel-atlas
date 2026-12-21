@@ -191,6 +191,7 @@ function SearchFilters({ query, setQuery, active, nearby }) {
   const quickTrips = [
     ["Финки на выходные", { q: "Финки на выходные" }],
     ["Автотуры по финкам", { q: "Автотуры по финкам" }],
+    ["Сан-Вито и Кото-Брус", { q: "Сан-Вито и Кото-Брус" }],
     ["Аранхуэс · каньоны и походы", { q: "Аранхуэс" }],
     ["Где парк разрешает e-bike", { activity: "ebike", bikeAccess: "park", sort: "drive" }],
     ["Наземная палатка", { campSleep: "tent" }],

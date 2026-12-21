@@ -176,46 +176,54 @@
     ],
     "sections": [
       {
-        "title": "Птицы и ботаника",
-        "text": "Начните с садовой петли по схеме станции. Для посещения с биологом обсудите интересы семьи. Утро подходит для наблюдений, а отдельный вечерний выход в программе посвящён ночной активности леса.",
+        "title": "Запись в Лас-Крусес",
+        "text": "OTS временно сократила сайт. Сверьте по почте или телефону станции время приёма, открытые участки, необходимость гида, допуск детей и тариф. Муниципальный адрес в 5 км к югу от Сан-Вито по дороге к Сьюдад-Нейли.",
         "sources": [
-          "wilson-ots-visitor-program",
-          "wilson-local-tourism-gallery"
+          "wilson-municipal-visitor",
+          "wilson-local-tourism-gallery",
+          "wilson-ots-visitor-program"
         ]
       },
       {
-        "title": "Дневной визит и питание",
-        "text": "Спрашивайте время приезда, длительность и обед у приёмной. Кроссовки с протектором, вода, лёгкая защита от дождя и бинокль помогают на лесной прогулке. Запросите карту разрешённых ответвлений.",
+        "title": "Лес и сад",
+        "text": "Начните с сада у зданий станции и наблюдения за птицами. Спросите о выходе с местным специалистом. Закрытая обувь, лёгкий дождевик, вода и бинокль пригодятся на лесной тропе.",
         "sources": [
-          "wilson-ots-visitor-program",
+          "wilson-local-tourism-gallery",
           "wilson-municipal-visitor"
         ]
       },
       {
-        "title": "Размещение и подъезд",
-        "text": "Для длинной остановки уточните наличие гостевых комнат станции. Муниципалитет и OTS дают диапазон 5–6 км от Сан-Вито, координата указывает здания.",
+        "title": "Ночёвка поблизости",
+        "text": "Запросите наличие гостевых комнат на станции или рассмотрите соседние Cascata del Bosco и Botanik. Вход в сад бронируйте независимо от жилья.",
         "sources": [
-          "wilson-municipal-visitor",
-          "wilson-ots-visitor-program",
-          "wilson-station-osm-area"
+          "s21-mucfd",
+          "s21-mubot",
+          "wilson-municipal-visitor"
         ]
       }
     ],
     "contacts": [
       {
-        "name": "Администрация станции Лас-Крусес",
-        "source": "wilson-municipal-visitor",
-        "note": "Утренний визит, ночной выход и обед бронируются отдельно.",
-        "url": "https://tropicalstudies.org/portfolio/natural-history-visitors-las-cruces/",
+        "name": "Станция Лас-Крусес",
+        "source": "wilson-local-tourism-gallery",
+        "note": "Попросите расписание, цену и карту доступных троп.",
+        "url": "https://www.visitacotobrus.com/turismo/atractivos/jardin-botanico-wilson-estacion-biologica-las-cruces",
         "phone": "+506 2511 4900",
-        "email": "recepcion.lc@tropicalstudies.org"
+        "email": "recepcion.lc@tropicalstudies.org",
+        "whatsapp": "https://wa.me/50686822402"
       }
     ],
     "galleries": [
-      "wilson-ots-visitor-program",
-      "wilson-local-tourism-gallery"
+      "wilson-local-tourism-gallery",
+      "wilson-municipal-visitor"
     ],
     "nearby": [
+      "san-vito-canto-del-bosque",
+      "san-vito-finca-cantaros",
+      "las-cruces-cascata-del-bosco",
+      "las-cruces-botanik-glamping",
+      "lindora-chocuacos-cantaros-5",
+      "san-vito-granjas-3",
       "corredores-caves-san-rafael",
       "ciudad-neily-centro-overnight"
     ],
@@ -712,6 +720,15 @@
     ],
     "sections": [
       {
+        "title": "Сад Уилсона на второй день",
+        "text": "OTS временно сократила сайт. Сверьте по почте или телефону станции время приёма, открытые участки, необходимость гида, допуск детей и тариф. Муниципальный адрес в 5 км к югу от Сан-Вито по дороге к Сьюдад-Нейли.",
+        "sources": [
+          "wilson-municipal-visitor",
+          "wilson-local-tourism-gallery",
+          "wilson-ots-visitor-program"
+        ]
+      },
+      {
         "title": "План по погоде",
         "text": "Ставьте пещеру на день, который подтверждает организатор. Если вода растёт, посетите сад на станции, а к реке возвращайтесь по новому подтверждению команды.",
         "sources": [
@@ -753,12 +770,13 @@
         "email": "hctncr@hotmail.com"
       },
       {
-        "name": "Администрация станции Лас-Крусес",
-        "source": "wilson-municipal-visitor",
-        "note": "Утренний визит, ночной выход и обед бронируются отдельно.",
-        "url": "https://tropicalstudies.org/portfolio/natural-history-visitors-las-cruces/",
+        "name": "Станция Лас-Крусес",
+        "source": "wilson-local-tourism-gallery",
+        "note": "Попросите расписание, цену и карту доступных троп.",
+        "url": "https://www.visitacotobrus.com/turismo/atractivos/jardin-botanico-wilson-estacion-biologica-las-cruces",
         "phone": "+506 2511 4900",
-        "email": "recepcion.lc@tropicalstudies.org"
+        "email": "recepcion.lc@tropicalstudies.org",
+        "whatsapp": "https://wa.me/50686822402"
       }
     ],
     "galleries": [
@@ -769,6 +787,8 @@
       "corredores-caves-mantra-video"
     ],
     "nearby": [
+      "las-cruces-cascata-del-bosco",
+      "san-vito-canto-del-bosque",
       "golfito-cacao-shore-water-taxi",
       "golfito-rio-leon-mangroves-boat"
     ],

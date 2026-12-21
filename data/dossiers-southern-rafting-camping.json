@@ -221,6 +221,23 @@
     ],
     "sections": [
       {
+        "title": "Технический спуск и запрет на купание",
+        "text": "SurTrips указывает 2,5 км от парковки в одну сторону. На последнем километре крутой спуск, местами с верёвками. Уровень 4, нужен опыт. Организатор исключает купание. В дождь замените спуск походом на финку только при открытом подъезде.",
+        "sources": [
+          "s21-meta",
+          "s21-surv",
+          "s21-ictsur"
+        ]
+      },
+      {
+        "title": "Предложение SurTrips",
+        "text": "Из Сан-Вито по 237 около 17 км. Выезд в 08:00, пеший старт к 08:45, обед в 11:00 и финиш около полудня. Для 2–4 участников $80 с человека, для 5–10 по $60. Включены гид, верёвки, страховка и обед. Отдельно уточните доставку и условия отмены.",
+        "sources": [
+          "s21-meta",
+          "s21-surv"
+        ]
+      },
+      {
         "title": "5 км с техническим спуском",
         "text": "У Qué Buen Lugar описан мокрый и крутой трек. После дождя оценка темпа обычного семейного похода неприменима. Перед поездкой спросите гида об открытой точке разворота и варианте с видом без спуска под водопад.",
         "sources": [
@@ -240,6 +257,15 @@
     ],
     "contacts": [
       {
+        "name": "SurTrips · Сан-Вито",
+        "source": "s21-surv",
+        "note": "Согласуйте место, трансфер, язык, возраст, тариф и план на случай дождя.",
+        "url": "https://www.visitacotobrus.com/turismo/guias/surtrips",
+        "phone": "+506 8316 6408",
+        "whatsapp": "https://wa.me/50683166408",
+        "email": "reservas@surtrips.com"
+      },
+      {
         "name": "Descubriendo Coto Brus · местный проводник",
         "source": "south-metaponto-qbl-notes",
         "phone": "+506 8985 7939",
@@ -248,6 +274,9 @@
       }
     ],
     "nearby": [
+      "san-vito-cataratas-coto-brus-6",
+      "pittier-kamakiri-catarata",
+      "las-tablas-salto-angelito",
       "finca-palo-hueco-coto-brus",
       "san-vito-agua-buena-cycling",
       "coto-brus-camp-ride-metaponto-3"
@@ -255,19 +284,36 @@
     "galleries": [
       "south-metaponto-qbl-notes",
       "south-metaponto-qbl-english",
-      "south-metaponto-agua-buena-video"
+      "south-metaponto-agua-buena-video",
+      "s21-meta",
+      "s21-srootig"
     ],
     "connectStops": false
   },
   "finca-palo-hueco-coto-brus": {
     "stops": [
       {
+        "point": "palo-hueco-turismo",
+        "role": "Finca Palo Hueco",
+        "note": "Метка финки у посёлка. Ворота и ночную площадку согласуйте отдельно."
+      },
+      {
         "point": "south-mellizas-region-reference",
-        "role": "Лас-Мельисас · ориентир района фермы",
-        "note": "Точный въезд к палаточной площадке запросите по телефону перед выездом."
+        "role": "Лас-Мельисас",
+        "note": "Посёлок на дороге 613. Точку перехода к тропе или на финку подтвердит принимающая сторона."
       }
     ],
     "sections": [
+      {
+        "title": "Два ориентира и прогулка с хозяевами",
+        "text": "Муниципальная карточка описывает выезд из Сан-Вито примерно за 40 минут и около двух часов на самой ферме. Просите отдельное подтверждение состояния последнего подъезда, возможности развернуть машину и правил огня. Метка хозяйства из регионального каталога не гарантирует заезд именно с этой стороны.",
+        "sources": [
+          "s21-fp",
+          "south-coto-muni-palo-hueco",
+          "s21-fppin",
+          "south-coto-camping-palo-hueco"
+        ]
+      },
       {
         "title": "Палатка и местная прогулка",
         "text": "На ферме описаны тропы, природные виды и места для палаточного отдыха. Уточните длительность открытого круга, наличие навеса и порядок использования воды.",
@@ -278,7 +324,7 @@
       },
       {
         "title": "Что нужно от машины",
-        "text": "Дорога к ферме требует согласования, особенно после нескольких дождливых дней. Пин относится к посёлку, а точку въезда хозяева дают отдельно. Для машины с палаткой на крыше спросите про ширину последнего подъезда, разворот и ровное место.",
+        "text": "Дорога к ферме требует согласования, особенно после нескольких дождливых дней. Показаны и посёлок, и метка финки из местного каталога. Запросите фактический въезд. Для машины с палаткой на крыше спросите про ширину последнего подъезда, разворот и ровное место.",
         "sources": [
           "south-mellizas-town-sector",
           "south-coto-muni-palo-hueco",
@@ -287,7 +333,7 @@
       },
       {
         "title": "Последние километры к Пало-Уэко",
-        "text": "Справочник требует 4×4 и указывает душ, туалеты и ранчо. Ночная цена для категории Nacional — ₡3 000 с человека. После дождя уточните проезд и попросите точку последнего поворота. Доступ на внедорожнике сам по себе не даёт разрешения ставить автопалатку.",
+        "text": "Справочник требует 4×4 и указывает душ, туалеты и ранчо. Справочная цена за ночь — ₡3 000 с человека. После дождя уточните проезд и попросите точку последнего поворота. Доступ на внедорожнике сам по себе не даёт разрешения ставить автопалатку.",
         "sources": [
           "yoko-dec12r-y34",
           "south-coto-camping-palo-hueco",
@@ -298,18 +344,26 @@
     ],
     "contacts": [
       {
-        "name": "Finca Palo Hueco · ферма и палаточные места",
-        "source": "south-coto-muni-palo-hueco",
+        "name": "Finca Palo Hueco",
+        "source": "s21-fp",
+        "note": "Получите точку въезда и условия для вашего автомобиля после дождей.",
+        "url": "https://www.visitacotobrus.com/turismo/atractivos/finca-palo-hueco",
         "phone": "+506 8729 7461",
-        "whatsapp": "https://wa.me/50687297461",
-        "note": "Запросите точку заезда, манёвры для машины, воду, допустимость крыши или горелки и условия в дождь."
+        "whatsapp": "https://wa.me/50687297461"
       }
     ],
     "nearby": [
+      "las-mellizas-palo-hueco-higuerones",
+      "sabalito-reserva-natural",
+      "sabalito-mellizas-palo-hueco-4",
+      "las-tablas-salto-angelito",
       "coto-brus-metaponto-5km",
       "coto-brus-camp-ride-metaponto-3"
     ],
     "galleries": [
+      "s21-fp",
+      "s21-fpig",
+      "camps-dec12r-y34-0",
       "south-coto-muni-palo-hueco",
       "south-coto-camping-palo-hueco",
       "yoko-dec12r-y34"
@@ -327,6 +381,11 @@
         "point": "south-mellizas-region-reference",
         "role": "Лас-Мельисас · ориентир района фермы",
         "note": "Точный въезд к палаточной площадке запросите по телефону перед выездом."
+      },
+      {
+        "point": "palo-hueco-turismo",
+        "role": "Finca Palo Hueco",
+        "note": "Метка финки у посёлка. Ворота и ночную площадку согласуйте отдельно."
       },
       {
         "point": "rural-agua-buena-road-end",
@@ -350,21 +409,22 @@
         ]
       },
       {
-        "title": "Семья и запас на непогоду",
-        "text": "Метапонто требует устойчивости на крутой тропе. Для семейного варианта выберите меньшую группу с проводником либо ограничьтесь открытой прогулкой вокруг фермы. Уточняйте место и подъезд до выезда с основной дороги.",
+        "title": "Если поход придётся отменить",
+        "text": "SurTrips указывает 2,5 км от парковки в одну сторону. На последнем километре крутой спуск, местами с верёвками. Уровень 4, нужен опыт. Организатор исключает купание. В дождь замените спуск походом на финку только при открытом подъезде. Для спокойного дня выберите отдельно согласованный круг по Пало-Уэко.",
         "sources": [
-          "south-metaponto-qbl-notes",
-          "south-coto-camping-palo-hueco"
+          "s21-meta",
+          "south-coto-muni-palo-hueco"
         ]
       }
     ],
     "contacts": [
       {
-        "name": "Finca Palo Hueco · ферма и палаточные места",
-        "source": "south-coto-muni-palo-hueco",
+        "name": "Finca Palo Hueco",
+        "source": "s21-fp",
+        "note": "Получите точку въезда и условия для вашего автомобиля после дождей.",
+        "url": "https://www.visitacotobrus.com/turismo/atractivos/finca-palo-hueco",
         "phone": "+506 8729 7461",
-        "whatsapp": "https://wa.me/50687297461",
-        "note": "Запросите точку заезда, манёвры для машины, воду, допустимость крыши или горелки и условия в дождь."
+        "whatsapp": "https://wa.me/50687297461"
       },
       {
         "name": "Descubriendo Coto Brus · местный проводник",
@@ -372,15 +432,30 @@
         "phone": "+506 8985 7939",
         "whatsapp": "https://wa.me/50689857939",
         "note": "Контакт опубликован в отчёте. Подтвердите действующий номер, допуск к тропе, состояние моста или переправы, время встречи и автомобиль."
+      },
+      {
+        "name": "SurTrips · Сан-Вито",
+        "source": "s21-surv",
+        "note": "Согласуйте место, трансфер, язык, возраст, тариф и план на случай дождя.",
+        "url": "https://www.visitacotobrus.com/turismo/guias/surtrips",
+        "phone": "+506 8316 6408",
+        "whatsapp": "https://wa.me/50683166408",
+        "email": "reservas@surtrips.com"
       }
     ],
     "nearby": [
+      "sabalito-mellizas-palo-hueco-4",
+      "las-mellizas-palo-hueco-higuerones",
+      "san-vito-cataratas-coto-brus-6",
       "finca-palo-hueco-coto-brus",
       "san-vito-agua-buena-cycling",
       "coto-brus-metaponto-5km",
       "san-vito-fila-guinea-gravel"
     ],
     "galleries": [
+      "s21-fp",
+      "s21-fpig",
+      "camps-dec12r-y34-0",
       "south-coto-muni-palo-hueco",
       "south-metaponto-qbl-notes",
       "south-metaponto-agua-buena-video"

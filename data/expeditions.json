@@ -7286,7 +7286,8 @@
       "corredores-caves-ict-guide",
       "neily-centro-turistico-directory",
       "wilson-ots-visitor-program",
-      "wilson-municipal-visitor"
+      "wilson-municipal-visitor",
+      "wilson-local-tourism-gallery"
     ],
     "summary": "Два дня на крайнем юге с влажной пещерой и более спокойной прогулкой на научной станции Кото-Бруса. Ночёвка в Сьюдад-Нейли между выездами.",
     "plan": "Назначьте раннюю встречу с гидом на первый день. На второй запланируйте подъём из Сьюдад-Нейли к станции Лас-Крусес и прогулку с местным биологом.",
@@ -7309,13 +7310,14 @@
       {
         "day": 2,
         "title": "Подъём к станции Лас-Крусес",
-        "note": "Езжайте по дороге в сторону Сан-Вито. Посетите сад и влажный лес, уточните возможность обеда или дополнительного выхода по наблюдению за птицами.",
+        "note": "После подтверждения визита поднимитесь к Лас-Крусес по дороге на Сан-Вито. Уточните в приёмной короткий круг по саду и возможность обеда. При закрытии договоритесь об обеде в соседнем Cascata del Bosco.",
         "stops": [
           "san-vito-wilson-las-cruces"
         ],
         "sources": [
           "wilson-ots-visitor-program",
-          "wilson-municipal-visitor"
+          "wilson-municipal-visitor",
+          "wilson-local-tourism-gallery"
         ]
       }
     ]

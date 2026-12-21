@@ -92,7 +92,6 @@
       "views"
     ],
     "audience": [
-      "family-teen",
       "family-adults",
       "friends",
       "mens"
@@ -112,7 +111,11 @@
       "south-metaponto-qbl-notes",
       "south-metaponto-qbl-english",
       "south-coto-catuosa-partner",
-      "rural-south-osm-roads"
+      "rural-south-osm-roads",
+      "s21-fp",
+      "s21-fppin",
+      "s21-meta",
+      "s21-surv"
     ],
     "summary": "Три дня по сельским дорогам и тропам Кото-Бруса. Палаточная база на ферме Лас-Мельисас, 26,1 км на велосипеде от Сан-Вито до Агуа-Буэны и дневной поход к Метапонто.",
     "plan": "Согласуйте лагерный заезд и проводника отдельно. В первый день обустройте лагерь. На велодень перевозите велосипеды к Сан-Вито. Перед походом перепроверьте дорогу и прогноз вместе с проводником.",
@@ -128,7 +131,9 @@
         ],
         "sources": [
           "south-coto-muni-palo-hueco",
-          "south-coto-camping-palo-hueco"
+          "south-coto-camping-palo-hueco",
+          "s21-fp",
+          "s21-fppin"
         ]
       },
       {
@@ -146,11 +151,12 @@
       {
         "day": 3,
         "title": "Поход к Метапонто и выезд",
-        "note": "Встретиться с местным проводником. Пройти доступный участок тропы и выехать днём с запасом времени на дорогу.",
+        "note": "Соберите лагерь заранее, согласуйте встречу в районе Агуа-Буэны. На последнем километре крутой спуск с верёвками, без купания. Оставьте время на обратный подъём и выезд днём.",
         "stops": [
           "coto-brus-metaponto-5km"
         ],
         "sources": [
+          "s21-meta",
           "south-metaponto-qbl-notes",
           "south-metaponto-qbl-english"
         ]

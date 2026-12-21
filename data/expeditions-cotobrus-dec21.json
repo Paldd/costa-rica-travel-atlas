@@ -1,0 +1,711 @@
+[
+  {
+    "id": "lindora-chocuacos-cantaros-5",
+    "kind": "trip",
+    "title": "От лагуны до сада Уилсона · две ночи в палатке и две в домиках",
+    "native": "Lindora · Los Chocuacos · Finca Cántaros · Jardín Wilson",
+    "region": "south",
+    "level": "easy",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "lake",
+      "kayak",
+      "boat",
+      "wildlife",
+      "forest"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "s21-chor",
+      "s21-cho",
+      "s21-chopin",
+      "drive-osrm-fossgis",
+      "s21-choa",
+      "s21-ct2",
+      "s21-can",
+      "s21-cancon",
+      "wilson-municipal-visitor",
+      "wilson-local-tourism-gallery",
+      "s21-cfd",
+      "s21-canto"
+    ],
+    "summary": "Пять дней из Линдоры с четверга по понедельник. Начните с лагуны, каяков и наземной палатки, затем проведите выходные в домиках под Сан-Вито.",
+    "plan": "На дальние дни оставьте только дорогу. В четверг и пятницу лагерь у Лос-Чокуакос. В субботу заранее запишитесь на финку, в воскресенье подтвердите сад или выберите отдых у домиков.",
+    "conditions": "Место для палатки на крыше и отдельный костёр не подтверждены. Для части семьи можно запросить шале. Уточните заезд в лагерь, резерв финки и воскресный приём станции.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Линдора → Лос-Чокуакос",
+        "note": "Рано утром выезжайте через долину к трассам 2 и 237. По модели около 241 км, почти пять часов чистого движения. С остановками отведите весь световой день. Заселитесь, осмотрите санитарный блок, поставьте палатку до сумерек.",
+        "stops": [
+          "los-chocuacos-potrero-grande-camping"
+        ],
+        "points": [
+          "lindora-public-start",
+          "los-chocuacos-turismo"
+        ],
+        "sources": [
+          "s21-chor",
+          "s21-cho",
+          "s21-chopin",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-lindora-chocuacos-cantaros-5-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Утро с вёслами и вторая ночь",
+        "note": "Пятница. После завтрака осмотрите берег, с 09:00 уточните выдачу лодок и каяков. С детьми запросите жилеты нужного размера. В ненастье выберите сад или обед под крышей. Поход к каскадам возможен взамен прогулки на воде по предварительной записи.",
+        "stops": [
+          "los-chocuacos-kayak-laguna",
+          "los-chocuacos-potrero-grande-camping",
+          "los-chocuacos-cataratas-guiadas"
+        ],
+        "points": [
+          "los-chocuacos-turismo"
+        ],
+        "sources": [
+          "s21-choa",
+          "s21-chor",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Переезд в Сан-Вито и час на финке",
+        "note": "Суббота. Соберите лагерь после завтрака. До Canto del Bosque около 37 км. Согласуйте хранение вещей, обед и визит на Finca Cántaros около 13:00. Поездка туда и обратно ещё около 9 км. К 16:00 вернитесь в домики.",
+        "stops": [
+          "san-vito-canto-del-bosque",
+          "san-vito-finca-cantaros"
+        ],
+        "points": [
+          "los-chocuacos-turismo",
+          "canto-bosque-turismo",
+          "cantaros-turismo"
+        ],
+        "sources": [
+          "s21-ct2",
+          "s21-can",
+          "s21-cancon",
+          "s21-chor",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-lindora-chocuacos-cantaros-5-2",
+          "s21-lindora-chocuacos-cantaros-5-3",
+          "s21-lindora-chocuacos-cantaros-5-4"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Один выход в сад и свободный день",
+        "note": "Воскресенье. В сад Уилсона выезжайте только после ответа станции. Берите короткий круг. Если вход закрыт, оставайтесь на террасе, договоритесь об обеде в Cascata del Bosco или в центре. Вторая ночь в Canto del Bosque.",
+        "stops": [
+          "san-vito-wilson-las-cruces",
+          "san-vito-canto-del-bosque",
+          "las-cruces-cascata-del-bosco"
+        ],
+        "points": [
+          "canto-bosque-turismo",
+          "wilson-las-cruces-visitor-buildings"
+        ],
+        "sources": [
+          "wilson-municipal-visitor",
+          "wilson-local-tourism-gallery",
+          "s21-ct2",
+          "s21-cfd",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-lindora-chocuacos-cantaros-5-5",
+          "s21-lindora-chocuacos-cantaros-5-6"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Через горы домой",
+        "note": "Понедельник. Проверьте видимость на трассе 2 и выезжайте утром. Около 279 км и 5 ч 45 мин за рулём без остановок. Добавьте минимум два перерыва, исключите вечернее пересечение гор.",
+        "stops": [
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "canto-bosque-turismo",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "s21-ct2",
+          "s21-canto",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-lindora-chocuacos-cantaros-5-7"
+        ],
+        "day": 5
+      }
+    ],
+    "regions": [
+      "south",
+      "central"
+    ]
+  },
+  {
+    "id": "sabalito-mellizas-palo-hueco-4",
+    "kind": "trip",
+    "title": "Сабалито и Лас-Мельисас · две ночи под фикусами",
+    "native": "San Vito · Reserva Natural Sabalito · Finca Palo Hueco",
+    "region": "south",
+    "level": "moderate",
+    "days": 4,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "forest",
+      "wildlife",
+      "views"
+    ],
+    "access": [
+      "4x4",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "s21-ct2",
+      "s21-lil",
+      "s21-fp",
+      "drive-osrm-fossgis",
+      "s21-saba",
+      "south-coto-muni-palo-hueco",
+      "south-coto-camping-palo-hueco"
+    ],
+    "summary": "Четыре дня от Сан-Вито. Сначала ночёвка в домике, затем две ночи на финке с прогулкой среди фикусов. До выезда в горы есть запасной день для проверки дороги.",
+    "plan": "Первый день в городе и на окраине. На второй день по 613 через Сабалито до посёлка, затем по согласованному подъезду к ферме. Обратно через тот же район.",
+    "conditions": "Маршрут по дорогам заканчивается в Лас-Мельисас. Последнюю часть до палатки подтверждает хозяин. Нужен 4×4. После дождей даже он может не проехать. Крыша и индивидуальный костёр не проверены.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "База у Сан-Вито",
+        "note": "Заселитесь в домики под Сан-Вито, заправьтесь и закупите еду. Позвоните в Пало-Уэко ещё раз, запросите актуальные ворота и запасной вариант жилья. Если проезда нет, продлите бронь в городе.",
+        "stops": [
+          "san-vito-canto-del-bosque",
+          "san-vito-liliana"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "canto-bosque-turismo",
+          "pizzeria-liliana-turismo"
+        ],
+        "sources": [
+          "s21-ct2",
+          "s21-lil",
+          "s21-fp",
+          "drive-osrm-fossgis"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Сабалито, короткая тропа и первая ночь",
+        "note": "Выезжайте из центра, около 10 км до резервата Сабалито. Ограничьтесь утренним кругом по разрешённым тропам. К обеду продолжайте по 613 ещё около 21 км до Лас-Мельисас. Дальше следуйте указаниям финки. Ставьте наземную палатку засветло.",
+        "stops": [
+          "sabalito-reserva-natural",
+          "finca-palo-hueco-coto-brus"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "reserva-sabalito-turismo",
+          "south-mellizas-region-reference",
+          "palo-hueco-turismo"
+        ],
+        "sources": [
+          "s21-saba",
+          "south-coto-muni-palo-hueco",
+          "s21-fp",
+          "south-coto-camping-palo-hueco",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-sabalito-mellizas-palo-hueco-4-1",
+          "s21-sabalito-mellizas-palo-hueco-4-2"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Фикусы и фотографии",
+        "note": "Забронируйте примерно двухчасовой выход с хозяином на открытый участок леса. После обеда проверьте состояние выезда. Вторая ночь в лагере, если нет риска остаться отрезанными дождём.",
+        "stops": [
+          "las-mellizas-palo-hueco-higuerones",
+          "finca-palo-hueco-coto-brus"
+        ],
+        "points": [
+          "south-mellizas-region-reference",
+          "palo-hueco-turismo"
+        ],
+        "sources": [
+          "south-coto-muni-palo-hueco",
+          "s21-fp",
+          "south-coto-camping-palo-hueco",
+          "drive-osrm-fossgis"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Лас-Мельисас → Сан-Вито",
+        "note": "Соберите лагерь и вернитесь к дороге 613 в посёлке. От него примерно 31 км до города. Пообедайте у парка. Дальний переезд в Центральную долину в этот местный круг не входит.",
+        "stops": [
+          "finca-palo-hueco-coto-brus",
+          "san-vito-liliana"
+        ],
+        "points": [
+          "south-mellizas-region-reference",
+          "frontier-san-vito",
+          "palo-hueco-turismo",
+          "pizzeria-liliana-turismo"
+        ],
+        "sources": [
+          "south-coto-muni-palo-hueco",
+          "s21-lil",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-sabalito-mellizas-palo-hueco-4-3"
+        ],
+        "day": 4
+      }
+    ]
+  },
+  {
+    "id": "san-vito-granjas-3",
+    "kind": "trip",
+    "title": "Три дня с детьми · ферма, домики и сад Уилсона",
+    "native": "San Vito · Torre Alta · Los Jilgueros · Cascata del Bosco",
+    "region": "south",
+    "level": "easy",
+    "days": 3,
+    "activities": [
+      "car",
+      "hiking",
+      "wildlife",
+      "forest",
+      "cafe"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "s21-jilg",
+      "s21-mjilg",
+      "drive-osrm-fossgis",
+      "s21-mucfd",
+      "s21-cfd",
+      "wilson-municipal-visitor",
+      "s21-lil"
+    ],
+    "summary": "Короткий местный круг от Сан-Вито, без длинных перегонов и спусков к водопадам. Первая ночь у фермы в Торре-Альта, вторая у сада Уилсона.",
+    "plan": "В первый день осмотрите ферму. Затем короткая прогулка и обед у леса. На третий день сад по согласованию и пиццерия в центре.",
+    "conditions": "Согласуйте вместимость и раздельные спальни. В домике Los Jilgueros до пяти гостей. Уточните детские кроватки, дорожки для коляски и возможность побыть под крышей.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Сан-Вито → Торре-Альта",
+        "note": "Примерно 12 км от Сан-Вито. У школы сверьте поворот к Los Jilgueros. Заселитесь, уточните тропу к ферме и время кормления животных. Для группы из шести запросите второй домик.",
+        "stops": [
+          "torre-alta-los-jilgueros"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "jilgueros-turismo"
+        ],
+        "sources": [
+          "s21-jilg",
+          "s21-mjilg",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-san-vito-granjas-3-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Птицы и лесная терраса",
+        "note": "Утром понаблюдайте за птицами. После завтрака переедьте примерно 6 км до Cascata del Bosco. Оставьте вещи по договорённости. Спросите, открыт ли короткий выход в лес, и оставьте вечер свободным.",
+        "stops": [
+          "torre-alta-los-jilgueros",
+          "las-cruces-cascata-del-bosco"
+        ],
+        "points": [
+          "jilgueros-turismo",
+          "cascata-bosco-turismo"
+        ],
+        "sources": [
+          "s21-mucfd",
+          "s21-cfd",
+          "s21-jilg",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-san-vito-granjas-3-2"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Сад и пицца",
+        "note": "До выезда позвоните на станцию Лас-Крусес. При открытом входе выделите утро на сад. При закрытии позавтракайте на террасе. От домиков до Сан-Вито около 5 км. Завершите у парка обедом в Pizzería Liliana.",
+        "stops": [
+          "las-cruces-cascata-del-bosco",
+          "san-vito-wilson-las-cruces",
+          "san-vito-liliana"
+        ],
+        "points": [
+          "cascata-bosco-turismo",
+          "frontier-san-vito",
+          "wilson-las-cruces-visitor-buildings",
+          "pizzeria-liliana-turismo"
+        ],
+        "sources": [
+          "s21-mucfd",
+          "wilson-municipal-visitor",
+          "s21-lil",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "s21-san-vito-granjas-3-3"
+        ],
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "san-jose-san-vito-tracopa-4",
+    "kind": "trip",
+    "title": "Без машины из Сан-Хосе · три ночи у Сан-Вито",
+    "native": "TRACOPA a San Vito · Cántaros · Finca Don Efra",
+    "region": "south",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "forest",
+      "wildlife",
+      "history",
+      "hiking",
+      "cafe"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "frontier-tracopa-david",
+      "s21-bus0",
+      "s21-busb",
+      "s21-ct2",
+      "s21-lil",
+      "s21-cancon",
+      "s21-can",
+      "s21-cart",
+      "s21-don2",
+      "s21-fossil",
+      "s21-mumega",
+      "frontier-tracopa-conditions"
+    ],
+    "summary": "Четыре дня со среды по субботу. Рейсовый автобус между городами, три ночи в одних домиках и заранее заказанные машины на местах.",
+    "plan": "Два дня на дальние переезды. В четверг короткая прогулка с натуралистом, в пятницу ферма с повозкой или экскурсия о вымерших животных для подготовленной группы.",
+    "conditions": "Подтвердите оба автобуса и отдельный местный транспорт с детскими креслами. К финкам рейсовый подвоз не проверен. С малышом заранее согласуйте место ожидания на ферме.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Среда · TRACOPA на юг",
+        "note": "Покупайте утренний рейс до San Vito de Coto Brus, подтвердите остановки. Справочное время около 5 ч 30 мин. Оставьте запас на дорогу и пересадку. В городе вас должен встретить заказанный водитель. Заселение в Canto del Bosque.",
+        "stops": [
+          "san-vito-canto-del-bosque",
+          "san-vito-liliana"
+        ],
+        "points": [
+          "tracopa-san-jose-terminal",
+          "frontier-san-vito",
+          "canto-bosque-turismo",
+          "pizzeria-liliana-turismo"
+        ],
+        "sources": [
+          "frontier-tracopa-david",
+          "s21-bus0",
+          "s21-busb",
+          "s21-ct2",
+          "s21-lil"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Четверг · час с гидом",
+        "note": "Заранее закажите поездку туда и обратно. Finca Cántaros принимает по записи. На часовую экскурсию бронируйте минимум за три дня. Можно вернуться на отдых сразу после неё. Длинная программа для наблюдения за птицами оформляется отдельно.",
+        "stops": [
+          "san-vito-finca-cantaros",
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "canto-bosque-turismo",
+          "cantaros-turismo"
+        ],
+        "sources": [
+          "s21-cancon",
+          "s21-can",
+          "s21-ct2"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Пятница · воловья повозка",
+        "note": "Закажите проезд в обе стороны к школе La Libertad и договоритесь с Don Efra об обеде. Для повозки нужно от четырёх гостей. Вместо фермы возможна программа Megafauna. Вход в ручей допустим лишь по согласованию с проводником.",
+        "stops": [
+          "finca-don-efra-carretas",
+          "finca-don-efra-la-libertad",
+          "san-juan-finca-mastodonte",
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "canto-bosque-turismo",
+          "frontier-san-vito",
+          "la-libertad-gutierrez-braun"
+        ],
+        "sources": [
+          "s21-cart",
+          "s21-don2",
+          "s21-fossil",
+          "s21-mumega",
+          "s21-ct2"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Суббота · в Центральную долину",
+        "note": "Вызовите машину к домикам заранее. Получите от TRACOPA место посадки и отправляйтесь обратным рейсом в Сан-Хосе. Дневные экскурсии на эту дату не ставьте.",
+        "stops": [
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "canto-bosque-turismo",
+          "frontier-san-vito",
+          "tracopa-san-jose-terminal"
+        ],
+        "sources": [
+          "frontier-tracopa-david",
+          "s21-bus0",
+          "frontier-tracopa-conditions",
+          "s21-ct2"
+        ],
+        "day": 4
+      }
+    ],
+    "regions": [
+      "south",
+      "central"
+    ]
+  },
+  {
+    "id": "san-vito-cataratas-coto-brus-6",
+    "kind": "trip",
+    "title": "Три водопада из Сан-Вито · шесть дней с гидом",
+    "native": "Kamakiri · Metaponto · Salto del Angelito, Coto Brus",
+    "region": "south",
+    "level": "hard",
+    "days": 6,
+    "activities": [
+      "hiking",
+      "forest",
+      "waterfall",
+      "coffee",
+      "views"
+    ],
+    "access": [
+      "4x4",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "s21-ct2",
+      "s21-lil",
+      "s21-surv",
+      "s21-kama",
+      "s21-meta",
+      "south-metaponto-qbl-notes",
+      "s21-coffee",
+      "s21-angel",
+      "s21-tablas",
+      "s21-canto"
+    ],
+    "summary": "Одна база на пять ночей и три разных выхода для опытных взрослых. Начните с тропы Камакири, оцените крутой спуск Метапонто и оставьте длинный поход в Лас-Таблас после дня отдыха.",
+    "plan": "Каждый выход согласуется отдельно. Уточните минимальное число участников, трансфер, полисы и погоду перед стартом. Шестой день оставьте свободным для возвращения.",
+    "conditions": "Поездка составлена из отдельных программ. Доступ к тропам определяют проводники. На карте только ориентиры, без линий по частным дорогам и руслам. Водопады исключены из программы для малышей.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Встреча в Сан-Вито",
+        "note": "Заселитесь в Canto del Bosque, встретьтесь с гидом или созвонитесь. Получите точки сбора, уточните уровень воды и возможность заменить любой выезд при ливне.",
+        "stops": [
+          "san-vito-canto-del-bosque",
+          "san-vito-liliana"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "canto-bosque-turismo",
+          "pizzeria-liliana-turismo"
+        ],
+        "sources": [
+          "s21-ct2",
+          "s21-lil",
+          "s21-surv"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Камакири · Питтьер",
+        "note": "Из центра в 08:00 по 612, затем около двух часов пешком туда и обратно с проводником. Отдельно договоритесь о трансфере 4×4 и возможном обеде у термальных источников. Возвращение ориентировочно к 14:00.",
+        "stops": [
+          "pittier-kamakiri-catarata",
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "camaquiri-locality-pittier",
+          "canto-bosque-turismo"
+        ],
+        "sources": [
+          "s21-kama",
+          "s21-surv",
+          "s21-ct2"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Метапонто · технический спуск",
+        "note": "Выезд в 08:00 по 237. До водопада 2,5 км, из них последний километр крут и местами требует верёвок. Сверьте экипировку. Без купания. После дождя отмените спуск.",
+        "stops": [
+          "coto-brus-metaponto-5km",
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "rural-agua-buena-road-end",
+          "canto-bosque-turismo"
+        ],
+        "sources": [
+          "s21-meta",
+          "south-metaponto-qbl-notes",
+          "s21-ct2"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Передышка в городе",
+        "note": "Сделайте паузу. По договорённости посетите ферму и обжарку кофе. Вечером сверьте с гидом время возвращения с завтрашнего похода. Если доступ закрыли, оставьте день на короткую программу.",
+        "stops": [
+          "san-vito-amantes-cafe",
+          "san-vito-liliana",
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "pizzeria-liliana-turismo",
+          "canto-bosque-turismo"
+        ],
+        "sources": [
+          "s21-coffee",
+          "s21-lil",
+          "s21-ct2"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Анхелито · весь световой день",
+        "note": "Старт в 06:00 через Лас-Мельисас. Тропа с длинным первым подъёмом. Страница даёт 9 км до водопада и шесть часов туда и обратно. Не рассчитывайте на финиш в 11:00, согласуйте время разворота.",
+        "stops": [
+          "las-tablas-salto-angelito",
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "frontier-san-vito",
+          "south-mellizas-region-reference",
+          "canto-bosque-turismo"
+        ],
+        "sources": [
+          "s21-angel",
+          "s21-tablas",
+          "s21-ct2"
+        ],
+        "day": 5
+      },
+      {
+        "title": "Обратно без раннего трека",
+        "note": "Проверьте дорогу и вернитесь в Сан-Вито. На этот день оставьте только выезд к следующей базе. После сложного похода избегайте дополнительных спусков.",
+        "stops": [
+          "san-vito-canto-del-bosque"
+        ],
+        "points": [
+          "canto-bosque-turismo",
+          "frontier-san-vito"
+        ],
+        "sources": [
+          "s21-ct2",
+          "s21-canto"
+        ],
+        "day": 6
+      }
+    ]
+  }
+]
