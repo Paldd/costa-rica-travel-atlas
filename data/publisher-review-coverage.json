@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 187,
+  "archivesRead": 165,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -42,7 +42,7 @@
           "url": "https://hotelaguasclaras.com/jungle-hike/"
         }
       ],
-      "read": 6
+      "read": 5
     },
     "alta-emtb-programs": {
       "indexed": 6,
@@ -134,7 +134,7 @@
       "read": 2
     },
     "arenal-balsa-atv-owner": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -147,7 +147,7 @@
           "url": "https://arenalrafting.com/es/preguntas-frecuentes/"
         }
       ],
-      "read": 2
+      "read": null
     },
     "arenal-manoa-thermal-areas": {
       "indexed": 3,
@@ -229,10 +229,10 @@
           "url": "https://arenasdelmar.com/dock-to-dish-manuel-antonio/"
         }
       ],
-      "read": 9
+      "read": 6
     },
     "baldi-daily-2027": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-12-12",
@@ -245,7 +245,7 @@
           "url": "https://www.baldihotsprings.cr/day-pass/"
         }
       ],
-      "read": 2
+      "read": null
     },
     "bike-outlet-electric-collection": {
       "indexed": 4,
@@ -285,7 +285,7 @@
       "read": 1
     },
     "bocas-visit-classic-boat": {
-      "indexed": 17,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-12-16",
@@ -448,7 +448,7 @@
           "url": "https://go.bocasdeltoro.travel/es/recommended/cayo-coral-restaurante/"
         }
       ],
-      "read": 16
+      "read": 1
     },
     "buen-camino-owner-ride": {
       "indexed": 4,
@@ -506,15 +506,16 @@
       "indexed": 3,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "The hotel - Almonds & Corals",
+          "url": "https://almondsandcorals.com/the-hotel/"
+        },
+        {
           "checked": "2026-11-23",
           "published": "2026-10-28",
           "title": "Why You Shouldn't Miss Costa Rica's Caribbean Coast | Almonds & Corals",
           "url": "https://almondsandcorals.com/why-you-should-not-miss-costa-rica-caribbean-coast/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "The hotel - Almonds & Corals",
-          "url": "https://almondsandcorals.com/the-hotel/"
         }
       ],
       "read": 2
@@ -552,7 +553,7 @@
       "read": 2
     },
     "caribe-ride-del-caribe-2027": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -560,10 +561,10 @@
           "url": "https://ridedelcaribe.com/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "carrillotours-costa-rica-activities": {
-      "indexed": 20,
+      "indexed": 0,
       "pages": [
         {
           "checked": "2026-11-29",
@@ -721,7 +722,7 @@
           "url": "https://carrillotours.com/tour-item/arenalvolcano/"
         }
       ],
-      "read": 20
+      "read": 0
     },
     "casa-luna-own-forest-trail": {
       "indexed": 2,
@@ -742,6 +743,30 @@
     "catalina-pcdc-tours-library": {
       "indexed": 13,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Snorkel Tamarindo, Costa Rica - Pacific Coast Dive Center",
+          "url": "https://www.pacificcoastdivecenter.com/tour/snorkel-tour/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Scuba Refresher Tamarindo, Costa Rica",
+          "url": "https://www.pacificcoastdivecenter.com/tour/scuba-refresher-tour/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Discover Scuba Diving Tamarindo, Costa Rica",
+          "url": "https://www.pacificcoastdivecenter.com/tour/discover-scuba-diving/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Boat Rider Tamarindo, Costa Rica",
+          "url": "https://www.pacificcoastdivecenter.com/tour/boat-rider/"
+        },
         {
           "checked": "2026-11-23",
           "published": "2024-11-22",
@@ -787,32 +812,12 @@
           "checked": "2026-11-23",
           "title": "Book Your Diving Adventure in Costa Rica",
           "url": "https://www.pacificcoastdivecenter.com/booking/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Snorkel Tamarindo, Costa Rica - Pacific Coast Dive Center",
-          "url": "https://www.pacificcoastdivecenter.com/tour/snorkel-tour/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Scuba Refresher Tamarindo, Costa Rica",
-          "url": "https://www.pacificcoastdivecenter.com/tour/scuba-refresher-tour/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Discover Scuba Diving Tamarindo, Costa Rica",
-          "url": "https://www.pacificcoastdivecenter.com/tour/discover-scuba-diving/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Boat Rider Tamarindo, Costa Rica",
-          "url": "https://www.pacificcoastdivecenter.com/tour/boat-rider/"
         }
       ],
       "read": 13
     },
     "catalinas-emtb-rent": {
-      "indexed": 4,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -825,7 +830,7 @@
           "url": "https://www.puravidaride.com/world-class-mountain-biking"
         }
       ],
-      "read": 2
+      "read": null
     },
     "cativo-activities-direct": {
       "indexed": 26,
@@ -964,8 +969,31 @@
       "indexed": 13,
       "pages": [
         {
-          "checked": "2026-12-21",
+          "checked": "2026-12-22",
           "readThisRun": true,
+          "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
+          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/bird-watching/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
+          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/rock-wall-climbing-rapelling/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
+          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/wildcat-feeding/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Night Walk - The Springs Resort & Spa",
+          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/things-to-do-in-arenal-costa-rica-club-rio-outdoor-center/"
+        },
+        {
+          "checked": "2026-12-21",
           "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
           "url": "https://www.thespringscostarica.com/club-rio-adventure-center/river-tubing/"
         },
@@ -993,26 +1021,6 @@
           "checked": "2026-11-23",
           "title": "Club Rio Adventure Center – Best Nature and Adventure Tours in Arenal",
           "url": "https://www.thespringscostarica.com/club-rio-adventure-center/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
-          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/bird-watching/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
-          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/rock-wall-climbing-rapelling/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Things to Do in Arenal Costa Rica – Club Rio Outdoor Center",
-          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/wildcat-feeding/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Night Walk - The Springs Resort & Spa",
-          "url": "https://www.thespringscostarica.com/club-rio-adventure-center/things-to-do-in-arenal-costa-rica-club-rio-outdoor-center/"
         }
       ],
       "read": 12
@@ -1034,7 +1042,7 @@
       "read": 2
     },
     "colina-secreta-host-stay": {
-      "indexed": 15,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -1114,7 +1122,7 @@
           "url": "https://colinasecreta.com/es/stay/belvedere-house/"
         }
       ],
-      "read": 15
+      "read": null
     },
     "conchal-reserva-program": {
       "indexed": 4,
@@ -1145,6 +1153,18 @@
     "costarica-guide-stories-index": {
       "indexed": 14,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Heart of Palm (with apologies to Mr. Conrad)",
+          "url": "https://costa-rica-guide.com/stories/heart-of-palm/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Artisan Coffee Farm & Processing Tours in Costa Rica",
+          "url": "https://costa-rica-guide.com/activities/coffee-tours/"
+        },
         {
           "checked": "2026-12-21",
           "title": "First Canyoneering Descent Rio Gata Arenal Costa Rica",
@@ -1204,22 +1224,12 @@
           "checked": "2026-11-23",
           "title": "A Trek Across Costa Rica",
           "url": "https://costa-rica-guide.com/stories/over-the-hill/over-the-hill/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Heart of Palm (with apologies to Mr. Conrad)",
-          "url": "https://costa-rica-guide.com/stories/heart-of-palm/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Artisan Coffee Farm & Processing Tours in Costa Rica",
-          "url": "https://costa-rica-guide.com/activities/coffee-tours/"
         }
       ],
       "read": 14
     },
     "coto-enjoy-osa-raft-owner": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-22",
@@ -1227,7 +1237,7 @@
           "url": "https://enjoyosa.com/trip/white-water-rafting/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "coyote-alouatta-owner": {
       "indexed": 5,
@@ -1272,7 +1282,7 @@
       "read": 2
     },
     "coyote-rancho-campervan": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -1280,7 +1290,7 @@
           "url": "https://www.costarider-campervan.com/rancho-victoria-coyote/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "danta-doorway-own-kayak": {
       "indexed": 1,
@@ -1312,7 +1322,7 @@
       "read": 2
     },
     "divine-dolphin-public-field-blog": {
-      "indexed": 83,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-29",
@@ -1720,10 +1730,10 @@
           "url": "https://divinedolphin.com/blog/2023/06/28/dolphin-mothers-use-baby-talk-with-their-calves-recordings-show/"
         }
       ],
-      "read": 81
+      "read": null
     },
     "ebike-coco-electricbike-catalog": {
-      "indexed": 6,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -1751,7 +1761,7 @@
           "url": "https://www.electricbikecostarica.com/guided-tours"
         }
       ],
-      "read": 5
+      "read": null
     },
     "ebike-costaricamtb-guide-trips": {
       "indexed": 3,
@@ -1778,17 +1788,20 @@
       "indexed": 3,
       "pages": [
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
+          "readThisRun": true,
           "title": "transportation | Samara Explorers",
           "url": "https://www.samaraexplorers.com/transportation"
         },
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
+          "readThisRun": true,
           "title": "Rentals | Samara Explorers",
           "url": "https://www.samaraexplorers.com/rentals"
         },
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
+          "readThisRun": true,
           "title": "Electric Bikes & Bikes Rental | Samara Explorers",
           "url": "https://www.samaraexplorers.com/rentals/bikes"
         }
@@ -2069,7 +2082,7 @@
       "read": 3
     },
     "general-raft-programs-library": {
-      "indexed": 4,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -2087,11 +2100,18 @@
           "url": "https://www.autenticoadventures.com/rio-general.php"
         }
       ],
-      "read": 3
+      "read": null
     },
     "gilded-surf-journal": {
       "indexed": 12,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "published": "2024-04-03",
+          "readThisRun": true,
+          "title": "Restoring Paradise: The Costas Verdes Initiative in Playa Guiones - Gilded Iguana",
+          "url": "https://www.thegildediguana.com/costa-rica-costas-verdes-gilded-iguana/"
+        },
         {
           "checked": "2026-11-23",
           "published": "2026-07-29",
@@ -2513,7 +2533,7 @@
       "read": 2
     },
     "nov24-los-congos-owner": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -2521,7 +2541,7 @@
           "url": "https://www.lomasdelvolcan.com/es/congos.html"
         }
       ],
-      "read": 1
+      "read": null
     },
     "nov24-poc-pacuare-sections": {
       "indexed": 1,
@@ -2569,7 +2589,7 @@
       "read": 3
     },
     "osa-blanca-gulf-boat": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -2577,7 +2597,7 @@
           "url": "https://www.jaguarcorcovadotourscr.com/islands"
         }
       ],
-      "read": 1
+      "read": null
     },
     "osa-carate-coprot-guided-patrol-owner": {
       "indexed": 3,
@@ -2625,7 +2645,8 @@
       "indexed": 1,
       "pages": [
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
+          "readThisRun": true,
           "title": "Gulf of Chiriqui | Chiriqui Tours",
           "url": "https://www.chiriquitours.com/service-page/gulf-of-chiriqui"
         }
@@ -2683,7 +2704,7 @@
           "url": "https://www.pacuarelodge.com/canyoning/"
         }
       ],
-      "read": 7
+      "read": 4
     },
     "pacuare-reserve-updates": {
       "indexed": 8,
@@ -2764,6 +2785,36 @@
       "indexed": 10,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Unforgettable Escapes at Parador Nature Resort & Spa in Manuel Antonio",
+          "url": "https://hotelparador.com/blog/unforgettable-escapes-begin-at-parador-nature-resort-spa-in-manuel-antonio-costa-rica/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Humpback Whale Migration: Costa Rica’s Ultimate Ocean Spectacle",
+          "url": "https://hotelparador.com/blog/wildlife-sighting-opportunity-alert-antarctic-humpback-whales-are-back/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Family Fun in the Rainforest: The Ultimate Kid-Friendly Resort Experience in Manuel Antonio",
+          "url": "https://hotelparador.com/blog/family-fun-in-the-rainforest-the-ultimate-kid-friendly-resort-experience-in-manuel-antonio/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Dream Destination Weddings Await at Parador Nature Resort & Spa in Manuel Antonio, Costa Rica",
+          "url": "https://hotelparador.com/blog/your-dream-wedding-awaits-at-parador-nature-resort-spa-in-manuel-antonio-costa-rica/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Costa Rica Green Season Travel | Best Time for Seniors & Nature Lovers",
+          "url": "https://hotelparador.com/blog/costa-rica-rainy-season-travel-why-the-green-season-is-ideal-for-nature-lovers-and-seniors/"
+        },
+        {
           "checked": "2026-12-21",
           "title": "Why Manuel Antonio Is One of Costa Rica's Most Romantic Destinations",
           "url": "https://hotelparador.com/blog/why-manuel-antonio-is-one-of-costa-ricas-most-romantic-destinations/"
@@ -2787,31 +2838,6 @@
           "checked": "2026-12-21",
           "title": "From Snow to Sand: What It’s Like Spending the Holidays in Manuel Antonio",
           "url": "https://hotelparador.com/blog/from-snow-to-sand-what-its-like-spending-the-holidays-in-manuel-antonio/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Unforgettable Escapes at Parador Nature Resort & Spa in Manuel Antonio",
-          "url": "https://hotelparador.com/blog/unforgettable-escapes-begin-at-parador-nature-resort-spa-in-manuel-antonio-costa-rica/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Humpback Whale Migration: Costa Rica’s Ultimate Ocean Spectacle",
-          "url": "https://hotelparador.com/blog/wildlife-sighting-opportunity-alert-antarctic-humpback-whales-are-back/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Family Fun in the Rainforest: The Ultimate Kid-Friendly Resort Experience in Manuel Antonio",
-          "url": "https://hotelparador.com/blog/family-fun-in-the-rainforest-the-ultimate-kid-friendly-resort-experience-in-manuel-antonio/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Dream Destination Weddings Await at Parador Nature Resort & Spa in Manuel Antonio, Costa Rica",
-          "url": "https://hotelparador.com/blog/your-dream-wedding-awaits-at-parador-nature-resort-spa-in-manuel-antonio-costa-rica/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Costa Rica Green Season Travel | Best Time for Seniors & Nature Lovers",
-          "url": "https://hotelparador.com/blog/costa-rica-rainy-season-travel-why-the-green-season-is-ideal-for-nature-lovers-and-seniors/"
         }
       ],
       "read": 10
@@ -2854,7 +2880,7 @@
       "read": 3
     },
     "parismina-lirio-packages": {
-      "indexed": 4,
+      "indexed": 3,
       "pages": [
         {
           "checked": "2026-12-19",
@@ -2877,7 +2903,7 @@
           "url": "https://liriolodge.com/paquete/?toursys_package_id=32818"
         }
       ],
-      "read": 4
+      "read": 3
     },
     "pavones-native-community-fishing-directory": {
       "indexed": 2,
@@ -2994,6 +3020,41 @@
       "indexed": 207,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "published": "2024-09-05",
+          "readThisRun": true,
+          "title": "Entrada GRATIS para el Museo de los Niños este fin de semana por el Día del Niño",
+          "url": "https://adondeircr.com/san-jose/entrada-gratis-para-el-museo-de-los-ninos-este-fin-de-semana-por-el-dia-del-nino/?c1"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2024-01-11",
+          "readThisRun": true,
+          "title": "¿Asistirá a las Fiestas de Palmares? Tome nota: los juegos mecánicos tendrán “pase especial”",
+          "url": "https://adondeircr.com/alajuela/asistira-a-las-fiestas-de-palmares-tome-nota-los-juegos-mecanicos-tendran-pase-especial/?c1"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2023-12-18",
+          "readThisRun": true,
+          "title": "Mirador frente al aeropuerto en Río Segundo de Alajuela ya está cerrado por completo",
+          "url": "https://adondeircr.com/alajuela/mirador-frente-al-aeropuerto-en-rio-segundo-de-alajuela-ya-esta-cerrado-por-completo/?c1"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2023-12-11",
+          "readThisRun": true,
+          "title": "(Video) ¡Es la boa! Serpiente salió a tomar el sol en Sabana Norte",
+          "url": "https://adondeircr.com/san-jose/video-es-la-boa-serpiente-salio-a-tomar-el-sol-en-sabana-norte/?c1"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2023-12-01",
+          "readThisRun": true,
+          "title": "Mirador frente al aeropuerto en Río Segundo de Alajuela, tiene sus días contados",
+          "url": "https://adondeircr.com/alajuela/mirador-frente-al-aeropuerto-en-rio-segundo-de-alajuela-tiene-sus-dias-contados/?c1"
+        },
+        {
           "checked": "2026-12-21",
           "published": "2025-08-12",
           "title": "Carne Vida: el rincón gourmet que conquista paladares",
@@ -3026,35 +3087,30 @@
         {
           "checked": "2026-12-21",
           "published": "2024-10-04",
-          "readThisRun": true,
           "title": "¿Ricardo Arjona en Limón? Fans enloquecen con su misteriosa visita",
           "url": "https://adondeircr.com/limon/ricardo-arjona-en-limon-fans-enloquecen-con-su-misteriosa-visita/?c1"
         },
         {
           "checked": "2026-12-21",
           "published": "2024-10-02",
-          "readThisRun": true,
           "title": "Espectaculares imágenes del flamenco en Limón | A dónde ir en Costa Rica",
           "url": "https://adondeircr.com/limon/espectaculares-imagenes-del-flamenco-en-limon/?c1"
         },
         {
           "checked": "2026-12-21",
           "published": "2024-10-01",
-          "readThisRun": true,
           "title": "Jesse & Joy anuncian concierto en Parque Viva",
           "url": "https://adondeircr.com/alajuela/jesse-joy-anuncian-concierto-en-parque-viva/?c1"
         },
         {
           "checked": "2026-12-21",
           "published": "2024-10-01",
-          "readThisRun": true,
           "title": "El flamenco avistado en el Caribe costarricense: ¡Pronto retomará su ruta migratoria!",
           "url": "https://adondeircr.com/limon/el-flamenco-avistado-en-el-caribe-costarricense-pronto-retomara-su-ruta-migratoria/?c1"
         },
         {
           "checked": "2026-12-21",
           "published": "2024-09-30",
-          "readThisRun": true,
           "title": "¡Increíble avistamiento! Flamenco rosado sorprende a todos en Limón",
           "url": "https://adondeircr.com/limon/increible-avistamiento-flamenco-rosado-sorprende-a-todos-en-limon/?c1"
         },
@@ -4158,36 +4214,6 @@
         },
         {
           "checked": "2026-11-21",
-          "published": "2024-09-05",
-          "title": "Entrada GRATIS para el Museo de los Niños este fin de semana por el Día del Niño",
-          "url": "https://adondeircr.com/san-jose/entrada-gratis-para-el-museo-de-los-ninos-este-fin-de-semana-por-el-dia-del-nino/?c1"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2024-01-11",
-          "title": "¿Asistirá a las Fiestas de Palmares? Tome nota: los juegos mecánicos tendrán “pase especial”",
-          "url": "https://adondeircr.com/alajuela/asistira-a-las-fiestas-de-palmares-tome-nota-los-juegos-mecanicos-tendran-pase-especial/?c1"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2023-12-18",
-          "title": "Mirador frente al aeropuerto en Río Segundo de Alajuela ya está cerrado por completo",
-          "url": "https://adondeircr.com/alajuela/mirador-frente-al-aeropuerto-en-rio-segundo-de-alajuela-ya-esta-cerrado-por-completo/?c1"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2023-12-11",
-          "title": "(Video) ¡Es la boa! Serpiente salió a tomar el sol en Sabana Norte",
-          "url": "https://adondeircr.com/san-jose/video-es-la-boa-serpiente-salio-a-tomar-el-sol-en-sabana-norte/?c1"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2023-12-01",
-          "title": "Mirador frente al aeropuerto en Río Segundo de Alajuela, tiene sus días contados",
-          "url": "https://adondeircr.com/alajuela/mirador-frente-al-aeropuerto-en-rio-segundo-de-alajuela-tiene-sus-dias-contados/?c1"
-        },
-        {
-          "checked": "2026-11-21",
           "published": "2023-10-12",
           "title": "Buenas noticias para Limón: hoy inició la temporada de cruceros 2023-2024",
           "url": "https://adondeircr.com/limon/buenas-noticias-para-limon-hoy-inicio-la-temporada-de-cruceros-2023-2024/?c1"
@@ -4268,7 +4294,7 @@
       "read": 3
     },
     "publisher-archive-arenal-rafting": {
-      "indexed": 6,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -4302,43 +4328,38 @@
           "url": "https://arenalrafting.com/arenal-rafting-tours-la-fortuna/balsa-river-white-water-rafting-class-3-4-la-fortuna/"
         }
       ],
-      "read": 6
+      "read": null
     },
     "publisher-archive-arenalmanoa-com": {
-      "indexed": 15,
+      "indexed": 0,
       "pages": [
         {
           "checked": "2026-12-21",
           "published": "2026-11-02",
-          "readThisRun": true,
           "title": "Reforestation at Arenal Manoa: Caring for Green Spaces in La Fortuna",
           "url": "https://arenalmanoa.com/blog/reforestation-green-spaces-arenal-manoa/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-11-02",
-          "readThisRun": true,
           "title": "Public vs. Private Hot Springs in La Fortuna | An Honest Guide",
           "url": "https://arenalmanoa.com/blog/public-vs-private-hot-springs-in-la-fortuna-guide/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-11-02",
-          "readThisRun": true,
           "title": "Is La Fortuna Good for a Honeymoon? A Couple's Guide",
           "url": "https://arenalmanoa.com/blog/is-la-fortuna-good-for-a-honeymoon-a-couples-guide/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-11-02",
-          "readThisRun": true,
           "title": "First Time at a La Fortuna Hot Springs Resort: What to Expect",
           "url": "https://arenalmanoa.com/blog/first-time-at-a-la-fortuna-hot-springs-resort/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-09-10",
-          "readThisRun": true,
           "title": "Arenal Manoa's Sustainability Certifications",
           "url": "https://arenalmanoa.com/blog/arenal-manoa-sustainability-certifications/"
         },
@@ -4403,18 +4424,20 @@
           "url": "https://arenalmanoa.com/blog/rainy-day-in-la-fortuna/"
         }
       ],
-      "read": 15
+      "read": 0
     },
     "publisher-archive-artvillas-experiences": {
       "indexed": 2,
       "pages": [
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
+          "readThisRun": true,
           "title": "Our story – ArtVillas",
           "url": "https://artvillas.com/our-story"
         },
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
+          "readThisRun": true,
           "title": "Experiences – ArtVillas",
           "url": "https://artvillas.com/experiences"
         }
@@ -4496,6 +4519,18 @@
       "indexed": 5,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Wellness Tours in Guanacaste Costa Rica | Buena Vista del Rincon",
+          "url": "https://www.buenavistadelrincon.com/experiences/wellness"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Cultural Tours in Guanacaste, Costa Rica | Buena Vista Del Rincon",
+          "url": "https://www.buenavistadelrincon.com/experiences/culture"
+        },
+        {
           "checked": "2026-12-18",
           "title": "Nature Experiences in Guanacaste | Buena Vista del Rincón",
           "url": "https://www.buenavistadelrincon.com/experiences/nature"
@@ -4509,16 +4544,6 @@
           "checked": "2026-11-23",
           "title": "One day Experience | Buena Vista Lodge Costa Rica",
           "url": "https://www.buenavistadelrincon.com/day-pass"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Wellness Tours in Guanacaste Costa Rica | Buena Vista del Rincon",
-          "url": "https://www.buenavistadelrincon.com/experiences/wellness"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Cultural Tours in Guanacaste, Costa Rica | Buena Vista Del Rincon",
-          "url": "https://www.buenavistadelrincon.com/experiences/culture"
         }
       ],
       "read": 5
@@ -4526,6 +4551,12 @@
     "publisher-archive-cariblue-activities": {
       "indexed": 5,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Day Pass | Cariblue Beach & Jungle Resort Costa Rica",
+          "url": "https://cariblue.com/day-pass"
+        },
         {
           "checked": "2026-11-23",
           "title": "Preguntas Frecuentes | Cariblue Resort Costa Rica",
@@ -4540,11 +4571,6 @@
           "checked": "2026-11-23",
           "title": "Activities in the Caribbean | Puerto Viejo Adventure Tours",
           "url": "https://cariblue.com/en/actividades-caribe/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Day Pass | Cariblue Beach & Jungle Resort Costa Rica",
-          "url": "https://cariblue.com/day-pass"
         }
       ],
       "read": 4
@@ -4917,7 +4943,7 @@
       "read": 10
     },
     "publisher-archive-hacienda-orosi": {
-      "indexed": 6,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-22",
@@ -4952,7 +4978,7 @@
           "url": "https://haciendaorosi.com/booking/producto/coffee-tour-adventure-granja/"
         }
       ],
-      "read": 6
+      "read": null
     },
     "publisher-archive-hotelbelmar-net": {
       "indexed": 6,
@@ -5124,7 +5150,7 @@
       "read": 4
     },
     "publisher-archive-misticopark-com": {
-      "indexed": 15,
+      "indexed": 0,
       "pages": [
         {
           "checked": "2026-12-21",
@@ -5300,11 +5326,37 @@
           "url": "https://misticopark.com/tours/pacos-horses/"
         }
       ],
-      "read": 15
+      "read": 0
     },
     "publisher-archive-museo-exhibitions": {
       "indexed": 33,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "published": "2025-12-18",
+          "readThisRun": true,
+          "title": "San José + Patrimonio « Exhibiciones « Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/exhibiciones/san-jose-patrimonio/"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2023-11-02",
+          "readThisRun": true,
+          "title": "Los Secretos del Jardín « Exhibiciones « Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/exhibiciones/secretos-del-jardin/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Plano del Museo « Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/visitar/plano-interactivo/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Exhibiciones Actuales « Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/exhibiciones/actuales/"
+        },
         {
           "checked": "2026-11-23",
           "published": "2024-09-28",
@@ -5477,28 +5529,6 @@
           "checked": "2026-11-23",
           "title": "Exhibiciones Anteriores « Museo Nacional de Costa Rica",
           "url": "https://www.museocostarica.go.cr/exhibiciones/anteriores/"
-        },
-        {
-          "checked": "2026-11-22",
-          "published": "2025-12-18",
-          "title": "San José + Patrimonio « Exhibiciones « Museo Nacional de Costa Rica",
-          "url": "https://www.museocostarica.go.cr/exhibiciones/san-jose-patrimonio/"
-        },
-        {
-          "checked": "2026-11-22",
-          "published": "2023-11-02",
-          "title": "Los Secretos del Jardín « Exhibiciones « Museo Nacional de Costa Rica",
-          "url": "https://www.museocostarica.go.cr/exhibiciones/secretos-del-jardin/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Plano del Museo « Museo Nacional de Costa Rica",
-          "url": "https://www.museocostarica.go.cr/visitar/plano-interactivo/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Exhibiciones Actuales « Museo Nacional de Costa Rica",
-          "url": "https://www.museocostarica.go.cr/exhibiciones/actuales/"
         }
       ],
       "read": 33
@@ -5576,6 +5606,36 @@
       "indexed": 10,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "ZIPLINING (CANOPY) TOURS - Oxygen Villas",
+          "url": "https://oxygenjunglevillas.com/ziplining-canopy-tours/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "PADDLE BOARDING - Oxygen Villas",
+          "url": "https://oxygenjunglevillas.com/paddle-boarding/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "KAYAKING - Oxygen Villas",
+          "url": "https://oxygenjunglevillas.com/kayaking/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Contact - Oxygen Villas",
+          "url": "https://oxygenjunglevillas.com/contact/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Bird Watching Hikes - Oxygen Villas",
+          "url": "https://oxygenjunglevillas.com/bird-watching-hikes/"
+        },
+        {
           "checked": "2026-11-23",
           "title": "WHITE WATER RAFTING - Oxygen Villas",
           "url": "https://oxygenjunglevillas.com/white-water-rafting/"
@@ -5599,37 +5659,12 @@
           "checked": "2026-11-23",
           "title": "SNORKELING AND DIVING - Oxygen Villas",
           "url": "https://oxygenjunglevillas.com/snorkeling-and-diving/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "ZIPLINING (CANOPY) TOURS - Oxygen Villas",
-          "url": "https://oxygenjunglevillas.com/ziplining-canopy-tours/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "PADDLE BOARDING - Oxygen Villas",
-          "url": "https://oxygenjunglevillas.com/paddle-boarding/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "KAYAKING - Oxygen Villas",
-          "url": "https://oxygenjunglevillas.com/kayaking/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Contact - Oxygen Villas",
-          "url": "https://oxygenjunglevillas.com/contact/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Bird Watching Hikes - Oxygen Villas",
-          "url": "https://oxygenjunglevillas.com/bird-watching-hikes/"
         }
       ],
       "read": 10
     },
     "publisher-archive-ponderosa": {
-      "indexed": 9,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-22",
@@ -5677,7 +5712,7 @@
           "url": "https://ponderosacostarica.com/tienda-en-linea/paquetes/day-pass/"
         }
       ],
-      "read": 9
+      "read": null
     },
     "publisher-archive-puntaleona-magazine": {
       "indexed": 8,
@@ -5730,7 +5765,6 @@
       "pages": [
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Wildlife Rescue Center (ZooAve) - Un santuario natural en Alajuela · Qué Buen Lugar",
           "url": "https://www.quebuenlugar.com/es/lugares/wildlife-rescue-center-zooave-un-santuario-natural-en-alajuela/"
         },
@@ -5741,19 +5775,16 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "TESORO ESCONDIDO - Bajos del Toro · Qué Buen Lugar",
           "url": "https://www.quebuenlugar.com/es/lugares/tesoro-escondido-bajos-del-toro/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Red Rubies: Cosechá felicidad entre frutas silvestres en Cartago · Qué Buen Lugar",
           "url": "https://www.quebuenlugar.com/es/lugares/red-rubies-cosech-felicidad-entre-frutas-silvestres-en-cartago/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Poza El Cañón – Finca San Gerardo, San Ramón · Qué Buen Lugar",
           "url": "https://www.quebuenlugar.com/es/lugares/poza-el-can-finca-san-gerardo-san-ramn/"
         },
@@ -5906,7 +5937,7 @@
           "url": "https://rescatewildlife.org/directions/"
         }
       ],
-      "read": 6
+      "read": 1
     },
     "publisher-archive-selvatura-com": {
       "indexed": 6,
@@ -5948,6 +5979,18 @@
       "indexed": 5,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Nature Based Hanging Bridges | Sky Adventures",
+          "url": "https://skyadventures.travel/hanging-bridges/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Frequently Asked Questions | Sky Adventures",
+          "url": "https://skyadventures.travel/faqs/"
+        },
+        {
           "checked": "2026-11-23",
           "title": "Unmatched Zipline Adventures | Sky Adventures",
           "url": "https://skyadventures.travel/ziplines/"
@@ -5961,16 +6004,6 @@
           "checked": "2026-11-23",
           "title": "Aerial Tram Breathtaking Views | Sky Adventures",
           "url": "https://skyadventures.travel/hand-of-arenal/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Nature Based Hanging Bridges | Sky Adventures",
-          "url": "https://skyadventures.travel/hanging-bridges/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Frequently Asked Questions | Sky Adventures",
-          "url": "https://skyadventures.travel/faqs/"
         }
       ],
       "read": 5
@@ -5990,7 +6023,6 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "The Triangle of Speed",
           "url": "https://surfsimply.com/magazine/the-triangle-of-speed-gravity-on-rail-surfing--whitewater"
         },
@@ -6072,23 +6104,55 @@
       "indexed": 67,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "Volcán Barva",
+          "url": "https://ticosapata.com/2026/10/24/volcan-barva/"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "Tour de Compras a Panamá",
+          "url": "https://ticosapata.com/2026/10/24/tour-de-compras-a-panama/"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "Las Tres Cumbres de los Santos",
+          "url": "https://ticosapata.com/2026/10/24/las-tres-cumbres-de-los-santos/"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "De Santa Cruz a Guayabo",
+          "url": "https://ticosapata.com/2026/10/24/de-santa-cruz-a-guayabo/"
+        },
+        {
+          "checked": "2026-12-22",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "Catarata el Rey",
+          "url": "https://ticosapata.com/2026/10/24/catarata-el-rey/"
+        },
+        {
           "checked": "2026-12-21",
           "published": "2026-10-28",
-          "readThisRun": true,
           "title": "Prueba",
           "url": "https://ticosapata.com/2026/10/28/prueba/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-10-24",
-          "readThisRun": true,
           "title": "Lluvia de Estrellas",
           "url": "https://ticosapata.com/2026/10/24/lluvia-de-estrellas/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-10-24",
-          "readThisRun": true,
           "title": "Capilla de las Nubes",
           "url": "https://ticosapata.com/2026/10/24/capilla-de-las-nubes/"
         },
@@ -6107,7 +6171,6 @@
         {
           "checked": "2026-12-21",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "El Camino Francés Junio 2027",
           "url": "https://ticosapata.com/2026/08/31/el-camino-frances-agosto-2027-2/"
         },
@@ -6120,7 +6183,6 @@
         {
           "checked": "2026-12-21",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "El Camino Francés Agosto 2027",
           "url": "https://ticosapata.com/2026/08/31/el-camino-frances-agosto-2027/"
         },
@@ -6373,12 +6435,6 @@
         {
           "checked": "2026-11-22",
           "published": "2026-10-24",
-          "title": "Volcán Barva",
-          "url": "https://ticosapata.com/2026/10/24/volcan-barva/"
-        },
-        {
-          "checked": "2026-11-22",
-          "published": "2026-10-24",
           "title": "Siberia",
           "url": "https://ticosapata.com/2026/10/24/siberia/"
         },
@@ -6438,33 +6494,9 @@
         },
         {
           "checked": "2026-11-22",
-          "published": "2026-10-24",
-          "title": "Catarata el Rey",
-          "url": "https://ticosapata.com/2026/10/24/catarata-el-rey/"
-        },
-        {
-          "checked": "2026-11-22",
           "published": "2026-08-30",
           "title": "Nevado del Cocuy",
           "url": "https://ticosapata.com/2026/08/30/nevado-del-cocuy/"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2026-10-24",
-          "title": "Tour de Compras a Panamá",
-          "url": "https://ticosapata.com/2026/10/24/tour-de-compras-a-panama/"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2026-10-24",
-          "title": "Las Tres Cumbres de los Santos",
-          "url": "https://ticosapata.com/2026/10/24/las-tres-cumbres-de-los-santos/"
-        },
-        {
-          "checked": "2026-11-21",
-          "published": "2026-10-24",
-          "title": "De Santa Cruz a Guayabo",
-          "url": "https://ticosapata.com/2026/10/24/de-santa-cruz-a-guayabo/"
         },
         {
           "checked": "2026-11-21",
@@ -6485,22 +6517,24 @@
       "indexed": 3,
       "pages": [
         {
-          "checked": "2026-11-23",
-          "published": "2025-03-14",
-          "title": "Private Chefs & Dining | Tulemar",
-          "url": "https://www.tulemar.com/activities/dining/"
-        },
-        {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
           "published": "2025-06-10",
+          "readThisRun": true,
           "title": "Map | Tulemar",
           "url": "https://www.tulemar.com/map/"
         },
         {
-          "checked": "2026-11-22",
+          "checked": "2026-12-22",
           "published": "2025-02-05",
+          "readThisRun": true,
           "title": "Explore the Best Things to Do in Manuel Antonio | Tulemar",
           "url": "https://www.tulemar.com/things-to-do/"
+        },
+        {
+          "checked": "2026-11-23",
+          "published": "2025-03-14",
+          "title": "Private Chefs & Dining | Tulemar",
+          "url": "https://www.tulemar.com/activities/dining/"
         }
       ],
       "read": 3
@@ -6509,13 +6543,42 @@
       "indexed": 34,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "The Best Costa Rica Coffee Tours",
+          "url": "https://www.vacationscostarica.com/things-to-do/coffee-plantation-tour-costa-rica/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Pros and Cons of Renting a Car in Costa Rica",
+          "url": "https://www.vacationscostarica.com/travel/car-rental/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Is Costa Rica Safe for Travel? Costa Rica Vacations Experts Answer",
+          "url": "https://www.vacationscostarica.com/travel/is-costa-rica-safe/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Indigenous Reserve Cultural Tour - Costa Rica",
+          "url": "https://www.vacationscostarica.com/things-to-do/indigenous-reserve-cultural-tour/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Costa Rica Travel Tips by 100% Local Experts -- Best of 2026",
+          "url": "https://www.vacationscostarica.com/travel/tips/"
+        },
+        {
           "checked": "2026-12-21",
           "title": "White Water rafting in Costa Rica- It’s spectacular. It’s thrilling.",
           "url": "https://www.vacationscostarica.com/things-to-do/white-water-rafting/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Traditional Farm Experience in Costa Rica - Family Tour",
           "url": "https://www.vacationscostarica.com/things-to-do/traditional-farm-experience/"
         },
@@ -6531,13 +6594,11 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Sloth Spotting Costa Rica - A Family-Friendly Hiking Tour",
           "url": "https://www.vacationscostarica.com/things-to-do/see-a-sloth/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "See sea turtles nesting and hatching in Costa Rica",
           "url": "https://www.vacationscostarica.com/things-to-do/sea-turtle-nesting/"
         },
@@ -6548,13 +6609,11 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Exclusive Costa Rica Experiences - Private & Authentic Tours",
           "url": "https://www.vacationscostarica.com/things-to-do/exclusive-experiences/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Chocolate Farm Visit in Costa Rica",
           "url": "https://www.vacationscostarica.com/things-to-do/chocolate/"
         },
@@ -6635,26 +6694,6 @@
         },
         {
           "checked": "2026-11-21",
-          "title": "The Best Costa Rica Coffee Tours",
-          "url": "https://www.vacationscostarica.com/things-to-do/coffee-plantation-tour-costa-rica/"
-        },
-        {
-          "checked": "2026-11-21",
-          "title": "Pros and Cons of Renting a Car in Costa Rica",
-          "url": "https://www.vacationscostarica.com/travel/car-rental/"
-        },
-        {
-          "checked": "2026-11-21",
-          "title": "Is Costa Rica Safe for Travel? Costa Rica Vacations Experts Answer",
-          "url": "https://www.vacationscostarica.com/travel/is-costa-rica-safe/"
-        },
-        {
-          "checked": "2026-11-21",
-          "title": "Indigenous Reserve Cultural Tour - Costa Rica",
-          "url": "https://www.vacationscostarica.com/things-to-do/indigenous-reserve-cultural-tour/"
-        },
-        {
-          "checked": "2026-11-21",
           "title": "How to Tip in Costa Rica - Easy Guide for Costa Rica Tipping",
           "url": "https://www.vacationscostarica.com/travel/tipping-gratuities/"
         },
@@ -6667,11 +6706,6 @@
           "checked": "2026-11-21",
           "title": "Everything you Need to Know about Getting around Costa Rica",
           "url": "https://www.vacationscostarica.com/travel/getting-around-costa-rica/"
-        },
-        {
-          "checked": "2026-11-21",
-          "title": "Costa Rica Travel Tips by 100% Local Experts -- Best of 2026",
-          "url": "https://www.vacationscostarica.com/travel/tips/"
         },
         {
           "checked": "2026-11-21",
@@ -6690,6 +6724,30 @@
       "indexed": 175,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Refugio Nacional de Vida Silvestre Curú - Vamos a Turistear",
+          "url": "https://vamosaturistear.com/actividades/refugio-nacional-de-vida-silvestre-curu/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Explorá el Museo de Jade",
+          "url": "https://vamosaturistear.com/actividades/explora-el-museo-de-jade/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Conocé la historia del Monumento Guayabo - Vamos a Turistear",
+          "url": "https://vamosaturistear.com/actividades/conoce-la-historia-del-monumento-guayabo/"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Aventura en buggy y visita a la catarata El Socorro - Vamos a Turistear",
+          "url": "https://vamosaturistear.com/actividades/aventura-en-buggy-y-visita-a-la-catarata-el-socorro/"
+        },
+        {
           "checked": "2026-12-21",
           "title": "Reserva Natural Montaña Sagrada: senderos, laguna y biodiversidad - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/reserva-natural-montana-sagrada-senderos-laguna-y-biodiversidad/"
@@ -6701,7 +6759,6 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Playa Mar Azul: una joya escondida entre rocas y piscinas naturales en Malpaís - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/playa-mar-azul-una-joya-escondida-entre-rocas-y-piscinas-naturales-en-malpais/"
         },
@@ -6712,19 +6769,16 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Playa Avellanas: Una experiencia entre naturaleza, mar y surf - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/playa-avellanas-una-experiencia-entre-naturaleza-mar-y-surf/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Museo de Ciencias Naturales La Salle: una aventura educativa en San José - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/museo-de-ciencias-naturales-la-salle-una-aventura-educativa-en-san-jose/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Monumento Arqueológico Nacional El Farallón: historia tallada en piedra - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/monumento-arqueologico-nacional-el-farallon-historia-tallada-en-piedra/"
         },
@@ -6740,7 +6794,6 @@
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "5 Fincas para hacer un coffee tour en Costa Rica - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/5-fincas-para-hacer-un-coffee-tour-en-costa-rica/"
         },
@@ -7496,11 +7549,6 @@
         },
         {
           "checked": "2026-11-22",
-          "title": "Refugio Nacional de Vida Silvestre Curú - Vamos a Turistear",
-          "url": "https://vamosaturistear.com/actividades/refugio-nacional-de-vida-silvestre-curu/"
-        },
-        {
-          "checked": "2026-11-22",
           "title": "Poza de la Arcilla: Un spa natural - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/poza-de-la-arcilla-un-spa-natural/"
         },
@@ -7511,23 +7559,8 @@
         },
         {
           "checked": "2026-11-22",
-          "title": "Explorá el Museo de Jade",
-          "url": "https://vamosaturistear.com/actividades/explora-el-museo-de-jade/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Conocé la historia del Monumento Guayabo - Vamos a Turistear",
-          "url": "https://vamosaturistear.com/actividades/conoce-la-historia-del-monumento-guayabo/"
-        },
-        {
-          "checked": "2026-11-22",
           "title": "Catarata La Golondrina: La Joya escondida de Guácimo de Limón - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/catarata-la-golondrina-la-joya-escondida-de-guacimo-de-limon/"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Aventura en buggy y visita a la catarata El Socorro - Vamos a Turistear",
-          "url": "https://vamosaturistear.com/actividades/aventura-en-buggy-y-visita-a-la-catarata-el-socorro/"
         },
         {
           "checked": "2026-11-21",
@@ -7930,7 +7963,7 @@
       "read": 13
     },
     "publisher-site-archive-senderos-toro": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -7963,43 +7996,38 @@
           "url": "https://senderosdeltoro.com/pozo-azul-waterfall-and-rio-seco-waterfall/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "publisher-site-archive-specialplaces": {
-      "indexed": 24,
+      "indexed": 0,
       "pages": [
         {
           "checked": "2026-12-21",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "Santa Cruz Festival Costa Rica: Guanacaste's Biggest Fiesta Guide",
           "url": "https://www.specialplacesofcostarica.com/blog/santa-cruz-festival-costa-rica/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-06-26",
-          "readThisRun": true,
           "title": "Costa Rica Soda Guide: Traditional Restaurants & Local Dishes",
           "url": "https://www.specialplacesofcostarica.com/blog/costa-rica-sodas/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-03-30",
-          "readThisRun": true,
           "title": "Vacation Rental Data Security Measures for Guest Safety & Privacy",
           "url": "https://www.specialplacesofcostarica.com/blog/vacation-rental-data-security-measures/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-03-17",
-          "readThisRun": true,
           "title": "Real-Time Updates for Vacation Rental Owners | Stay Informed",
           "url": "https://www.specialplacesofcostarica.com/blog/real-time-updates-vacation-rental-owners/"
         },
         {
           "checked": "2026-12-21",
           "published": "2026-03-16",
-          "readThisRun": true,
           "title": "Responding to AI in Travel | Special Places of Costa Rica",
           "url": "https://www.specialplacesofcostarica.com/blog/ai-vacation-rental-industry/"
         },
@@ -8130,7 +8158,7 @@
           "url": "https://www.specialplacesofcostarica.com/blog/intro-ai-vacation-rental-industry/"
         }
       ],
-      "read": 24
+      "read": 0
     },
     "publisher-site-costa-tours": {
       "indexed": 14,
@@ -8286,7 +8314,7 @@
       "read": 7
     },
     "puromtb-lumen-905-spec": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8304,7 +8332,7 @@
           "url": "https://puromtb.com/products/e-bike-scott-lumen-905-bateria-tq-hpr50-33-km-h"
         }
       ],
-      "read": 3
+      "read": null
     },
     "quepos-damas-paddle9-program": {
       "indexed": 2,
@@ -8359,6 +8387,36 @@
       "indexed": 15,
       "pages": [
         {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "White Water Tubing | Rio Perdido",
+          "url": "https://www.rioperdido.com/our-attractions/white-water-tubing"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Rio Perdido Thermal Canyon & Springs | Rio Perdido",
+          "url": "https://www.rioperdido.com/our-attractions/discover-rio-perdido"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Mix & Learn | Rio Perdido",
+          "url": "https://www.rioperdido.com/our-attractions/mix-learn"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Mindfulness Meditation | Rio Perdido",
+          "url": "https://www.rioperdido.com/our-attractions/mindfulness-meditation"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Canyon Adventure | Rio Perdido",
+          "url": "https://www.rioperdido.com/our-attractions/canyon-adventure"
+        },
+        {
           "checked": "2026-12-21",
           "title": "Rio Perdido Hidden Wellness Sanctuary | Eco-Luxury Hotel in Costa Rica",
           "url": "https://www.rioperdido.com/blog/rio-perdido-a-hidden-wellness-sanctuary-in-the-heart-of-costa-rica"
@@ -8395,28 +8453,8 @@
         },
         {
           "checked": "2026-11-22",
-          "title": "White Water Tubing | Rio Perdido",
-          "url": "https://www.rioperdido.com/our-attractions/white-water-tubing"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Rio Perdido Thermal Canyon & Springs | Rio Perdido",
-          "url": "https://www.rioperdido.com/our-attractions/discover-rio-perdido"
-        },
-        {
-          "checked": "2026-11-22",
           "title": "Mountain Biking & Trail Running | Rio Perdido",
           "url": "https://www.rioperdido.com/our-attractions/mountain-biking-trail-running"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Mix & Learn | Rio Perdido",
-          "url": "https://www.rioperdido.com/our-attractions/mix-learn"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Mindfulness Meditation | Rio Perdido",
-          "url": "https://www.rioperdido.com/our-attractions/mindfulness-meditation"
         },
         {
           "checked": "2026-11-22",
@@ -8427,11 +8465,6 @@
           "checked": "2026-11-22",
           "title": "Cliffside Yoga | Rio Perdido",
           "url": "https://www.rioperdido.com/our-attractions/yoga"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Canyon Adventure | Rio Perdido",
-          "url": "https://www.rioperdido.com/our-attractions/canyon-adventure"
         }
       ],
       "read": 15
@@ -8506,7 +8539,7 @@
       "read": 3
     },
     "rural-osa-jimenez-current-transport": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8524,7 +8557,7 @@
           "url": "https://www.osatourism.com/osa-peninsula-specialized-tours/"
         }
       ],
-      "read": 3
+      "read": null
     },
     "rural-rivas-perezzeledon-district": {
       "indexed": 4,
@@ -8649,8 +8682,38 @@
       "read": 3
     },
     "silencio-cloud-forest-journal": {
-      "indexed": 18,
+      "indexed": 19,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
+          "url": "https://www.elsilenciolodge.com/es/blog/entre-las-nubes-la-magia-del-lujo-en-el-bosque-nuboso-de-costa-rica"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
+          "url": "https://www.elsilenciolodge.com/es/blog/family-hideaways-villas-para-familias-que-buscan-naturaleza-y-privacidad-en-costa-rica-vacaciones-familiares-rodeadas-de-naturaleza"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
+          "url": "https://www.elsilenciolodge.com/es/blog/luna-de-miel-entre-las-nubes-el-refugio-de-lujo-mas-romantico-de-costa-rica-una-historia-de-amor-en-el-bosque-nuboso"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
+          "url": "https://www.elsilenciolodge.com/es/blog/tendencias-de-viajes-de-lujo-2026-bienestar-proposito-y-escapadas-regenerativas"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
+          "url": "https://www.elsilenciolodge.com/es/blog/reconexion-y-renovacion-lunas-de-miel-de-bienestar-en-el-bosque-nuboso-de-costa-rica"
+        },
         {
           "checked": "2026-12-21",
           "title": "Viaje en pareja a Costa Rica | Escapada romántica al bosque nuboso",
@@ -8709,16 +8772,6 @@
         {
           "checked": "2026-11-22",
           "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
-          "url": "https://www.elsilenciolodge.com/es/blog/entre-las-nubes-la-magia-del-lujo-en-el-bosque-nuboso-de-costa-rica"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
-          "url": "https://www.elsilenciolodge.com/es/blog/family-hideaways-villas-para-familias-que-buscan-naturaleza-y-privacidad-en-costa-rica-vacaciones-familiares-rodeadas-de-naturaleza"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
           "url": "https://www.elsilenciolodge.com/es/blog/forbes-en-linea"
         },
         {
@@ -8729,20 +8782,10 @@
         {
           "checked": "2026-11-22",
           "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
-          "url": "https://www.elsilenciolodge.com/es/blog/luna-de-miel-entre-las-nubes-el-refugio-de-lujo-mas-romantico-de-costa-rica-una-historia-de-amor-en-el-bosque-nuboso"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
           "url": "https://www.elsilenciolodge.com/es/blog/sostenibilidad-en-costa-rica"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "El Silencio Lodge & Spa, galardonado con dos llaves MICHELIN |. Hotel ecológico de lujo en Costa Rica",
-          "url": "https://www.elsilenciolodge.com/es/blog/tendencias-de-viajes-de-lujo-2026-bienestar-proposito-y-escapadas-regenerativas"
         }
       ],
-      "read": 18
+      "read": 19
     },
     "sloth-aviarios-owner-tours": {
       "indexed": 3,
@@ -8766,7 +8809,7 @@
       "read": 3
     },
     "south-coto-visitor-index": {
-      "indexed": 1,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8774,10 +8817,10 @@
           "url": "https://www.visitacotobrus.com/turismo/atractivos/parque-la-amistad-pittier"
         }
       ],
-      "read": 1
+      "read": null
     },
     "south-water-dona-tere-catamaran-owner": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8790,7 +8833,7 @@
           "url": "https://www.osatourism.com/golfo-dulce-cruises-dona-tere/"
         }
       ],
-      "read": 2
+      "read": null
     },
     "south-water-nicuesa-ocean-owner": {
       "indexed": 3,
@@ -8851,7 +8894,7 @@
       "read": 3
     },
     "south-water-sea-kayaking-8-day-owner": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8870,10 +8913,10 @@
           "url": "https://seakayakingcostarica.com/8-day-lodge-to-lodge-golfo-dulce-sea-kayaking-trip-november-may/"
         }
       ],
-      "read": 3
+      "read": null
     },
     "supherr-operator-water-herradura": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -8894,11 +8937,23 @@
           "url": "https://www.supherr.com/contacto/"
         }
       ],
-      "read": 3
+      "read": null
     },
     "tabacon-fortuna-journal": {
-      "indexed": 12,
+      "indexed": 13,
       "pages": [
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Why Choose a Rainforest Resort With Hot Springs in Costa Rica",
+          "url": "https://www.tabacon.com/blog/why-choose-a-rainforest-resort-with-hot-springs"
+        },
+        {
+          "checked": "2026-12-22",
+          "readThisRun": true,
+          "title": "Plan a Costa Rica Trip With Hot Springs, Hikes and Spa Days in 5 Steps",
+          "url": "https://www.tabacon.com/blog/plan-a-costa-rica-trip-with-hot-springs-hikes-and-spa-days-in-5-steps"
+        },
         {
           "checked": "2026-12-21",
           "title": "Natural Hot Springs Resort Costa Rica Guide",
@@ -8953,17 +9008,12 @@
           "checked": "2026-11-23",
           "title": "Arenal Luxury Hot Springs Resort Guide",
           "url": "https://www.tabacon.com/blog/arenal-luxury-hot-springs-resort-guide"
-        },
-        {
-          "checked": "2026-11-22",
-          "title": "Why Choose a Rainforest Resort With Hot Springs in Costa Rica",
-          "url": "https://www.tabacon.com/blog/why-choose-a-rainforest-resort-with-hot-springs"
         }
       ],
-      "read": 12
+      "read": 13
     },
     "toro-ecotours-adventures": {
-      "indexed": 19,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-23",
@@ -9080,7 +9130,7 @@
           "url": "https://crecotours.com/adventure-tours-costa-rica/atv-tour-costa-rica/"
         }
       ],
-      "read": 19
+      "read": null
     },
     "trophy-fly-maverick": {
       "indexed": 3,
@@ -9106,35 +9156,30 @@
       "read": 3
     },
     "undersea-trip-reports": {
-      "indexed": 14,
+      "indexed": 4,
       "pages": [
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Undersea Hunter Sept 24 - Oct 4, 2026 | Cocos Island Trip Report | Sea Hunter",
           "url": "https://underseahunter.com/trip-report/sept-24-oct-4-2026-cocos-island-trip-report-sea-hunter/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Undersea Hunter Oct 6-17, 2026 | Cocos Island Trip Report | Sea Hunter",
           "url": "https://underseahunter.com/trip-report/oct-6-17-2026-cocos-island-trip-report-sea-hunter/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Undersea Hunter Oct 20-30, 2026 | Cocos Island Trip Report | Sea Hunter",
           "url": "https://underseahunter.com/trip-report/oct-20-30-2026-cocos-island-trip-report-sea-hunter/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Undersea Hunter Nov 2-12, 2026 | Cocos Island Trip Report | Sea Hunter",
           "url": "https://underseahunter.com/trip-report/nov-2-12-2026-cocos-island-trip-report-sea-hunter/"
         },
         {
           "checked": "2026-12-21",
-          "readThisRun": true,
           "title": "Undersea Hunter BREAKING NEWS | Extremely Rare Fin Whale Sighting at Cocos Island, Costa Rica!",
           "url": "https://underseahunter.com/trip-report/breaking-news-extremely-rare-fin-whale-sighting-at-cocos-island-costa-rica/"
         },
@@ -9194,7 +9239,7 @@
           "url": "https://underseahunter.com/schedule-and-rates/"
         }
       ],
-      "read": 14
+      "read": 3
     },
     "upala-blue-river-day": {
       "indexed": 2,
@@ -9476,7 +9521,7 @@
       "read": 35
     },
     "zancudo-pavones-tours-kayak": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-11-24",
@@ -9484,7 +9529,7 @@
           "url": "https://pavonestours.com/tour-de-kayak/"
         }
       ],
-      "read": 1
+      "read": null
     },
     "zancudo-sol-mar-owner": {
       "indexed": 1,
@@ -9498,9 +9543,51 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-21",
+  "dayUtc": "2026-12-22",
   "history": true,
   "nativeCandidates": [
+    {
+      "article": "https://www.tulemar.com/map/",
+      "checked": "2026-12-22",
+      "platform": "Instagram",
+      "title": "Map | Tulemar",
+      "url": "https://www.instagram.com/p/C-JqS2rRzKP/"
+    },
+    {
+      "article": "https://www.tulemar.com/map/",
+      "checked": "2026-12-22",
+      "platform": "Instagram",
+      "title": "Map | Tulemar",
+      "url": "https://www.instagram.com/p/C2D5TyDP53P/"
+    },
+    {
+      "article": "https://www.tulemar.com/map/",
+      "checked": "2026-12-22",
+      "platform": "Instagram",
+      "title": "Map | Tulemar",
+      "url": "https://www.instagram.com/p/C2k7IxeyKs4/"
+    },
+    {
+      "article": "https://www.tulemar.com/map/",
+      "checked": "2026-12-22",
+      "platform": "Instagram",
+      "title": "Map | Tulemar",
+      "url": "https://www.instagram.com/p/C3qu6EDP32U/"
+    },
+    {
+      "article": "https://www.tulemar.com/map/",
+      "checked": "2026-12-22",
+      "platform": "Instagram",
+      "title": "Map | Tulemar",
+      "url": "https://www.instagram.com/p/C5eaRgySEss/"
+    },
+    {
+      "article": "https://www.tulemar.com/map/",
+      "checked": "2026-12-22",
+      "platform": "Instagram",
+      "title": "Map | Tulemar",
+      "url": "https://www.instagram.com/p/C69sgj0ySqK/"
+    },
     {
       "article": "https://adondeircr.com/san-jose/carne-vida-el-rincon-gourmet-que-conquista-paladares/?c1",
       "checked": "2026-12-21",
@@ -9642,13 +9729,6 @@
       "url": "https://www.facebook.com/paisajesydronesJso17/posts/4900070343367020"
     },
     {
-      "article": "https://www.tulemar.com/activities/dining/",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "Private Chefs & Dining | Tulemar",
-      "url": "https://www.instagram.com/p/C-JqS2rRzKP/"
-    },
-    {
       "article": "https://www.thegildediguana.com/mountain/",
       "checked": "2026-11-23",
       "platform": "Instagram",
@@ -9656,46 +9736,11 @@
       "url": "https://www.instagram.com/p/C0FBXslufD4/"
     },
     {
-      "article": "https://www.tulemar.com/activities/dining/",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "Private Chefs & Dining | Tulemar",
-      "url": "https://www.instagram.com/p/C2D5TyDP53P/"
-    },
-    {
-      "article": "https://www.tulemar.com/activities/dining/",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "Private Chefs & Dining | Tulemar",
-      "url": "https://www.instagram.com/p/C2k7IxeyKs4/"
-    },
-    {
-      "article": "https://www.tulemar.com/activities/dining/",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "Private Chefs & Dining | Tulemar",
-      "url": "https://www.instagram.com/p/C3qu6EDP32U/"
-    },
-    {
       "article": "https://www.thegildediguana.com/mountain/",
       "checked": "2026-11-23",
       "platform": "Instagram",
       "title": "Mountain Biking - Gilded Iguana",
       "url": "https://www.instagram.com/p/C4TrKpXR-fN/"
-    },
-    {
-      "article": "https://www.tulemar.com/activities/dining/",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "Private Chefs & Dining | Tulemar",
-      "url": "https://www.instagram.com/p/C5eaRgySEss/"
-    },
-    {
-      "article": "https://www.tulemar.com/activities/dining/",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "Private Chefs & Dining | Tulemar",
-      "url": "https://www.instagram.com/p/C69sgj0ySqK/"
     },
     {
       "article": "https://www.thegildediguana.com/mountain/",
@@ -10181,8 +10226,8 @@
       "url": "https://www.facebook.com/ADondeIrCostaRica/videos/5878893612158729"
     }
   ],
-  "pagesChecked": 46,
-  "pagesRead": 41,
-  "pagesReadToDate": 1557,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/50910696534"
+  "pagesChecked": 95,
+  "pagesRead": 70,
+  "pagesReadToDate": 1560,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/51161704403"
 }
