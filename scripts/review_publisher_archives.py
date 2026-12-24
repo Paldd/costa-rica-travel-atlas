@@ -394,6 +394,22 @@ def restore_public_receipts(state, archives, catalog, snapshot):
                 previous[key] = receipt
 
 
+def reviewed_history(state, archives, catalog, snapshot):
+    # The cache is keyed by the requested URL. A new redirect can replace its
+    # last result, although the old destination is still part of the public record.
+    # Keep this index separate so historical URLs never suppress future requests.
+    destinations = {key: {} for key in archives}
+    for key, pages in destinations.items():
+        for entry in state.get(key, {}).values():
+            receipt = last_successful_read(entry)
+            if receipt:
+                final = canonical(receipt["finalUrl"])
+                if final not in pages or pages[final]["checked"] < receipt["checked"]:
+                    pages[final] = receipt
+    restore_public_receipts(destinations, archives, catalog, snapshot)
+    return {key: list(pages.values()) for key, pages in destinations.items()}
+
+
 def public_native_candidates(candidates, article_keys):
     rows = []
     for candidate in candidates:
@@ -473,7 +489,8 @@ def main():
         }
         for archive_id, pages in read_json(args.state, {}).items()
     }
-    restore_public_receipts(state, archives, catalog, read_json(DATA / "publisher-review-coverage.json", {}))
+    snapshot = read_json(DATA / "publisher-review-coverage.json", {})
+    restore_public_receipts(state, archives, catalog, snapshot)
     current = []
     analyze = analyzer()
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
@@ -507,10 +524,7 @@ def main():
 
     pages = [row for source in current for row in source.get("checked", [])]
     pages_read = {canonical(row["finalUrl"]) for row in pages if row["status"] == "read"}
-    history = {
-        key: [receipt for row in state.get(key, {}).values() if (receipt := last_successful_read(row))]
-        for key in archives
-    }
+    history = reviewed_history(state, archives, catalog, snapshot)
     all_pages_read = {canonical(row["finalUrl"]) for pages in history.values() for row in pages}
     native_candidates = social_candidates(state, archives, catalog)
     videos = video_candidates(state, archives, catalog)
