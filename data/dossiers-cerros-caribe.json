@@ -860,6 +860,14 @@
     ],
     "sections": [
       {
+        "title": "Уточните, где забирает лодка",
+        "text": "Для пятичасовой экскурсии укажите посадку у Пунта-Мона. Семичасовой вариант предполагает ещё один пеший участок до Гандоки и обратный рейс оттуда. Согласуйте запасной выход по суше до старта.",
+        "sources": [
+          "punta-mona-tour-boat",
+          "c24-gat"
+        ]
+      },
+      {
         "title": "Лесной участок и возврат",
         "text": "Gandoca Tours указывает пять часов и лодку на обратный путь. Попросите запасной план для плохого моря и итоговое время окончания у Мансанильо.",
         "sources": [
@@ -874,6 +882,15 @@
           "gandoca-plan-sinac-2026",
           "punta-mona-local-hotel-guide"
         ]
+      },
+      {
+        "title": "Другой поход от ATEC",
+        "text": "У ATEC на путь по лесным и береговым тропам к Пунта-Мона отведено 6–8 часов. Указаны $125 и средняя сложность. Вариант возврата уточните до оплаты, заранее подтвердите возможность купания с учётом волн.",
+        "sources": [
+          "c24-amn",
+          "gandoca",
+          "c24-mio"
+        ]
       }
     ],
     "contacts": [
@@ -883,9 +900,21 @@
         "note": "Согласуйте вход, время, точку отправления лодки и сухопутный вариант при волнении.",
         "phone": "+506 8762 8848",
         "url": "https://www.gandocatours.com/tour/caminata-de-manzanillo-a-punta-mona-regreso-en-bote/"
+      },
+      {
+        "name": "ATEC · Пуэрто-Вьехо",
+        "source": "atec-puerto-viejo-contact",
+        "note": "Подтвердите проводника, площадку встречи и оплату для группы.",
+        "url": "https://ateccr.org/contact-us/",
+        "phone": "+506 2750 0398",
+        "email": "ongatec@gmail.com",
+        "whatsapp": "https://wa.me/50687064758"
       }
     ],
     "nearby": [
+      "manzanillo-gandoca-hike-return-boat",
+      "manzanillo-gandoca-forest-sea-lagoon",
+      "manzanillo-dolphins-punta-mona-boat",
       "gandoca",
       "punta-uva-local-kayak",
       "gandoca-lagoon-local-paddle",

@@ -1,0 +1,684 @@
+[
+  {
+    "id": "lindora-kaniki-cocles-5",
+    "kind": "trip",
+    "title": "С палаткой у Гандоки и две ночи в Коклесе",
+    "native": "Lindora · Kaniki · Laguna Gandoca · Cariblue · Manzanillo",
+    "region": "caribbean",
+    "level": "moderate",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "hiking",
+      "rooftent",
+      "lake",
+      "kayak",
+      "wildlife",
+      "beach"
+    ],
+    "access": [
+      "high",
+      "4x4",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "kaniki-gandoca-vehicle-camp",
+      "kaniki-gandoca-local-map",
+      "gandoca",
+      "drive-osrm-fossgis",
+      "gandoca-tours-kayak-lagoon",
+      "gandoca-tours-mangrove-boat",
+      "publisher-cariblue-com",
+      "c24-gaky",
+      "c24-ara",
+      "c24-mio",
+      "c24-bp"
+    ],
+    "summary": "Пять дней из Линдоры. Две ночи с машиной у семейной соды Kaniki, прогулка по манграм и ещё две ночи с удобствами на стороне Коклеса.",
+    "plan": "Сначала по трассам 32 и 36 до поворота к Гандоке. Ко второй базе по дороге вокруг заказника. На четвёртый день выберите морскую прогулку или встречу с ара.",
+    "conditions": "Крышная палатка указана в справочнике. Запросите въезд, возможность оставить машину раскрытой, туалет ночью и запасное жильё. Свой очаг не подтверждён. Не разжигайте огонь без разрешения.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Линдора → площадка Kaniki",
+        "note": "Выехать утром. С трассы 36 свернуть к деревне только после проверки гравия и погоды. До темноты сверить место, разложить лестницу и заказать ужин.",
+        "stops": [
+          "kaniki-gandoca-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "gandoca-route36-turn",
+          "kaniki-soda-local-map"
+        ],
+        "sources": [
+          "kaniki-gandoca-vehicle-camp",
+          "kaniki-gandoca-local-map",
+          "gandoca",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-kaniki-cocles-5-1",
+          "c24-lindora-kaniki-cocles-5-2"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Гандока без сборов лагеря",
+        "note": "Договоритесь о встрече у пляжа и отдельном подвозе. Выберите трёхчасовой каяк на 07:00 либо лодку с гидом на 08:00. Вторую половину дня проведите в лагере.",
+        "stops": [
+          "gandoca-lagoon-local-paddle",
+          "kaniki-gandoca-roof"
+        ],
+        "points": [
+          "kaniki-soda-local-map",
+          "gandoca-tours-beach-office",
+          "gandoca-lagoon-local-area"
+        ],
+        "sources": [
+          "gandoca-tours-kayak-lagoon",
+          "gandoca-tours-mangrove-boat",
+          "kaniki-gandoca-vehicle-camp",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Из деревни к Коклесу",
+        "note": "Соберите лагерь, вернитесь к трассе 36 и объедьте заказник. Заселитесь в Cariblue, оставьте вещи на просушку. Вечер без переездов.",
+        "stops": [
+          "kaniki-gandoca-roof",
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "kaniki-soda-local-map",
+          "gandoca-route36-turn",
+          "cocles-cariblue-road",
+          "cocles-cariblue-reception"
+        ],
+        "sources": [
+          "publisher-cariblue-com",
+          "kaniki-gandoca-local-map",
+          "gandoca",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-kaniki-cocles-5-3",
+          "c24-lindora-kaniki-cocles-5-4"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Утро в Мансанильо",
+        "note": "Согласуйте встречу у Maxi’s на 08:30. При отмене каяка сделайте короткую прогулку от посёлка. Для визита к ара на 15:00 отдельно закажите подъём к станции и вход.",
+        "stops": [
+          "manzanillo-reef-kayak",
+          "gandoca",
+          "manzanillo-ara-green-macaw",
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "cocles-cariblue-road",
+          "manzanillo-maxis",
+          "talamanca-manzanillo-town-beach",
+          "ara-green-macaw-station"
+        ],
+        "sources": [
+          "c24-gaky",
+          "gandoca",
+          "c24-ara",
+          "c24-mio",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-kaniki-cocles-5-5",
+          "c24-lindora-kaniki-cocles-5-6"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Коклес → Линдора",
+        "note": "Проверьте дорогу до выезда с побережья, запланируйте несколько остановок. При ограничениях на трассе 32 дождитесь согласованного объезда.",
+        "stops": [
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "cocles-cariblue-road",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "publisher-cariblue-com",
+          "c24-bp",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-kaniki-cocles-5-7"
+        ],
+        "day": 5
+      }
+    ],
+    "regions": [
+      "caribbean",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-bananito-manzanillo-6",
+    "kind": "trip",
+    "title": "Лес Бананито и побережье Мансанильо",
+    "native": "Lindora · Salón Delia · Selva Bananito · Almonds & Corals",
+    "region": "caribbean",
+    "level": "moderate",
+    "days": 6,
+    "activities": [
+      "car",
+      "hiking",
+      "mtb",
+      "forest",
+      "wildlife",
+      "beach"
+    ],
+    "access": [
+      "car",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "c24-sbloc",
+      "c24-sbc",
+      "c24-sbcon",
+      "drive-osrm-fossgis",
+      "c24-sbh",
+      "c24-plant",
+      "c24-sbcab",
+      "c24-sbtour",
+      "c24-farmhor",
+      "caribe-almonds-contact",
+      "caribe-almonds-rooms",
+      "gandoca",
+      "c24-gadol",
+      "c24-mio"
+    ],
+    "summary": "Шесть дней, три ночи в лесном лодже и две в отеле у моря. На ферме можно попробовать MTB и пройти лесной маршрут. На побережье останется полный день.",
+    "plan": "Оставьте автомобиль у согласованной парковки. На трансфере лоджа доберитесь до фермы и вернитесь к машине на четвёртый день. Затем вдоль побережья к Мансанильо.",
+    "conditions": "Удалённый лодж со слабой связью. Владельцы предупреждают о расстоянии до клиник. Для отдыха с младенцем и быстрого доступа к помощи эту схему не выбирайте.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Линдора → Бананито",
+        "note": "Проверьте трассу 32. Позвоните в лодж по дороге при наличии связи. Встретьте водителя у Salón Delia в согласованное время. Без согласования к бродам на машине не подъезжайте.",
+        "stops": [
+          "bananito-selva-lodge-transfer"
+        ],
+        "points": [
+          "lindora-public-start",
+          "bananito-delia-meeting"
+        ],
+        "sources": [
+          "c24-sbloc",
+          "c24-sbc",
+          "c24-sbcon",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-bananito-manzanillo-6-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Пешком в первичный лес",
+        "note": "Прогулка с проводником по тропе Muchilla около 3 км. После обеда отдохните на террасе. Если договорились заранее, посадите дерево.",
+        "stops": [
+          "bananito-selva-lodge-transfer",
+          "bananito-muchilla-forest-3"
+        ],
+        "points": [
+          "bananito-delia-meeting"
+        ],
+        "sources": [
+          "c24-sbh",
+          "c24-plant",
+          "c24-sbcab",
+          "drive-osrm-fossgis"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Ферма на велосипеде",
+        "note": "Спросите про сухой участок и исправные велосипеды на месте. При размокшем грунте замените выезд занятием под крышей. Конная прогулка по отдельной записи.",
+        "stops": [
+          "bananito-farm-mtb",
+          "bananito-horse-farm-ride",
+          "bananito-selva-lodge-transfer"
+        ],
+        "points": [
+          "bananito-delia-meeting"
+        ],
+        "sources": [
+          "c24-sbtour",
+          "c24-farmhor",
+          "c24-sbcon",
+          "drive-osrm-fossgis"
+        ],
+        "day": 3
+      },
+      {
+        "title": "К машине и в Almonds & Corals",
+        "note": "Вернитесь на трансфере на парковку. Доезжайте до отеля днём, проверьте подходы к комнате и утром закажите машину до деревни, если хотите оставить свою на стоянке.",
+        "stops": [
+          "bananito-selva-lodge-transfer",
+          "manzanillo-almonds-forest-stay"
+        ],
+        "points": [
+          "bananito-delia-meeting",
+          "caribe-almonds-hotel"
+        ],
+        "sources": [
+          "c24-sbloc",
+          "caribe-almonds-contact",
+          "caribe-almonds-rooms",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-bananito-manzanillo-6-2"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Деревня и заповедник",
+        "note": "Выехать после завтрака. У входа проверить открытые тропы. При волне выбрать прогулку по разрешённым дорожкам. В ясный день возможна замена на лодку с гидом.",
+        "stops": [
+          "manzanillo-almonds-forest-stay",
+          "gandoca",
+          "manzanillo-dolphins-punta-mona-boat"
+        ],
+        "points": [
+          "caribe-almonds-hotel",
+          "manzanillo-maxis",
+          "manzanillo-refugio-entry"
+        ],
+        "sources": [
+          "gandoca",
+          "c24-gadol",
+          "c24-mio",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-bananito-manzanillo-6-3",
+          "c24-lindora-bananito-manzanillo-6-4"
+        ],
+        "day": 5
+      },
+      {
+        "title": "Утренний выезд в Линдору",
+        "note": "Вернитесь по побережью в сторону Лимона и дальше через горы. Оставьте запас на пробки и отдых до темноты.",
+        "stops": [
+          "manzanillo-almonds-forest-stay"
+        ],
+        "points": [
+          "caribe-almonds-hotel",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "caribe-almonds-contact",
+          "caribe-almonds-rooms",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "c24-lindora-bananito-manzanillo-6-5"
+        ],
+        "day": 6
+      }
+    ],
+    "regions": [
+      "caribbean",
+      "central"
+    ]
+  },
+  {
+    "id": "san-jose-cocles-ara-mepe-4",
+    "kind": "trip",
+    "title": "Без машины из Сан-Хосе к ара и на ферму",
+    "native": "MEPE · San José · Puerto Viejo · Cocles · Ara · Watsi",
+    "region": "caribbean",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "wildlife",
+      "forest",
+      "history",
+      "beach"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "c24-bp",
+      "publisher-cariblue-com",
+      "c24-ara",
+      "c24-arab",
+      "c24-adag",
+      "atec-puerto-viejo-contact",
+      "gandoca"
+    ],
+    "summary": "Четыре дня, одна гостиница в Коклесе и два разных выезда. Между городами автобус, к ферме и наверх к ара заранее заказанный транспорт.",
+    "plan": "Сначала забронируйте три ночи в Cariblue и согласуйте местную машину. Поставьте визит к ара на второй день и оставьте отдельное утро для визита в семью брибри.",
+    "conditions": "Для семьи из шести попросите подходящие места и детские кресла у водителя. Уточните состав номеров и возрастные правила на ферме. Транспорт до ворот может оплачиваться отдельно.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "До Коклеса через Пуэрто-Вьехо",
+        "note": "Поездка на MEPE занимает около 4,5 часа по расписанию. Выберите ранний рейс. Встречу с водителем согласуйте у терминала Пуэрто-Вьехо. После заселения отдых.",
+        "stops": [
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "puerto-viejo-center",
+          "cocles-cariblue-road",
+          "cocles-cariblue-reception"
+        ],
+        "sources": [
+          "c24-bp",
+          "publisher-cariblue-com"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Станция больших зелёных ара",
+        "note": "Утро оставьте свободным. К 15:00 закажите подъём до станции. Договоритесь о подаче машины после 16:00. Для детей младше 12 лет вход бесплатный.",
+        "stops": [
+          "cocles-cariblue-family",
+          "manzanillo-ara-green-macaw"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "ara-green-macaw-station"
+        ],
+        "sources": [
+          "c24-ara",
+          "c24-arab",
+          "publisher-cariblue-com"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Обед на ферме Adela",
+        "note": "Закажите через ATEC поездку на пять часов. Обратную машину согласуйте до старта. Если не хочется переезда, замените поездку короткой прогулкой у Мансанильо только в часы доступа.",
+        "stops": [
+          "watsi-finca-adela",
+          "gandoca",
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "watsi-hamlet-area",
+          "manzanillo-refugio-entry"
+        ],
+        "sources": [
+          "c24-adag",
+          "atec-puerto-viejo-contact",
+          "gandoca"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Домой на MEPE",
+        "note": "Проверьте время посадки в Пуэрто-Вьехо, приезжайте с запасом. Возвращение планируйте без стыковки с рейсом самолёта.",
+        "stops": [
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "cocles-cariblue-reception",
+          "puerto-viejo-center"
+        ],
+        "sources": [
+          "c24-bp",
+          "publisher-cariblue-com"
+        ],
+        "day": 4
+      }
+    ],
+    "regions": [
+      "caribbean",
+      "central"
+    ]
+  },
+  {
+    "id": "puerto-viejo-mtb-kekoldi-3",
+    "kind": "trip",
+    "title": "MTB в Таламанке и рассвет в Кекёльди",
+    "native": "Puerto Viejo · Ciclo Cocles · Talamanca MTB · KèköLdi",
+    "region": "caribbean",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "cycling",
+      "mtb",
+      "forest",
+      "wildlife",
+      "hiking",
+      "trailrun"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "c24-pr",
+      "c24-prcon",
+      "c24-crrun",
+      "publisher-cariblue-com",
+      "talamanca-mtb-pvclub",
+      "talamanca-mtb-contact",
+      "c24-akeb",
+      "c24-kemap"
+    ],
+    "summary": "Три дня от Пуэрто-Вьехо. В первый день подберите велосипед и проверьте посадку, во второй покатайтесь с проводником общины. На третий смените седло на бинокль.",
+    "plan": "Две ночи в Коклесе. До оплаты аренды получите у клуба точку встречи, схему доставки велосипеда и условия для своего MTB.",
+    "conditions": "Община определяет допустимый путь. На карту вынесены ориентиры, трек по частным землям не опубликован. Согласуйте минимальный опыт и отдельный допуск e‑MTB.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Мастерская и короткая разминка",
+        "note": "Примерьте велосипед в Коклесе. Если прокат уже входит в завтрашний тур, вместо аренды пройдите короткую прибрежную тропу в Пуэрто-Вьехо засветло.",
+        "stops": [
+          "cocles-pura-ride-bikes",
+          "puerto-viejo-coastal-path-run",
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "puerto-viejo-center",
+          "cocles-pura-ride-workshop",
+          "cocles-cariblue-reception"
+        ],
+        "sources": [
+          "c24-pr",
+          "c24-prcon",
+          "c24-crrun",
+          "publisher-cariblue-com"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Велосипедная поездка в общину",
+        "note": "Уточните у гида состояние грунта и место приёма велосипедов. В программе обед у семьи. Договоритесь о времени обратной доставки до старта.",
+        "stops": [
+          "talamanca-community-guide-mtb",
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "puerto-viejo-center",
+          "cocles-cariblue-reception"
+        ],
+        "sources": [
+          "talamanca-mtb-pvclub",
+          "talamanca-mtb-contact",
+          "publisher-cariblue-com"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Птицы в какаовых садах",
+        "note": "Предзаказанный трансфер к гиду до 06:00, затем 2–3 часа с биноклем. Вернитесь за вещами к согласованному времени выселения.",
+        "stops": [
+          "kekoldi-cacao-birds",
+          "cocles-cariblue-family"
+        ],
+        "points": [
+          "kekoldi-town-area",
+          "cocles-cariblue-reception"
+        ],
+        "sources": [
+          "c24-akeb",
+          "c24-kemap",
+          "publisher-cariblue-com"
+        ],
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "manzanillo-gandoca-crossing-3",
+    "kind": "trip",
+    "title": "Из Мансанильо через Пунта-Мона в Гандоку",
+    "native": "Manzanillo · Punta Mona · Gandoca · Caribe Sur",
+    "region": "caribbean",
+    "level": "hard",
+    "days": 3,
+    "activities": [
+      "boat",
+      "hiking",
+      "forest",
+      "wildlife",
+      "kayak"
+    ],
+    "access": [
+      "boat",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "caribe-almonds-rooms",
+      "gandoca",
+      "c24-gat",
+      "c24-mio",
+      "caribe-almonds-contact",
+      "c24-gaky",
+      "c24-gacon"
+    ],
+    "summary": "Три дня на побережье с семичасовым переходом во второй день. Багаж остаётся в отеле, обратно идёт лодка. На последний день оставлен короткий каяк.",
+    "plan": "Две ночи в Almonds & Corals. На месте с гидом сверьте проход и способ вернуться по суше, если лодка не сможет забрать группу.",
+    "conditions": "Только для подготовленных взрослых. При запрете входа или отсутствии согласованного возврата отмените переход. Погодные условия проверяйте на оба дня.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Разведка у входа",
+        "note": "Оставьте вещи в отеле и пройдите разрешённую короткую часть у входа в заказник. Уточните время сбора и актуальную точку посадки на завтра.",
+        "stops": [
+          "manzanillo-almonds-forest-stay",
+          "gandoca"
+        ],
+        "points": [
+          "caribe-almonds-hotel",
+          "manzanillo-refugio-entry"
+        ],
+        "sources": [
+          "caribe-almonds-rooms",
+          "gandoca",
+          "c24-gat"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Через лес и обратно морем",
+        "note": "В 08:00 встреча у Maxi’s. С проводником дойдите через Пунта-Мона до Гандоки, пообедайте и садитесь на согласованную лодку до Мансанильо.",
+        "stops": [
+          "manzanillo-gandoca-hike-return-boat",
+          "manzanillo-almonds-forest-stay"
+        ],
+        "points": [
+          "manzanillo-maxis",
+          "manzanillo-refugio-entry",
+          "caribe-punta-mona-sector",
+          "gandoca-village-liceo",
+          "talamanca-manzanillo-town-beach",
+          "caribe-almonds-hotel"
+        ],
+        "sources": [
+          "c24-gat",
+          "gandoca",
+          "c24-mio",
+          "caribe-almonds-contact"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Два часа на каяке",
+        "note": "Сверьте волны. При подходящей погоде выйдите с гидом в 08:30 и вернитесь в деревню. Иначе перенесите выход и заберите вещи из отеля.",
+        "stops": [
+          "manzanillo-reef-kayak",
+          "manzanillo-almonds-forest-stay"
+        ],
+        "points": [
+          "caribe-almonds-hotel",
+          "manzanillo-maxis",
+          "talamanca-manzanillo-town-beach"
+        ],
+        "sources": [
+          "c24-gaky",
+          "c24-gacon",
+          "c24-mio",
+          "caribe-almonds-contact"
+        ],
+        "day": 3
+      }
+    ]
+  }
+]

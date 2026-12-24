@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Мансанильо и Бананито · 24 декабря 2026
+
+[Карта района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Мансанильо+и+Бананито&view=map) · [Пять поездок по дням](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-kaniki-cocles-5)
+
+Для семьи есть [четыре дня без машины](https://paldd.github.io/costa-rica-travel-atlas/#place/san-jose-cocles-ara-mepe-4) с визитом на ферму Adela. В варианте с палаткой две ночи запланированы у Kaniki и две в Коклесе. У Kaniki крышная палатка отмечена в справочнике, возможность развести свой костёр ещё нужно выяснить у владельцев.
+
+[Шесть дней с лесным лоджем](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-bananito-manzanillo-6) рассчитаны на тех, кто готов к удалённости от клиник. Линия автомобильной части доведена до места встречи с водителем. Трансфер через переправы согласуют с лоджем. Отдельно собраны [поездка на MTB](https://paldd.github.io/costa-rica-travel-atlas/#place/puerto-viejo-mtb-kekoldi-3) и [переход с возвратом по морю](https://paldd.github.io/costa-rica-travel-atlas/#place/manzanillo-gandoca-crossing-3).
+
 ## Сан-Вито и Кото-Брус · 21 декабря 2026
 
 [Открыть карту района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Вито+и+Кото-Брус&view=map) · [Поездки по дням](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Вито+и+Кото-Брус&kind=trip) · [Палаточные площадки](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Вито+и+Кото-Брус&campSleep=tent)

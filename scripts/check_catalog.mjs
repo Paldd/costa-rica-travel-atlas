@@ -489,6 +489,34 @@ const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
 {
+  const area = { q: "Мансанильо и Бананито" };
+  const local = find(area);
+  assert(local.length >= 40 && local.every(row => row.area?.query === area.q));
+  const bus = byId.get("san-jose-cocles-ara-mepe-4");
+  assert(bus.access.includes("public") && bus.access.includes("transfer") && !bus.access.includes("car"));
+  assert.equal(bus.variants.options.length, 5);
+  for (const { id } of bus.variants.options) {
+    const trip = local.find(item => item.id === id);
+    assert(trip && trip.stages.length === trip.days && trip.stages.every(day => day.points.length));
+    if (trip.dossier.line) {
+      assert.deepEqual(trip.stages.flatMap(day => day.segments || []), atlas.lines[trip.dossier.line].stages);
+    }
+  }
+  const kaniki = find({ ...area, campSleep: "roof" }).find(row => row.id === "kaniki-gandoca-roof");
+  assert(kaniki?.campTrips.includes("lindora-kaniki-cocles-5"));
+  assert(kaniki.campsite.pitches.some(p => p.roofEvidence?.kind === "guide" && p.fire === "unknown"));
+  const lodge = byId.get("lindora-bananito-manzanillo-6");
+  assert(!lodge.activities.includes("camping") && lodge.access.includes("transfer"));
+  assert(!byId.get("manzanillo-gandoca-crossing-3").audience.includes("family-mid"));
+  const cycle = byId.get("cocles-ara-ride-walk");
+  const legs = atlas.lines[cycle.dossier.line].stages;
+  assert.equal(legs.length, 2);
+  assert(!legs.some(id => atlas.lines[id].points.includes("ara-green-macaw-station")));
+  for (const id of ["manzanillo-grande-sand-run", "puerto-viejo-coastal-path-run", "puerto-viejo-negra-beach-run"]) {
+    assert.equal(byId.get(id).dossier.trackKind, "map");
+  }
+}
+{
   const area = { q: "Сан-Вито и Кото-Брус" };
   const local = find(area);
   assert(local.length >= 37 && local.every(row => row.area?.query === area.q));
