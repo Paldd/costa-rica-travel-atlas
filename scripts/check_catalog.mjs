@@ -489,6 +489,45 @@ const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
 {
+  const area = { q: "Сан-Карлос и Каньо-Негро" };
+  const local = find(area);
+  assert(local.length >= 61 && local.every(row => row.area?.query === area.q));
+  const roof = byId.get("lindora-poponjoche-maquenque-6");
+  const transit = byId.get("quesada-cano-negro-no-car-4");
+  for (const base of [roof, transit]) {
+    assert.equal(base.variants.options.length, 4);
+    for (const { id } of base.variants.options) {
+      const trip = local.find(row => row.id === id);
+      assert.equal(trip.days, trip.stages.length);
+      assert(trip.stages.every(day => day.points.length && day.stops.length && day.sources.length));
+      if (base === transit) {
+        assert(!trip.access.includes("car") && trip.access.includes("transfer"));
+        assert(!trip.dossier.line);
+      } else {
+        const ids = trip.stages.flatMap(day => day.segments);
+        assert.deepEqual(ids, atlas.lines[trip.dossier.line].stages);
+        for (const leg of ids) {
+          assert.equal(atlas.lines[leg].source, "drive-osrm-fossgis");
+          assert(!atlas.lines[leg].points.includes("north-maquenque-lodge"));
+        }
+      }
+    }
+  }
+  assert(transit.access.includes("public"));
+  const roofCamps = find({ ...area, campSleep: "roof" });
+  const pop = roofCamps.find(row => row.id === "cano-negro-poponjoche-rooftent");
+  assert(pop.campTrips.includes(roof.id));
+  assert(pop.campsite.pitches.some(p => p.roofEvidence?.kind === "guide" && p.fire === "unknown"));
+  const camp = byId.get("marsella-recreo-verde-camping");
+  assert(!roofCamps.some(row => row.id === camp.id));
+  assert(camp.campTrips.includes("lindora-recreo-lagarto-5"));
+  const pitch = camp.campsite.pitches[0];
+  assert.deepEqual(pitch.sleep, ["tent"]);
+  assert.equal(pitch.fire, "unknown");
+  assert.equal(familyEstimate(pitch, 5, 2, "6,9").total, 115000);
+  assert.equal(familyEstimate(pitch, 6, 2, "0,6,9").total, undefined);
+}
+{
   const area = { q: "Мансанильо и Бананито" };
   const local = find(area);
   assert(local.length >= 40 && local.every(row => row.area?.query === area.q));

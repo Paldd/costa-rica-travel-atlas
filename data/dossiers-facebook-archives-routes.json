@@ -309,6 +309,14 @@
     "connectStops": false,
     "sections": [
       {
+        "title": "Если грести хочет только часть группы",
+        "text": "Уточните посадку в рафт, трансфер и уровень воды. Каяк у этого же организатора идёт отдельной программой. Для остальных есть сухопутная прогулка по хозяйству с какао, согласуйте часы встречи.",
+        "sources": [
+          "north-maquenque-experiences",
+          "nd28-mroom"
+        ]
+      },
+      {
         "title": "Гребля под руководством натуралиста",
         "text": "В программе сафари-сплава натуралист показывает, где грести и где удобнее наблюдать за животными на берегу. Договоритесь о месте спуска и встрече на финише. Прокат и допуск собственного пакрафта проверяются отдельно.",
         "sources": [
@@ -335,7 +343,10 @@
       }
     ],
     "nearby": [
+      "maquenque-bungalow-ferry",
+      "maquenque-farm-cacao",
       "maquenque-tres-amigos-guided-kayak",
+      "lindora-poponjoche-maquenque-6",
       "maquenque-san-carlos-river-boat",
       "maquenque-dawn-birding-walk",
       "boca-tapada-maquenque-wildlife-2"
@@ -362,6 +373,14 @@
     ],
     "connectStops": false,
     "sections": [
+      {
+        "title": "Где проходит утренняя прогулка",
+        "text": "Встречу перед выходом в 06:00 уточните вечером. Утренний маршрут проходит по территории лоджа. На Трес-Амигос отдельно организуют каяк и сплав с трансфером. Если приезжаете без ночёвки, предварительно согласуйте раннюю лодку от парковки.",
+        "sources": [
+          "north-maquenque-experiences",
+          "nd28-mroom"
+        ]
+      },
       {
         "title": "Ранний выход с биноклем",
         "text": "Гид выходит в 06:00 по программе базы. Тропа идёт по садам, к лагунам и в лес, где возможны ара, туканы и водоплавающие птицы. Зарядите аппаратуру и возьмите защиту от росы и дождя.",
@@ -390,6 +409,10 @@
       }
     ],
     "nearby": [
+      "maquenque-bungalow-ferry",
+      "maquenque-farm-cacao",
+      "maquenque-night-walk",
+      "lindora-poponjoche-maquenque-6",
       "maquenque-tres-amigos-safari-float",
       "maquenque-san-carlos-river-boat",
       "boca-tapada-maquenque-wildlife-2"

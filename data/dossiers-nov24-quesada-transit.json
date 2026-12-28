@@ -14,6 +14,16 @@
     ],
     "sections": [
       {
+        "title": "Пересадки на севере",
+        "text": "В Plaza San Carlos уточните окна касс Chilsaca и Transportes Pital. К Каньо-Негро едут с пересадкой в Лос-Чилесе, к Бока-Тападе через Питаль. На последнем участке особенно важен заранее заказанный подвоз.",
+        "sources": [
+          "quesada-plaza-terminal-office",
+          "nd28-lbus",
+          "nd28-pbus",
+          "nd28-loc"
+        ]
+      },
+      {
         "title": "Отправление из столицы",
         "text": "Ищите Terminal Atlántico Norte на Calle 12. Сообщите в кассе, что вам нужна автостанция Plaza San Carlos в Ciudad Quesada. Названия других городов Сан-Карлос уточняйте, чтобы сесть на нужный рейс.",
         "sources": [
@@ -70,6 +80,10 @@
       ]
     },
     "nearby": [
+      "quesada-los-chiles-cano-negro-bus",
+      "quesada-pital-boca-tapada-bus",
+      "quesada-cano-negro-no-car-4",
+      "quesada-pital-pedacito-no-car-4",
       "ciudad-quesada-market-centre-walk",
       "ciudad-quesada-without-car-4",
       "la-marina-termales-del-bosque-daypass"
@@ -149,6 +163,15 @@
     ],
     "sections": [
       {
+        "title": "Что стало с перекрытиями на трассе 140",
+        "text": "После сентябрьского обвала участок Los Pollos снова открыли 11 октября 2026 года. Позже в Ла-Марине ремонтировали другой участок. Ограничение MOPT действовало по плану с 7 до 16 ноября. Обе новости относятся к прошлым работам. Перед выездом спросите на ресепшене про подъезд со стороны Сьюдад-Кесады в день визита.",
+        "sources": [
+          "nd28-r140",
+          "nd28-r140tv",
+          "quesada-termales-bosque-contact"
+        ]
+      },
+      {
         "title": "Daypass и ночёвка",
         "text": "Хозяева предлагают отдельный дневной вход и номера гостиницы. На контактной странице часы терм указаны с 09:00 до 21:30. При бронировании узнайте окно вашего билета, доступ к ресторану и раздевалке.",
         "sources": [
@@ -196,6 +219,9 @@
     ],
     "connectStops": false,
     "nearby": [
+      "marsella-recreo-verde-camping",
+      "venecia-finca360-lodge",
+      "quesada-los-chiles-cano-negro-bus",
       "lindora-poas-san-vicente-sarapiqui-roof-4",
       "lindora-pura-calma-pozo-verde-2",
       "lindora-wildcamp-sucre-3",

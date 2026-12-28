@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Сан-Карлос и Каньо-Негро · 28 декабря 2026
+
+[Карта района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Карлос+и+Каньо-Негро&view=map) объединяет 61 карточку. Из Линдоры можно поехать [на три дня в Марселью](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-marsella-recreo-3), [на пять дней к лагунам](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-recreo-lagarto-5), [на шесть дней в Poponjoche и Maquenque](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-poponjoche-maquenque-6) или [на неделю через Сан-Висенте](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-san-vicente-boca-marsella-7). Дорожные линии заканчиваются у ориентиров на дороге. В Maquenque от парковки нужно переправиться на лодке.
+
+Для [Recreo Verde](https://paldd.github.io/costa-rica-travel-atlas/#place/marsella-recreo-verde-camping) есть расчёт стоимости своей наземной палатки с детскими тарифами от 3 до 11 лет. В Poponjoche и Pura Calma возможность ночёвки на крыше указана в кемпинговом справочнике. Личный очаг нужно согласовать отдельно.
+
+Для поездки без своей машины сравните [Каньо-Негро через Лос-Чилес](https://paldd.github.io/costa-rica-travel-atlas/#place/quesada-cano-negro-no-car-4), [бунгало через Питаль](https://paldd.github.io/costa-rica-travel-atlas/#place/quesada-pital-pedacito-no-car-4), [трансфер из Сан-Хосе](https://paldd.github.io/costa-rica-travel-atlas/#place/san-jose-lagarto-direct-transfer-3) и [программу с гидом от деревни Каньо-Негро](https://paldd.github.io/costa-rica-travel-atlas/#place/cano-negro-north-south-guided-3). Время пересадок и доступ на воду проверяйте до оплаты.
+
 ## Мансанильо и Бананито · 24 декабря 2026
 
 [Карта района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Мансанильо+и+Бананито&view=map) · [Пять поездок по дням](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-kaniki-cocles-5)

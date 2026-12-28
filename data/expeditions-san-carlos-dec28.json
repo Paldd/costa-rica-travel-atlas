@@ -1,0 +1,1165 @@
+[
+  {
+    "id": "lindora-marsella-recreo-3",
+    "kind": "trip",
+    "title": "Две ночи с палаткой в Марселье и ферма бабочек",
+    "native": "Lindora · Venecia · Recreo Verde · Alas del Destino",
+    "region": "north",
+    "level": "easy",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "forest",
+      "hiking",
+      "thermal",
+      "canopy"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "nd28-rc",
+      "nd28-rcon",
+      "nd28-rcab",
+      "nd28-rpoint",
+      "drive-osrm-fossgis",
+      "nd28-rt",
+      "nd28-rpass",
+      "nd28-rzip",
+      "nd28-butour",
+      "nd28-fbut",
+      "nd28-bucon"
+    ],
+    "summary": "Три дня с одним лагерем. Часть семьи может снять домик Morpho рядом с термальным комплексом, пока остальные живут в своих палатках.",
+    "plan": "На подъезд через Венесию и Марселью заложите полдня. Второй день целиком на базе. В день отъезда добавьте один визит по предварительной записи.",
+    "conditions": "Подтвердите конкретный участок, расстояние до душа и размещение с младенцем. Хозяева описывают наземный лагерь. Индивидуальный очаг и ночёвка на крыше машины требуют отдельного согласования.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Линдора → Венесия → Марселья",
+        "note": "Утром сверить подъезд у приёмной. До дождя разложить палатку, проверить сток воды и договориться, как пройти к домику и душевым в темноте.",
+        "stops": [
+          "marsella-recreo-verde-camping",
+          "marsella-morpho-cabins"
+        ],
+        "points": [
+          "lindora-public-start",
+          "ebike-north-venecia",
+          "toro-marsella-village",
+          "recreo-verde-arrival"
+        ],
+        "sources": [
+          "nd28-rc",
+          "nd28-rcon",
+          "nd28-rcab",
+          "nd28-rpoint",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-marsella-recreo-3-1",
+          "nd28-lindora-marsella-recreo-3-2",
+          "nd28-lindora-marsella-recreo-3-3"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Тропа El Colibrí и отдых под навесом",
+        "note": "Утром пройти 700 м по лесу, после обеда оставить время на отдых на базе. Если часть группы выбирает канопи, заранее проверить ограничения и назначить взрослого, который остаётся с детьми.",
+        "stops": [
+          "marsella-el-colibri-700",
+          "marsella-recreo-verde-camping",
+          "marsella-canopy-1200"
+        ],
+        "points": [
+          "recreo-verde-arrival"
+        ],
+        "sources": [
+          "nd28-rt",
+          "nd28-rc",
+          "nd28-rpass",
+          "nd28-rzip"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "Сбор лагеря и дорога через Венесию",
+        "note": "Собрать сухие вещи утром. По записи можно заехать на бабочковую ферму, например к 13:00. Уточнить у семьи Молина точные ворота. Боковой заезд в расчёт дороги не входит.",
+        "stops": [
+          "marsella-recreo-verde-camping",
+          "venecia-alas-del-destino"
+        ],
+        "points": [
+          "recreo-verde-arrival",
+          "toro-marsella-village",
+          "ebike-north-venecia",
+          "venecia-mariposario",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "nd28-rc",
+          "nd28-butour",
+          "nd28-fbut",
+          "nd28-bucon",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-marsella-recreo-3-4",
+          "nd28-lindora-marsella-recreo-3-5",
+          "nd28-lindora-marsella-recreo-3-6"
+        ],
+        "day": 3
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-recreo-lagarto-5",
+    "kind": "trip",
+    "title": "Из палатки у терм к лагунам Бока-Тапады",
+    "native": "Lindora · Recreo Verde · Pital · Laguna del Lagarto",
+    "region": "north",
+    "level": "easy",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "forest",
+      "hiking",
+      "thermal",
+      "wildlife",
+      "canoe",
+      "lake"
+    ],
+    "access": [
+      "car",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "nd28-rc",
+      "nd28-rcon",
+      "nd28-rcab",
+      "nd28-rpoint",
+      "drive-osrm-fossgis",
+      "nd28-rt",
+      "nd28-rpass",
+      "nd28-rzip",
+      "nd28-lloc",
+      "nd28-lcon",
+      "nd28-lroom",
+      "nd28-lhi",
+      "nd28-lcan",
+      "nd28-lphoto"
+    ],
+    "summary": "Две ночи в кемпинге, две в лодже у трёх лагун. Если с вами дети, можно оставить весь четвёртый день для одной короткой экскурсии и наблюдения за птицами.",
+    "plan": "Сначала забронируйте обе базы. В день смены жилья оставьте запас на дорогу через Питаль и последние километры за деревней. Возвращение без обязательных экскурсий.",
+    "conditions": "Подтвердите конкретный участок, расстояние до душа и размещение с младенцем. Хозяева описывают наземный лагерь. Индивидуальный очаг и ночёвка на крыше машины требуют отдельного согласования. На воду выходите с разрешения лоджа и в подходящих жилетах.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Линдора → Венесия → Марселья",
+        "note": "Утром сверить подъезд у приёмной. До дождя разложить палатку, проверить сток воды и договориться, как пройти к домику и душевым в темноте.",
+        "stops": [
+          "marsella-recreo-verde-camping",
+          "marsella-morpho-cabins"
+        ],
+        "points": [
+          "lindora-public-start",
+          "ebike-north-venecia",
+          "toro-marsella-village",
+          "recreo-verde-arrival"
+        ],
+        "sources": [
+          "nd28-rc",
+          "nd28-rcon",
+          "nd28-rcab",
+          "nd28-rpoint",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-recreo-lagarto-5-1",
+          "nd28-lindora-recreo-lagarto-5-2",
+          "nd28-lindora-recreo-lagarto-5-3"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Тропа El Colibrí и отдых под навесом",
+        "note": "Утром пройти 700 м по лесу, после обеда оставить время на отдых на базе. Если часть группы выбирает канопи, заранее проверить ограничения и назначить взрослого, который остаётся с детьми.",
+        "stops": [
+          "marsella-el-colibri-700",
+          "marsella-recreo-verde-camping",
+          "marsella-canopy-1200"
+        ],
+        "points": [
+          "recreo-verde-arrival"
+        ],
+        "sources": [
+          "nd28-rt",
+          "nd28-rc",
+          "nd28-rpass",
+          "nd28-rzip"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "Через Питаль в Laguna del Lagarto",
+        "note": "Разобрать лагерь засветло. В Питале пополнить запас воды и топлива, в Бока-Тападе сверить последние 7 км по инструкции лоджа. Уточнить время ужина и дождевые сапоги на утро.",
+        "stops": [
+          "marsella-recreo-verde-camping",
+          "boca-tapada-lagarto-lodge"
+        ],
+        "points": [
+          "recreo-verde-arrival",
+          "toro-marsella-village",
+          "north-pital-town-access",
+          "north-boca-tapada-market",
+          "lagarto-lodge-coordinates"
+        ],
+        "sources": [
+          "nd28-lloc",
+          "nd28-lcon",
+          "nd28-rc",
+          "nd28-lroom",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-recreo-lagarto-5-4",
+          "nd28-lindora-recreo-lagarto-5-5",
+          "nd28-lindora-recreo-lagarto-5-6",
+          "nd28-lindora-recreo-lagarto-5-7"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Лес или лагуна, затем фотоукрытие",
+        "note": "Выбрать либо два часа в лесу с натуралистом, либо утреннюю прогулку на каноэ. После отдыха, если заранее забронировали, посмотреть птиц из укрытия.",
+        "stops": [
+          "lagarto-naturalist-forest",
+          "lagarto-lagoon-canoe",
+          "lagarto-photo-hide"
+        ],
+        "points": [
+          "lagarto-lodge-coordinates"
+        ],
+        "sources": [
+          "nd28-lhi",
+          "nd28-lcan",
+          "nd28-lphoto"
+        ],
+        "segments": [],
+        "day": 4
+      },
+      {
+        "title": "Возвращение в Линдору",
+        "note": "Завтрак у сада, переезд обратно в Бока-Тападу и Питаль. Сделать остановку до гор. Если дожди повредили грунт, спросить о выезде ещё с вечера.",
+        "stops": [
+          "boca-tapada-lagarto-lodge"
+        ],
+        "points": [
+          "lagarto-lodge-coordinates",
+          "north-boca-tapada-market",
+          "north-pital-town-access",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "nd28-lloc",
+          "nd28-lcon",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-recreo-lagarto-5-8",
+          "nd28-lindora-recreo-lagarto-5-9",
+          "nd28-lindora-recreo-lagarto-5-10"
+        ],
+        "day": 5
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-poponjoche-maquenque-6",
+    "kind": "trip",
+    "title": "Две ночи на крыше у Каньо-Негро и три в Maquenque",
+    "native": "Lindora · Poponjoche · Río Frío · Pital · Maquenque",
+    "region": "north",
+    "level": "moderate",
+    "days": 6,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "hiking",
+      "wildlife",
+      "forest",
+      "river",
+      "boat"
+    ],
+    "access": [
+      "car",
+      "boat",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "nd28-cnride",
+      "cano-poponjoche-roof-field",
+      "cano-poponjoche-sinac-directory",
+      "drive-osrm-fossgis",
+      "nd28-cbird",
+      "nd28-nlocal",
+      "nd28-cn",
+      "nd28-aditrail",
+      "nd28-mroom",
+      "nd28-man",
+      "north-maquenque-river-park",
+      "north-maquenque-experiences",
+      "nd28-msus"
+    ],
+    "summary": "Шесть дней с одной сменой базы. У лагун машина остаётся рядом с лагерем по согласованию, у Maquenque её оставляют на стоянке перед переправой.",
+    "plan": "Заезжайте к Каньо-Негро с трассы 35 по дороге 138. На выезде возвращайтесь к тому же повороту. Для переезда в Бока-Тападу выделите весь третий день.",
+    "conditions": "Согласуйте лодку и бунгало до оплаты. Минимальный возраст для домика на дереве пять лет. Отдельный очаг на стоянке не подтверждён. Крышную палатку указывает путеводитель. Нужен ответ Poponjoche по конкретной площадке.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Через трассу 138 к Poponjoche",
+        "note": "Ранний выезд. Выбрать восточный подъезд от трассы 35, сверить состояние гравия. Маркер в деревне служит ориентиром. Хозяин должен прислать въезд на лужайку и подтвердить время приезда.",
+        "stops": [
+          "cano-negro-poponjoche-rooftent"
+        ],
+        "points": [
+          "lindora-public-start",
+          "cano-negro-east-138",
+          "cano-negro-community"
+        ],
+        "sources": [
+          "nd28-cnride",
+          "cano-poponjoche-roof-field",
+          "cano-poponjoche-sinac-directory",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-poponjoche-maquenque-6-1",
+          "nd28-lindora-poponjoche-maquenque-6-2"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Лагуны Каньо-Негро",
+        "note": "Выбрать одно занятие. С орнитологом провести три часа на воде или по записи отправиться на пятичасовую экскурсию с приготовлением шоколада и обедом. Если лодки не выходят, уточнить доступ к настилу и башне у SINAC.",
+        "stops": [
+          "cano-negro-local-boat",
+          "cano-negro-natural-chocolate-boat",
+          "cano-negro-chocuacos-boardwalk",
+          "cano-negro-poponjoche-rooftent"
+        ],
+        "points": [
+          "cano-negro-community",
+          "cano-negro-sinac-visitor",
+          "cano-negro-observation-tower"
+        ],
+        "sources": [
+          "nd28-cbird",
+          "nd28-nlocal",
+          "nd28-cn",
+          "nd28-aditrail"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "Через Питаль к лодочной переправе",
+        "note": "Свернуть лагерь утром. Вернуться к трассе 35, заехать в Питаль и сверить у хозяев последний участок после Бока-Тапады. Вызвать лодку с парковки. Три ночи в бунгало.",
+        "stops": [
+          "cano-negro-poponjoche-rooftent",
+          "maquenque-bungalow-ferry"
+        ],
+        "points": [
+          "cano-negro-community",
+          "cano-negro-east-138",
+          "north-pital-town-access",
+          "north-boca-tapada-market",
+          "north-maquenque-parking",
+          "north-maquenque-lodge"
+        ],
+        "sources": [
+          "nd28-mroom",
+          "nd28-cnride",
+          "nd28-man",
+          "north-maquenque-river-park",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-poponjoche-maquenque-6-3",
+          "nd28-lindora-poponjoche-maquenque-6-4",
+          "nd28-lindora-poponjoche-maquenque-6-5",
+          "nd28-lindora-poponjoche-maquenque-6-6"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Сады на рассвете и какао",
+        "note": "В 06:00 желающие идут с натуралистом к лагунам. После завтрака всей группой посетить ферму по согласованному времени. Из программы можно оставить лишь хозяйство и знакомство с какао.",
+        "stops": [
+          "maquenque-dawn-birding-walk",
+          "maquenque-farm-cacao",
+          "maquenque-bungalow-ferry"
+        ],
+        "points": [
+          "north-maquenque-lodge"
+        ],
+        "sources": [
+          "north-maquenque-experiences",
+          "nd28-mroom",
+          "nd28-msus"
+        ],
+        "segments": [],
+        "day": 4
+      },
+      {
+        "title": "Сан-Карлос с воды",
+        "note": "Посадку на экскурсию до Бока-Сан-Карлос подтвердить к 08:30. Подготовленным взрослым можно вместо неё заказать каяк или сплав с подвозом на Трес-Амигос. Выберите одну программу.",
+        "stops": [
+          "maquenque-san-carlos-river-boat",
+          "maquenque-tres-amigos-guided-kayak",
+          "maquenque-tres-amigos-safari-float"
+        ],
+        "points": [
+          "north-maquenque-lodge"
+        ],
+        "sources": [
+          "north-maquenque-experiences",
+          "nd28-mroom"
+        ],
+        "segments": [],
+        "day": 5
+      },
+      {
+        "title": "Лодка к машине и дорога домой",
+        "note": "Подтвердить время переправы ещё вечером. После загрузки машины выехать через Питаль с запасом на горную дорогу. Линия маршрута начинается на парковке.",
+        "stops": [
+          "maquenque-bungalow-ferry"
+        ],
+        "points": [
+          "north-maquenque-lodge",
+          "north-maquenque-parking",
+          "north-boca-tapada-market",
+          "north-pital-town-access",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "nd28-mroom",
+          "north-maquenque-river-park",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-poponjoche-maquenque-6-7",
+          "nd28-lindora-poponjoche-maquenque-6-8",
+          "nd28-lindora-poponjoche-maquenque-6-9"
+        ],
+        "day": 6
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-san-vicente-boca-marsella-7",
+    "kind": "trip",
+    "title": "Неделя от облачного леса Сан-Висенте до лагун и терм",
+    "native": "Lindora · Pura Calma · Montaña Sagrada · Maquenque · Marsella",
+    "region": "north",
+    "level": "moderate",
+    "days": 7,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "hiking",
+      "wildlife",
+      "boat",
+      "thermal"
+    ],
+    "access": [
+      "car",
+      "high",
+      "boat",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "roof",
+      "lodge"
+    ],
+    "sources": [
+      "cg-san-vicente-j",
+      "san-vicente-soda-reference-j",
+      "drive-osrm-fossgis",
+      "montana-sagrada-coopelesca",
+      "montana-sagrada-reserve-map-j",
+      "nd28-mroom",
+      "north-maquenque-river-park",
+      "north-maquenque-experiences",
+      "nd28-rcab",
+      "nd28-rpoint",
+      "nd28-rt",
+      "nd28-rzip",
+      "nd28-rrest"
+    ],
+    "summary": "Три базы по две ночи. Крышная палатка в горах, бунгало за рекой и домик в Марселье. Удобно, если после первых двух ночей хочется высушить снаряжение и отдыхать под крышей.",
+    "plan": "Для первого переезда уточните туман и проезд высокой машины. Прогулку в Montaña Sagrada организуйте с подвозом, чтобы не собирать лагерь. Вторую половину недели оставьте на короткие выходы от жилья.",
+    "conditions": "Согласуйте лодку и бунгало до оплаты. Минимальный возраст для домика на дереве пять лет. Отдельный очаг на стоянке не подтверждён. Путеводитель указывает крышную палатку и костровую зону в Pura Calma. Уточните проезд и разрешение на огонь на дату.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Линдора → Сан-Висенте",
+        "note": "До выезда от хозяина получить точку въезда. Указатель на карте относится к району стоянки. Проверить высоту ветвей и место для лестницы, укрыть от дождя постель и освещение.",
+        "stops": [
+          "san-vicente-pura-calma-roof"
+        ],
+        "points": [
+          "lindora-public-start",
+          "san-vicente-dulcelina"
+        ],
+        "sources": [
+          "cg-san-vicente-j",
+          "san-vicente-soda-reference-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-san-vicente-boca-marsella-7-1"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Короткая прогулка в Montaña Sagrada",
+        "note": "Подтвердить часы, подвоз и открытие универсальной тропы. Пройти 400 м в одну сторону и вернуться тем же путём. Заезд к резервату не входит в дорожную линию. Если просёлок размыло, остаться в лагере.",
+        "stops": [
+          "san-vicente-pura-calma-roof",
+          "montana-sagrada-universal-bosque"
+        ],
+        "points": [
+          "san-vicente-dulcelina",
+          "montana-sagrada-visitor-center"
+        ],
+        "sources": [
+          "montana-sagrada-coopelesca",
+          "montana-sagrada-reserve-map-j",
+          "cg-san-vicente-j"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "Через Питаль к лодке Maquenque",
+        "note": "Снять палатку до обеда, сложить в отдельную сумку вещи на две ночи. После Бока-Тапады оставить машину на парковке Maquenque. Позвонить по телефону на берегу и дождаться лодки.",
+        "stops": [
+          "san-vicente-pura-calma-roof",
+          "maquenque-bungalow-ferry"
+        ],
+        "points": [
+          "san-vicente-dulcelina",
+          "north-pital-town-access",
+          "north-boca-tapada-market",
+          "north-maquenque-parking",
+          "north-maquenque-lodge"
+        ],
+        "sources": [
+          "nd28-mroom",
+          "north-maquenque-river-park",
+          "cg-san-vicente-j",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-san-vicente-boca-marsella-7-2",
+          "nd28-lindora-san-vicente-boca-marsella-7-3",
+          "nd28-lindora-san-vicente-boca-marsella-7-4"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Ферма или верхом между лагунами",
+        "note": "Вместе пройти с гидом по ферме. Для желающих от семи лет вместо фермы можно заказать конную прогулку. С младшими выбрать земледелие и какао при согласии хозяев.",
+        "stops": [
+          "maquenque-farm-cacao",
+          "maquenque-lagoon-horses",
+          "maquenque-bungalow-ferry"
+        ],
+        "points": [
+          "north-maquenque-lodge"
+        ],
+        "sources": [
+          "north-maquenque-experiences",
+          "nd28-mroom"
+        ],
+        "segments": [],
+        "day": 4
+      },
+      {
+        "title": "Возвращение на берег и домик в Марселье",
+        "note": "Забронировать обратную лодку, выехать через Бока-Тападу и Питаль. В Марселье заселиться в Morpho на две ночи. Отложить приключения до утра.",
+        "stops": [
+          "maquenque-bungalow-ferry",
+          "marsella-morpho-cabins"
+        ],
+        "points": [
+          "north-maquenque-lodge",
+          "north-maquenque-parking",
+          "north-boca-tapada-market",
+          "north-pital-town-access",
+          "toro-marsella-village",
+          "recreo-verde-arrival"
+        ],
+        "sources": [
+          "nd28-mroom",
+          "nd28-rcab",
+          "nd28-rpoint",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-san-vicente-boca-marsella-7-5",
+          "nd28-lindora-san-vicente-boca-marsella-7-6",
+          "nd28-lindora-san-vicente-boca-marsella-7-7",
+          "nd28-lindora-san-vicente-boca-marsella-7-8"
+        ],
+        "day": 5
+      },
+      {
+        "title": "Лесная прогулка у домика",
+        "note": "После завтрака выбрать El Colibrí. Для взрослых возможен канопи по записи. Если дождь, уточнить работу крытого ресторана и оставить день для отдыха.",
+        "stops": [
+          "marsella-morpho-cabins",
+          "marsella-el-colibri-700",
+          "marsella-canopy-1200"
+        ],
+        "points": [
+          "recreo-verde-arrival"
+        ],
+        "sources": [
+          "nd28-rt",
+          "nd28-rzip",
+          "nd28-rcab",
+          "nd28-rrest"
+        ],
+        "segments": [],
+        "day": 6
+      },
+      {
+        "title": "Марселья → Венесия → Линдора",
+        "note": "Завтрак, сбор снаряжения и дорога домой. Если туман, перенести выезд на светлую часть дня с лучшей видимостью.",
+        "stops": [
+          "marsella-morpho-cabins"
+        ],
+        "points": [
+          "recreo-verde-arrival",
+          "toro-marsella-village",
+          "ebike-north-venecia",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "nd28-rcab",
+          "nd28-rpoint",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "nd28-lindora-san-vicente-boca-marsella-7-9",
+          "nd28-lindora-san-vicente-boca-marsella-7-10",
+          "nd28-lindora-san-vicente-boca-marsella-7-11"
+        ],
+        "day": 7
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "quesada-cano-negro-no-car-4",
+    "kind": "trip",
+    "title": "Без машины к Рио-Фрио, шоколаду и лесу Битсу",
+    "native": "Ciudad Quesada · Los Chiles · Natural Lodge Caño Negro · Bitzú",
+    "region": "north",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "boat",
+      "river",
+      "wildlife",
+      "hiking",
+      "forest",
+      "relax"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "quesada-plaza-terminal-office",
+      "nd28-lbus",
+      "nd28-ncon",
+      "nd28-nroom",
+      "nd28-nlocal",
+      "natural-lodge-cano-negro-boat",
+      "nd28-cn",
+      "nd28-nexp",
+      "nd28-aditrail",
+      "nd28-npool"
+    ],
+    "summary": "Четыре дня с тремя ночами в одном лодже. Первый и последний день оставлены под дорогу, между ними одна длинная прогулка на лодке и один день на суше.",
+    "plan": "Начать у автостанции Plaza San Carlos в Сьюдад-Кесаде. Если едете из Сан-Хосе, сверить ещё и первый автобус. Обратный подвоз из деревни до Лос-Чилеса договорить при бронировании жилья.",
+    "conditions": "Не полагайтесь на воскресный рейс. С младенцем подтвердите допуск и жилет до оплаты, подготовьте вариант без воды. Частный трансфер и экскурсии считаются отдельно.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Сьюдад-Кесада → Лос-Чилес → Каньо-Негро",
+        "note": "В кассе Chilsaca сверить ближайший автобус. Подстроить прибытие под пересадку в полдень. При риске опоздать заказывать встречу в Лос-Чилесе. Уточнить ближайшую к лоджу остановку.",
+        "stops": [
+          "quesada-los-chiles-cano-negro-bus",
+          "cano-negro-natural-lodge"
+        ],
+        "points": [
+          "quesada-plaza-buses",
+          "frontier-los-chiles-cr",
+          "cano-negro-community"
+        ],
+        "sources": [
+          "quesada-plaza-terminal-office",
+          "nd28-lbus",
+          "nd28-ncon",
+          "nd28-nroom"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Река и обед у семьи",
+        "note": "К 10:00 быть на месте встречи. После лагун знакомство с какао, обед и лодка обратно. Если нет четырёх участников, уточнить короткий двухчасовой выход у лоджа.",
+        "stops": [
+          "cano-negro-natural-chocolate-boat",
+          "cano-negro-natural-boat-birds"
+        ],
+        "points": [
+          "cano-negro-community",
+          "cano-negro-sinac-visitor"
+        ],
+        "sources": [
+          "nd28-nlocal",
+          "natural-lodge-cano-negro-boat",
+          "nd28-cn"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Тропа Битсу или настил",
+        "note": "Сопоставить состояние лесной тропы с возможностями группы. Если нужен короткий вариант, в посту SINAC узнать про доступ к 800-метровому настилу. Вторую половину дня оставить на сад лоджа.",
+        "stops": [
+          "cano-negro-bitzu-forest-walk",
+          "cano-negro-chocuacos-boardwalk",
+          "cano-negro-natural-lodge"
+        ],
+        "points": [
+          "cano-negro-community",
+          "cano-negro-sinac-visitor",
+          "cano-negro-observation-tower"
+        ],
+        "sources": [
+          "nd28-nexp",
+          "nd28-cn",
+          "nd28-aditrail",
+          "nd28-npool"
+        ],
+        "day": 3
+      },
+      {
+        "title": "К автостанции через Лос-Чилес",
+        "note": "Выехать по подтверждённой договорённости. Заранее спросить в кассе время последнего автобуса из Лос-Чилеса в Сьюдад-Кесаду, оставить запас до отправления.",
+        "stops": [
+          "quesada-los-chiles-cano-negro-bus",
+          "cano-negro-natural-lodge"
+        ],
+        "points": [
+          "cano-negro-community",
+          "frontier-los-chiles-cr",
+          "quesada-plaza-buses"
+        ],
+        "sources": [
+          "quesada-plaza-terminal-office",
+          "nd28-lbus",
+          "nd28-ncon"
+        ],
+        "day": 4
+      }
+    ]
+  },
+  {
+    "id": "quesada-pital-pedacito-no-car-4",
+    "kind": "trip",
+    "title": "Без машины в Pedacito de Cielo на три ночи",
+    "native": "Ciudad Quesada · Pital · Boca Tapada · Pedacito de Cielo",
+    "region": "north",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "hiking",
+      "forest",
+      "wildlife",
+      "river",
+      "kayak"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "quesada-plaza-terminal-office",
+      "nd28-pbus",
+      "nd28-loc",
+      "nd28-pcon",
+      "nd28-pav",
+      "nd28-pt",
+      "nd28-proom"
+    ],
+    "summary": "Четыре дня с бунгало на берегу, коротким выходом за птицами и ночной прогулкой в саду. Автомобиль в аренду не нужен, если договориться о последнем участке.",
+    "plan": "Автобус до Питаля, дальше согласованный трансфер или пересадка до Бока-Тапады с подвозом от деревни. На обратный путь сразу закажите встречу в отеле.",
+    "conditions": "Уточните у отеля точку посадки и стоимость обеих поездок. При ограниченной подвижности выберите бунгало рядом с основным корпусом. Каяки только по согласованию с гидом.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из Сьюдад-Кесады через Питаль",
+        "note": "Выбрать ранний рейс Transportes Pital. Заказать машину от Питаля до бунгало. Если есть подтверждённая стыковка в Бока-Тападе, согласовать посадку там.",
+        "stops": [
+          "quesada-pital-boca-tapada-bus",
+          "boca-tapada-pedacito-bungalows"
+        ],
+        "points": [
+          "quesada-plaza-buses",
+          "north-pital-town-access",
+          "north-boca-tapada-market",
+          "pedacito-de-cielo-area"
+        ],
+        "sources": [
+          "quesada-plaza-terminal-office",
+          "nd28-pbus",
+          "nd28-loc",
+          "nd28-pcon"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Утренние птицы и час в саду вечером",
+        "note": "Забронировать часовое наблюдение с гидом и отдыхать днём у корпуса. В 18:00 по желанию выйти с фонарём на часовую прогулку минимум вдвоём.",
+        "stops": [
+          "boca-tapada-pedacito-bungalows",
+          "pedacito-night-gardens"
+        ],
+        "points": [
+          "pedacito-de-cielo-area"
+        ],
+        "sources": [
+          "nd28-pav",
+          "nd28-pt",
+          "nd28-proom"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Частный лес или река для подготовленных взрослых",
+        "note": "По согласованию с гидом выйти в 14:00 на два с половиной часа в частный лес. Альтернатива для опытных гребцов — выход с гидом лоджа на Сан-Карлос с возвратом на машине, 3,5 часа.",
+        "stops": [
+          "pedacito-private-reserve",
+          "pedacito-kayak-san-carlos"
+        ],
+        "points": [
+          "pedacito-de-cielo-area"
+        ],
+        "sources": [
+          "nd28-pt",
+          "nd28-pcon"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Из бунгало к автобусу",
+        "note": "Утром сверить путь с водителем. Доехать до Питаля на заказанной машине и с запасом пересесть на автобус в Сьюдад-Кесаду.",
+        "stops": [
+          "boca-tapada-pedacito-bungalows",
+          "quesada-pital-boca-tapada-bus"
+        ],
+        "points": [
+          "pedacito-de-cielo-area",
+          "north-boca-tapada-market",
+          "north-pital-town-access",
+          "quesada-plaza-buses"
+        ],
+        "sources": [
+          "nd28-pcon",
+          "nd28-loc",
+          "quesada-plaza-terminal-office"
+        ],
+        "day": 4
+      }
+    ]
+  },
+  {
+    "id": "san-jose-lagarto-direct-transfer-3",
+    "kind": "trip",
+    "title": "Из Сан-Хосе с трансфером к Laguna del Lagarto",
+    "native": "San José · Laguna del Lagarto Eco Lodge · Boca San Carlos",
+    "region": "north",
+    "level": "easy",
+    "days": 3,
+    "activities": [
+      "river",
+      "boat",
+      "wildlife",
+      "forest",
+      "hiking"
+    ],
+    "access": [
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "nd28-lcon",
+      "nd28-lroom",
+      "nd28-lloc",
+      "nd28-lriv",
+      "nd28-lhi",
+      "nd28-lphoto"
+    ],
+    "summary": "Две ночи у лесных лагун. Лодж организует перевозку из столицы по запросу. За один полный день можно успеть на лодку, а утром перед отъездом посмотреть птиц.",
+    "plan": "Согласовать забор по адресу в Сан-Хосе и цену обратного рейса. Из аэропорта уточнить условия отдельно. На карте отмечены район деревни и лодж, точку подачи назначает водитель.",
+    "conditions": "Билеты и трансфер заказывают отдельно. Сверьте уровень воды и документы для приграничной зоны. Программа остаётся на коста-риканской стороне.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Машина от места проживания к лоджу",
+        "note": "Письменно подтвердить цену и место встречи. Для детей запросить кресла. Прибыть днём, согласовать завтрашнюю посадку на лодку, отдохнуть у лагуны.",
+        "stops": [
+          "boca-tapada-lagarto-lodge"
+        ],
+        "points": [
+          "north-boca-tapada-market",
+          "lagarto-lodge-coordinates"
+        ],
+        "sources": [
+          "nd28-lcon",
+          "nd28-lroom",
+          "nd28-lloc"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Река Сан-Карлос или прогулка по тропам",
+        "note": "С местной командой выйти примерно на три часа в сторону Бока-Сан-Карлос. При отмене лодки выбрать двухчасовую прогулку в лесу, если гид подтвердит открытие троп.",
+        "stops": [
+          "lagarto-san-carlos-boat",
+          "lagarto-naturalist-forest"
+        ],
+        "points": [
+          "lagarto-lodge-coordinates"
+        ],
+        "sources": [
+          "nd28-lriv",
+          "nd28-lhi",
+          "nd28-lcon"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Раннее наблюдение и выезд в столицу",
+        "note": "Если подача машины позволяет, заказать место на площадке для съёмки птиц. Оставить запас времени на расчёт за номер и путь до столицы.",
+        "stops": [
+          "lagarto-photo-hide",
+          "boca-tapada-lagarto-lodge"
+        ],
+        "points": [
+          "lagarto-lodge-coordinates",
+          "north-boca-tapada-market"
+        ],
+        "sources": [
+          "nd28-lphoto",
+          "nd28-lcon"
+        ],
+        "day": 3
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "cano-negro-north-south-guided-3",
+    "kind": "trip",
+    "title": "Каньо-Негро с гидом по южным и северным протокам",
+    "native": "Caño Negro Experience · Package 3 · South and North",
+    "region": "north",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "boat",
+      "forest",
+      "hiking",
+      "wildlife",
+      "river"
+    ],
+    "access": [
+      "transfer",
+      "boat",
+      "confirm"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens",
+      "solo"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "cano-negro-local-packages",
+      "nd28-cnight",
+      "nd28-cn",
+      "nd28-cbird",
+      "nd28-ct",
+      "nd28-sinq",
+      "nd28-lbus"
+    ],
+    "summary": "Программа Caño Negro Experience с двумя ночами в двухместных домиках, прогулкой после заката и двумя разными секторами на воде. Подойдёт тем, кто готов к ранним подъёмам.",
+    "plan": "Заранее подтвердить подъезд и въездные билеты. План начинается и заканчивается в деревне. Транспорт до неё и местные трансферы уточните отдельно.",
+    "conditions": "Время взято из предложения организатора. SINAC указывает обслуживание с 08:00 до 16:00. Попросите подтвердить порядок регистрации, разрешённые часы и участки до оплаты. Для младенца программа слишком плотная.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Заселение и ночной лес",
+        "note": "Заезд с 13:00. Узнать, где ужин в 18:00 и куда прийти к 19:00 на двухчасовую ночную прогулку. Договориться о сухом завтраке к выходу на воду.",
+        "stops": [
+          "cano-negro-experience-night-walk"
+        ],
+        "points": [
+          "cano-negro-community"
+        ],
+        "sources": [
+          "cano-negro-local-packages",
+          "nd28-cnight"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Южный и северный сектора",
+        "note": "Программа оператора предусматривает южные лагуны в 06:00 на три часа. Завтрак после возвращения либо на борту. В 12:00 обед, в 14:30 ещё три часа на севере. Ужин в 18:30.",
+        "stops": [
+          "cano-negro-local-boat"
+        ],
+        "points": [
+          "cano-negro-community",
+          "cano-negro-sinac-visitor"
+        ],
+        "sources": [
+          "cano-negro-local-packages",
+          "nd28-cn",
+          "nd28-cbird"
+        ],
+        "day": 2
+      },
+      {
+        "title": "После рассвета по лесу",
+        "note": "Пеший выход в 06:00 с гидом на два часа. Завтрак в 08:30, отъезд до 11:30. Уточнить место встречи транспорта. Офис SINAC служит ориентиром для проверки режима доступа.",
+        "stops": [
+          "quesada-los-chiles-cano-negro-bus"
+        ],
+        "points": [
+          "cano-negro-community",
+          "cano-negro-sinac-visitor"
+        ],
+        "sources": [
+          "cano-negro-local-packages",
+          "nd28-ct",
+          "nd28-sinq",
+          "nd28-lbus"
+        ],
+        "day": 3
+      }
+    ]
+  }
+]

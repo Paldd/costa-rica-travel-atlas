@@ -1,0 +1,54 @@
+{
+  "marsella-recreo-verde-camping": {
+    "campsite": {
+      "pitches": [
+        {
+          "name": "Recreo Verde · кемпинг без питания",
+          "sleep": [
+            "tent"
+          ],
+          "privacy": "unknown",
+          "fire": "unknown",
+          "access": [
+            "car"
+          ],
+          "amenities": [
+            "toilet",
+            "shower",
+            "kitchen",
+            "drinking-water",
+            "electricity",
+            "kids"
+          ],
+          "checked": "2026-12-28",
+          "sources": [
+            "nd28-rc",
+            "nd28-rpass",
+            "nd28-rpol"
+          ],
+          "notes": "Своя наземная палатка по брони. Есть навесы и грили. Уточните границы участка, парковку и расстояние до забронированного домика.",
+          "price": {
+            "amount": 14500,
+            "unit": "person-night",
+            "currency": "CRC",
+            "note": "Без питания. Подтвердите оплату детей младше трёх лет, вторую ночь и доплаты за машину.",
+            "family": {
+              "adult": 14500,
+              "category": "standard",
+              "fullFrom": 12,
+              "bands": [
+                [
+                  3,
+                  11,
+                  7000
+                ]
+              ],
+              "source": "nd28-rc",
+              "checked": "2026-12-28"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
