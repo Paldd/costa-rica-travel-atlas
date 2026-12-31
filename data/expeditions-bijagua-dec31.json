@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "lindora-katira-roof-river-3",
+    "kind": "trip",
+    "title": "Три дня в Катире · две ночи с палаткой на крыше",
+    "native": "Lindora · Blue River Cacao · Río Celeste Aventuras",
+    "region": "north",
+    "level": "easy",
+    "days": 3,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "canopy",
+      "tubing",
+      "river"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "roof",
+      "tent"
+    ],
+    "sources": [
+      "bt31-bcamp",
+      "blue-cacao-night",
+      "blue-cacao-field",
+      "drive-osrm-fossgis",
+      "bt31-aczip",
+      "bt31-actube"
+    ],
+    "summary": "Самая короткая петля из Линдоры. Один кемпинг на две ночи, на второй день можно выбрать спуск по тросу или тюбинг.",
+    "plan": "Согласуйте площадку и выберите одно занятие в Río Celeste Aventuras. Если крыша раскрыта, спросите о подвозе или сверните лагерь перед поездкой.",
+    "conditions": "Хозяин подтверждает площадки для крышных палаток в Катире. Нужны отдельное согласование личного очага и разрешение на огонь в день приезда. Детский допуск зависит от занятия.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из Линдоры в Катиру",
+        "note": "До дорожного ориентира Blue River Cacao около 177 км. Закупите ужин в Катире. Последний подъезд согласуйте до темноты, на участке проверьте отвод воды и место для лестницы.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "katira-guatuso-village",
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-roof-river-3-1",
+          "bt31-lindora-katira-roof-river-3-2"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Над рекой или по воде",
+        "note": "От поворота к базе через Катиру около 6 км в одну сторону. Выберите канопи или тюбинг с гидом, уточните уровень воды и вернитесь в тот же лагерь на обед.",
+        "stops": [
+          "katira-blue-river-cacao-camp",
+          "katira-celeste-canopy-seven-lines",
+          "rio-celeste-tubing"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao",
+          "katira-guatuso-village",
+          "celeste-katira-base"
+        ],
+        "sources": [
+          "bt31-aczip",
+          "bt31-actube",
+          "bt31-bcamp",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-roof-river-3-3",
+          "bt31-lindora-katira-roof-river-3-4",
+          "bt31-lindora-katira-roof-river-3-5",
+          "bt31-lindora-katira-roof-river-3-6"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Обратно через Катиру",
+        "note": "После завтрака высушите тент. Выехать лучше до полудня, оставив запас на пробки и остановку для детей.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao",
+          "katira-guatuso-village",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-roof-river-3-7",
+          "bt31-lindora-katira-roof-river-3-8"
+        ],
+        "day": 3
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-blue-casitas-farm-5",
+    "kind": "trip",
+    "title": "Пять дней · две ночи на крыше и две на ферме",
+    "native": "Lindora · Katira · El Pilón · Casitas Tenorio",
+    "region": "north",
+    "level": "easy",
+    "days": 5,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "hiking",
+      "wildlife",
+      "river"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "family-small"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "bt31-bcamp",
+      "blue-cacao-night",
+      "blue-cacao-field",
+      "drive-osrm-fossgis",
+      "bt31-ctrooms",
+      "bt31-ctfaq",
+      "tenorio",
+      "reservas",
+      "bt31-de",
+      "bt31-clos",
+      "bt31-sincon",
+      "bt31-ctfarm",
+      "bt31-tlmap"
+    ],
+    "summary": "Два утра без переездов. В первой половине живёте на берегу у Катиры, во второй собираете яйца и гуляете в лесу у отдельного дома в Бихагуа.",
+    "plan": "На шестерых просите Mi Casa es Su Casa. Билет в парк берите на день смены базы, только если успеваете собрать лагерь утром.",
+    "conditions": "Хозяин подтверждает площадки для крышных палаток в Катире. Нужны отдельное согласование личного очага и разрешение на огонь в день приезда. У дома гравийный подъезд. Для малыша согласуйте кроватку и заранее уточните время заселения.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из Линдоры в Катиру",
+        "note": "До дорожного ориентира Blue River Cacao около 177 км. Закупите ужин в Катире. Последний подъезд согласуйте до темноты, на участке проверьте отвод воды и место для лестницы.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "katira-guatuso-village",
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-blue-casitas-farm-5-1",
+          "bt31-lindora-blue-casitas-farm-5-2"
+        ],
+        "day": 1
+      },
+      {
+        "title": "День без сборки палатки",
+        "note": "Ночуйте второй раз на том же участке. Оставьте машину на месте, утром пройдитесь по разрешённой части берега, после обеда отдохните под навесом. Детей у воды не оставляйте одних.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "katira-blue-river-cacao",
+          "katira-blue-river-cacao-road"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "От берега к домику через El Pilón",
+        "note": "После сборов проехать мимо базы активностей и La Paz. Если есть бронь и силы, сделать короткий выход от El Pilón. Иначе сразу в Бихагуа за продуктами и в дом к 14:00.",
+        "stops": [
+          "katira-blue-river-cacao-camp",
+          "tenorio-celeste",
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao",
+          "katira-guatuso-village",
+          "celeste-katira-base",
+          "tenorio-la-aurora-camp-access-dec11b",
+          "tenorio-pilon-entry",
+          "bijagua-centre-visitors",
+          "bijagua-casitas-farm"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "bt31-ctrooms",
+          "bt31-ctfaq",
+          "tenorio",
+          "reservas",
+          "bt31-de",
+          "bt31-clos",
+          "bt31-sincon",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-blue-casitas-farm-5-3",
+          "bt31-lindora-blue-casitas-farm-5-4",
+          "bt31-lindora-blue-casitas-farm-5-5",
+          "bt31-lindora-blue-casitas-farm-5-6",
+          "bt31-lindora-blue-casitas-farm-5-7",
+          "bt31-lindora-blue-casitas-farm-5-8"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Утро с животными",
+        "note": "К 07:00 на дойку и за яйцами, затем завтрак. В сухое окно прогуляйтесь по собственной тропе Casitas и вернитесь на вторую ночь в дом.",
+        "stops": [
+          "casitas-tenorio-breakfast-farm",
+          "casitas-tenorio-private-trail",
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "bijagua-casitas-farm"
+        ],
+        "sources": [
+          "bt31-ctfarm",
+          "bt31-ctfaq",
+          "bt31-ctrooms"
+        ],
+        "segments": [],
+        "day": 4
+      },
+      {
+        "title": "Из Бихагуа в Линдору",
+        "note": "Сборы до 11:00. Вернитесь в деревню по гравию, затем через Каньяс к центральной долине. Не загружайте день дополнительной экскурсией.",
+        "stops": [
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "bijagua-casitas-farm",
+          "bijagua-centre-visitors",
+          "canas-guanacaste-town",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "bt31-ctfaq",
+          "bt31-tlmap",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-blue-casitas-farm-5-9",
+          "bt31-lindora-blue-casitas-farm-5-10",
+          "bt31-lindora-blue-casitas-farm-5-11"
+        ],
+        "day": 5
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-katira-hideaway-amistad-6",
+    "kind": "trip",
+    "title": "Шесть дней · Катира, Hideaway и плантация какао",
+    "native": "Lindora · Katira · Hideaway · El Pilón · Finca La Amistad",
+    "region": "north",
+    "level": "easy",
+    "days": 6,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "forest",
+      "cafe",
+      "hiking",
+      "relax",
+      "river"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "family-small"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "bt31-bcamp",
+      "blue-cacao-night",
+      "blue-cacao-field",
+      "drive-osrm-fossgis",
+      "bt31-hdir",
+      "bt31-hac",
+      "bt31-hfac",
+      "bt31-hdine",
+      "hideaway-tapir-stay-faq",
+      "bt31-farmh",
+      "bt31-farmc",
+      "tenorio",
+      "reservas",
+      "bt31-de",
+      "bt31-clos",
+      "bt31-sincon",
+      "bt31-farm",
+      "bt31-faw",
+      "bt31-tlmap"
+    ],
+    "summary": "Две ночи в кемпинге, одна в Hideaway с возможностью по очереди сходить в сауну и ещё две на финке с тремя спальнями.",
+    "plan": "До выезда подтвердите дом на шестерых на плантации, номера в Hideaway и соседние места на финке в Катире. Для шоколадной мастерской оставьте пятое утро.",
+    "conditions": "Хозяин подтверждает площадки для крышных палаток в Катире. Нужны отдельное согласование личного очага и разрешение на огонь в день приезда. Спа только для взрослых. Стоимость мастерской запросите отдельно от стандартного тура по ферме.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из Линдоры в Катиру",
+        "note": "До дорожного ориентира Blue River Cacao около 177 км. Закупите ужин в Катире. Последний подъезд согласуйте до темноты, на участке проверьте отвод воды и место для лестницы.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "lindora-public-start",
+          "katira-guatuso-village",
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-hideaway-amistad-6-1",
+          "bt31-lindora-katira-hideaway-amistad-6-2"
+        ],
+        "day": 1
+      },
+      {
+        "title": "День без сборки палатки",
+        "note": "Ночуйте второй раз на том же участке. Оставьте машину на месте, утром пройдитесь по разрешённой части берега, после обеда отдохните под навесом. Детей у воды не оставляйте одних.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "katira-blue-river-cacao",
+          "katira-blue-river-cacao-road"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "На одну ночь в Hideaway",
+        "note": "Сложите лагерь. Через Катиру и La Paz доезжайте к отелю, оставьте вещи и забронируйте стол. Выберите одну процедуру Prana либо йогу в 16:00.",
+        "stops": [
+          "katira-blue-river-cacao-camp",
+          "hideaway-casita-family",
+          "hideaway-prana-ceiba-yoga",
+          "hideaway-mandarina-cafe"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao",
+          "katira-guatuso-village",
+          "celeste-katira-base",
+          "tenorio-la-aurora-camp-access-dec11b",
+          "nov24-hideaway-tapir-reception"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "bt31-hdir",
+          "bt31-hac",
+          "bt31-hfac",
+          "bt31-hdine",
+          "hideaway-tapir-stay-faq",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-hideaway-amistad-6-3",
+          "bt31-lindora-katira-hideaway-amistad-6-4",
+          "bt31-lindora-katira-hideaway-amistad-6-5",
+          "bt31-lindora-katira-hideaway-amistad-6-6"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Открытые тропы и переезд на финку",
+        "note": "Утром выезд из отеля. При брони парка ограничьтесь короткой прогулкой. Пообедайте в Бихагуа и до темноты доберитесь до домика на плантации.",
+        "stops": [
+          "hideaway-casita-family",
+          "tenorio-celeste",
+          "bijagua-finca-amistad-cacao-lodge"
+        ],
+        "points": [
+          "nov24-hideaway-tapir-reception",
+          "tenorio-pilon-entry",
+          "bijagua-centre-visitors",
+          "finca-amistad-cacao"
+        ],
+        "sources": [
+          "bt31-hdir",
+          "bt31-farmh",
+          "bt31-farmc",
+          "tenorio",
+          "reservas",
+          "bt31-de",
+          "bt31-clos",
+          "bt31-sincon",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-hideaway-amistad-6-7",
+          "bt31-lindora-katira-hideaway-amistad-6-8",
+          "bt31-lindora-katira-hideaway-amistad-6-9"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Сделать шоколад своими руками",
+        "note": "Спросите о совмещённой экскурсии на 2,5 часа вместо повторного обхода плантации. Если дети устали, ограничьтесь посадкой дерева. Вторая ночь на ферме.",
+        "stops": [
+          "bijagua-finca-amistad-cacao-lodge",
+          "amistad-cacao-combined-workshop",
+          "amistad-plant-cacao-tree"
+        ],
+        "points": [
+          "finca-amistad-cacao"
+        ],
+        "sources": [
+          "bt31-farm",
+          "bt31-farmh",
+          "bt31-faw"
+        ],
+        "segments": [],
+        "day": 5
+      },
+      {
+        "title": "Домой по дороге 6",
+        "note": "От фермы вернитесь в Бихагуа и спускайтесь до Каньяса. После остановки на обед продолжите в Линдору.",
+        "stops": [
+          "bijagua-finca-amistad-cacao-lodge"
+        ],
+        "points": [
+          "finca-amistad-cacao",
+          "bijagua-centre-visitors",
+          "canas-guanacaste-town",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "bt31-farmc",
+          "bt31-tlmap",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-katira-hideaway-amistad-6-10",
+          "bt31-lindora-katira-hideaway-amistad-6-11",
+          "bt31-lindora-katira-hideaway-amistad-6-12"
+        ],
+        "day": 6
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "lindora-cataratas-aurora-katira-7",
+    "kind": "trip",
+    "title": "Неделя в Тенорио · водопад и два лагеря",
+    "native": "Lindora · Cataratas Bijagua · La Aurora · Blue River Cacao",
+    "region": "north",
+    "level": "moderate",
+    "days": 7,
+    "activities": [
+      "car",
+      "camping",
+      "rooftent",
+      "waterfall",
+      "hiking",
+      "forest",
+      "river"
+    ],
+    "access": [
+      "car",
+      "high",
+      "4x4",
+      "confirm"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "sleep": [
+      "roof",
+      "tent",
+      "lodge"
+    ],
+    "sources": [
+      "bt31-wcontact",
+      "bt31-wlodge",
+      "bt31-tlmap",
+      "drive-osrm-fossgis",
+      "bt31-wex",
+      "bt31-bfalls",
+      "tenorio",
+      "reservas",
+      "bt31-de",
+      "bt31-clos",
+      "bt31-sincon",
+      "tenorio-aurora-camping-guide-dec11b",
+      "tenorio-aurora-field-2024-dec11b",
+      "bt31-aczip",
+      "bt31-bcamp",
+      "blue-cacao-night",
+      "blue-cacao-field"
+    ],
+    "summary": "Три базы по две ночи. Сначала домик и тропа к водопаду Бихагуа, затем лагерь у парка и ещё два вечера в Катире.",
+    "plan": "Согласуйте крышную палатку с La Aurora до брони остальных ночей. Если не подтвердят, продлите проживание в домике или рассмотрите четыре ночи в Катире.",
+    "conditions": "В La Aurora размещение машин с палатками описывает справочник. Хозяин подтверждает площадки для крышных палаток в Катире. Нужны отдельное согласование личного очага и разрешение на огонь в день приезда. После ливня уточнить состояние мостов и подъездов.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "По дороге 6 в Бихагуа",
+        "note": "Проехать через Каньяс. В Бихагуа закупите воду и перекус на утро, затем заселитесь в семейное бунгало Cataratas.",
+        "stops": [
+          "cataratas-bijagua-bungalow-waterfall"
+        ],
+        "points": [
+          "lindora-public-start",
+          "canas-guanacaste-town",
+          "bijagua-centre-visitors",
+          "cataratas-bijagua-lodge"
+        ],
+        "sources": [
+          "bt31-wcontact",
+          "bt31-wlodge",
+          "bt31-tlmap",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-cataratas-aurora-katira-7-1",
+          "bt31-lindora-cataratas-aurora-katira-7-2",
+          "bt31-lindora-cataratas-aurora-katira-7-3"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Три смотровые и два моста",
+        "note": "От лоджа пешком к частному водопаду и назад, всего 5,2 км. Заложите до трёх часов и запас на привалы. Вторая ночь в бунгало.",
+        "stops": [
+          "cataratas-bijagua-bungalow-waterfall",
+          "cataratas-bijagua-waterfall-52"
+        ],
+        "points": [
+          "cataratas-bijagua-lodge"
+        ],
+        "sources": [
+          "bt31-wlodge",
+          "bt31-wex",
+          "bt31-bfalls"
+        ],
+        "segments": [],
+        "day": 2
+      },
+      {
+        "title": "Смена базы через сектор El Pilón",
+        "note": "Из Бихагуа поднимитесь к входу в парк. Прогулка только при наличии билета. Засветло доберитесь до La Aurora и выберите стоянку у школы в La Paz.",
+        "stops": [
+          "cataratas-bijagua-bungalow-waterfall",
+          "tenorio-celeste",
+          "tenorio-la-aurora-rooftent"
+        ],
+        "points": [
+          "cataratas-bijagua-lodge",
+          "bijagua-centre-visitors",
+          "tenorio-pilon-entry",
+          "tenorio-la-aurora-camp-access-dec11b"
+        ],
+        "sources": [
+          "bt31-wcontact",
+          "tenorio",
+          "reservas",
+          "bt31-de",
+          "bt31-clos",
+          "bt31-sincon",
+          "tenorio-aurora-camping-guide-dec11b",
+          "tenorio-aurora-field-2024-dec11b",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-cataratas-aurora-katira-7-4",
+          "bt31-lindora-cataratas-aurora-katira-7-5",
+          "bt31-lindora-cataratas-aurora-katira-7-6"
+        ],
+        "day": 3
+      },
+      {
+        "title": "У лагеря La Aurora",
+        "note": "Без переезда. Спросите об открытии короткой тропы к местному водопаду и её цене для гостей. Вечером уточните разрешённое место приготовления еды.",
+        "stops": [
+          "tenorio-la-aurora-rooftent"
+        ],
+        "points": [
+          "tenorio-la-aurora-camp-access-dec11b"
+        ],
+        "sources": [
+          "tenorio-aurora-camping-guide-dec11b",
+          "tenorio-aurora-field-2024-dec11b"
+        ],
+        "segments": [],
+        "day": 4
+      },
+      {
+        "title": "Через канопи к реке",
+        "note": "После сборов можно выделить час на канопи. Через Катиру доехать к повороту на Calle La Tilapiera и по схеме владельца заехать на площадку Blue River Cacao.",
+        "stops": [
+          "tenorio-la-aurora-rooftent",
+          "katira-celeste-canopy-seven-lines",
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "tenorio-la-aurora-camp-access-dec11b",
+          "celeste-katira-base",
+          "katira-guatuso-village",
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao"
+        ],
+        "sources": [
+          "tenorio-aurora-camping-guide-dec11b",
+          "tenorio-aurora-field-2024-dec11b",
+          "bt31-aczip",
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-cataratas-aurora-katira-7-7",
+          "bt31-lindora-cataratas-aurora-katira-7-8",
+          "bt31-lindora-cataratas-aurora-katira-7-9"
+        ],
+        "day": 5
+      },
+      {
+        "title": "День без сборки палатки",
+        "note": "Ночуйте второй раз на том же участке. Оставьте машину на месте, утром пройдитесь по разрешённой части берега, после обеда отдохните под навесом. Детей у воды не оставляйте одних.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "katira-blue-river-cacao",
+          "katira-blue-river-cacao-road"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ],
+        "segments": [],
+        "day": 6
+      },
+      {
+        "title": "Из лагеря домой",
+        "note": "Выехать через Катиру в первой половине дня. Уточните дорогу перед стартом и заложите время на обед в пути.",
+        "stops": [
+          "katira-blue-river-cacao-camp"
+        ],
+        "points": [
+          "katira-blue-river-cacao-road",
+          "katira-blue-river-cacao",
+          "katira-guatuso-village",
+          "lindora-public-start"
+        ],
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field",
+          "drive-osrm-fossgis"
+        ],
+        "segments": [
+          "bt31-lindora-cataratas-aurora-katira-7-10",
+          "bt31-lindora-cataratas-aurora-katira-7-11"
+        ],
+        "day": 7
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "fortuna-cataratas-bijagua-transfer-3",
+    "kind": "trip",
+    "title": "Из Ла-Фортуны на три дня к водопаду Бихагуа",
+    "native": "La Fortuna · Cataratas Bijagua · La Fortuna",
+    "region": "north",
+    "level": "moderate",
+    "days": 3,
+    "activities": [
+      "forest",
+      "hiking",
+      "waterfall",
+      "wildlife"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-teen",
+      "family-adults",
+      "friends",
+      "mens"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "bt31-wlodge",
+      "bt31-wcontact",
+      "bt31-wex",
+      "bt31-btrans",
+      "bt31-bcon",
+      "bt31-bfalls"
+    ],
+    "summary": "Бунгало на две ночи и частная тропа от дверей лоджа. Из Ла-Фортуны и обратно на заказной машине.",
+    "plan": "Сначала подтвердите семейное бунгало, состояние мостов и подачу машины к самому лоджу. Обратный выезд назначьте на третье утро.",
+    "conditions": "Подтвердите транспорт в обе стороны. При заказе на шестерых отдельно согласуйте объём багажа и детские кресла. После дождя сократите лесную часть по совету персонала.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Из Ла-Фортуны в лодж",
+        "note": "Встретьтесь с водителем у отеля. Закажите остановку за перекусом в Бихагуа, затем доезжайте прямо до бунгало. На вечер по желанию выход с фонарём.",
+        "stops": [
+          "bijagua-hotel-transfer-families",
+          "cataratas-bijagua-bungalow-waterfall",
+          "cataratas-bijagua-guided-night"
+        ],
+        "points": [
+          "fortuna-park",
+          "bijagua-centre-visitors",
+          "cataratas-bijagua-lodge"
+        ],
+        "sources": [
+          "bt31-wlodge",
+          "bt31-wcontact",
+          "bt31-wex",
+          "bt31-btrans",
+          "bt31-bcon"
+        ],
+        "day": 1
+      },
+      {
+        "title": "Пешком от бунгало",
+        "note": "Утром зарегистрируйтесь у хозяев. На 5,2 км туда и обратно заложите три часа с запасом. Вечером вторая ночь на месте.",
+        "stops": [
+          "cataratas-bijagua-waterfall-52",
+          "cataratas-bijagua-bungalow-waterfall"
+        ],
+        "points": [
+          "cataratas-bijagua-lodge"
+        ],
+        "sources": [
+          "bt31-wex",
+          "bt31-bfalls",
+          "bt31-wlodge"
+        ],
+        "day": 2
+      },
+      {
+        "title": "От двери до двери",
+        "note": "После завтрака вернитесь на заказанном трансфере в Ла-Фортуну. Сверьте адрес конечной остановки и время подачи.",
+        "stops": [
+          "bijagua-hotel-transfer-families",
+          "cataratas-bijagua-bungalow-waterfall"
+        ],
+        "points": [
+          "cataratas-bijagua-lodge",
+          "bijagua-centre-visitors",
+          "fortuna-park"
+        ],
+        "sources": [
+          "bt31-wcontact",
+          "bt31-btrans",
+          "bt31-bcon"
+        ],
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "bijagua-hideaway-without-car-4",
+    "kind": "trip",
+    "title": "Четыре дня в Hideaway · из Сан-Хосе без машины",
+    "native": "GAM / SJO · Hideaway Río Celeste · Bijagua",
+    "region": "north",
+    "level": "easy",
+    "days": 4,
+    "activities": [
+      "relax",
+      "forest",
+      "cafe",
+      "wildlife"
+    ],
+    "access": [
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends",
+      "family-small"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "bt31-hdir",
+      "bt31-hac",
+      "bt31-hdine",
+      "bt31-btrans",
+      "bt31-bcon",
+      "bt31-hfac",
+      "hideaway-tapir-stay-faq",
+      "bt31-hcocoa",
+      "bt31-caturi",
+      "bt31-hmaleku",
+      "bt31-bmal"
+    ],
+    "summary": "Три ночи у реки. Длинные поездки только в первый и последний дни. В середине отдых на месте и одна экскурсия с подвозом.",
+    "plan": "Закажите частный трансфер из столичного региона или аэропорта SJO, согласуйте соседние домики и визит на плантацию. На карте показаны местные ориентиры.",
+    "conditions": "Подтвердите транспорт в обе стороны. При заказе на шестерых отдельно согласуйте объём багажа и детские кресла. Для каждого тура заранее выясните возраст. В Prana дети не допускаются.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Встреча в столице или аэропорту",
+        "note": "Передайте адрес или номер рейса водителю и согласуйте подвоз до стойки. Заселитесь и выберите ресторан для ужина.",
+        "stops": [
+          "bijagua-hotel-transfer-families",
+          "hideaway-casita-family",
+          "hideaway-mandarina-cafe"
+        ],
+        "points": [
+          "bijagua-centre-visitors",
+          "nov24-hideaway-tapir-reception"
+        ],
+        "sources": [
+          "bt31-hdir",
+          "bt31-hac",
+          "bt31-hdine",
+          "bt31-btrans",
+          "bt31-bcon"
+        ],
+        "day": 1
+      },
+      {
+        "title": "День без переездов",
+        "note": "С утра йога или завтрак в саду, затем отдых у бассейна. Взрослые могут по очереди сходить в спа. В 18:00 выход с гидом для тех, кто готов.",
+        "stops": [
+          "hideaway-prana-ceiba-yoga",
+          "hideaway-rainforest-night-walk",
+          "hideaway-casita-family"
+        ],
+        "points": [
+          "nov24-hideaway-tapir-reception"
+        ],
+        "sources": [
+          "bt31-hfac",
+          "bt31-hac",
+          "hideaway-tapir-stay-faq"
+        ],
+        "day": 2
+      },
+      {
+        "title": "День какао",
+        "note": "Подтвердите у отеля поездку в Tree Chocolate, точное время возвращения и подвоз. Вместо какао можно заказать отдельный визит к малеку. Ночуйте в той же касите.",
+        "stops": [
+          "hideaway-tree-chocolate",
+          "bijagua-maleku-visit-lunch",
+          "hideaway-casita-family"
+        ],
+        "points": [
+          "nov24-hideaway-tapir-reception",
+          "tree-chocolate-santa-rosa",
+          "bijagua-centre-visitors"
+        ],
+        "sources": [
+          "bt31-hcocoa",
+          "bt31-caturi",
+          "bt31-hmaleku",
+          "bt31-bmal",
+          "bt31-hac"
+        ],
+        "day": 3
+      },
+      {
+        "title": "Назад в столицу",
+        "note": "После завтрака водитель забирает у стойки. Если дальше летите, запросите расчёт времени до аэропорта с резервом на погоду.",
+        "stops": [
+          "hideaway-casita-family",
+          "bijagua-hotel-transfer-families"
+        ],
+        "points": [
+          "nov24-hideaway-tapir-reception",
+          "bijagua-centre-visitors"
+        ],
+        "sources": [
+          "bt31-hdir",
+          "bt31-btrans",
+          "bt31-bcon"
+        ],
+        "day": 4
+      }
+    ],
+    "regions": [
+      "north",
+      "central"
+    ]
+  },
+  {
+    "id": "canas-bijagua-casitas-without-car-5",
+    "kind": "trip",
+    "title": "Пять дней без руля · автобус и дом на ферме",
+    "native": "Cañas · Bijagua · Casitas Tenorio · Cañas",
+    "region": "north",
+    "level": "easy",
+    "days": 5,
+    "activities": [
+      "forest",
+      "wildlife",
+      "hiking",
+      "coffee",
+      "cafe"
+    ],
+    "access": [
+      "public",
+      "transfer",
+      "confirm"
+    ],
+    "audience": [
+      "family-mid",
+      "family-teen",
+      "family-adults",
+      "friends"
+    ],
+    "sleep": [
+      "lodge"
+    ],
+    "sources": [
+      "bt31-road",
+      "bt31-bus",
+      "bt31-bplan",
+      "bt31-ctfaq",
+      "bt31-ctrooms",
+      "bt31-btrans",
+      "bt31-ctfarm",
+      "bt31-bcook",
+      "bt31-bcon",
+      "bt31-bsloth"
+    ],
+    "summary": "Четыре ночи в одном доме. До деревни на рейсе в Упалу, дальше заранее заказанное такси. Экскурсии с подвозом от места проживания.",
+    "plan": "Старт в Каньясе. В кассе La Cañera уточните рейс через Бихагуа. Стыковку с такси и обратный автобус подтвердите до отъезда.",
+    "conditions": "Подтвердите транспорт в обе стороны. При заказе на шестерых отдельно согласуйте объём багажа и детские кресла. Расписание на нужную дату оператором не подтверждено. Запасной вариант на всём участке до дома — частный трансфер.",
+    "distance": null,
+    "stages": [
+      {
+        "title": "Каньяс и пересадка в Бихагуа",
+        "note": "Спросите автобус в Упалу через Бихагуа. Уточните у водителя остановку, где ждёт такси. В деревне купите продукты для ужинов и уточните у хозяев, включён ли завтрак в тариф дома.",
+        "stops": [
+          "canas-upala-bijagua-bus",
+          "bijagua-casitas-tenorio-family-house",
+          "bijagua-hotel-transfer-families"
+        ],
+        "points": [
+          "canas-guanacaste-town",
+          "bijagua-centre-visitors",
+          "bijagua-yeyes",
+          "bijagua-casitas-farm"
+        ],
+        "sources": [
+          "bt31-road",
+          "bt31-bus",
+          "bt31-bplan",
+          "bt31-ctfaq",
+          "bt31-ctrooms",
+          "bt31-btrans"
+        ],
+        "day": 1
+      },
+      {
+        "title": "На ферме и на тропе",
+        "note": "Утром идите к животным до завтрака. Затем пройдите часть лесной тропы на территории и отдохните у дома.",
+        "stops": [
+          "casitas-tenorio-breakfast-farm",
+          "casitas-tenorio-private-trail",
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "bijagua-casitas-farm"
+        ],
+        "sources": [
+          "bt31-ctfarm",
+          "bt31-ctrooms",
+          "bt31-ctfaq"
+        ],
+        "day": 2
+      },
+      {
+        "title": "Кухня местной семьи",
+        "note": "На 08:30 договоритесь о встрече у дома и уточните включённый трансфер. После тортильи и кофе вернитесь на ферму до обеда.",
+        "stops": [
+          "bijagua-rural-cooking-class",
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "bijagua-casitas-farm",
+          "bijagua-centre-visitors"
+        ],
+        "sources": [
+          "bt31-bcook",
+          "bt31-bcon",
+          "bt31-ctfaq"
+        ],
+        "day": 3
+      },
+      {
+        "title": "День наблюдений",
+        "note": "На 08:00 запросите выезд за ленивцами. Если дождь сорвал утро, уточните возможность переноса на 15:00. Вернитесь в дом на последнюю ночь.",
+        "stops": [
+          "bijagua-rainforest-garden-sloths",
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "bijagua-casitas-farm",
+          "bijagua-centre-visitors"
+        ],
+        "sources": [
+          "bt31-bsloth",
+          "bt31-bcon",
+          "bt31-ctfaq"
+        ],
+        "day": 4
+      },
+      {
+        "title": "Вниз в Каньяс",
+        "note": "Вызовите такси до остановки в нужном направлении. Оставьте запас до следующего рейса, при отмене используйте согласованный подвоз.",
+        "stops": [
+          "canas-upala-bijagua-bus",
+          "bijagua-hotel-transfer-families",
+          "bijagua-casitas-tenorio-family-house"
+        ],
+        "points": [
+          "bijagua-casitas-farm",
+          "bijagua-centre-visitors",
+          "canas-guanacaste-town"
+        ],
+        "sources": [
+          "bt31-road",
+          "bt31-bus",
+          "bt31-bplan",
+          "bt31-ctfaq",
+          "bt31-btrans"
+        ],
+        "day": 5
+      }
+    ]
+  }
+]

@@ -4,6 +4,14 @@
 
 [Открыть атлас](https://paldd.github.io/costa-rica-travel-atlas/) · [Техническое задание](docs/TZ.md) · [Аудит API](docs/API.md) · [Иллюстрации и карта](docs/MEDIA.md)
 
+## Бихагуа и Рио-Селесте · 31 декабря 2026
+
+[Карта района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Бихагуа+и+Рио-Селесте&view=map) объединяет 58 карточек. Из Линдоры можно поехать [на три дня в Катиру](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-katira-roof-river-3), [на пять дней с домиком на ферме](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-blue-casitas-farm-5), [на шесть со спа и плантацией какао](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-katira-hideaway-amistad-6) или [на неделю к двум лагерям](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-cataratas-aurora-katira-7). В [Blue River Cacao](https://bluerivercacao.com/area-de-camping-rio-celeste/) хозяева указывают площадки для крышных палаток. Личный очаг рядом с машиной нужно согласовать. В La Aurora приём машин с палатками указан в справочнике.
+
+Без своей машины есть три варианта. Из Ла-Фортуны можно взять [трансфер к частному водопаду](https://paldd.github.io/costa-rica-travel-atlas/#place/fortuna-cataratas-bijagua-transfer-3), из столицы [уехать в Hideaway](https://paldd.github.io/costa-rica-travel-atlas/#place/bijagua-hideaway-without-car-4), из Каньяса [доехать автобусом и на такси до Casitas Tenorio](https://paldd.github.io/costa-rica-travel-atlas/#place/canas-bijagua-casitas-without-car-5). Время автобуса уточняйте на станции.
+
+[В секторе El Pilón](https://paldd.github.io/costa-rica-travel-atlas/#place/tenorio-celeste) отдельно проверяйте открытые участки лестницы. Дистанции [7 км](https://paldd.github.io/costa-rica-travel-atlas/#place/katira-rio-celeste-trail-7-2027) и [15 км](https://paldd.github.io/costa-rica-travel-atlas/#place/katira-rio-celeste-trail-15-2027) относятся к забегу в Катире 6 марта 2027 года. Для самостоятельного проезда по двум гравийным этапам нужна проверка доступа.
+
 ## Сан-Карлос и Каньо-Негро · 28 декабря 2026
 
 [Карта района](https://paldd.github.io/costa-rica-travel-atlas/#catalog?q=Сан-Карлос+и+Каньо-Негро&view=map) объединяет 61 карточку. Из Линдоры можно поехать [на три дня в Марселью](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-marsella-recreo-3), [на пять дней к лагунам](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-recreo-lagarto-5), [на шесть дней в Poponjoche и Maquenque](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-poponjoche-maquenque-6) или [на неделю через Сан-Висенте](https://paldd.github.io/costa-rica-travel-atlas/#place/lindora-san-vicente-boca-marsella-7). Дорожные линии заканчиваются у ориентиров на дороге. В Maquenque от парковки нужно переправиться на лодке.

@@ -1,0 +1,2765 @@
+{
+  "bijagua-hotel-transfer-families": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Сколько мест с багажом",
+        "text": "У Maxus и Hyundai H1 указано по шесть мест с багажом. Если везёте ещё и спортивное снаряжение, уточните, нужна ли машина вместительнее.",
+        "sources": [
+          "bt31-btrans",
+          "bt31-bcon",
+          "bt31-ctfaq"
+        ]
+      },
+      {
+        "title": "Короткие поездки",
+        "text": "В Casitas Tenorio можно заранее запросить такси к парку. Уточняйте отдельно поездку туда и обратно и ожидание водителя.",
+        "sources": [
+          "bt31-ctfaq",
+          "bt31-btrans"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "canas-upala-bijagua-bus",
+      "bijagua-casitas-tenorio-family-house",
+      "hideaway-casita-family",
+      "fortuna-cataratas-bijagua-transfer-3",
+      "bijagua-hideaway-without-car-4"
+    ],
+    "galleries": [
+      "bt31-btrans",
+      "bt31-bcon"
+    ],
+    "connectStops": false
+  },
+  "canas-upala-bijagua-bus": {
+    "stops": [
+      {
+        "point": "canas-guanacaste-town",
+        "role": "Cañas · центр города",
+        "note": "Ориентир в Каньясе. Согласуйте платформу или заезд на дорогу 6 отдельно."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "bijagua-yeyes",
+        "role": "Yeye’s · ориентир муниципалитета",
+        "note": "Ориентир из муниципального реестра. Проверьте открытие в выбранную дату."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Если опоздали на автобус",
+        "text": "У Bijagua Rainforest можно запросить машину из Каньяса. Контакт относится к частному перевозчику. Маркеры показывают населённые пункты, уточните платформу в кассе.",
+        "sources": [
+          "bt31-btrans",
+          "bt31-road"
+        ]
+      },
+      {
+        "title": "Где поесть",
+        "text": "В описи муниципалитета Упалы, карточка 41, есть семейное кафе Yeye’s с местной и вегетарианской кухней. Перед заездом уточните работу кухни и фактическую остановку.",
+        "sources": [
+          "upala-inventory-2025",
+          "bt31-road"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      },
+      {
+        "name": "Casitas Tenorio B&B",
+        "source": "bt31-ctcon",
+        "url": "https://casitastenorio.com/contact/",
+        "note": "Согласуйте спальные места, детский тариф, завтрак и такси к парку.",
+        "phone": "+506 8439 9084",
+        "email": "info@casitastenorio.com"
+      }
+    ],
+    "nearby": [
+      "canas-bijagua-casitas-without-car-5",
+      "bijagua-hotel-transfer-families",
+      "bijagua-casitas-tenorio-family-house",
+      "cataratas-bijagua-waterfall-52"
+    ],
+    "galleries": [
+      "bt31-road",
+      "bt31-bplan"
+    ],
+    "connectStops": false
+  },
+  "bijagua-casitas-tenorio-family-house": {
+    "stops": [
+      {
+        "point": "bijagua-casitas-farm",
+        "role": "Casitas Tenorio · ориентир хозяйства",
+        "note": "Ориентир с карты дома. Последний участок гравийный, согласуйте заезд."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Подъезд по гравию",
+        "text": "Хозяева рекомендуют машину с достаточным клиренсом. Полный привод обычно не требуется. Закажите подвоз, если приезжаете на автобусе. В FAQ ориентир до посёлка ₡3 000, до парка и обратно около $60 за такси.",
+        "sources": [
+          "bt31-ctfaq"
+        ]
+      },
+      {
+        "title": "Дети и бронирование",
+        "text": "В общих условиях для номеров до пяти лет проживание бесплатное, с 5 до 12 лет $15 за ночь плюс налог. Для большого дома отдельно запросите тариф целиком. Дополнительные кровати гостиница не ставит.",
+        "sources": [
+          "bt31-ctfaq",
+          "bt31-ctrooms"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Casitas Tenorio B&B",
+        "source": "bt31-ctcon",
+        "url": "https://casitastenorio.com/contact/",
+        "note": "Согласуйте спальные места, детский тариф, завтрак и такси к парку.",
+        "phone": "+506 8439 9084",
+        "email": "info@casitastenorio.com"
+      }
+    ],
+    "nearby": [
+      "casitas-tenorio-breakfast-farm",
+      "casitas-tenorio-private-trail",
+      "canas-upala-bijagua-bus",
+      "lindora-blue-casitas-farm-5",
+      "canas-bijagua-casitas-without-car-5"
+    ],
+    "galleries": [
+      "bt31-ctrooms",
+      "bt31-cthome"
+    ],
+    "connectStops": false,
+    "videos": [
+      "bt31-ctvid"
+    ]
+  },
+  "casitas-tenorio-breakfast-farm": {
+    "stops": [
+      {
+        "point": "bijagua-casitas-farm",
+        "role": "Casitas Tenorio · ориентир хозяйства",
+        "note": "Ориентир с карты дома. Последний участок гравийный, согласуйте заезд."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Одежда для двора",
+        "text": "Выберите закрытую обувь, которую можно помыть, возьмите запасные носки. Где можно вымыть руки, спросите перед началом.",
+        "sources": [
+          "bt31-cthome",
+          "bt31-ctrooms",
+          "bt31-ctfarm",
+          "bt31-ctfaq",
+          "bt31-ctcon"
+        ]
+      },
+      {
+        "title": "Как совместить с парком",
+        "text": "Не ставьте в одно утро ферму и самый ранний вход El Pilón. Выберите отдельный день или более позднее время билета.",
+        "sources": [
+          "bt31-ctfaq",
+          "tenorio"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Casitas Tenorio B&B",
+        "source": "bt31-ctcon",
+        "url": "https://casitastenorio.com/contact/",
+        "note": "Согласуйте спальные места, детский тариф, завтрак и такси к парку.",
+        "phone": "+506 8439 9084",
+        "email": "info@casitastenorio.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-casitas-tenorio-family-house",
+      "casitas-tenorio-private-trail",
+      "lindora-blue-casitas-farm-5",
+      "canas-bijagua-casitas-without-car-5"
+    ],
+    "galleries": [
+      "bt31-ctfarm",
+      "bt31-cthome"
+    ],
+    "connectStops": false,
+    "videos": [
+      "bt31-ctvid"
+    ]
+  },
+  "casitas-tenorio-private-trail": {
+    "stops": [
+      {
+        "point": "bijagua-casitas-farm",
+        "role": "Casitas Tenorio · ориентир хозяйства",
+        "note": "Ориентир с карты дома. Последний участок гравийный, согласуйте заезд."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Тропа у дома",
+        "text": "Вход находится у фермы. Не путайте её с шестикилометровым маршрутом Misterios del Tenorio внутри нацпарка.",
+        "sources": [
+          "bt31-ctfarm",
+          "tenorio"
+        ]
+      },
+      {
+        "title": "Для любителей птиц",
+        "text": "Можно заказать гида по птицам. Уточните старт до завтрака, размер группы и наличие биноклей.",
+        "sources": [
+          "bt31-ctfarm",
+          "bt31-ctfaq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Casitas Tenorio B&B",
+        "source": "bt31-ctcon",
+        "url": "https://casitastenorio.com/contact/",
+        "note": "Согласуйте спальные места, детский тариф, завтрак и такси к парку.",
+        "phone": "+506 8439 9084",
+        "email": "info@casitastenorio.com"
+      }
+    ],
+    "nearby": [
+      "casitas-tenorio-breakfast-farm",
+      "bijagua-casitas-tenorio-family-house",
+      "tapir-valley-dawn-birding",
+      "green-hill-naturalist-trail"
+    ],
+    "galleries": [
+      "bt31-ctfarm",
+      "bt31-cthome"
+    ],
+    "connectStops": false
+  },
+  "bijagua-finca-amistad-cacao-lodge": {
+    "stops": [
+      {
+        "point": "finca-amistad-cacao",
+        "role": "Finca La Amistad · ориентир Waze",
+        "note": "Навигационная ссылка от хозяев. Уточните въезд для гостей и состояние дороги."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Если хочется две спальни",
+        "text": "У Coral Oak указаны кровати King, односпальная и Queen при заявленной вместимости шесть. Узнайте, как именно будет организовано шестое место. Вариант Clonal Garden проще по числу взрослых кроватей.",
+        "sources": [
+          "bt31-farmh"
+        ]
+      },
+      {
+        "title": "Тихий день на плантации",
+        "text": "Мастерская и посадка дерева бронируются отдельно. Джакузи на собственной террасе указано у категории Casa Cacao. Условия доступа в общую зону отдыха уточните у персонала.",
+        "sources": [
+          "bt31-farm",
+          "bt31-farmh"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca La Amistad · размещение и экскурсии",
+        "source": "bt31-farmc",
+        "url": "https://finca-amistad.com/en/contacto/",
+        "note": "Приёмная с понедельника по субботу с 08:00 до 17:00. Присылайте запрос на ночёвку и мастерскую вместе.",
+        "phone": "+506 7010 1430",
+        "whatsapp": "https://wa.me/50670101430",
+        "email": "reservation@finca-amistad.com"
+      }
+    ],
+    "nearby": [
+      "amistad-cacao-combined-workshop",
+      "amistad-plant-cacao-tree",
+      "lindora-katira-hideaway-amistad-6",
+      "cataratas-bijagua-bungalow-waterfall"
+    ],
+    "galleries": [
+      "bt31-farmh",
+      "bt31-farmc"
+    ],
+    "connectStops": false,
+    "videos": [
+      "bt31-favid"
+    ]
+  },
+  "amistad-cacao-combined-workshop": {
+    "stops": [
+      {
+        "point": "finca-amistad-cacao",
+        "role": "Finca La Amistad · ориентир Waze",
+        "note": "Навигационная ссылка от хозяев. Уточните въезд для гостей и состояние дороги."
+      }
+    ],
+    "sections": [
+      {
+        "title": "На короткой остановке",
+        "text": "Если после дороги дети устали, оставьте один короткий блок. Вместо полного тура можно заказать получасовую посадку дерева.",
+        "sources": [
+          "bt31-farm"
+        ]
+      },
+      {
+        "title": "Что уже включено",
+        "text": "В отдельных вариантах размещения обзорная экскурсия заявлена вместе с завтраком. Договоритесь, на какой день её поставят.",
+        "sources": [
+          "bt31-farmh",
+          "bt31-farmc"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca La Amistad · размещение и экскурсии",
+        "source": "bt31-farmc",
+        "url": "https://finca-amistad.com/en/contacto/",
+        "note": "Приёмная с понедельника по субботу с 08:00 до 17:00. Присылайте запрос на ночёвку и мастерскую вместе.",
+        "phone": "+506 7010 1430",
+        "whatsapp": "https://wa.me/50670101430",
+        "email": "reservation@finca-amistad.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-finca-amistad-cacao-lodge",
+      "amistad-plant-cacao-tree",
+      "hideaway-tree-chocolate",
+      "lindora-katira-hideaway-amistad-6"
+    ],
+    "galleries": [
+      "bt31-farm",
+      "bt31-farmh"
+    ],
+    "connectStops": false,
+    "videos": [
+      "bt31-favid"
+    ]
+  },
+  "amistad-plant-cacao-tree": {
+    "stops": [
+      {
+        "point": "finca-amistad-cacao",
+        "role": "Finca La Amistad · ориентир Waze",
+        "note": "Навигационная ссылка от хозяев. Уточните въезд для гостей и состояние дороги."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Когда выбрать этот формат",
+        "text": "Подходит для короткой остановки по дороге в Бихагуа. Полный тур с изготовлением шоколада займёт ещё 2,5 часа.",
+        "sources": [
+          "bt31-farm"
+        ]
+      },
+      {
+        "title": "Как забронировать",
+        "text": "Обращайтесь в службу бронирования отеля и занятий. У отдела продажи шоколада свой телефон.",
+        "sources": [
+          "bt31-farmc"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Finca La Amistad · размещение и экскурсии",
+        "source": "bt31-farmc",
+        "url": "https://finca-amistad.com/en/contacto/",
+        "note": "Приёмная с понедельника по субботу с 08:00 до 17:00. Присылайте запрос на ночёвку и мастерскую вместе.",
+        "phone": "+506 7010 1430",
+        "whatsapp": "https://wa.me/50670101430",
+        "email": "reservation@finca-amistad.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-finca-amistad-cacao-lodge",
+      "amistad-cacao-combined-workshop",
+      "casitas-tenorio-breakfast-farm"
+    ],
+    "galleries": [
+      "bt31-farm",
+      "bt31-farmc"
+    ],
+    "connectStops": false
+  },
+  "cataratas-bijagua-bungalow-waterfall": {
+    "stops": [
+      {
+        "point": "cataratas-bijagua-lodge",
+        "role": "Cataratas Bijagua · у начала тропы",
+        "note": "Точка из контактов хозяев. Зарегистрируйтесь перед выходом на тропу."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Питание по возвращении",
+        "text": "В ресторане заявлены завтрак, обед и ужин с овощами Бихагуа и сыром из Упалы. Спросите, нужно ли заказать ужин до выхода в лес.",
+        "sources": [
+          "bt31-wfood"
+        ]
+      },
+      {
+        "title": "Если часть группы остаётся",
+        "text": "Встречайтесь в ресторане после похода. Уточните расстояние от конкретного бунгало, ступени и возможность пользоваться верандой после выезда.",
+        "sources": [
+          "bt31-wlodge",
+          "bt31-wcontact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Cataratas Bijagua Lodge",
+        "source": "bt31-wcontact",
+        "url": "https://www.cataratasbijagua.com/contacto",
+        "note": "Уточните дневной доступ без ночёвки, открытие тропы, питание и цены.",
+        "phone": "+506 8937 4687",
+        "whatsapp": "https://wa.me/50689374687"
+      }
+    ],
+    "nearby": [
+      "cataratas-bijagua-waterfall-52",
+      "cataratas-bijagua-guided-night",
+      "bijagua-green-hill-restoration",
+      "lindora-cataratas-aurora-katira-7",
+      "fortuna-cataratas-bijagua-transfer-3"
+    ],
+    "galleries": [
+      "bt31-wlodge",
+      "bt31-wfood",
+      "bt31-wex"
+    ],
+    "connectStops": false
+  },
+  "cataratas-bijagua-waterfall-52": {
+    "stops": [
+      {
+        "point": "cataratas-bijagua-lodge",
+        "role": "Cataratas Bijagua · у начала тропы",
+        "note": "Точка из контактов хозяев. Зарегистрируйтесь перед выходом на тропу."
+      }
+    ],
+    "sections": [
+      {
+        "title": "С детьми",
+        "text": "Можно спросить короткий вариант до первого доступного вида. Высота падения воды не равна набору высоты на обратном подъёме. Для коляски проход не подтверждён.",
+        "sources": [
+          "bt31-wex"
+        ]
+      },
+      {
+        "title": "Если утром ливень",
+        "text": "Спросите о состоянии мостов и спуска. При закрытии можно перенести поход и понаблюдать за птицами около жилья.",
+        "sources": [
+          "bt31-wcontact",
+          "bt31-wex"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Cataratas Bijagua Lodge",
+        "source": "bt31-wcontact",
+        "url": "https://www.cataratasbijagua.com/contacto",
+        "note": "Уточните дневной доступ без ночёвки, открытие тропы, питание и цены.",
+        "phone": "+506 8937 4687",
+        "whatsapp": "https://wa.me/50689374687"
+      }
+    ],
+    "nearby": [
+      "cataratas-bijagua-bungalow-waterfall",
+      "cataratas-bijagua-guided-night",
+      "bijagua-heliconias-bridges",
+      "lindora-cataratas-aurora-katira-7",
+      "fortuna-cataratas-bijagua-transfer-3"
+    ],
+    "galleries": [
+      "bt31-wex",
+      "bt31-bfalls"
+    ],
+    "connectStops": false
+  },
+  "cataratas-bijagua-guided-night": {
+    "stops": [
+      {
+        "point": "cataratas-bijagua-lodge",
+        "role": "Cataratas Bijagua · у начала тропы",
+        "note": "Точка из контактов хозяев. Зарегистрируйтесь перед выходом на тропу."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Одежда",
+        "text": "В лесу пригодятся длинные брюки, закрытые ботинки и лёгкий плащ. На тропе держитесь рядом с проводником.",
+        "sources": [
+          "bt31-wex"
+        ]
+      },
+      {
+        "title": "Альтернатива рано утром",
+        "text": "Лодж также предлагает наблюдение за птицами на рассвете. Если планируете ранний выход, заранее согласуйте завтрак.",
+        "sources": [
+          "bt31-wex",
+          "bt31-wfood"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Cataratas Bijagua Lodge",
+        "source": "bt31-wcontact",
+        "url": "https://www.cataratasbijagua.com/contacto",
+        "note": "Уточните дневной доступ без ночёвки, открытие тропы, питание и цены.",
+        "phone": "+506 8937 4687",
+        "whatsapp": "https://wa.me/50689374687"
+      }
+    ],
+    "nearby": [
+      "cataratas-bijagua-bungalow-waterfall",
+      "cataratas-bijagua-waterfall-52",
+      "bijagua-frogs-paradise-night"
+    ],
+    "galleries": [
+      "bt31-wex",
+      "bt31-wlodge"
+    ],
+    "connectStops": false
+  },
+  "hideaway-tree-chocolate": {
+    "stops": [
+      {
+        "point": "tree-chocolate-santa-rosa",
+        "role": "Tree Chocolate · дорога на Санта-Росу",
+        "note": "По справочнику местной туристической палаты. Подтвердите, у каких ворот начнётся тур."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Если едете без машины",
+        "text": "У Bijagua Rainforest есть трёхчасовая поездка в район Санта-Росы с прогулкой около 1 км и дегустацией. Забирают около 08:00 или 13:30. Название принимающей фермы нужно запросить отдельно.",
+        "sources": [
+          "bt31-bchoc"
+        ]
+      },
+      {
+        "title": "План с детьми",
+        "text": "Уточните аллергенный состав дегустации, сколько времени проходит на солнце и какие занятия дети делают сами.",
+        "sources": [
+          "bt31-hcocoa",
+          "bt31-trbit"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tree Chocolate Tour",
+        "source": "bt31-caturi",
+        "url": "https://caturi.com/places/tree-chocolate-tour/",
+        "note": "Подтвердите плантацию, день, язык экскурсии и адрес входа.",
+        "phone": "+506 8309 5826"
+      },
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      },
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-finca-amistad-cacao-lodge",
+      "amistad-cacao-combined-workshop",
+      "hideaway-casita-family",
+      "bijagua-rural-cooking-class"
+    ],
+    "galleries": [
+      "bt31-caturi",
+      "bt31-trbit",
+      "bt31-hcocoa"
+    ],
+    "connectStops": false
+  },
+  "tenorio-lodge-bijagua-bungalows": {
+    "stops": [
+      {
+        "point": "bijagua-tenorio-lodge",
+        "role": "Tenorio Lodge · ориентир гостиницы",
+        "note": "Координаты лоджа из раздела контактов."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Где спать",
+        "text": "В бунгало площадью 45 м² бывает одна кровать king или две queen. На окнах сетки, в комнате вентилятор. Нужную конфигурацию укажите при брони.",
+        "sources": [
+          "bt31-tlhotel",
+          "bt31-tlpic",
+          "bt31-tlcon",
+          "bt31-tlmap",
+          "bt31-tl"
+        ]
+      },
+      {
+        "title": "После заката",
+        "text": "Лодж предлагает выход с гидом в частный лес на поиски лягушек и змей. Спросите про время возвращения и допуск детей.",
+        "sources": [
+          "bt31-tlhotel",
+          "bt31-tlpic",
+          "bt31-tlcon",
+          "bt31-tlmap",
+          "bt31-tl"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tenorio Lodge",
+        "source": "bt31-tlcon",
+        "url": "https://www.tenoriolodge.com/infos.php?lg=es&pg=contact",
+        "note": "Уточните состав номеров, трансфер, гида и хранение велосипедов. Телефон приёмной +506 2466 8282.",
+        "phone": "+506 8886 5382",
+        "whatsapp": "https://wa.me/50688865382",
+        "email": "infos@tenoriolodge.com"
+      }
+    ],
+    "nearby": [
+      "canas-upala-bijagua-bus",
+      "tilaran-bijagua-gravel-55",
+      "bijagua-monterrey-gravel-76",
+      "tapir-valley-dawn-birding",
+      "bijagua-frogs-paradise-night"
+    ],
+    "galleries": [
+      "bt31-tlhotel",
+      "bt31-tlpic"
+    ],
+    "connectStops": false
+  },
+  "tapir-valley-dawn-birding": {
+    "stops": [
+      {
+        "point": "bijagua-tapir-reserve",
+        "role": "Tapir Valley · ориентир резервата",
+        "note": "Ориентир для наблюдения за птицами. Место регистрации назначает команда резервата."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что дают",
+        "text": "В программу входят сапоги и утреннее угощение с кофе и фруктами. Возьмите запасные носки и дождевик.",
+        "sources": [
+          "bt31-tday",
+          "bt31-tapalt",
+          "bt31-tapmap",
+          "bijagua-tapir-visit-contact"
+        ]
+      },
+      {
+        "title": "Как выбрать смену",
+        "text": "На рассвете проще смотреть в бинокль и фотографировать птиц. Вечерний выход с фонарём бронируют отдельно.",
+        "sources": [
+          "bt31-tday",
+          "bt31-tapalt",
+          "bt31-tapmap",
+          "bijagua-tapir-visit-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tapir Valley Nature Reserve",
+        "source": "bijagua-tapir-visit-contact",
+        "url": "https://www.tapirvalley.com/contact.php",
+        "note": "Согласуйте выбранную смену и точный вход с командой резервата.",
+        "phone": "+506 8610 1608",
+        "email": "tapirvalley@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-tapir-valley-night",
+      "bijagua-green-hill-restoration",
+      "tenorio-lodge-bijagua-bungalows",
+      "bijagua-casitas-tenorio-family-house"
+    ],
+    "galleries": [
+      "bt31-tday",
+      "bt31-tapalt"
+    ],
+    "connectStops": false
+  },
+  "bijagua-heliconias-night-bridges": {
+    "stops": [
+      {
+        "point": "bijagua-heliconias-lodge",
+        "role": "Heliconias Rainforest Lodge · район гостевой зоны",
+        "note": "Лодж и начало частных троп. Дальше только по открытому маршруту."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Высота",
+        "text": "В сети три моста, местами до 35 м над землёй. При страхе высоты лучше выбрать наземную тропу у семьи Сото.",
+        "sources": [
+          "bt31-helpro",
+          "bt31-hel",
+          "bt31-hl",
+          "bt31-hct"
+        ]
+      },
+      {
+        "title": "После дождя",
+        "text": "Понадобятся обувь с цепкой подошвой и сухая смена. Узнайте, что выдают из фонарей и как выглядит подъезд по гравию.",
+        "sources": [
+          "bt31-helpro",
+          "bt31-hel",
+          "bt31-hl",
+          "bt31-hct"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Heliconias Rainforest Lodge · мосты и жильё",
+        "source": "bijagua-heliconias-nature",
+        "note": "Уточните открытые мосты, возможность самостоятельного посещения, номер на ночь, часы и дорогу.",
+        "url": "https://heliconiascr.com/",
+        "phone": "+506 2466 8483"
+      }
+    ],
+    "nearby": [
+      "bijagua-heliconias-bridges",
+      "bijagua-tapir-valley-night",
+      "bijagua-frogs-paradise-night",
+      "cataratas-bijagua-bungalow-waterfall"
+    ],
+    "galleries": [
+      "bt31-helpro",
+      "bt31-hel"
+    ],
+    "connectStops": false
+  },
+  "bijagua-frogs-paradise-night": {
+    "stops": [
+      {
+        "point": "bijagua-frogs-paradise",
+        "role": "Frog’s Paradise · район приёма",
+        "note": "Ориентир хозяйства по местному справочнику. Согласуйте точку встречи."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Через экскурсионную компанию",
+        "text": "У Bijagua Nature Tours указан выход в 17:00 примерно на 2,5 часа и цена $65 за взрослого. Уточните состав пакета.",
+        "sources": [
+          "bt31-frogs"
+        ]
+      },
+      {
+        "title": "Через местного гида",
+        "text": "Для прямого заказа встречается 17:30 и около двух часов на месте. Подтвердите время возврата до заказа машины.",
+        "sources": [
+          "bt31-frog",
+          "bt31-frbit"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Frog’s Paradise · семейный резерват",
+        "source": "bt31-frog",
+        "url": "https://bijaguawildlife.com/frogs-paradise/",
+        "note": "Прямая связь с хозяевами. Тариф посредника может отличаться.",
+        "phone": "+506 8634 7402",
+        "whatsapp": "https://wa.me/50686347402"
+      }
+    ],
+    "nearby": [
+      "bijagua-heliconias-night-bridges",
+      "bijagua-rainforest-garden-night",
+      "cataratas-bijagua-guided-night",
+      "bijagua-green-hill-restoration"
+    ],
+    "galleries": [
+      "bt31-frogs",
+      "bt31-frog"
+    ],
+    "connectStops": false
+  },
+  "bijagua-green-hill-restoration": {
+    "stops": [
+      {
+        "point": "bijagua-green-hill",
+        "role": "Green Hill · лесное хозяйство",
+        "note": "Местный ориентир. Подтвердите, где вас встретит проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Где встретиться",
+        "text": "Финка у шоссе 6, ориентир примерно 500 м к северу от заправки Бихагуа. Согласуйте время с местным натуралистом.",
+        "sources": [
+          "bt31-ghbi",
+          "bt31-ghsite",
+          "bt31-ghco",
+          "bt31-ghv"
+        ]
+      },
+      {
+        "title": "Что ожидать",
+        "text": "Если есть только одно утро, сравните этот выезд с более длинной программой Bijagua Rainforest Tours. Свою оптику лучше взять.",
+        "sources": [
+          "bt31-ghbi",
+          "bt31-ghsite",
+          "bt31-ghco",
+          "bt31-ghv"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Green Hill Wildlife Tours",
+        "source": "bt31-ghv",
+        "url": "https://greenhillwildlife.com/plan-your-visit",
+        "note": "Укажите выбранную программу, возраст участников и удобное время.",
+        "phone": "+506 8750 3430",
+        "whatsapp": "https://wa.me/50687503430",
+        "email": "toursgreenhill@gmail.com"
+      }
+    ],
+    "nearby": [
+      "green-hill-naturalist-trail",
+      "green-hill-wild-sloth",
+      "tapir-valley-dawn-birding",
+      "bijagua-rainforest-birding-five-hours"
+    ],
+    "galleries": [
+      "bt31-ghbi",
+      "bt31-ghsite"
+    ],
+    "connectStops": false
+  },
+  "green-hill-naturalist-trail": {
+    "stops": [
+      {
+        "point": "bijagua-green-hill",
+        "role": "Green Hill · лесное хозяйство",
+        "note": "Местный ориентир. Подтвердите, где вас встретит проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Где встретиться",
+        "text": "Финка у шоссе 6, ориентир примерно 500 м к северу от заправки Бихагуа. Согласуйте время с местным натуралистом.",
+        "sources": [
+          "bt31-ghhi",
+          "bt31-ghsite",
+          "bt31-ghco",
+          "bt31-ghv"
+        ]
+      },
+      {
+        "title": "Что ожидать",
+        "text": "Поход посвящён самому лесу. Для наблюдения за ленивцами на этой же территории есть отдельная программа.",
+        "sources": [
+          "bt31-ghhi",
+          "bt31-ghsite",
+          "bt31-ghco",
+          "bt31-ghv"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Green Hill Wildlife Tours",
+        "source": "bt31-ghv",
+        "url": "https://greenhillwildlife.com/plan-your-visit",
+        "note": "Укажите выбранную программу, возраст участников и удобное время.",
+        "phone": "+506 8750 3430",
+        "whatsapp": "https://wa.me/50687503430",
+        "email": "toursgreenhill@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-green-hill-restoration",
+      "green-hill-wild-sloth",
+      "casitas-tenorio-private-trail",
+      "cataratas-bijagua-waterfall-52"
+    ],
+    "galleries": [
+      "bt31-ghhi",
+      "bt31-ghsite"
+    ],
+    "connectStops": false
+  },
+  "green-hill-wild-sloth": {
+    "stops": [
+      {
+        "point": "bijagua-green-hill",
+        "role": "Green Hill · лесное хозяйство",
+        "note": "Местный ориентир. Подтвердите, где вас встретит проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Где встретиться",
+        "text": "Финка у шоссе 6, ориентир примерно 500 м к северу от заправки Бихагуа. Согласуйте время с местным натуралистом.",
+        "sources": [
+          "bt31-ghsl",
+          "bt31-ghsite",
+          "bt31-ghco",
+          "bt31-ghv"
+        ]
+      },
+      {
+        "title": "Что ожидать",
+        "text": "Животные свободно перемещаются по участку. Встреча с обоими видами за одну прогулку не гарантирована.",
+        "sources": [
+          "bt31-ghsl",
+          "bt31-ghsite",
+          "bt31-ghco",
+          "bt31-ghv"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Green Hill Wildlife Tours",
+        "source": "bt31-ghv",
+        "url": "https://greenhillwildlife.com/plan-your-visit",
+        "note": "Укажите выбранную программу, возраст участников и удобное время.",
+        "phone": "+506 8750 3430",
+        "whatsapp": "https://wa.me/50687503430",
+        "email": "toursgreenhill@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-green-hill-restoration",
+      "green-hill-naturalist-trail",
+      "bijagua-rainforest-garden-sloths"
+    ],
+    "galleries": [
+      "bt31-ghsl",
+      "bt31-ghsite"
+    ],
+    "connectStops": false
+  },
+  "tilaran-bijagua-gravel-55": {
+    "stops": [
+      {
+        "point": "tilaran",
+        "role": "Tilarán · центр города",
+        "note": "Ориентир города старта. Сверьте фактическую точку с автором трека."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Покрытие",
+        "text": "На Bikemap отмечено как минимум 7,7 км без асфальта. У автора время в движении 3 ч 32 мин. Заложите полный световой день с перерывами.",
+        "sources": [
+          "bt31-bike1",
+          "bt31-tlmap",
+          "bt31-tlcon",
+          "bt31-tl"
+        ]
+      },
+      {
+        "title": "Где разделить поездку",
+        "text": "Бихагуа подходит для ночлега между двумя этапами. Контакт Tenorio Lodge пригодится для запроса о хранении и подвозе велосипеда. Лодж не организует этот заезд.",
+        "sources": [
+          "bt31-bike1",
+          "bt31-tlmap",
+          "bt31-tlcon",
+          "bt31-tl"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tenorio Lodge",
+        "source": "bt31-tlcon",
+        "url": "https://www.tenoriolodge.com/infos.php?lg=es&pg=contact",
+        "note": "Уточните состав номеров, трансфер, гида и хранение велосипедов. Телефон приёмной +506 2466 8282.",
+        "phone": "+506 8886 5382",
+        "whatsapp": "https://wa.me/50688865382",
+        "email": "infos@tenoriolodge.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-monterrey-gravel-76",
+      "tilaran-tronadora-ebike-road",
+      "tenorio-lodge-bijagua-bungalows"
+    ],
+    "galleries": [
+      "bt31-bike1",
+      "bt31-tlmap"
+    ],
+    "connectStops": false
+  },
+  "bijagua-monterrey-gravel-76": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Покрытие",
+        "text": "На Bikemap отмечено как минимум 16 км без асфальта. У автора время в движении 4 ч 53 мин. Заложите полный световой день с перерывами.",
+        "sources": [
+          "bt31-bike2",
+          "bt31-tlmap",
+          "bt31-tlcon",
+          "bt31-tl"
+        ]
+      },
+      {
+        "title": "Где разделить поездку",
+        "text": "Бихагуа подходит для ночлега между двумя этапами. Контакт Tenorio Lodge пригодится для запроса о хранении и подвозе велосипеда. Лодж не организует этот заезд.",
+        "sources": [
+          "bt31-bike2",
+          "bt31-tlmap",
+          "bt31-tlcon",
+          "bt31-tl"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Tenorio Lodge",
+        "source": "bt31-tlcon",
+        "url": "https://www.tenoriolodge.com/infos.php?lg=es&pg=contact",
+        "note": "Уточните состав номеров, трансфер, гида и хранение велосипедов. Телефон приёмной +506 2466 8282.",
+        "phone": "+506 8886 5382",
+        "whatsapp": "https://wa.me/50688865382",
+        "email": "infos@tenoriolodge.com"
+      }
+    ],
+    "nearby": [
+      "tilaran-bijagua-gravel-55",
+      "curubande-bijagua-emtb-62",
+      "tenorio-lodge-bijagua-bungalows"
+    ],
+    "galleries": [
+      "bt31-bike2",
+      "bt31-tlmap"
+    ],
+    "connectStops": false
+  },
+  "katira-rio-celeste-trail-7-2027": {
+    "stops": [
+      {
+        "point": "katira-guatuso-village",
+        "role": "Катира · ориентир в посёлке",
+        "note": "Центр населённого пункта. Точное место сбора и парковку сообщит организатор."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Запись",
+        "text": "На A Buen Paso опубликована начальная цена ₡20 000. Выберите нужную дистанцию и сверьте сумму с комиссией до платежа.",
+        "sources": [
+          "bt31-kt",
+          "bt31-kreg",
+          "bt31-ka",
+          "bt31-kgdm"
+        ]
+      },
+      {
+        "title": "До старта",
+        "text": "Проверьте регламент именно третьего выпуска. Старые схемы, набор высоты и точки питания могут измениться. На карте указан центр Катиры.",
+        "sources": [
+          "bt31-kt",
+          "bt31-kreg",
+          "bt31-ka",
+          "bt31-kgdm"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "A Buen Paso · запись на Trail Río Celeste",
+        "source": "bt31-kreg",
+        "url": "https://abuenpaso.cr/es/event/trail-rio-celeste-mar-2027-cr/register",
+        "note": "Платформа записи. Уточните регламент организатора и контакты директора забега.",
+        "phone": "+506 8843 3765",
+        "whatsapp": "https://wa.me/50688433765"
+      }
+    ],
+    "nearby": [
+      "katira-rio-celeste-trail-15-2027",
+      "katira-blue-river-cacao-camp",
+      "bijagua-finca-amistad-cacao-lodge"
+    ],
+    "galleries": [
+      "bt31-kt",
+      "bt31-kreg"
+    ],
+    "connectStops": false
+  },
+  "katira-rio-celeste-trail-15-2027": {
+    "stops": [
+      {
+        "point": "katira-guatuso-village",
+        "role": "Катира · ориентир в посёлке",
+        "note": "Центр населённого пункта. Точное место сбора и парковку сообщит организатор."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Запись",
+        "text": "На A Buen Paso опубликована начальная цена ₡20 000. Выберите нужную дистанцию и сверьте сумму с комиссией до платежа.",
+        "sources": [
+          "bt31-kt",
+          "bt31-kreg",
+          "bt31-ka",
+          "bt31-kgdm"
+        ]
+      },
+      {
+        "title": "До старта",
+        "text": "Проверьте регламент именно третьего выпуска. Старые схемы, набор высоты и точки питания могут измениться. На карте указан центр Катиры.",
+        "sources": [
+          "bt31-kt",
+          "bt31-kreg",
+          "bt31-ka",
+          "bt31-kgdm"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "A Buen Paso · запись на Trail Río Celeste",
+        "source": "bt31-kreg",
+        "url": "https://abuenpaso.cr/es/event/trail-rio-celeste-mar-2027-cr/register",
+        "note": "Платформа записи. Уточните регламент организатора и контакты директора забега.",
+        "phone": "+506 8843 3765",
+        "whatsapp": "https://wa.me/50688433765"
+      }
+    ],
+    "nearby": [
+      "katira-rio-celeste-trail-7-2027",
+      "katira-blue-river-cacao-camp",
+      "bijagua-finca-amistad-cacao-lodge"
+    ],
+    "galleries": [
+      "bt31-kt",
+      "bt31-kreg"
+    ],
+    "connectStops": false
+  },
+  "bijagua-rainforest-garden-night": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Ночная съёмка",
+        "text": "Фонарь входит в программу. Обсудите с гидом допустимый свет и съёмку без вспышки.",
+        "sources": [
+          "bt31-bht",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      },
+      {
+        "title": "От дверей отеля",
+        "text": "Оператор включает двуязычного гида и подвоз в районе Тенорио. Назовите адрес и согласуйте часы. Метка центра Бихагуа поможет сориентироваться, место встречи назначают при заказе.",
+        "sources": [
+          "bt31-bht",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-rainforest-garden-sloths",
+      "bijagua-frogs-paradise-night",
+      "bijagua-heliconias-night-bridges"
+    ],
+    "galleries": [
+      "bt31-bht",
+      "bt31-bcon"
+    ],
+    "connectStops": false
+  },
+  "bijagua-rainforest-garden-sloths": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что входит",
+        "text": "Помимо дороги и проводника, включены вход, оптика и лёгкое угощение. Для маленьких детей полезно уточнить возможность короткой паузы.",
+        "sources": [
+          "bt31-bsloth",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      },
+      {
+        "title": "От дверей отеля",
+        "text": "Оператор включает двуязычного гида и подвоз в районе Тенорио. Назовите адрес и согласуйте часы. Метка центра Бихагуа поможет сориентироваться, место встречи назначают при заказе.",
+        "sources": [
+          "bt31-bsloth",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-rainforest-garden-night",
+      "green-hill-wild-sloth",
+      "bijagua-rainforest-birding-five-hours"
+    ],
+    "galleries": [
+      "bt31-bsloth",
+      "bt31-bcon"
+    ],
+    "connectStops": false
+  },
+  "bijagua-rainforest-birding-five-hours": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Вместо длинного перехода",
+        "text": "В программу входят вход и угощение. Попросите уточнить, сколько предстоит пройти, а сколько времени группа проведёт у точек наблюдения.",
+        "sources": [
+          "bt31-bbird",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      },
+      {
+        "title": "От дверей отеля",
+        "text": "Оператор включает двуязычного гида и подвоз в районе Тенорио. Назовите адрес и согласуйте часы. Метка центра Бихагуа поможет сориентироваться, место встречи назначают при заказе.",
+        "sources": [
+          "bt31-bbird",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "tapir-valley-dawn-birding",
+      "bijagua-green-hill-restoration",
+      "bijagua-rainforest-garden-sloths"
+    ],
+    "galleries": [
+      "bt31-bbird",
+      "bt31-bcon"
+    ],
+    "connectStops": false
+  },
+  "bijagua-rural-cooking-class": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что включено",
+        "text": "В стоимость входят посещение дома и традиционная еда. Окончательное меню и размер порций лучше проверить при заказе.",
+        "sources": [
+          "bt31-bcook",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      },
+      {
+        "title": "От дверей отеля",
+        "text": "Оператор включает двуязычного гида и подвоз в районе Тенорио. Назовите адрес и согласуйте часы. Метка центра Бихагуа поможет сориентироваться, место встречи назначают при заказе.",
+        "sources": [
+          "bt31-bcook",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "casitas-tenorio-breakfast-farm",
+      "amistad-cacao-combined-workshop",
+      "bijagua-maleku-visit-lunch"
+    ],
+    "galleries": [
+      "bt31-bcook",
+      "bt31-bcon"
+    ],
+    "connectStops": false
+  },
+  "bijagua-maleku-visit-lunch": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Местная программа",
+        "text": "В описании оператора указаны вход и обед. Если едете из Hideaway, попросите сравнить программу отеля по составу и месту встречи.",
+        "sources": [
+          "bt31-bmal",
+          "bt31-hmaleku",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      },
+      {
+        "title": "От дверей отеля",
+        "text": "Оператор включает двуязычного гида и подвоз в районе Тенорио. Назовите адрес и согласуйте часы. Метка центра Бихагуа поможет сориентироваться, место встречи назначают при заказе.",
+        "sources": [
+          "bt31-bmal",
+          "bt31-hmaleku",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-rural-cooking-class",
+      "hideaway-tree-chocolate",
+      "hideaway-casita-family"
+    ],
+    "galleries": [
+      "bt31-bmal",
+      "bt31-hmaleku"
+    ],
+    "connectStops": false
+  },
+  "bijagua-rural-horseback-95": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что входит",
+        "text": "Оператор включает снаряжение для безопасности и угощение. Нужны длинные брюки и закрытая обувь.",
+        "sources": [
+          "bt31-bhorse",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      },
+      {
+        "title": "От дверей отеля",
+        "text": "Оператор включает двуязычного гида и подвоз в районе Тенорио. Назовите адрес и согласуйте часы. Метка центра Бихагуа поможет сориентироваться, место встречи назначают при заказе.",
+        "sources": [
+          "bt31-bhorse",
+          "bt31-bcon",
+          "bt31-bt"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "hideaway-river-horseback-trails",
+      "katira-horseback-tubing",
+      "cataratas-bijagua-waterfall-52"
+    ],
+    "galleries": [
+      "bt31-bhorse",
+      "bt31-bcon"
+    ],
+    "connectStops": false
+  },
+  "bijagua-cano-negro-day-boat": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "cano-negro-community",
+        "role": "Caño Negro · центр поселения",
+        "note": "Деревня Каньо-Негро. Выбор пристани и сектора зависит от уровня воды."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Комплектация",
+        "text": "В описании указаны перевозка, гид, вход, зрительная труба и обед. Спросите отдельно, сколько из восьми часов занимает сама лодка.",
+        "sources": [
+          "bt31-bcano",
+          "bt31-hcn",
+          "bt31-bcon"
+        ]
+      },
+      {
+        "title": "Если ночуете у воды",
+        "text": "Для старта прямо в деревне смотрите местную лодочную прогулку. Здесь рассчитан целый день с переездом от Тенорио и обратно.",
+        "sources": [
+          "bt31-bcano",
+          "bt31-hcn",
+          "bt31-bcon"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "cano-negro-local-boat",
+      "tapir-valley-dawn-birding",
+      "hideaway-casita-family"
+    ],
+    "galleries": [
+      "bt31-bcano",
+      "bt31-hcn"
+    ],
+    "connectStops": false
+  },
+  "katira-celeste-canopy-seven-lines": {
+    "stops": [
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Прайс",
+        "text": "Ориентир у оператора $50 за взрослого и $36 с 4 до 12 лет. Перепроверьте налог и условия детского спуска.",
+        "sources": [
+          "bt31-aczip",
+          "bt31-hzip",
+          "celeste-operator-contact"
+        ]
+      },
+      {
+        "title": "Для сопровождающих",
+        "text": "Заранее уточните место ожидания на базе. Один взрослый остаётся с теми, кто не участвует.",
+        "sources": [
+          "bt31-aczip",
+          "bt31-hzip",
+          "celeste-operator-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Río Celeste Aventuras",
+        "source": "celeste-operator-contact",
+        "note": "Уровень воды, возраст ребёнка, точка встречи и возврат с маршрута.",
+        "phone": "+506 8897 4446",
+        "url": "https://wa.me/50688974446",
+        "email": "info@riocelesteaventuras.com"
+      }
+    ],
+    "nearby": [
+      "katira-horseback-tubing",
+      "rio-celeste-tubing",
+      "katira-blue-river-cacao-camp"
+    ],
+    "galleries": [
+      "bt31-aczip",
+      "bt31-hzip"
+    ],
+    "connectStops": false
+  },
+  "katira-horseback-tubing": {
+    "stops": [
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Бюджет",
+        "text": "Указаны $90 за взрослого и $80 по детскому тарифу с 4 до 12 лет. Для ребёнка потребуется отдельное подтверждение гида.",
+        "sources": [
+          "bt31-achorse",
+          "bt31-actube",
+          "celeste-operator-contact"
+        ]
+      },
+      {
+        "title": "Что взять",
+        "text": "Обувь для стремян и вторую пару с фиксацией пятки для воды. Для очков пригодится ремешок.",
+        "sources": [
+          "bt31-achorse",
+          "bt31-actube",
+          "celeste-operator-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Río Celeste Aventuras",
+        "source": "celeste-operator-contact",
+        "note": "Уровень воды, возраст ребёнка, точка встречи и возврат с маршрута.",
+        "phone": "+506 8897 4446",
+        "url": "https://wa.me/50688974446",
+        "email": "info@riocelesteaventuras.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-rural-horseback-95",
+      "rio-celeste-tubing",
+      "katira-tenorio-hike-tubing-lunch"
+    ],
+    "galleries": [
+      "bt31-achorse",
+      "bt31-actube"
+    ],
+    "connectStops": false
+  },
+  "katira-tenorio-hike-tubing-lunch": {
+    "stops": [
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      },
+      {
+        "point": "tenorio-pilon-entry",
+        "role": "El Pilón · ориентир входа на Río Celeste",
+        "note": "Контроль El Pilón. Машину оставляют на платной частной парковке, уточните открытые сектора."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что оплачено",
+        "text": "Организатор указывает вход в парк, местную перевозку и обед. Ориентир $100 за взрослого и $85 по детскому тарифу. Подвоз из отеля согласовать отдельно.",
+        "sources": [
+          "bt31-acday",
+          "bt31-actube",
+          "tenorio",
+          "bt31-clos",
+          "bt31-de",
+          "celeste-operator-contact"
+        ]
+      },
+      {
+        "title": "Если поднялась вода",
+        "text": "До поездки узнайте про возврат за отменённую водную часть. На пеший выход нужна цепкая обувь, на спуск отдельная смена.",
+        "sources": [
+          "bt31-acday",
+          "bt31-actube",
+          "tenorio",
+          "bt31-clos",
+          "bt31-de",
+          "celeste-operator-contact"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Río Celeste Aventuras",
+        "source": "celeste-operator-contact",
+        "note": "Уровень воды, возраст ребёнка, точка встречи и возврат с маршрута.",
+        "phone": "+506 8897 4446",
+        "url": "https://wa.me/50688974446",
+        "email": "info@riocelesteaventuras.com"
+      },
+      {
+        "name": "SINAC · сектор El Pilón",
+        "source": "bt31-sincon",
+        "url": "https://www.sinac.go.cr/ES/ac/acat/pnvt/Paginas/Contacto.aspx",
+        "note": "Открытые участки, доступ к водопаду и изменения брони. Билеты покупайте через портал SINAC.",
+        "email": "infotenorio@sinac.go.cr"
+      }
+    ],
+    "nearby": [
+      "tenorio-celeste",
+      "katira-horseback-tubing",
+      "rio-celeste-tubing"
+    ],
+    "galleries": [
+      "bt31-acday",
+      "bt31-actube"
+    ],
+    "connectStops": false
+  },
+  "hideaway-casita-family": {
+    "stops": [
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "С малышом",
+        "text": "По правилам отеля дети младше шести лет живут бесплатно с завтраком. Детскую кроватку предоставляют по запросу без доплаты.",
+        "sources": [
+          "bt31-hac",
+          "bt31-hdir",
+          "publisher-site-rioceleste-hideaway",
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      },
+      {
+        "title": "Как приехать",
+        "text": "Отель сообщает об асфальтированной дороге и доступе на обычной машине. При подвозе уточните место для коляски и наличие подходящего детского кресла.",
+        "sources": [
+          "bt31-hac",
+          "bt31-hdir",
+          "publisher-site-rioceleste-hideaway",
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      }
+    ],
+    "nearby": [
+      "tenorio-hideaway-tapir-river",
+      "hideaway-prana-ceiba-yoga",
+      "hideaway-mandarina-cafe",
+      "hideaway-rainforest-night-walk",
+      "bijagua-hotel-transfer-families"
+    ],
+    "galleries": [
+      "bt31-hac",
+      "bt31-hdir"
+    ],
+    "connectStops": false
+  },
+  "hideaway-prana-ceiba-yoga": {
+    "stops": [
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Что входит в проживание",
+        "text": "Групповая йога по часу в 08:00 и 16:00 без доплаты для гостей. Запись на стойке. Индивидуальное занятие оплачивается отдельно.",
+        "sources": [
+          "bt31-hfac",
+          "publisher-site-rioceleste-hideaway",
+          "ig-tenorio-hideaway-tapir-river-200-dec11i",
+          "fb-tenorio-hideaway-tapir-river-264-dec11i",
+          "ig-tenorio-hideaway-tapir-river-484-dec11i",
+          "hideaway-tapir-stay-faq"
+        ]
+      },
+      {
+        "title": "День на месте",
+        "text": "Отель показывает бассейн, зал и спа в своих публикациях. Актуальный порядок доступа и бронирования уточняйте на стойке.",
+        "sources": [
+          "bt31-hfac",
+          "publisher-site-rioceleste-hideaway",
+          "ig-tenorio-hideaway-tapir-river-200-dec11i",
+          "fb-tenorio-hideaway-tapir-river-264-dec11i",
+          "ig-tenorio-hideaway-tapir-river-484-dec11i",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      }
+    ],
+    "nearby": [
+      "hideaway-casita-family",
+      "hideaway-mandarina-cafe",
+      "hideaway-rainforest-night-walk",
+      "tenorio-hideaway-tapir-river"
+    ],
+    "galleries": [
+      "bt31-hfac",
+      "publisher-site-rioceleste-hideaway"
+    ],
+    "connectStops": false
+  },
+  "hideaway-mandarina-cafe": {
+    "stops": [
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "После тропы",
+        "text": "Café Romance работает днём, до 17:00. На странице ресторана открытие в 07:00, в FAQ в 09:00. Если планируете вечерний выход с гидом, оставьте время на перекус.",
+        "sources": [
+          "bt31-hdine",
+          "bt31-hfac",
+          "fb-mandarina-celeste-dec12a",
+          "ig-tenorio-hideaway-tapir-river-361-dec11i",
+          "hideaway-tapir-stay-faq"
+        ]
+      },
+      {
+        "title": "К столу с детьми",
+        "text": "Уточните детские стульчики и состав соусов до заказа. Фото блюд в соцсетях пригодятся для выбора, цены и наличие зависят от меню дня.",
+        "sources": [
+          "bt31-hdine",
+          "bt31-hfac",
+          "fb-mandarina-celeste-dec12a",
+          "ig-tenorio-hideaway-tapir-river-361-dec11i",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      }
+    ],
+    "nearby": [
+      "hideaway-casita-family",
+      "hideaway-prana-ceiba-yoga",
+      "hideaway-rainforest-night-walk",
+      "hideaway-tree-chocolate"
+    ],
+    "galleries": [
+      "bt31-hdine",
+      "bt31-hfac"
+    ],
+    "connectStops": false
+  },
+  "hideaway-rainforest-night-walk": {
+    "stops": [
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Почему удобно",
+        "text": "Можно разделить семью на вечер без второго автомобиля. Взрослый с малышом остаётся в домике или у ресторана.",
+        "sources": [
+          "bt31-hfac",
+          "publisher-site-rioceleste-hideaway",
+          "hideaway-tapir-stay-faq"
+        ]
+      },
+      {
+        "title": "Обувь и свет",
+        "text": "Возьмите носки, закрытую обувь и лёгкую куртку. Проверяйте корни под ногами и не сходите с тропы для фотографии.",
+        "sources": [
+          "bt31-hfac",
+          "publisher-site-rioceleste-hideaway",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      }
+    ],
+    "nearby": [
+      "hideaway-casita-family",
+      "bijagua-frogs-paradise-night",
+      "hideaway-mandarina-cafe"
+    ],
+    "galleries": [
+      "bt31-hfac",
+      "publisher-site-rioceleste-hideaway"
+    ],
+    "connectStops": false
+  },
+  "hideaway-rio-celeste-kayak": {
+    "stops": [
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Как выбрать день",
+        "text": "Уточните уровень воды у гида утром. При переносе запросите возврат или замену экскурсии.",
+        "sources": [
+          "bt31-hkayak",
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      },
+      {
+        "title": "Перед посадкой",
+        "text": "Нужны закреплённая обувь, сухой комплект на берегу и гермомешок. Проверьте посадку спасжилета с инструктором.",
+        "sources": [
+          "bt31-hkayak",
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      }
+    ],
+    "nearby": [
+      "hideaway-casita-family",
+      "rio-celeste-tubing",
+      "bijagua-cano-negro-day-boat"
+    ],
+    "galleries": [
+      "bt31-hkayak",
+      "bt31-hfac"
+    ],
+    "connectStops": false
+  },
+  "hideaway-river-horseback-trails": {
+    "stops": [
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "К реке",
+        "text": "На лесной тропе через листву видна голубая вода. Обещания купания или въезда в парк верхом в программе нет.",
+        "sources": [
+          "bt31-hhorse",
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      },
+      {
+        "title": "Перед бронированием",
+        "text": "Сообщите опыт, рост и вес участников. Запросите шлемы нужного размера, цену и порядок переноса после дождя.",
+        "sources": [
+          "bt31-hhorse",
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      }
+    ],
+    "nearby": [
+      "bijagua-rural-horseback-95",
+      "katira-horseback-tubing",
+      "hideaway-casita-family"
+    ],
+    "galleries": [
+      "bt31-hhorse",
+      "bt31-hfac"
+    ],
+    "connectStops": false
+  },
+  "lindora-katira-roof-river-3": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Terrazas Lindora · точка отправления",
+        "note": "Общедоступная точка старта и возвращения."
+      },
+      {
+        "point": "katira-guatuso-village",
+        "role": "Катира · ориентир в посёлке",
+        "note": "Центр населённого пункта. Точное место сбора и парковку сообщит организатор."
+      },
+      {
+        "point": "katira-blue-river-cacao-road",
+        "role": "Calle La Tilapiera · дорога к Blue River Cacao",
+        "note": "Поворот на Calle La Tilapiera. Отсюда ориентируйтесь по указаниям владельца."
+      },
+      {
+        "point": "katira-blue-river-cacao",
+        "role": "Blue River Cacao · территория у Рио-Селесте",
+        "note": "Ориентир на территории. Согласуйте место, отступ от воды и твёрдую площадку с хозяином."
+      },
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      }
+    ],
+    "sections": [
+      {
+        "title": "У машины",
+        "text": "Если везёте ещё и наземные палатки, запросите размеры и фотографии места. Навес с решёткой есть на территории. Наличие очага прямо у машины и доступ к дровам уточните письменно.",
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ]
+      },
+      {
+        "title": "При высокой воде",
+        "text": "Оставьте берег и тюбинг на другой день, не пересекайте затопленные подъезды. Запросите у хозяев участок выше реки или домик в Бихагуа.",
+        "sources": [
+          "bt31-bcamp",
+          "bt31-actube",
+          "bt31-ctfaq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Blue River Cacao · выбор места",
+        "source": "bt31-bcamp",
+        "url": "https://bluerivercacao.com/area-de-camping-rio-celeste/",
+        "note": "Для машины просите Spot Overlander. В форме уточните наличие двух соседних площадок и итоговую стоимость."
+      },
+      {
+        "name": "Blue River Cacao · контакт из справочника",
+        "source": "blue-cacao-field",
+        "note": "Место под палатку, проезд, навес, дрова и время прибытия.",
+        "phone": "+506 6478 3474",
+        "whatsapp": "https://wa.me/50664783474",
+        "url": "https://bluerivercacao.com/"
+      },
+      {
+        "name": "Río Celeste Aventuras",
+        "source": "celeste-operator-contact",
+        "note": "Уровень воды, возраст ребёнка, точка встречи и возврат с маршрута.",
+        "phone": "+506 8897 4446",
+        "url": "https://wa.me/50688974446",
+        "email": "info@riocelesteaventuras.com"
+      }
+    ],
+    "nearby": [
+      "katira-blue-river-cacao-camp",
+      "katira-celeste-canopy-seven-lines",
+      "rio-celeste-tubing"
+    ],
+    "galleries": [
+      "bt31-bcamp",
+      "bt31-aczip",
+      "bt31-actube"
+    ],
+    "connectStops": false,
+    "line": "bt31-lindora-katira-roof-river-3"
+  },
+  "lindora-blue-casitas-farm-5": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Terrazas Lindora · точка отправления",
+        "note": "Общедоступная точка старта и возвращения."
+      },
+      {
+        "point": "katira-guatuso-village",
+        "role": "Катира · ориентир в посёлке",
+        "note": "Центр населённого пункта. Точное место сбора и парковку сообщит организатор."
+      },
+      {
+        "point": "katira-blue-river-cacao-road",
+        "role": "Calle La Tilapiera · дорога к Blue River Cacao",
+        "note": "Поворот на Calle La Tilapiera. Отсюда ориентируйтесь по указаниям владельца."
+      },
+      {
+        "point": "katira-blue-river-cacao",
+        "role": "Blue River Cacao · территория у Рио-Селесте",
+        "note": "Ориентир на территории. Согласуйте место, отступ от воды и твёрдую площадку с хозяином."
+      },
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      },
+      {
+        "point": "tenorio-la-aurora-camp-access-dec11b",
+        "role": "La Aurora · лагерь у школы La Paz",
+        "note": "Лагерь у школы La Paz. Подтвердите въезд и место разложения палатки."
+      },
+      {
+        "point": "tenorio-pilon-entry",
+        "role": "El Pilón · ориентир входа на Río Celeste",
+        "note": "Контроль El Pilón. Машину оставляют на платной частной парковке, уточните открытые сектора."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "bijagua-casitas-farm",
+        "role": "Casitas Tenorio · ориентир хозяйства",
+        "note": "Ориентир с карты дома. Последний участок гравийный, согласуйте заезд."
+      },
+      {
+        "point": "canas-guanacaste-town",
+        "role": "Cañas · центр города",
+        "note": "Ориентир в Каньясе. Согласуйте платформу или заезд на дорогу 6 отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "У машины",
+        "text": "Если везёте ещё и наземные палатки, запросите размеры и фотографии места. Навес с решёткой есть на территории. Наличие очага прямо у машины и доступ к дровам уточните письменно.",
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ]
+      },
+      {
+        "title": "Вход в Тенорио",
+        "text": "Выберите слот онлайн. У El Pilón уточните, какие ветки открыты, и заранее выберите время разворота. Декабрьский отчёт описывает частичный спуск по лестнице. Внутри парка в реку не заходят.",
+        "sources": [
+          "tenorio",
+          "reservas",
+          "bt31-de",
+          "bt31-clos",
+          "bt31-sincon"
+        ]
+      },
+      {
+        "title": "Место для всех",
+        "text": "В доме две спальни, две ванные и кухня. Попросите распределение кроватей и подтвердите условия для детей отдельно от тарифов обычных касит.",
+        "sources": [
+          "bt31-ctrooms",
+          "bt31-ctfaq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Blue River Cacao · выбор места",
+        "source": "bt31-bcamp",
+        "url": "https://bluerivercacao.com/area-de-camping-rio-celeste/",
+        "note": "Для машины просите Spot Overlander. В форме уточните наличие двух соседних площадок и итоговую стоимость."
+      },
+      {
+        "name": "Blue River Cacao · контакт из справочника",
+        "source": "blue-cacao-field",
+        "note": "Место под палатку, проезд, навес, дрова и время прибытия.",
+        "phone": "+506 6478 3474",
+        "whatsapp": "https://wa.me/50664783474",
+        "url": "https://bluerivercacao.com/"
+      },
+      {
+        "name": "Casitas Tenorio B&B",
+        "source": "bt31-ctcon",
+        "url": "https://casitastenorio.com/contact/",
+        "note": "Согласуйте спальные места, детский тариф, завтрак и такси к парку.",
+        "phone": "+506 8439 9084",
+        "email": "info@casitastenorio.com"
+      },
+      {
+        "name": "SINAC · сектор El Pilón",
+        "source": "bt31-sincon",
+        "url": "https://www.sinac.go.cr/ES/ac/acat/pnvt/Paginas/Contacto.aspx",
+        "note": "Открытые участки, доступ к водопаду и изменения брони. Билеты покупайте через портал SINAC.",
+        "email": "infotenorio@sinac.go.cr"
+      }
+    ],
+    "nearby": [
+      "katira-blue-river-cacao-camp",
+      "tenorio-celeste",
+      "bijagua-casitas-tenorio-family-house",
+      "casitas-tenorio-breakfast-farm",
+      "casitas-tenorio-private-trail"
+    ],
+    "galleries": [
+      "bt31-bcamp",
+      "bt31-ctrooms",
+      "bt31-ctfarm",
+      "bt31-guide"
+    ],
+    "connectStops": false,
+    "line": "bt31-lindora-blue-casitas-farm-5"
+  },
+  "lindora-katira-hideaway-amistad-6": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Terrazas Lindora · точка отправления",
+        "note": "Общедоступная точка старта и возвращения."
+      },
+      {
+        "point": "katira-guatuso-village",
+        "role": "Катира · ориентир в посёлке",
+        "note": "Центр населённого пункта. Точное место сбора и парковку сообщит организатор."
+      },
+      {
+        "point": "katira-blue-river-cacao-road",
+        "role": "Calle La Tilapiera · дорога к Blue River Cacao",
+        "note": "Поворот на Calle La Tilapiera. Отсюда ориентируйтесь по указаниям владельца."
+      },
+      {
+        "point": "katira-blue-river-cacao",
+        "role": "Blue River Cacao · территория у Рио-Селесте",
+        "note": "Ориентир на территории. Согласуйте место, отступ от воды и твёрдую площадку с хозяином."
+      },
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      },
+      {
+        "point": "tenorio-la-aurora-camp-access-dec11b",
+        "role": "La Aurora · лагерь у школы La Paz",
+        "note": "Лагерь у школы La Paz. Подтвердите въезд и место разложения палатки."
+      },
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      },
+      {
+        "point": "tenorio-pilon-entry",
+        "role": "El Pilón · ориентир входа на Río Celeste",
+        "note": "Контроль El Pilón. Машину оставляют на платной частной парковке, уточните открытые сектора."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "finca-amistad-cacao",
+        "role": "Finca La Amistad · ориентир Waze",
+        "note": "Навигационная ссылка от хозяев. Уточните въезд для гостей и состояние дороги."
+      },
+      {
+        "point": "canas-guanacaste-town",
+        "role": "Cañas · центр города",
+        "note": "Ориентир в Каньясе. Согласуйте платформу или заезд на дорогу 6 отдельно."
+      }
+    ],
+    "sections": [
+      {
+        "title": "У машины",
+        "text": "Если везёте ещё и наземные палатки, запросите размеры и фотографии места. Навес с решёткой есть на территории. Наличие очага прямо у машины и доступ к дровам уточните письменно.",
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ]
+      },
+      {
+        "title": "Вход в Тенорио",
+        "text": "Выберите слот онлайн. У El Pilón уточните, какие ветки открыты, и заранее выберите время разворота. Декабрьский отчёт описывает частичный спуск по лестнице. Внутри парка в реку не заходят.",
+        "sources": [
+          "tenorio",
+          "reservas",
+          "bt31-de",
+          "bt31-clos",
+          "bt31-sincon"
+        ]
+      },
+      {
+        "title": "Как поделить время",
+        "text": "Пока один взрослый в спа, другой остаётся с детьми. На следующий день попросите выдать завтрак раньше и оставьте запас на сборы перед парком.",
+        "sources": [
+          "bt31-hfac",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Blue River Cacao · выбор места",
+        "source": "bt31-bcamp",
+        "url": "https://bluerivercacao.com/area-de-camping-rio-celeste/",
+        "note": "Для машины просите Spot Overlander. В форме уточните наличие двух соседних площадок и итоговую стоимость."
+      },
+      {
+        "name": "Blue River Cacao · контакт из справочника",
+        "source": "blue-cacao-field",
+        "note": "Место под палатку, проезд, навес, дрова и время прибытия.",
+        "phone": "+506 6478 3474",
+        "whatsapp": "https://wa.me/50664783474",
+        "url": "https://bluerivercacao.com/"
+      },
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      },
+      {
+        "name": "SINAC · сектор El Pilón",
+        "source": "bt31-sincon",
+        "url": "https://www.sinac.go.cr/ES/ac/acat/pnvt/Paginas/Contacto.aspx",
+        "note": "Открытые участки, доступ к водопаду и изменения брони. Билеты покупайте через портал SINAC.",
+        "email": "infotenorio@sinac.go.cr"
+      },
+      {
+        "name": "Finca La Amistad · размещение и экскурсии",
+        "source": "bt31-farmc",
+        "url": "https://finca-amistad.com/en/contacto/",
+        "note": "Приёмная с понедельника по субботу с 08:00 до 17:00. Присылайте запрос на ночёвку и мастерскую вместе.",
+        "phone": "+506 7010 1430",
+        "whatsapp": "https://wa.me/50670101430",
+        "email": "reservation@finca-amistad.com"
+      }
+    ],
+    "nearby": [
+      "katira-blue-river-cacao-camp",
+      "hideaway-casita-family",
+      "hideaway-prana-ceiba-yoga",
+      "hideaway-mandarina-cafe",
+      "tenorio-celeste",
+      "bijagua-finca-amistad-cacao-lodge",
+      "amistad-cacao-combined-workshop",
+      "amistad-plant-cacao-tree"
+    ],
+    "galleries": [
+      "bt31-bcamp",
+      "bt31-hac",
+      "bt31-farmh",
+      "bt31-farm"
+    ],
+    "connectStops": false,
+    "line": "bt31-lindora-katira-hideaway-amistad-6"
+  },
+  "lindora-cataratas-aurora-katira-7": {
+    "stops": [
+      {
+        "point": "lindora-public-start",
+        "role": "Terrazas Lindora · точка отправления",
+        "note": "Общедоступная точка старта и возвращения."
+      },
+      {
+        "point": "canas-guanacaste-town",
+        "role": "Cañas · центр города",
+        "note": "Ориентир в Каньясе. Согласуйте платформу или заезд на дорогу 6 отдельно."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "cataratas-bijagua-lodge",
+        "role": "Cataratas Bijagua · у начала тропы",
+        "note": "Точка из контактов хозяев. Зарегистрируйтесь перед выходом на тропу."
+      },
+      {
+        "point": "tenorio-pilon-entry",
+        "role": "El Pilón · ориентир входа на Río Celeste",
+        "note": "Контроль El Pilón. Машину оставляют на платной частной парковке, уточните открытые сектора."
+      },
+      {
+        "point": "tenorio-la-aurora-camp-access-dec11b",
+        "role": "La Aurora · лагерь у школы La Paz",
+        "note": "Лагерь у школы La Paz. Подтвердите въезд и место разложения палатки."
+      },
+      {
+        "point": "celeste-katira-base",
+        "role": "Río Celeste Aventuras · база Katira",
+        "note": "База приключений. Места спуска и выхода на берег определяет проводник."
+      },
+      {
+        "point": "katira-guatuso-village",
+        "role": "Катира · ориентир в посёлке",
+        "note": "Центр населённого пункта. Точное место сбора и парковку сообщит организатор."
+      },
+      {
+        "point": "katira-blue-river-cacao-road",
+        "role": "Calle La Tilapiera · дорога к Blue River Cacao",
+        "note": "Поворот на Calle La Tilapiera. Отсюда ориентируйтесь по указаниям владельца."
+      },
+      {
+        "point": "katira-blue-river-cacao",
+        "role": "Blue River Cacao · территория у Рио-Селесте",
+        "note": "Ориентир на территории. Согласуйте место, отступ от воды и твёрдую площадку с хозяином."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Две разные тропы",
+        "text": "Водопад Бихагуа относится к частной тропе лоджа. Билет SINAC понадобится для отдельной прогулки в секторе El Pilón на следующий день.",
+        "sources": [
+          "bt31-wex",
+          "tenorio"
+        ]
+      },
+      {
+        "title": "Вход в Тенорио",
+        "text": "Выберите слот онлайн. У El Pilón уточните, какие ветки открыты, и заранее выберите время разворота. Декабрьский отчёт описывает частичный спуск по лестнице. Внутри парка в реку не заходят.",
+        "sources": [
+          "tenorio",
+          "reservas",
+          "bt31-de",
+          "bt31-clos",
+          "bt31-sincon"
+        ]
+      },
+      {
+        "title": "У машины",
+        "text": "Если везёте ещё и наземные палатки, запросите размеры и фотографии места. Навес с решёткой есть на территории. Наличие очага прямо у машины и доступ к дровам уточните письменно.",
+        "sources": [
+          "bt31-bcamp",
+          "blue-cacao-night",
+          "blue-cacao-field"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Cataratas Bijagua Lodge",
+        "source": "bt31-wcontact",
+        "url": "https://www.cataratasbijagua.com/contacto",
+        "note": "Уточните дневной доступ без ночёвки, открытие тропы, питание и цены.",
+        "phone": "+506 8937 4687",
+        "whatsapp": "https://wa.me/50689374687"
+      },
+      {
+        "name": "SINAC · сектор El Pilón",
+        "source": "bt31-sincon",
+        "url": "https://www.sinac.go.cr/ES/ac/acat/pnvt/Paginas/Contacto.aspx",
+        "note": "Открытые участки, доступ к водопаду и изменения брони. Билеты покупайте через портал SINAC.",
+        "email": "infotenorio@sinac.go.cr"
+      },
+      {
+        "name": "Camping La Aurora · телефон",
+        "source": "tenorio-aurora-reviews-dec11b",
+        "note": "Уточните цену, доступный тип места, снабжение водой, допуск к огню и время регистрации.",
+        "phone": "+506 8586 0892",
+        "whatsapp": "https://wa.me/50685860892",
+        "url": "https://costaricacampsites.com/camp-sites/camping-aurora/"
+      },
+      {
+        "name": "Río Celeste Aventuras",
+        "source": "celeste-operator-contact",
+        "note": "Уровень воды, возраст ребёнка, точка встречи и возврат с маршрута.",
+        "phone": "+506 8897 4446",
+        "url": "https://wa.me/50688974446",
+        "email": "info@riocelesteaventuras.com"
+      },
+      {
+        "name": "Blue River Cacao · выбор места",
+        "source": "bt31-bcamp",
+        "url": "https://bluerivercacao.com/area-de-camping-rio-celeste/",
+        "note": "Для машины просите Spot Overlander. В форме уточните наличие двух соседних площадок и итоговую стоимость."
+      },
+      {
+        "name": "Blue River Cacao · контакт из справочника",
+        "source": "blue-cacao-field",
+        "note": "Место под палатку, проезд, навес, дрова и время прибытия.",
+        "phone": "+506 6478 3474",
+        "whatsapp": "https://wa.me/50664783474",
+        "url": "https://bluerivercacao.com/"
+      }
+    ],
+    "nearby": [
+      "cataratas-bijagua-bungalow-waterfall",
+      "cataratas-bijagua-waterfall-52",
+      "tenorio-celeste",
+      "tenorio-la-aurora-rooftent",
+      "katira-celeste-canopy-seven-lines",
+      "katira-blue-river-cacao-camp"
+    ],
+    "galleries": [
+      "bt31-wlodge",
+      "bt31-wex",
+      "bt31-guide",
+      "bt31-bcamp"
+    ],
+    "connectStops": false,
+    "line": "bt31-lindora-cataratas-aurora-katira-7"
+  },
+  "fortuna-cataratas-bijagua-transfer-3": {
+    "stops": [
+      {
+        "point": "fortuna-park",
+        "role": "Центральный парк La Fortuna",
+        "note": "Парк в центре Ла-Фортуны. Точный адрес встречи согласуйте с перевозчиком."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "cataratas-bijagua-lodge",
+        "role": "Cataratas Bijagua · у начала тропы",
+        "note": "Точка из контактов хозяев. Зарегистрируйтесь перед выходом на тропу."
+      }
+    ],
+    "sections": [
+      {
+        "title": "До оплаты трансфера",
+        "text": "Сообщите возраст и вес каждого ребёнка, количество сумок и размеры сложенной коляски. Перевозчик упоминает бустеры. Подходящее кресло для младенца обязательно согласуйте отдельно.",
+        "sources": [
+          "bt31-btrans",
+          "bt31-bcon"
+        ]
+      },
+      {
+        "title": "Бюджет",
+        "text": "Сверьте цену за всех гостей в Superior Waterfall, питание и прогулку с ночным гидом. Сумма на странице домика может относиться к меньшему составу.",
+        "sources": [
+          "bt31-wlodge",
+          "bt31-wex",
+          "bt31-wfood"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      },
+      {
+        "name": "Cataratas Bijagua Lodge",
+        "source": "bt31-wcontact",
+        "url": "https://www.cataratasbijagua.com/contacto",
+        "note": "Уточните дневной доступ без ночёвки, открытие тропы, питание и цены.",
+        "phone": "+506 8937 4687",
+        "whatsapp": "https://wa.me/50689374687"
+      }
+    ],
+    "nearby": [
+      "bijagua-hotel-transfer-families",
+      "cataratas-bijagua-bungalow-waterfall",
+      "cataratas-bijagua-guided-night",
+      "cataratas-bijagua-waterfall-52"
+    ],
+    "galleries": [
+      "bt31-wlodge",
+      "bt31-bfalls",
+      "bt31-wex"
+    ],
+    "connectStops": false
+  },
+  "bijagua-hideaway-without-car-4": {
+    "stops": [
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "nov24-hideaway-tapir-reception",
+        "role": "Hideaway Río Celeste · приёмная и вход на частные тропы",
+        "note": "Ресепшен Hideaway. Точный выезд на экскурсию сообщат отдельно."
+      },
+      {
+        "point": "tree-chocolate-santa-rosa",
+        "role": "Tree Chocolate · дорога на Санта-Росу",
+        "note": "По справочнику местной туристической палаты. Подтвердите, у каких ворот начнётся тур."
+      }
+    ],
+    "sections": [
+      {
+        "title": "До оплаты трансфера",
+        "text": "Сообщите возраст и вес каждого ребёнка, количество сумок и размеры сложенной коляски. Перевозчик упоминает бустеры. Подходящее кресло для младенца обязательно согласуйте отдельно.",
+        "sources": [
+          "bt31-btrans",
+          "bt31-bcon"
+        ]
+      },
+      {
+        "title": "Как выбрать ужин",
+        "text": "Для раннего ужина с детьми подтвердите часы Mandarina заранее. Раздел ресторанов и FAQ по-разному указывают время открытия.",
+        "sources": [
+          "bt31-hdine",
+          "hideaway-tapir-stay-faq"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Hideaway Río Celeste · приёмная",
+        "source": "hideaway-tapir-stay-faq",
+        "url": "https://www.riocelestehideaway.com/faqs",
+        "note": "Запросите трансфер, столик, время экскурсии и условия для гостей со стороны.",
+        "phone": "+506 2206 4000",
+        "email": "recepcion@riocelestehideaway.com"
+      },
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      },
+      {
+        "name": "Tree Chocolate Tour",
+        "source": "bt31-caturi",
+        "url": "https://caturi.com/places/tree-chocolate-tour/",
+        "note": "Подтвердите плантацию, день, язык экскурсии и адрес входа.",
+        "phone": "+506 8309 5826"
+      }
+    ],
+    "nearby": [
+      "bijagua-hotel-transfer-families",
+      "hideaway-casita-family",
+      "hideaway-mandarina-cafe",
+      "hideaway-prana-ceiba-yoga",
+      "hideaway-rainforest-night-walk",
+      "hideaway-tree-chocolate",
+      "bijagua-maleku-visit-lunch"
+    ],
+    "galleries": [
+      "bt31-hac",
+      "bt31-hfac",
+      "bt31-hcocoa"
+    ],
+    "connectStops": false
+  },
+  "canas-bijagua-casitas-without-car-5": {
+    "stops": [
+      {
+        "point": "canas-guanacaste-town",
+        "role": "Cañas · центр города",
+        "note": "Ориентир в Каньясе. Согласуйте платформу или заезд на дорогу 6 отдельно."
+      },
+      {
+        "point": "bijagua-centre-visitors",
+        "role": "Bijagua · информационный центр посёлка",
+        "note": "Центр Бихагуа. Точную посадку, вход или адрес проводник пришлёт после согласования."
+      },
+      {
+        "point": "bijagua-yeyes",
+        "role": "Yeye’s · ориентир муниципалитета",
+        "note": "Ориентир из муниципального реестра. Проверьте открытие в выбранную дату."
+      },
+      {
+        "point": "bijagua-casitas-farm",
+        "role": "Casitas Tenorio · ориентир хозяйства",
+        "note": "Ориентир с карты дома. Последний участок гравийный, согласуйте заезд."
+      }
+    ],
+    "sections": [
+      {
+        "title": "До оплаты трансфера",
+        "text": "Сообщите возраст и вес каждого ребёнка, количество сумок и размеры сложенной коляски. Перевозчик упоминает бустеры. Подходящее кресло для младенца обязательно согласуйте отдельно.",
+        "sources": [
+          "bt31-btrans",
+          "bt31-bcon"
+        ]
+      },
+      {
+        "title": "Конечная остановка",
+        "text": "Билет на автобус покрывает только переезд между населёнными пунктами. Попросите Casitas уточнить место встречи, вместимость и тариф такси для всей семьи. Дорога к дому гравийная.",
+        "sources": [
+          "bt31-road",
+          "bt31-bus",
+          "bt31-bplan",
+          "bt31-ctfaq",
+          "bt31-ctcon"
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "name": "Casitas Tenorio B&B",
+        "source": "bt31-ctcon",
+        "url": "https://casitastenorio.com/contact/",
+        "note": "Согласуйте спальные места, детский тариф, завтрак и такси к парку.",
+        "phone": "+506 8439 9084",
+        "email": "info@casitastenorio.com"
+      },
+      {
+        "name": "Bijagua Rainforest Tours",
+        "source": "bt31-bcon",
+        "url": "https://bijaguarainforest.com/en/contact",
+        "note": "С 08:00 до 17:00. Уточните стоимость для всей семьи, точку посадки и время возвращения.",
+        "phone": "+506 8998 2954",
+        "email": "bijaguarainforest@gmail.com"
+      }
+    ],
+    "nearby": [
+      "canas-upala-bijagua-bus",
+      "bijagua-casitas-tenorio-family-house",
+      "bijagua-hotel-transfer-families",
+      "casitas-tenorio-breakfast-farm",
+      "casitas-tenorio-private-trail",
+      "bijagua-rural-cooking-class",
+      "bijagua-rainforest-garden-sloths"
+    ],
+    "galleries": [
+      "bt31-ctrooms",
+      "bt31-ctfarm",
+      "bt31-bcook",
+      "bt31-bsloth"
+    ],
+    "connectStops": false
+  }
+}

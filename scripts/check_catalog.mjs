@@ -489,6 +489,40 @@ const coastRoads = atlas.lines[coasts.dossier.line];
 assert.equal(coastRoads.stages.length, 18);
 const byId = new Map(records.map(row => [row.id, row]));
 {
+  const area = { q: "Бихагуа и Рио-Селесте" };
+  const local = find(area);
+  assert(local.length >= 58 && local.every(row => row.area?.query === area.q));
+  const camp = find({ ...area, campSleep: "roof", roofProof: "host" })
+    .find(row => row.id === "katira-blue-river-cacao-camp");
+  assert(camp.campsite.pitches.some(p => p.sleep.includes("roof") && p.roofEvidence?.kind === "host"));
+  assert(!find({ ...area, campSleep: "roof", campFire: "private" }).some(row => row.id === camp.id));
+  for (const [base, count, driver] of [
+    ["lindora-blue-casitas-farm-5", 4, true], ["canas-bijagua-casitas-without-car-5", 3, false],
+  ]) {
+    const options = byId.get(base).variants.options;
+    assert.equal(options.length, count);
+    for (const { id } of options) {
+      const trip = local.find(row => row.id === id);
+      assert.equal(trip.stages.length, trip.days);
+      assert(trip.stages.every(day => day.points.length && day.stops.length && day.sources.length));
+      assert.equal(trip.access.includes("car"), driver);
+      if (driver) {
+        assert(camp.campTrips.includes(id) && trip.sleep.includes("roof"));
+        const legs = trip.stages.flatMap(day => day.segments);
+        assert.deepEqual(legs, atlas.lines[trip.dossier.line].stages);
+        assert(legs.every(leg => atlas.lines[leg].source === "drive-osrm-fossgis"));
+      } else {
+        assert(trip.access.includes("transfer") && !trip.dossier.line);
+      }
+    }
+  }
+  for (const km of [7, 15]) {
+    const id = "katira-rio-celeste-trail-" + km + "-2027";
+    assert(find({ ...area, date: "2027-03-06", scheduled: "1" }).some(row => row.id === id && row.distance === km));
+    assert(!find({ ...area, date: "2027-03-07" }).some(row => row.id === id));
+  }
+}
+{
   const area = { q: "Сан-Карлос и Каньо-Негро" };
   const local = find(area);
   assert(local.length >= 61 && local.every(row => row.area?.query === area.q));

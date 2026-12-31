@@ -126,16 +126,22 @@
             "toilet",
             "shower",
             "electricity",
-            "kids"
+            "kids",
+            "drinking-water"
           ],
-          "access": [],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
           "sources": [
+            "bt31-bcamp",
             "blue-cacao-official",
             "blue-cacao-field",
             "blue-cacao-night",
             "blue-cacao-gmaps"
           ],
-          "checked": "2026-12-12",
+          "checked": "2026-12-31",
           "notes": "Оборудованные зоны огня указаны в путеводителе. Уточните, кому доступен выбранный навес, расположение огня и цену дров. Запросите указания для последних метров от дороги.",
           "price": {
             "currency": "CRC",
@@ -143,6 +149,39 @@
             "unit": "person-night",
             "note": "Публичный тариф на ночёвку, дневное посещение отдельно. Детские ставки и навес уточните."
           }
+        },
+        {
+          "name": "Overlanding Oasis · ровная площадка у машины",
+          "requestName": "Área nivelada para vehículo con tienda de techo",
+          "sleep": [
+            "roof"
+          ],
+          "fire": "unknown",
+          "privacy": "unknown",
+          "amenities": [
+            "toilet",
+            "shower",
+            "drinking-water",
+            "kids"
+          ],
+          "access": [
+            "car",
+            "high",
+            "4x4"
+          ],
+          "sources": [
+            "bt31-bcamp",
+            "blue-cacao-official",
+            "blue-cacao-night",
+            "blue-cacao-field"
+          ],
+          "checked": "2026-12-31",
+          "roofEvidence": {
+            "kind": "host",
+            "source": "bt31-bcamp",
+            "checked": "2026-12-31"
+          },
+          "notes": "Твёрдое основание и вода заявлены хозяевами. Отдельную стоимость машины, доступ к навесу и возможность развести костёр возле этой площадки нужно согласовать. Общая ставка за собственную палатку не гарантирует такой же цены для автомобиля."
         }
       ]
     },
