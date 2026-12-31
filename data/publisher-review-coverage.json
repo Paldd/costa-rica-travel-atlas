@@ -1,6 +1,6 @@
 {
   "archives": 191,
-  "archivesRead": 184,
+  "archivesRead": 181,
   "bySource": {
     "aguas-claras-activity-index": {
       "indexed": 6,
@@ -558,7 +558,7 @@
       "read": 2
     },
     "caribe-ride-del-caribe-2027": {
-      "indexed": null,
+      "indexed": 1,
       "pages": [
         {
           "checked": "2026-12-24",
@@ -566,7 +566,7 @@
           "url": "https://ridedelcaribe.com/"
         }
       ],
-      "read": null
+      "read": 1
     },
     "carrillotours-costa-rica-activities": {
       "indexed": 21,
@@ -786,7 +786,7 @@
       "read": 2
     },
     "catalina-pcdc-tours-library": {
-      "indexed": 13,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-12-24",
@@ -855,7 +855,7 @@
           "url": "https://www.pacificcoastdivecenter.com/tour/boat-rider/"
         }
       ],
-      "read": 13
+      "read": null
     },
     "catalinas-emtb-rent": {
       "indexed": 4,
@@ -1365,32 +1365,57 @@
       "indexed": 83,
       "pages": [
         {
-          "checked": "2026-12-30",
+          "checked": "2026-12-31",
           "readThisRun": true,
+          "title": "September 2022 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2022/09/"
+        },
+        {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "March 2022 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2022/03/"
+        },
+        {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "January 2022 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2022/01/"
+        },
+        {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "February 2022 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2022/02/"
+        },
+        {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "December 2021 – The Divine Dolphin",
+          "url": "https://divinedolphin.com/blog/2021/12/"
+        },
+        {
+          "checked": "2026-12-30",
           "title": "November 2022 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2022/11/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "June 2023 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2023/06/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "February 2024 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2024/02/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "August 2023 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2023/08/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "April 2023 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2023/04/"
         },
@@ -1651,11 +1676,6 @@
         },
         {
           "checked": "2026-11-24",
-          "title": "September 2022 – The Divine Dolphin",
-          "url": "https://divinedolphin.com/blog/2022/09/"
-        },
-        {
-          "checked": "2026-11-24",
           "title": "September 2019 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2019/09/"
         },
@@ -1683,11 +1703,6 @@
           "checked": "2026-11-24",
           "title": "May 2019 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2019/05/"
-        },
-        {
-          "checked": "2026-11-24",
-          "title": "March 2022 – The Divine Dolphin",
-          "url": "https://divinedolphin.com/blog/2022/03/"
         },
         {
           "checked": "2026-11-24",
@@ -1726,11 +1741,6 @@
         },
         {
           "checked": "2026-11-24",
-          "title": "January 2022 – The Divine Dolphin",
-          "url": "https://divinedolphin.com/blog/2022/01/"
-        },
-        {
-          "checked": "2026-11-24",
           "title": "January 2021 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2021/01/"
         },
@@ -1746,18 +1756,8 @@
         },
         {
           "checked": "2026-11-24",
-          "title": "February 2022 – The Divine Dolphin",
-          "url": "https://divinedolphin.com/blog/2022/02/"
-        },
-        {
-          "checked": "2026-11-24",
           "title": "February 2019 – The Divine Dolphin",
           "url": "https://divinedolphin.com/blog/2019/02/"
-        },
-        {
-          "checked": "2026-11-24",
-          "title": "December 2021 – The Divine Dolphin",
-          "url": "https://divinedolphin.com/blog/2021/12/"
         },
         {
           "checked": "2026-11-24",
@@ -2601,7 +2601,6 @@
       "pages": [
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "Tour de Kayak Inflable",
           "url": "https://www.travesiasnaturales.com/tour-de-kayak/"
         }
@@ -2974,7 +2973,7 @@
       "read": 1
     },
     "pinilla-activity-index": {
-      "indexed": 5,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-12-23",
@@ -3002,7 +3001,7 @@
           "url": "https://haciendapinilla.com/beach-club.html"
         }
       ],
-      "read": 5
+      "read": null
     },
     "planet-papagayo-kayak-family-activities": {
       "indexed": 3,
@@ -3061,37 +3060,67 @@
       "indexed": 207,
       "pages": [
         {
+          "checked": "2026-12-31",
+          "published": "2023-03-09",
+          "readThisRun": true,
+          "title": "Primer concierto para perros el plan perfecto para disfrutar con sus mascotas este fin de semana",
+          "url": "https://adondeircr.com/san-jose/primer-concierto-para-perros-el-plan-perfecto-para-disfrutar-con-sus-mascotas-este-fin-de-semana/?c1"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2023-03-07",
+          "readThisRun": true,
+          "title": "¿Sabía que en Costa Rica habrá un autocine? Acá le contamos todos los detalles",
+          "url": "https://adondeircr.com/san-jose/sabia-que-en-costa-rica-habra-un-autocine-aca-le-contamos-todos-los-detalles/?c1"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2023-03-01",
+          "readThisRun": true,
+          "title": "Playa Conchal es ¡LA PLAYA MÁS HERMOSA DEL MUNDO!",
+          "url": "https://adondeircr.com/guanacaste/playa-conchal-es-la-playa-mas-hermosa-del-mundo/?c1"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2023-02-26",
+          "readThisRun": true,
+          "title": "Disfrutar de aguas termales gratuitas en La Fortuna es posible",
+          "url": "https://adondeircr.com/alajuela/disfrutar-de-aguas-termales-gratuitas-en-la-fortuna-es-posible/?c1"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2023-02-24",
+          "readThisRun": true,
+          "title": "RESTAURANTE MAMALILA",
+          "url": "https://adondeircr.com/cartago/restaurante-mamalila/?c1"
+        },
+        {
           "checked": "2026-12-30",
           "published": "2023-03-10",
-          "readThisRun": true,
           "title": "¿Tiene planes de sacar la visa estadounidense? Esto es lo que necesita saber",
           "url": "https://adondeircr.com/san-jose/tiene-planes-de-sacar-la-visa-estadounidense-esto-es-lo-que-necesita-saber/?c1"
         },
         {
           "checked": "2026-12-30",
           "published": "2023-03-10",
-          "readThisRun": true,
           "title": "¿Es fan de Super Mario Bros. y no tiene planes para este fin de semana?",
           "url": "https://adondeircr.com/heredia/es-fan-de-super-mario-bros-y-no-tiene-planes-para-este-fin-de-semana/?c1"
         },
         {
           "checked": "2026-12-30",
           "published": "2023-03-10",
-          "readThisRun": true,
           "title": "La primera piscina con olas de Costa Rica",
           "url": "https://adondeircr.com/puntarenas/la-primera-piscina-con-olas-de-costa-rica/?c1"
         },
         {
           "checked": "2026-12-30",
           "published": "2023-03-10",
-          "readThisRun": true,
           "title": "ECOMUSAS, un centro recreativo donde podrás encontrar mucha aventura",
           "url": "https://adondeircr.com/alajuela/ecomusas-un-centro-recreativo-donde-podras-encontrar-mucha-aventura/?c1"
         },
         {
           "checked": "2026-12-30",
           "published": "2023-03-10",
-          "readThisRun": true,
           "title": "CAPILLA AMBAR, la única capilla mariposario de todo el mundo",
           "url": "https://adondeircr.com/alajuela/capilla-ambar-la-unica-capilla-mariposario-de-todo-el-mundo/?c1"
         },
@@ -3475,12 +3504,6 @@
         },
         {
           "checked": "2026-11-25",
-          "published": "2023-03-01",
-          "title": "Playa Conchal es ¡LA PLAYA MÁS HERMOSA DEL MUNDO!",
-          "url": "https://adondeircr.com/guanacaste/playa-conchal-es-la-playa-mas-hermosa-del-mundo/?c1"
-        },
-        {
-          "checked": "2026-11-25",
           "published": "2023-02-16",
           "title": "Cascadas POZO AZUL",
           "url": "https://adondeircr.com/alajuela/cascadas-pozo-azul/?c1"
@@ -3718,30 +3741,6 @@
           "published": "2019-06-24",
           "title": "Catarata escondida",
           "url": "https://adondeircr.com/alajuela/catarata-escondida/?c1"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2023-03-09",
-          "title": "Primer concierto para perros el plan perfecto para disfrutar con sus mascotas este fin de semana",
-          "url": "https://adondeircr.com/san-jose/primer-concierto-para-perros-el-plan-perfecto-para-disfrutar-con-sus-mascotas-este-fin-de-semana/?c1"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2023-03-07",
-          "title": "¿Sabía que en Costa Rica habrá un autocine? Acá le contamos todos los detalles",
-          "url": "https://adondeircr.com/san-jose/sabia-que-en-costa-rica-habra-un-autocine-aca-le-contamos-todos-los-detalles/?c1"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2023-02-26",
-          "title": "Disfrutar de aguas termales gratuitas en La Fortuna es posible",
-          "url": "https://adondeircr.com/alajuela/disfrutar-de-aguas-termales-gratuitas-en-la-fortuna-es-posible/?c1"
-        },
-        {
-          "checked": "2026-11-23",
-          "published": "2023-02-24",
-          "title": "RESTAURANTE MAMALILA",
-          "url": "https://adondeircr.com/cartago/restaurante-mamalila/?c1"
         },
         {
           "checked": "2026-11-23",
@@ -5020,6 +5019,12 @@
       "indexed": 6,
       "pages": [
         {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "Hotel Belmar | Blog: A Place Worth Discovering in 2027",
+          "url": "https://www.hotelbelmar.net/blog/a-place-worth-discovering-in-2027"
+        },
+        {
           "checked": "2026-12-23",
           "title": "Hotel Belmar | Blog: Materials with a Story",
           "url": "https://www.hotelbelmar.net/blog/materials-with-a-story"
@@ -5189,6 +5194,34 @@
       "indexed": 15,
       "pages": [
         {
+          "checked": "2026-12-31",
+          "published": "2026-10-13",
+          "readThisRun": true,
+          "title": "Sleeping Birds in Costa Rica: Where Do Birds Go at Night?",
+          "url": "https://misticopark.com/blog/blog/sleeping-birds-in-costa-rica-where-do-birds-go-at-night/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-10-12",
+          "readThisRun": true,
+          "title": "Is a Twilight Tour Worth It in La Fortuna?",
+          "url": "https://misticopark.com/blog/blog/is-a-twilight-tour-worth-it-in-la-fortuna/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-10-09",
+          "readThisRun": true,
+          "title": "Sunset in La Fortuna: What Time Does It Get Dark?",
+          "url": "https://misticopark.com/blog/blog/sunset-in-la-fortuna-and-at-what-time-does-it-get-dark/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-10-08",
+          "readThisRun": true,
+          "title": "How to Make the Most of Your Arrival Day in La Fortuna",
+          "url": "https://misticopark.com/blog/blog/how-to-make-the-most-of-your-arrival-day-in-la-fortuna/"
+        },
+        {
           "checked": "2026-12-28",
           "published": "2026-11-05",
           "title": "Is It Better to Visit Mistico Park Before or After Lunch?",
@@ -5248,30 +5281,6 @@
           "published": "2026-11-02",
           "title": "Is La Fortuna Cooler in the Evening? A Practical Guide",
           "url": "https://misticopark.com/blog/blog/is-la-fortuna-cooler-in-the-evening/"
-        },
-        {
-          "checked": "2026-12-01",
-          "published": "2026-10-13",
-          "title": "Sleeping Birds in Costa Rica: Where Do Birds Go at Night?",
-          "url": "https://misticopark.com/blog/blog/sleeping-birds-in-costa-rica-where-do-birds-go-at-night/"
-        },
-        {
-          "checked": "2026-12-01",
-          "published": "2026-10-12",
-          "title": "Is a Twilight Tour Worth It in La Fortuna?",
-          "url": "https://misticopark.com/blog/blog/is-a-twilight-tour-worth-it-in-la-fortuna/"
-        },
-        {
-          "checked": "2026-12-01",
-          "published": "2026-10-09",
-          "title": "Sunset in La Fortuna: What Time Does It Get Dark?",
-          "url": "https://misticopark.com/blog/blog/sunset-in-la-fortuna-and-at-what-time-does-it-get-dark/"
-        },
-        {
-          "checked": "2026-12-01",
-          "published": "2026-10-08",
-          "title": "How to Make the Most of Your Arrival Day in La Fortuna",
-          "url": "https://misticopark.com/blog/blog/how-to-make-the-most-of-your-arrival-day-in-la-fortuna/"
         },
         {
           "checked": "2026-11-29",
@@ -5577,7 +5586,6 @@
         {
           "checked": "2026-12-30",
           "published": "2026-12-30",
-          "readThisRun": true,
           "title": "Campamento de Verano del Museo de los Niños - Museo de los Niños",
           "url": "https://museocr.org/ninos/campamento-de-verano-del-museo-de-los-ninos/"
         },
@@ -6145,40 +6153,70 @@
       "read": 10
     },
     "publisher-archive-ticosapata-com": {
-      "indexed": 68,
+      "indexed": 76,
       "pages": [
+        {
+          "checked": "2026-12-31",
+          "published": "2026-12-30",
+          "readThisRun": true,
+          "title": "Reto Mae",
+          "url": "https://ticosapata.com/2026/12/30/reto-mae/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-12-30",
+          "readThisRun": true,
+          "title": "De Higuito a Santa Clara",
+          "url": "https://ticosapata.com/2026/12/29/de-higuito-a-santa-clara/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "Volcán Barva",
+          "url": "https://ticosapata.com/2026/10/24/volcan-barva/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "Lluvia de Estrellas",
+          "url": "https://ticosapata.com/2026/10/24/lluvia-de-estrellas/"
+        },
+        {
+          "checked": "2026-12-31",
+          "published": "2026-10-24",
+          "readThisRun": true,
+          "title": "De Carrizal al Volcán Barva",
+          "url": "https://ticosapata.com/2026/10/24/de-carrizal-al-volcan-barva/"
+        },
         {
           "checked": "2026-12-30",
           "published": "2026-10-24",
-          "readThisRun": true,
           "title": "Cerro Noche Buena",
           "url": "https://ticosapata.com/2026/10/24/cerro-noche-buena/"
         },
         {
           "checked": "2026-12-30",
           "published": "2026-08-31",
-          "readThisRun": true,
           "title": "Volcanes Cerro Negro y Télica",
           "url": "https://ticosapata.com/2026/08/30/volcanes-cerro-negro-y-telica/"
         },
         {
           "checked": "2026-12-30",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "Parque Nacional Chirripó",
           "url": "https://ticosapata.com/2026/08/30/parque-nacional-chirripo/"
         },
         {
           "checked": "2026-12-30",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Piedras Negras al Rodeo",
           "url": "https://ticosapata.com/2026/08/30/de-piedras-negras-al-rodeo/"
         },
         {
           "checked": "2026-12-30",
           "published": "2026-08-30",
-          "readThisRun": true,
           "title": "De Balsilla a Llano Grande",
           "url": "https://ticosapata.com/2026/08/30/de-balsilla-a-llano-grande/"
         },
@@ -6283,12 +6321,6 @@
           "published": "2026-10-24",
           "title": "Laguna Pozo Verde",
           "url": "https://ticosapata.com/2026/10/24/laguna-pozo-verde/"
-        },
-        {
-          "checked": "2026-12-26",
-          "published": "2026-10-24",
-          "title": "De Carrizal al Volcán Barva",
-          "url": "https://ticosapata.com/2026/10/24/de-carrizal-al-volcan-barva/"
         },
         {
           "checked": "2026-12-26",
@@ -6401,12 +6433,6 @@
         {
           "checked": "2026-12-22",
           "published": "2026-10-24",
-          "title": "Volcán Barva",
-          "url": "https://ticosapata.com/2026/10/24/volcan-barva/"
-        },
-        {
-          "checked": "2026-12-22",
-          "published": "2026-10-24",
           "title": "Tour de Compras a Panamá",
           "url": "https://ticosapata.com/2026/10/24/tour-de-compras-a-panama/"
         },
@@ -6433,12 +6459,6 @@
           "published": "2026-10-28",
           "title": "Prueba",
           "url": "https://ticosapata.com/2026/10/28/prueba/"
-        },
-        {
-          "checked": "2026-12-21",
-          "published": "2026-10-24",
-          "title": "Lluvia de Estrellas",
-          "url": "https://ticosapata.com/2026/10/24/lluvia-de-estrellas/"
         },
         {
           "checked": "2026-12-21",
@@ -6555,7 +6575,7 @@
           "url": "https://ticosapata.com/2026/08/30/volcanes-tajumulco-y-tacana/"
         }
       ],
-      "read": 67
+      "read": 69
     },
     "publisher-archive-tulemar-experiences": {
       "indexed": 3,
@@ -6761,26 +6781,40 @@
       "indexed": 175,
       "pages": [
         {
-          "checked": "2026-12-30",
+          "checked": "2026-12-31",
           "readThisRun": true,
+          "title": "Taller de Carretas de Don Eloy Alfaro: Tradición viva de Sarchí - Vamos a Turistear",
+          "url": "https://vamosaturistear.com/actividades/taller-de-carretas-de-don-eloy-alfaro-tradicion-viva-de-sarchi/"
+        },
+        {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "La majestuosa Eco Chontales",
+          "url": "https://vamosaturistear.com/actividades/la-majestuosa-eco-chontales/"
+        },
+        {
+          "checked": "2026-12-31",
+          "readThisRun": true,
+          "title": "Catarata Aquiares: un tesoro de Turrialba",
+          "url": "https://vamosaturistear.com/actividades/catarata-aquiares-un-tesoro-de-turrialba/"
+        },
+        {
+          "checked": "2026-12-30",
           "title": "Visitá el Museo de Cultura Popular",
           "url": "https://vamosaturistear.com/actividades/visita-el-museo-de-cultura-popular/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "Poza de la Arcilla: Un spa natural - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/poza-de-la-arcilla-un-spa-natural/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "El bosque quemado del Volcán Turrialba - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/el-bosque-quemado-del-volcan-turrialba/"
         },
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "Cocalito: una catarata con vista al mar - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/cocalito-una-catarata-con-vista-al-mar/"
         },
@@ -7166,11 +7200,6 @@
         },
         {
           "checked": "2026-11-24",
-          "title": "La majestuosa Eco Chontales",
-          "url": "https://vamosaturistear.com/actividades/la-majestuosa-eco-chontales/"
-        },
-        {
-          "checked": "2026-11-24",
           "title": "La impresionante Catarata San Luis: San Isidro de El General, Pérez Zeledón - Vamos a Turistear",
           "url": "https://vamosaturistear.com/actividades/la-impresionante-catarata-san-luis-san-isidro-de-el-general-perez-zeledon/"
         },
@@ -7338,11 +7367,6 @@
           "checked": "2026-11-23",
           "title": "Tardeá en el Cráter La Olla",
           "url": "https://vamosaturistear.com/actividades/tardea-en-el-crater-la-olla/"
-        },
-        {
-          "checked": "2026-11-23",
-          "title": "Taller de Carretas de Don Eloy Alfaro: Tradición viva de Sarchí - Vamos a Turistear",
-          "url": "https://vamosaturistear.com/actividades/taller-de-carretas-de-don-eloy-alfaro-tradicion-viva-de-sarchi/"
         },
         {
           "checked": "2026-11-23",
@@ -7563,11 +7587,6 @@
           "checked": "2026-11-23",
           "title": "Catarata El Pocerón: Copey de Dota",
           "url": "https://vamosaturistear.com/actividades/catarata-el-poceron-copey-de-dota/"
-        },
-        {
-          "checked": "2026-11-23",
-          "title": "Catarata Aquiares: un tesoro de Turrialba",
-          "url": "https://vamosaturistear.com/actividades/catarata-aquiares-un-tesoro-de-turrialba/"
         },
         {
           "checked": "2026-11-23",
@@ -8381,7 +8400,6 @@
       "pages": [
         {
           "checked": "2026-12-30",
-          "readThisRun": true,
           "title": "Mangrove Kayak Tour - Paddle 9",
           "url": "https://paddle9sup.com/tour/mangroves-kayak-tour-quepos/"
         }
@@ -8634,14 +8652,12 @@
         {
           "checked": "2026-12-30",
           "published": "2018-10-04",
-          "readThisRun": true,
           "title": "Blue Fields (Campos Azules) - Destino Sarapiqui",
           "url": "https://sarapiquisostenible.com/en/blue-fields-campos-azules/"
         },
         {
           "checked": "2026-12-30",
           "published": "2018-09-22",
-          "readThisRun": true,
           "title": "Campos Azules - Destino Sarapiqui",
           "url": "https://sarapiquisostenible.com/campos-azules/"
         }
@@ -8823,7 +8839,7 @@
       "read": 19
     },
     "sloth-aviarios-owner-tours": {
-      "indexed": 3,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-12-23",
@@ -8841,7 +8857,7 @@
           "url": "https://www.slothsanctuary.com/about-us"
         }
       ],
-      "read": 3
+      "read": null
     },
     "south-coto-visitor-index": {
       "indexed": 1,
@@ -8892,7 +8908,7 @@
       "read": 3
     },
     "south-water-oceans-pro-divers-trips": {
-      "indexed": 2,
+      "indexed": null,
       "pages": [
         {
           "checked": "2026-12-23",
@@ -8905,7 +8921,7 @@
           "url": "https://oceansprodiversgolfito.com/discover-scuba-diving/"
         }
       ],
-      "read": 2
+      "read": null
     },
     "south-water-saladero-activities": {
       "indexed": 3,
@@ -9581,9 +9597,23 @@
       "read": 1
     }
   },
-  "dayUtc": "2026-12-30",
+  "dayUtc": "2026-12-31",
   "history": true,
   "nativeCandidates": [
+    {
+      "article": "https://adondeircr.com/alajuela/disfrutar-de-aguas-termales-gratuitas-en-la-fortuna-es-posible/?c1",
+      "checked": "2026-12-31",
+      "platform": "Facebook",
+      "title": "Disfrutar de aguas termales gratuitas en La Fortuna es posible",
+      "url": "https://www.facebook.com/ADondeIrCostaRica/videos/856098908791338"
+    },
+    {
+      "article": "https://adondeircr.com/cartago/restaurante-mamalila/?c1",
+      "checked": "2026-12-31",
+      "platform": "Instagram",
+      "title": "RESTAURANTE MAMALILA",
+      "url": "https://www.instagram.com/p/CpDgLcWLmgW/"
+    },
     {
       "article": "https://adondeircr.com/alajuela/ecomusas-un-centro-recreativo-donde-podras-encontrar-mucha-aventura/?c1",
       "checked": "2026-12-30",
@@ -10159,13 +10189,6 @@
       "url": "https://www.facebook.com/ADondeIrCostaRica/videos/511155521093576"
     },
     {
-      "article": "https://adondeircr.com/alajuela/disfrutar-de-aguas-termales-gratuitas-en-la-fortuna-es-posible/?c1",
-      "checked": "2026-11-23",
-      "platform": "Facebook",
-      "title": "Disfrutar de aguas termales gratuitas en La Fortuna es posible",
-      "url": "https://www.facebook.com/ADondeIrCostaRica/videos/856098908791338"
-    },
-    {
       "article": "https://adondeircr.com/san-jose/kaia-smart-food/?c1",
       "checked": "2026-11-23",
       "platform": "Facebook",
@@ -10236,13 +10259,6 @@
       "url": "https://www.instagram.com/p/CbggC6OAGQj/"
     },
     {
-      "article": "https://adondeircr.com/cartago/restaurante-mamalila/?c1",
-      "checked": "2026-11-23",
-      "platform": "Instagram",
-      "title": "RESTAURANTE MAMALILA",
-      "url": "https://www.instagram.com/p/CpDgLcWLmgW/"
-    },
-    {
       "article": "https://go.bocasdeltoro.travel/es/blog-es/descubre-con-flytrip-a-bocas-del-toro-un-paraiso-natural-con-proyeccion-internacional/",
       "checked": "2026-11-23",
       "platform": "Instagram",
@@ -10257,8 +10273,8 @@
       "url": "https://www.instagram.com/p/CpaKGIzv8Km/"
     }
   ],
-  "pagesChecked": 69,
-  "pagesRead": 24,
-  "pagesReadToDate": 1576,
-  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/52837081426"
+  "pagesChecked": 46,
+  "pagesRead": 23,
+  "pagesReadToDate": 1579,
+  "runUrl": "https://github.com/Paldd/costa-rica-travel-atlas/actions/runs/53037084672"
 }
